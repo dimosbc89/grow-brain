@@ -3,7 +3,7 @@ type: client
 title: "Marketing Coach (Κύπρος)"
 aliases: [Marketing Coach, PG Group of Companies, PG Group, marketingcoach.com.cy, Petros Goulas]
 status: ενεργός
-updated: 2026-11-28
+updated: 2026-11-30
 ---
 # Marketing Coach (Κύπρος)
 > Κυπριακό marketing γραφείο του Petros Goulas (PG Group of Companies). Λειτουργεί ως μεσάζων: φέρνει στη GROW πελάτες στην Κύπρο ([[karmiotissa]], [[poullaides-foundation]]) και έχει δικές του Google Ads καμπάνιες.
@@ -30,6 +30,7 @@ updated: 2026-11-28
 - Google Ads: μόνο η Odysseia (κατεύθυνση εκκρεμεί από 2026-07-27)· Hercules/Sakura/CTL σταματημένες με εντολή 2026-10-01 ([[2026-09-01-marketing-coach-pause-google]], [[2026-10-05-google-ads-freelancer-moulinos]]).
 
 ## Ανοιχτά & επόμενα βήματα
+- [ ] Απάντηση στην προσφορά «website κρατήσεων (Κύπρος)» / «Airbnb Wholesale package» (PDF) — [[petros-goulas]] — στάλθηκε 2026-11-28 ([[2026-11-28-marketing-coach-airbnb-wholesale-offer]])
 - [ ] Πρόσβαση admin site Buildia — Παναγιώτης (panos_ar@) → Δήμος — από 2026-11-13· reminder Petros 2026-11-18 ([[2026-11-13-buildia-website-admin-prosvasi-update-2026-11-19]]) ([[2026-11-13-buildia-website-admin-prosvasi]])
 - [ ] Δομικές αλλαγές site Buildia Constructions — Δήμος — μετά την πρόσβαση, χωρίς ημερομηνία ([[2026-11-13-buildia-website-admin-prosvasi]])
 - [ ] 2η κατάθεση (καρτέλα PETROS GOULAS LTD) — [[petros-goulas]] — **έως 2026-11-13** — ⚠️ επιβεβαίωση είσπραξης δεν φαίνεται· νέα καρτέλα στάλθηκε 2026-11-26 ([[2026-11-11-marketing-coach-kartela]], [[2026-11-26-team-misc-timologia-logo-kartela]])
@@ -49,6 +50,7 @@ updated: 2026-11-28
 - 2026-08-21: ο Petros ζητά ο Δήμος να είναι πάντα σε cc στα θέματα του site της Poullaides ([[2026-08-21-poullaides-website-not-working]]).
 
 ## Χρονολόγιο
+- **2026-11-28** — Δήμος → Petros (cc Μαρίνα): «Offer Airbnb Wholesale package» — PDF «GROW — Προσφορά website κρατήσεων (Κύπρος)», χωρίς κείμενο ([[2026-11-28-marketing-coach-airbnb-wholesale-offer]]).
 - **2026-11-26** — Μαρίνα → Petros Goulas: ανανεωμένη καρτέλα πελάτη ([[2026-11-26-team-misc-timologia-logo-kartela]]).
 - 2026-11-18 — Reminder Petros προς Παναγιώτη για πρόσβαση Buildia ([[2026-11-13-buildia-website-admin-prosvasi-update-2026-11-19]]).
 - 2026-11-13 — Ο Petros ζητά admin πρόσβαση στο site Buildia για δομικές αλλαγές από τον Δήμο ([[2026-11-13-buildia-website-admin-prosvasi]]).

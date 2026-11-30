@@ -3,7 +3,7 @@ type: client
 title: "Enoteca"
 aliases: [Enoteca, ENOTECA, Website Enoteca]
 status: ενεργός
-updated: 2026-11-21
+updated: 2026-11-30
 ---
 # Enoteca
 > Πελάτης εστίασης/κρασιού (💭 Υπόθεση από το όνομα και τα tasks μενού) με Asana project από 2025-09-26: social content, reels, νέο μενού και site map για website.
@@ -20,6 +20,7 @@ updated: 2026-11-21
 - Asana: «χορηγούμενο Sara - creatos / enoteca» (Δήμος) εκπρόθεσμο από 2026-10-20 ([[2026-10-21-asana-snapshot]]).
 
 ## Ανοιχτά & επόμενα βήματα
+- [ ] Δείγμα μενού + χρόνοι παράδοσης — Epilogi / Print Kong — ζητήθηκε 2026-11-27 (το αρχείο δείγματος στάλθηκε στην Epilogi) — [[marianna-vourna]] ([[2026-11-13-enoteca-prosfora-entypon-epilogi-printkong-update-2026-11-30]])
 - [ ] ⚠️ Επιβεβαίωση τιμών προς πελάτη: «ορθή επανάληψη» 58/95/115/85 € και 240/170/150 € = κόστος τυπογράφων χωρίς περιθώριο — Δήμος / [[vasia-s]] — από 2026-11-19 ([[2026-11-19-enoteca-orthi-epanalipsi-prosfora-ektypotikon]], [[2026-11-19-enoteca-prosfora-ektypotika-neou-menu]])
 - [ ] Επιλογή προσφοράς εκτύπωσης — [[salvatore-andolina]] (Enoteca) — από 2026-11-19 ([[2026-11-13-enoteca-prosfora-entypon-epilogi-printkong-update-2026-11-20]])
 - [ ] Χρόνοι παράδοσης από Epilogi και Print Kong → πελάτη — [[vasia-s]] — από 2026-11-19 ([[2026-11-13-enoteca-prosfora-entypon-epilogi-printkong-update-2026-11-20]])
@@ -35,6 +36,7 @@ updated: 2026-11-21
 - —
 
 ## Χρονολόγιο
+- **2026-11-27** — Ο πελάτης θέλει δείγμα μενού· η Μαριάννα ρώτησε Epilogi + Print Kong και έστειλε αρχείο στην Epilogi ([[2026-11-13-enoteca-prosfora-entypon-epilogi-printkong-update-2026-11-30]]).
 - 2026-11-19 — 12:10 κόστος Epilogi 58/95/115/85 € · 15:57 Vasia S. → Salvatore: Α' 425 € / Β' 650 € + ΦΠΑ · 16:20 «ΟΡΘΗ ΕΠΑΝΑΛΗΨΗ» 353 € + ΦΠΑ · 17:21 «προσφορά» 560 € + ΦΠΑ ([[2026-11-13-enoteca-prosfora-entypon-epilogi-printkong-update-2026-11-20]], [[2026-11-19-enoteca-orthi-epanalipsi-prosfora-ektypotikon]], [[2026-11-19-enoteca-prosfora-ektypotika-neou-menu]]).
 - 2026-11-18 — Print Kong: προσφορά 240 € + ΦΠΑ (μενού) · 150 € (folder) · 170 € + ΦΠΑ (κατάλογοι)· η Vasia S. στέλνει στον Salvatore Andolina τα νέα εκτυπωτικά ([[2026-11-13-enoteca-prosfora-entypon-epilogi-printkong-update-2026-11-19]], [[2026-11-18-enoteca-new-print-menu]]).
 - 2026-11-17 — Η Μαριάννα πιέζει 3 τυπογράφους για προσφορά εντός ημέρας ([[2026-11-16-enoteca-prosfora-entypon-dkagialis-update-2026-11-18]]).
