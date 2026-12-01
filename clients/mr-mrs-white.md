@@ -3,6 +3,8 @@ type: client
 title: "Mr & Mrs White Hotels"
 aliases: [Mr & Mrs White, Mr and Mrs White, mrandmrswhitehotels.com]
 status: ενεργός
+health: 🟢
+health_updated: 2026-12-01
 updated: 2026-11-21
 ---
 # Mr & Mrs White Hotels

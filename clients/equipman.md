@@ -3,6 +3,8 @@ type: client
 title: "Equipman"
 aliases: [Equipman]
 status: σε αναμονή
+health: 🟢
+health_updated: 2026-12-01
 updated: 2026-11-28
 ---
 # Equipman

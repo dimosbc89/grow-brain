@@ -3,6 +3,8 @@ type: client
 title: "Grand Gelato"
 aliases: [Grand Gelato, GRAND GELATO, grandgelato.gr, info@grandgelato.gr]
 status: ενεργός
+health: 🟡
+health_updated: 2026-12-01
 updated: 2026-10-23
 ---
 # Grand Gelato

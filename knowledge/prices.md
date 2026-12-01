@@ -1,13 +1,23 @@
 ---
 type: knowledge
 title: "Μνήμη τιμών"
-updated: 2026-11-28
+updated: 2026-12-01
 ---
 # Μνήμη τιμών
 > Τι προσφέραμε, τι έγινε δεκτό, τι χρεώνουν οι vendors. Μόνο αριθμοί από πηγές. Γράφεται από την εβδομαδιαία σύνθεση.
 
 ## Εύρη (ανά υπηρεσία)
-- (κενό — από τη μηνιαία ανασκόπηση)
+_Min–max από τις γραμμές του [[prices]] ως 2026-11-30 (μηνιαία ανασκόπηση [[2026-11]]). Μόνο τιμές με αριθμό· όσα είναι μόνο σε PDF λείπουν._
+- **Website / νέο site:** 240 € (corporate hotelbraingroup.com) – 1.150 € + ΦΠΑ ([[hotelbrain]] Academy, μετά από αναθεώρηση). Hosting 120 €/έτος· daily offsite backup +250 €/έτος.
+- **Εκθεσιακό περίπτερο (σχεδιασμός + κατασκευή):** 8.950 € + ΦΠΑ ([[argyroplastics]] Plastica, κατασκευή) – 19.000 € ([[greenmart-antemisaris]] XENIA 2026 με Video Wall· 2025: 10.400 €). Rejection fee σχεδιαστικής πρότασης: 1.000 € + ΦΠΑ ([[divino]]).
+- **Εταιρικό video / video content:** 250 € ([[interoptics]]) – 300–350 €/βίντεο ([[avek]], draft).
+- **Χορηγία σειράς περιεχομένου (Hospitality Jam 8+1):** 8.000 € ([[global-foods]]).
+- **Booking App (SaaS):** από 49 €/μήνα + ΦΠΑ, setup από 180 € ([[booking-app]]).
+- **Συνδρομητική υποστήριξη (property care):** 249 €/μήνα + ΦΠΑ + onboarding 100 € ([[estia-crm]]).
+- **Εκτυπωτικά (μεταπώληση):** περιθώριο GROW +16–20% πάνω στο κόστος ([[enoteca]] — ⚠️ οι τελικές τιμές στάλθηκαν στο κόστος)· εταιρική παρουσίαση 2.900–7.900 € (1.000–5.000 τμχ), τρίπτυχο 400–490 € + ΦΠΑ ([[greenmart-antemisaris]]).
+- **Event / opening (catering, photo, μεταπώληση):** catering 280–500 € + ΦΠΑ · photo+video 3ω 260 € ([[tandem-concept]]).
+- **Media buying (έντυπη καταχώριση):** 20.984 € + ΦΠΑ (Καθημερινή, [[greenmart-antemisaris]]).
+- **Promotion (Tandem Fun Promotion):** 813,44 € ([[tandem-concept]]).
 
 ## Προσφορές GROW
 | Ημ/νία | Πελάτης | Υπηρεσία | Τιμή | Αποτέλεσμα | Πηγή |

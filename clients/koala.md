@@ -3,6 +3,8 @@ type: client
 title: "Koala"
 aliases: [koala, Koala, koala ads, koalacoffee.gr]
 status: ενεργός
+health: 🟢
+health_updated: 2026-12-01
 updated: 2026-11-28
 ---
 # Koala

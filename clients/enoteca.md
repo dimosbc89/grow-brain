@@ -3,6 +3,8 @@ type: client
 title: "Enoteca"
 aliases: [Enoteca, ENOTECA, Website Enoteca]
 status: ενεργός
+health: 🟢
+health_updated: 2026-12-01
 updated: 2026-12-01
 ---
 # Enoteca

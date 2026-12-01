@@ -3,6 +3,8 @@ type: client
 title: "Χάρης Φιλάνδρας (site)"
 aliases: [Φιλάνδρας, Φιλανδράς, Filandras, Χάρης Φιλάνδρας]
 status: ενεργός
+health: 🟢
+health_updated: 2026-12-01
 updated: 2026-11-21
 ---
 # Χάρης Φιλάνδρας (site)

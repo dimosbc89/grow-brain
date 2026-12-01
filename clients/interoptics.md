@@ -3,6 +3,8 @@ type: client
 title: "Interoptics S.A."
 aliases: [Interoptics, interoptics.com.gr]
 status: ενεργός
+health: 🟢
+health_updated: 2026-12-01
 updated: 2026-11-28
 ---
 # Interoptics S.A.

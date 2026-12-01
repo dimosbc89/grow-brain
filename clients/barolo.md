@@ -3,6 +3,8 @@ type: client
 title: "Barolo (Σαντορίνη)"
 aliases: [Barolo Santorini, Barolo restaurant, barolosantorini@gmail.com]
 status: ενεργός
+health: 🟢
+health_updated: 2026-12-01
 updated: 2026-11-28
 ---
 # Barolo (Σαντορίνη)

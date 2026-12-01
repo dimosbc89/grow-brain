@@ -3,6 +3,8 @@ type: client
 title: "Oggi Gelato"
 aliases: [Oggi]
 status: ενεργός
+health: 🟢
+health_updated: 2026-12-01
 updated: 2026-12-01
 ---
 # Oggi Gelato

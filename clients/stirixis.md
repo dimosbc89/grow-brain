@@ -3,6 +3,8 @@ type: client
 title: "Stirixis Group (ΣΤΗΡΙΞΙΣ)"
 aliases: [Stirixis, ΣΤΗΡΙΞΙΣ, stirixis.com, Stirixis Group]
 status: prospect
+health: 🔵
+health_updated: 2026-12-01
 updated: 2026-10-20
 ---
 # Stirixis Group (ΣΤΗΡΙΞΙΣ)

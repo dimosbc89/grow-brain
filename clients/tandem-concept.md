@@ -3,6 +3,8 @@ type: client
 title: "Tandem Concept"
 aliases: [TANDEM, Tandem, TANDEM CONCEPT Ι.Κ.Ε., Tandem Boutique, tandemconcept.gr]
 status: ενεργός
+health: 🟢
+health_updated: 2026-12-01
 updated: 2026-12-01
 ---
 # Tandem Concept

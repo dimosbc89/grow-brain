@@ -3,6 +3,8 @@ type: client
 title: "GoShipping"
 aliases: [Go Shipping, GO Shipping]
 status: ενεργός
+health: 🔵
+health_updated: 2026-12-01
 updated: 2026-10-23
 ---
 # GoShipping

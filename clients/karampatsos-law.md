@@ -3,6 +3,8 @@ type: client
 title: "Karampatsos Law"
 aliases: [Karampatsos Law, Karabatsos Law, karampatsos.com, Nantia report, Nantia Karampatsos]
 status: ενεργός
+health: 🔵
+health_updated: 2026-12-01
 updated: 2026-10-21
 ---
 # Karampatsos Law

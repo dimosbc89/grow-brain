@@ -3,6 +3,8 @@ type: client
 title: "HotelBrain"
 aliases: [HOTELBRAIN S.A., Hotelbrain, Hotel Brain, hotelbrain.com, hotelbraingroup.com]
 status: ενεργός
+health: 🟢
+health_updated: 2026-12-01
 updated: 2026-12-01
 ---
 # HotelBrain

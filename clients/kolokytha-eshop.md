@@ -3,6 +3,8 @@ type: client
 title: "E-shop ρούχων Σωτηρίας Κολοκυθά"
 aliases: [Κολοκυθά, Sotiria Kolokytha, sotiria7kl@gmail.com]
 status: ενεργός
+health: 🔵
+health_updated: 2026-12-01
 updated: 2026-10-20
 ---
 # E-shop ρούχων Σωτηρίας Κολοκυθά

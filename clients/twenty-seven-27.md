@@ -3,6 +3,8 @@ type: client
 title: "Twenty Seven 27"
 aliases: [Twenty Seven 27, Twenty Seven]
 status: ενεργός
+health: 🟡
+health_updated: 2026-12-01
 updated: 2026-11-21
 ---
 # Twenty Seven 27

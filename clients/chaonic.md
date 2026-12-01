@@ -3,6 +3,8 @@ type: client
 title: "Chaonic"
 aliases: [CHAONIC, Gatita Maldita, gatitamaldita2026@gmail.com]
 status: ενεργός
+health: 🟡
+health_updated: 2026-12-01
 updated: 2026-11-28
 ---
 # Chaonic

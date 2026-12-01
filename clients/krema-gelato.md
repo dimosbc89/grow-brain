@@ -3,6 +3,8 @@ type: client
 title: "Krema Gelato"
 aliases: [ΚΡΕΜΑ GELATO Ε.Ε., Krema, KREMA, gelatokrema@gmail.com]
 status: ενεργός
+health: 🔵
+health_updated: 2026-12-01
 updated: 2026-10-26
 ---
 # Krema Gelato

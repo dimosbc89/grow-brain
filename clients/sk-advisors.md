@@ -3,6 +3,8 @@ type: client
 title: "SK Advisors"
 aliases: [SK Advisors, sk-advisors.gr, SK ADVISORS]
 status: ενεργός
+health: 🟢
+health_updated: 2026-12-01
 updated: 2026-11-28
 ---
 # SK Advisors

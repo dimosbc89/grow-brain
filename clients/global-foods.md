@@ -3,6 +3,8 @@ type: client
 title: "Global Foods"
 aliases: [Global Foods, globalfoods.gr, app.globalfoods.gr, Globalapp]
 status: ενεργός
+health: 🟡
+health_updated: 2026-12-01
 updated: 2026-12-01
 ---
 # Global Foods

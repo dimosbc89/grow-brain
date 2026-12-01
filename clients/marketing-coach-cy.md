@@ -3,6 +3,8 @@ type: client
 title: "Marketing Coach (Κύπρος)"
 aliases: [Marketing Coach, PG Group of Companies, PG Group, marketingcoach.com.cy, Petros Goulas]
 status: ενεργός
+health: 🟢
+health_updated: 2026-12-01
 updated: 2026-11-30
 ---
 # Marketing Coach (Κύπρος)

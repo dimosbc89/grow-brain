@@ -3,6 +3,8 @@ type: client
 title: "Υιάγια (Yiayia Meatballs)"
 aliases: [Υιάγια, Yiayia, Yiayia Meatballs, Υιάγια Home of Meatballs, Γιάγια, yiayiameatballs.gr]
 status: ενεργός
+health: 🟢
+health_updated: 2026-12-01
 updated: 2026-12-01
 ---
 # Υιάγια (Yiayia Meatballs)

@@ -3,6 +3,8 @@ type: client
 title: "Greenmart / Antemisaris"
 aliases: [Antemisaris, Αντεμισάρης, Greenmart, greenmart.gr, antemisaris.gr]
 status: ενεργός
+health: 🟡
+health_updated: 2026-12-01
 updated: 2026-12-01
 ---
 # Greenmart / Antemisaris

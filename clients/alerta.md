@@ -3,6 +3,8 @@ type: client
 title: "Alerta (alerta-app.net)"
 aliases: [Alerta, alerta-app.net, Alerta app]
 status: σε αναμονή
+health: 🔵
+health_updated: 2026-12-01
 updated: 2026-10-20
 ---
 # Alerta (alerta-app.net)

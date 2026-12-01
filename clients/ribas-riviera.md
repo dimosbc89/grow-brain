@@ -3,6 +3,8 @@ type: client
 title: "Ribas Riviera / Gazoo Events"
 aliases: [Ribas Riviera, Ribas Events, Gazoo Events, gazooevents.gr]
 status: ενεργός
+health: 🔵
+health_updated: 2026-12-01
 updated: 2026-10-21
 ---
 # Ribas Riviera / Gazoo Events

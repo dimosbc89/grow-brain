@@ -3,6 +3,8 @@ type: client
 title: "PadelTech"
 aliases: [PadelTech, Padel Tech]
 status: σε αναμονή
+health: 🔵
+health_updated: 2026-12-01
 updated: 2026-10-30
 ---
 # PadelTech

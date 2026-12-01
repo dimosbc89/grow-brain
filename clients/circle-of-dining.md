@@ -3,6 +3,8 @@ type: client
 title: "The Circle of Dining (Δημήτρης Γεωργιάδης)"
 aliases: [The Circle of Dining, The Dining Society, Circle of Dinning, cycle of dinning, thecircleofdining, Georgiadis chef, Hilton σεφ]
 status: ενεργός
+health: 🟡
+health_updated: 2026-12-01
 updated: 2026-12-01
 ---
 # The Circle of Dining (Δημήτρης Γεωργιάδης)

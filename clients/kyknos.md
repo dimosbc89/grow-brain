@@ -3,6 +3,8 @@ type: client
 title: "Kyknos (Κύκνος Κονσερβοποιία)"
 aliases: [Κύκνος, KYKNOS, Kyknos Canning, kyknoscanning.com, KYKNOS 2026]
 status: ενεργός
+health: 🟢
+health_updated: 2026-12-01
 updated: 2026-12-01
 ---
 # Kyknos (Κύκνος)

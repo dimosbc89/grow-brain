@@ -3,6 +3,8 @@ type: client
 title: "Warehouse (eshop.warehouse.gr)"
 aliases: [Warehouse, eshop.warehouse.gr, warehouse.gr]
 status: prospect
+health: 🔵
+health_updated: 2026-12-01
 updated: 2026-10-20
 ---
 # Warehouse (eshop.warehouse.gr)

@@ -3,6 +3,8 @@ type: client
 title: "Alpha Labels"
 aliases: [alpha-labels.gr, Alpha Labels TikTok]
 status: σε αναμονή
+health: 🔵
+health_updated: 2026-12-01
 updated: 2026-10-20
 ---
 # Alpha Labels

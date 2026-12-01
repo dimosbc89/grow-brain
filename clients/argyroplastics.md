@@ -3,6 +3,8 @@ type: client
 title: "Argyroplastics"
 aliases: [ArgyrΩplastics, Υιοί Ιωάννη Γαβαλά Ο.Ε., Yioi Ioanni Gavala O.E., argyroplastics.gr, Plastica 2026]
 status: ενεργός
+health: 🟢
+health_updated: 2026-12-01
 updated: 2026-11-12
 ---
 # Argyroplastics

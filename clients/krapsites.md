@@ -3,6 +3,8 @@ type: client
 title: "Αδελφότητα των Απανταχού Κραψιτών Αθηνών (krapsites.com)"
 aliases: [Κραψίτες, Σύλλογος Κραψιτών, krapsites.com, Krapsites]
 status: ενεργός
+health: 🟡
+health_updated: 2026-12-01
 updated: 2026-11-28
 ---
 # Αδελφότητα των Απανταχού Κραψιτών Αθηνών (krapsites.com)

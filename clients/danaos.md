@@ -3,6 +3,8 @@ type: client
 title: "Πολυκατάστημα ΔΑΝΑΟΣ"
 aliases: [DANAOS, Danaos, ΔΑΝΑΟΣ, Danaos Stores, danaos-stores.gr, ΔΑΝΑΟΣ ΑΦΟΙ ΓΕΩΡΓΙΟΠΟΥΛΟΙ ΑΕΒΕ]
 status: ενεργός
+health: 🟡
+health_updated: 2026-12-01
 updated: 2026-11-28
 ---
 # Πολυκατάστημα ΔΑΝΑΟΣ

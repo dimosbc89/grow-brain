@@ -3,6 +3,8 @@ type: client
 title: "Standard Burgers"
 aliases: [Standard Burgers]
 status: σε αναμονή
+health: 🔵
+health_updated: 2026-12-01
 updated: 2026-10-21
 ---
 # Standard Burgers

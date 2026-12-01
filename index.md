@@ -1,7 +1,7 @@
 ---
 type: index
 title: "Κατάλογος"
-updated: 2026-11-25
+updated: 2026-12-01
 ---
 # Κατάλογος
 
@@ -280,3 +280,4 @@ updated: 2026-11-25
 - [[ekthesi-periptero|Playbook: εκθεσιακό περίπτερο]] · [[website-launch|Playbook: launch website]] · [[booking-app-demo|Playbook: demo Booking App]]
 - [[weekly-synthesis|Εβδομαδιαία σύνθεση]] (Σάββατο) · [[monthly-review|Μηνιαία ανασκόπηση]] (1η του μήνα)
 - `playbooks/` — Πώς τρέχει κάθε είδος project. · `reviews/` — Μηνιαίες ανασκοπήσεις.
+- [[2026-11|Ανασκόπηση Νοεμβρίου 2026]] — 119 Meta leads, ≥23 προτάσεις, 4 συμφωνίες (όλες από υπάρχοντες πελάτες)· υγεία πελατών 26 🟢 / 15 🟡 / 19 🔵.

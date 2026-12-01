@@ -3,6 +3,8 @@ type: client
 title: "Yourclima"
 aliases: [yourclima.com, Your Clima]
 status: ενεργός
+health: 🔵
+health_updated: 2026-12-01
 updated: 2026-10-20
 ---
 # Yourclima

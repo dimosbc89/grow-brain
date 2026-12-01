@@ -3,6 +3,8 @@ type: client
 title: "Nomud"
 aliases: [NOMUD, Nomud O.E., nomud.de]
 status: ενεργός
+health: 🟢
+health_updated: 2026-12-01
 updated: 2026-11-21
 ---
 # Nomud

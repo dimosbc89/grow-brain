@@ -3,6 +3,8 @@ type: client
 title: "Tesla Γλυφάδα (activation)"
 aliases: [Tesla, Tesla Glyfada, Tesla Activation, Tesla Weekend, #teslagreece]
 status: ενεργός
+health: 🔵
+health_updated: 2026-12-01
 updated: 2026-10-20
 ---
 # Tesla Γλυφάδα (activation)

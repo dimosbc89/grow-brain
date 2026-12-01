@@ -3,6 +3,8 @@ type: client
 title: "ANAYIA All Inclusive Resorts"
 aliases: [ANAYIA, Anayia, ANAYIA resorts, anayiaresorts.com]
 status: ενεργός
+health: 🟢
+health_updated: 2026-12-01
 updated: 2026-11-03
 ---
 # ANAYIA All Inclusive Resorts

@@ -3,6 +3,8 @@ type: client
 title: "iRun magazine (irunmag.gr)"
 aliases: [iRunMag, iRun, irunmag, irunmag.gr, iRun magazine]
 status: ενεργός
+health: 🟡
+health_updated: 2026-12-01
 updated: 2026-12-01
 ---
 # iRun magazine

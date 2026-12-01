@@ -3,6 +3,8 @@ type: client
 title: "Overoll Croissanterie"
 aliases: [Overoll, Overoll Croissanterie A.E., overoll.gr, overoll.us, overoll.shop]
 status: ενεργός
+health: 🟡
+health_updated: 2026-12-01
 updated: 2026-11-28
 ---
 # Overoll Croissanterie

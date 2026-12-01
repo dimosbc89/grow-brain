@@ -3,6 +3,8 @@ type: client
 title: "Jardin All Day Stories"
 aliases: [Jardin, Jardin_Alldaystories, Alldaystories, Jardin All Day Stories]
 status: ενεργός
+health: 🟢
+health_updated: 2026-12-01
 updated: 2026-11-21
 ---
 # Jardin All Day Stories

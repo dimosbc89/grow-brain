@@ -3,6 +3,8 @@ type: client
 title: "Academicals / Fox Academy"
 aliases: [Academicals, Fox Academy, FoxAcademy, academicals.gr, ΠΑΠΑΠΕΤΡΟΥ EDUCATIONAL SOLUTIONS Ο.Ε., ΠΑΠΑΠΕΤΡΟΥ ΟΜΗΡΟΣ ΚΑΙ ΣΙΑ Ο.Ε.]
 status: ενεργός
+health: 🟢
+health_updated: 2026-12-01
 updated: 2026-11-12
 ---
 # Academicals / Fox Academy

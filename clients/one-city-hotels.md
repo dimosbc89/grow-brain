@@ -3,6 +3,8 @@ type: client
 title: "One City Hotels"
 aliases: [One City, One City Hotel]
 status: σε αναμονή
+health: 🔵
+health_updated: 2026-12-01
 updated: 2026-10-20
 ---
 # One City Hotels

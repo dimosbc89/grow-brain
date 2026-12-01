@@ -3,6 +3,8 @@ type: client
 title: "Κρεοπωλείο της Αγοράς"
 aliases: [Κρεοπωλείο της αγοράς, Κρεοπωλείο, Kreopoleio]
 status: ενεργός
+health: 🟢
+health_updated: 2026-12-01
 updated: 2026-11-04
 ---
 # Κρεοπωλείο της Αγοράς

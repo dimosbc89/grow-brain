@@ -3,6 +3,8 @@ type: client
 title: "Chef Tsaparas"
 aliases: [Chef Tsaparas, Τσαπάρας, τσαπάρας site, KYKNOS 2026]
 status: σε αναμονή
+health: 🔵
+health_updated: 2026-12-01
 updated: 2026-10-28
 ---
 # Chef Tsaparas

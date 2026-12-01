@@ -3,6 +3,8 @@ type: client
 title: "TSU Greek Pies and Coffee"
 aliases: [TSU, TSU Pies, TSUPIES, TSU Pies BV, TSU Pies SARL, Grandpas SARL-s, tsupies.com]
 status: ενεργός
+health: 🟡
+health_updated: 2026-12-01
 updated: 2026-12-01
 ---
 # TSU Greek Pies and Coffee

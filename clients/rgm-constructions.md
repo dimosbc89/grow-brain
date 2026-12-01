@@ -3,6 +3,8 @@ type: client
 title: "RGM Constructions"
 aliases: [rgmconstructions.gr, RGM]
 status: ενεργός
+health: 🔵
+health_updated: 2026-12-01
 updated: 2026-10-20
 ---
 # RGM Constructions

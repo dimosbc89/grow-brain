@@ -3,6 +3,8 @@ type: client
 title: "Φαρμακείο Πανόπουλος Αχαρνές (pharmacypan.gr)"
 aliases: [PharmacyPan, pharmacypan.gr, Φαρμακείο Πανόπουλος, Πανόπουλος, Pharmacy Panopoulos, ΠΑΝΟΠΟΥΛΟΣ ΑΚΟΥΣΤΙΚΑ]
 status: ενεργός
+health: 🟡
+health_updated: 2026-12-01
 updated: 2026-11-21
 ---
 # Φαρμακείο Πανόπουλος Αχαρνές (pharmacypan.gr)

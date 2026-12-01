@@ -3,6 +3,8 @@ type: client
 title: "Barbaggio"
 aliases: [Barbagio, Barbaggio site 2026]
 status: ενεργός
+health: 🟢
+health_updated: 2026-12-01
 updated: 2026-11-28
 ---
 # Barbaggio

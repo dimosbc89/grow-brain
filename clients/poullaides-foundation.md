@@ -3,6 +3,8 @@ type: client
 title: "Christos Poullaides Foundation (CPF)"
 aliases: [Poullaides Foundation, CPF, Christos Poullaides Foundation, poullaidesfoundation.com, Poullaides]
 status: ενεργός
+health: 🔵
+health_updated: 2026-12-01
 updated: 2026-10-20
 ---
 # Christos Poullaides Foundation (CPF)

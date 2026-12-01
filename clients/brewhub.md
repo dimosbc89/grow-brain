@@ -3,6 +3,8 @@ type: client
 title: "Brewhub"
 aliases: [Brewhub, Brewhub Athens, Brewhub.athens@gmail.com]
 status: ενεργός
+health: 🟢
+health_updated: 2026-12-01
 updated: 2026-11-21
 ---
 # Brewhub

@@ -3,6 +3,8 @@ type: client
 title: "Make Your Way (makeyourway.gr)"
 aliases: [makeyourway.gr, Make Your Way, MakeYourWay]
 status: σε αναμονή
+health: 🔵
+health_updated: 2026-12-01
 updated: 2026-10-20
 ---
 # Make Your Way (makeyourway.gr)

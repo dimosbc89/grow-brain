@@ -3,6 +3,8 @@ type: client
 title: "Exodikastikos.info"
 aliases: [Exodikastikos, exodikastikos.info, Εξωδικαστικός]
 status: σε αναμονή
+health: 🟢
+health_updated: 2026-12-01
 updated: 2026-11-21
 ---
 # Exodikastikos.info
