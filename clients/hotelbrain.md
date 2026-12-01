@@ -3,7 +3,7 @@ type: client
 title: "HotelBrain"
 aliases: [HOTELBRAIN S.A., Hotelbrain, Hotel Brain, hotelbrain.com, hotelbraingroup.com]
 status: ενεργός
-updated: 2026-11-28
+updated: 2026-12-01
 ---
 # HotelBrain
 > Η HOTELBRAIN S.A. είναι η πλευρά πελάτη για τα hotel websites που φτιάχνει και υποστηρίζει τεχνικά η GROW ([[mr-mrs-white]], [[anayia]], September City Living, GHH) και τώρα για το νέο corporate site της ίδιας της HotelBrain.
@@ -24,6 +24,7 @@ updated: 2026-11-28
 - ✓ 2026-11-26 OXYGEN, FAVIE, FAVIE SUZANNE εκτός ghh.gr/hotels· ανοιχτά favicon + εικονίδιο B2B στο hotelbraingroup.com (από 2026-11-20) ([[2026-11-26-hotelbrain-hotels-removal-ghh]], [[2026-11-18-hotelbraingroup-ssl-allages-update-2026-11-23]]).
 
 ## Ανοιχτά & επόμενα βήματα
+- [ ] **Απάντηση στη Νίκη + updated design hotelbrain.com** (υπόσχεση για 27/11· υπενθύμιση 30/11) — Δήμος ([[2026-11-24-hotelbrain-updates-niki-update-2026-12-01]])
 **Τρέχοντα (στις 2026-11-27)**
 - [ ] **Αποστολή updated design hotelbrain.com** (παλ, 3 sections, χωρίς προσφορές, transparent logo στο hero) — Δήμος — υπόσχεση **2026-11-27** («αύριο, Παρασκευή»), αποστολή δεν φαίνεται ([[2026-11-24-hotelbrain-updates-niki-update-2026-11-27]], [[2026-11-16-hotelbrain-design-odigies-niki]])
 - [ ] ⚠️ COPYTRACK Case 668D3B: απόδειξη άδειας ή απόφαση (άδεια 481,50 € / αποζημίωση 350 € / αμφισβήτηση) — HotelBrain, η GROW να ξεκαθαρίσει προέλευση της εικόνας — **πληρωμή έως 2026-11-28, απάντηση έως 2026-11-29** ([[2026-11-19-hotelbrain-copytrack-tinos-eikona]])
@@ -65,6 +66,7 @@ updated: 2026-11-28
 - 2026-10-27: το go-live του hotelbraingroup.com γίνεται με αλλαγή μόνο των DNS records του site (όχι name servers), από τον διαχειριστή domains της HotelBrain ([[2026-10-12-hotelbrain-corporate-website-update-2026-10-28]]).
 
 ## Χρονολόγιο
+- **2026-11-30** — Νίκη: «Έχετε κάποιο νεότερο σχετικά με το updated σχεδιαστικό του σάιτ?» (cc Πάνος, Σπυρίδης) — απάντηση δεν φαίνεται ([[2026-11-24-hotelbrain-updates-niki-update-2026-12-01]]).
 - **2026-11-27** — Η υπόσχεση για updated design hotelbrain.com (2026-11-27) δεν φαίνεται να τηρήθηκε στις πηγές ([[2026-11-24-hotelbrain-updates-niki-update-2026-11-27]]). Ο Π. Σπυρόπουλος ([[escape-game-over]]) έστειλε video + παρουσίαση CUBE Challenges Arena για τα ξενοδοχεία της HotelBrain και ζητά κοινό call. Ως τις 16:00 δεν φαίνεται αποστολή του updated design hotelbrain.com που υποσχέθηκε ο Δήμος για σήμερα ([[2026-11-27-cube-challenge-hotels-escapegameover]]).
 - **2026-11-26** — 09:12 Νίκη → Βάσια: αφαίρεση OXYGEN, FAVIE, FAVIE SUZANNE από ghh.gr/hotels → Δήμος 10:09 «έτοιμο» ([[2026-11-26-hotelbrain-hotels-removal-ghh]]). Δήμος: απάντηση σε όλα τα ανοιχτά της Νίκης (design Παρασκευή 27/11, Academy αρχές εβδομάδας, 6 social σημεία με πλαίσιο awareness) ([[2026-11-24-hotelbrain-updates-niki-update-2026-11-27]])· αφαίρεση 3 ξενοδοχείων από ghh.gr/hotels «έτοιμο» ([[2026-11-26-hotelbrain-hotels-removal-ghh]]).
 - **2026-11-24** — Η Νίκη ζητά updated design hotelbrain.com, πρόταση site Ακαδημίας και απαντήσεις social media· δεν βρήκε τον Δήμο στο τηλέφωνο ([[2026-11-24-hotelbrain-updates-niki]]).

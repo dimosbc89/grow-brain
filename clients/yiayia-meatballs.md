@@ -3,7 +3,7 @@ type: client
 title: "Υιάγια (Yiayia Meatballs)"
 aliases: [Υιάγια, Yiayia, Yiayia Meatballs, Υιάγια Home of Meatballs, Γιάγια, yiayiameatballs.gr]
 status: ενεργός
-updated: 2026-11-28
+updated: 2026-12-01
 ---
 # Υιάγια (Yiayia Meatballs)
 > Εστιατόριο με κεφτεδάκια («Home of Meatballs») της [[maria-drouza]]· πελάτης full-service της GROW: site, web game, εταιρικά email, social/TikTok & influencers, μενού, packaging και γυρίσματα.
@@ -24,6 +24,7 @@ updated: 2026-11-28
 - **Ανοιχτά από Δήμο:** online menu (Asana έως 2026-11-27)· Meta ad account Yiayia Food Hugs disabled από 2026-11-10· login εταιρικών email (από 2026-10-31)· «ΔΤ αποστολή» (από 2026-10-23) ([[2026-11-10-meta-yiayia-ad-account-plirwmi]], [[2026-10-09-yiayiameatballs-etairika-emails-update-2026-11-02]], [[2026-11-02-asana-yiayia-dt-apostoli]]).
 
 ## Ανοιχτά & επόμενα βήματα
+- [ ] Αποστολή παρουσίασης loyalty app (οθόνες) στη Yiayia — Βασιλική — **1/12 πρωί** ([[2026-12-01-yiayia-loyalty-app-presentation]])
 **Τρέχοντα (στις 2026-11-27)**
 - [ ] Έλεγχος αυτοκόλλητου «Υιάγια Umami» + ανανεωμένων εκτυπωτικών πριν σταλούν — Μαρία/Τζεβελέκος — από 2026-11-25 12:23 ([[2026-11-13-yiayia-take-away-menu-allages-timon-update-2026-11-26]])
 - [ ] Ενημέρωση online menu — Δήμος (Asana) — έως 2026-11-27 (αν έγινε: ασαφές) ([[2026-11-27]])
@@ -114,6 +115,7 @@ updated: 2026-11-28
 - 2026-10-20: κατηγορία μενού «Meatballs on Pasta»· το μενού διανομής δεν τυπώνεται· μουσική game «videogames music 8bit sick robot» (2η επιλογή «8-bit arcade»)· τα βίντεο των creators μένουν ως repost/UGC στο TikTok ([[2026-10-20-yiayia-website-new-version]]).
 
 ## Χρονολόγιο
+- **2026-12-01** — Δήμος → Βασιλική: «στείλ' το το πρωί» — PDF οθόνες loyalty app ([[2026-12-01-yiayia-loyalty-app-presentation]]).
 - **2026-11-26** — KNACK Studio: τιμολόγιο Yiayia ([[2026-11-26-knack-timologia-yiayia-antemisaris]]). Asana (Δήμος): «ενημέρωση online menu» λήγει 27/11.
 - **2026-11-24 14:30** — Συνάντηση «Υιάγια εδώ» στο γραφείο GROW (Βασιλική): Christmas campaign· το monthly report δεν προλάβαν ([[2026-11-23_2026-11-30]], [[2026-11-25-yiayia-monthly-report-oct-nov]]).
 - 2026-11-25 — Take away menu εγκρίθηκε· τυπώνει ο πελάτης (παραλαβή 26/11)· αυτοκόλλητο «Υιάγια Umami» στάλθηκε για έλεγχο· monthly report Οκτ–Νοε στάλθηκε ([[2026-11-13-yiayia-take-away-menu-allages-timon-update-2026-11-26]], [[2026-11-25-yiayia-monthly-report-oct-nov]])

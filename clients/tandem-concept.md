@@ -3,7 +3,7 @@ type: client
 title: "Tandem Concept"
 aliases: [TANDEM, Tandem, TANDEM CONCEPT Ι.Κ.Ε., Tandem Boutique, tandemconcept.gr]
 status: ενεργός
-updated: 2026-11-30
+updated: 2026-12-01
 ---
 # Tandem Concept
 > Μπουτίκ στο Κολωνάκι (Vanessa Wu, Christian Villa, SU κ.ά.) των [[caroline-hafouri]] και [[george-chalhoub]]. Η GROW στήνει το WooCommerce e-shop tandemconcept.gr με όλες τις διασυνδέσεις (Viva, Epsilon, BIZ Courier, BOX NOW) και ετοιμάζει video content με τους ιδρυτές.
@@ -20,6 +20,7 @@ updated: 2026-11-30
 - **Ομάδα GROW:** ο Δήμος (integrations, Epsilon, προϊόντα, κύρια επικοινωνία)· [[despina-velissariou]] και [[vassia-kataki]] (review design/περιεχομένου με τον developer) ([[2026-10-08-tandem-review-eshop-developer]])· η [[despina-velissariou]] έχει και τον οδηγό της συνέντευξης ([[2026-10-19-tandem-interview-questions]])· [[vassiliki-giannopoulou]] σε cc ([[2026-10-08-tandem-review-eshop-developer]]).
 
 ## Τρέχουσα κατάσταση
+- ⚠️ Αντίφαση: το GROW Agency Calendar έχει «Tandem opening» **2026-12-08 19:00**· εδώ γράφεται 2026-12-01 — ποια ισχύει; ([[2026-12-01_2026-12-08]])
 Στις 2026-11-30:
 - **Vanessa Wu W26:** ✓ Epsilon + WooCommerce (27/11, επιβεβαίωση Caroline)· inbound BIZ «Submitted» 27/11 αλλά χωρίς packing list — αναμονή BIZ ([[2026-11-28-tandem-biz-packing-list-vanessa-wu]]). ✓ Maison Perenne W26 στο Epsilon (μόνο Κολωνάκι, 8 styles/15 τμχ) 28/11 ([[2026-11-28-tandem-maison-perenne-epsilon]]).
 
@@ -121,6 +122,7 @@ updated: 2026-11-30
 - Ο Δήμος διαφώνησε με την προσθήκη «KLK» σε διπλά SKU (διαφορετικοί κωδικοί για το ίδιο προϊόν μπορεί να φέρουν προβλήματα)· η Caroline το είχε ήδη κάνει ([[2026-10-16-tandem-eshop-bags-epsilon]]).
 
 ## Χρονολόγιο
+- **2026-12-01** — GROW Agency Calendar: «**Tandem opening» 2026-12-08 19:00** (δημιουργία 24/11 Δέσποινα, ενημ. 25/11) — ⚠️ Αντίφαση με «opening 2026-12-01» σε αυτή τη σελίδα ([[2026-12-01_2026-12-08]]).
 - **2026-11-28** — Δήμος: Maison Perenne W26 στο Epsilon (Κολωνάκι, 8 styles/15 variants/15 τμχ, χωρίς sync e-shop) → Caroline «checked and correct» ([[2026-11-28-tandem-maison-perenne-epsilon]])· email στη BIZ για packing list Vanessa Wu (48 ζεύγη) ([[2026-11-28-tandem-biz-packing-list-vanessa-wu]]).
 - **2026-11-27** — Δήμος «Everything ready» (site, Woo + Epsilon, Κολωνάκι)· Caroline: σωστά + 3 σχόλια site + παράδοση στο 3PL ([[2026-11-20-tandem-vanessa-wu-winter-2026-update-2026-11-30]]).
 - **2026-11-27** — Asana: «Tandem PR Event» (Δέσποινα)· το opening 2026-12-01 19:00 δεν φαίνεται πια στο GROW Agency Calendar (26–27/11) ([[2026-11-26_2026-12-03]], [[2026-11-27_2026-12-04]]).

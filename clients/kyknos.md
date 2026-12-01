@@ -3,7 +3,7 @@ type: client
 title: "Kyknos (Κύκνος Κονσερβοποιία)"
 aliases: [Κύκνος, KYKNOS, Kyknos Canning, kyknoscanning.com, KYKNOS 2026]
 status: ενεργός
-updated: 2026-11-28
+updated: 2026-12-01
 ---
 # Kyknos (Κύκνος)
 > Εταιρεία τροφίμων (τομάτα/κονσέρβες, kyknoscanning.com) για την οποία η GROW παράγει βίντεο συνταγών και carousel posts, σε συνεργασία με τη διαφημιστική τους ATTP.
@@ -15,11 +15,13 @@ updated: 2026-11-28
 - **Ομάδα GROW:** [[vassiliki-giannopoulou]] (κύρια)· Δήμος και [[marina-papanastasiou]] σε cc ([[2026-08-26-kyknos-4-videos-sxolia]]).
 
 ## Τρέχουσα κατάσταση
+- **Στις 2026-12-01:** ✓ προσφορά νέου content εγκρίθηκε 30/11 — επόμενο βήμα brief με attp ([[2026-11-23-kyknos-new-content-prosfora-update-2026-12-01]]).
 - Στις 2026-11-27: ✓ η [[eleni-katsari]] ενέκρινε 2026-11-20 το chicken pasta («εντάξει με το βίντεο!») — 💭 Υπόθεση: κλείνει ο γύρος των 4 βίντεο ([[2026-08-26-kyknos-4-videos-sxolia-update-2026-11-23]]).
 - Νέα δουλειά: η Chrisa Pastrikou (Senior Marketing Manager) ζήτησε 2026-11-23 προσφορά για **14 reels & photos** «Content Kyknos» + **8 reels & photos** «George & Kyknos»· η Βασιλική έστειλε προσφορά 2026-11-25 (ποσό μόνο στο PDF) — αναμονή απάντησης ([[2026-11-23-kyknos-new-content-prosfora]], [[2026-11-23-kyknos-new-content-prosfora-update-2026-11-26]]).
 - Φόρμα προμηθευτή προς Κύκνο (προθεσμία 2026-11-06): αν στάλθηκε, ασαφές ([[2026-11-02-kyknos-stoixeia-synergaton]]).
 
 ## Ανοιχτά & επόμενα βήματα
+- [ ] Συνάντηση brief με attp για το νέο content — Kyknos — ημερομηνία ασαφής ([[2026-11-23-kyknos-new-content-prosfora-update-2026-12-01]])
 - [ ] Απάντηση Κύκνου στην προσφορά new content (14 + 8 reels & photos) — Chrisa Pastrikou — από 2026-11-25 14:28 ([[2026-11-23-kyknos-new-content-prosfora-update-2026-11-26]])
 - [ ] Τιμολόγηση/κλείσιμο του γύρου των 4 βίντεο — ασαφές ([[2026-08-26-kyknos-4-videos-sxolia-update-2026-11-23]])
 - [ ] Φόρμα προμηθευτή + βεβαίωση τραπεζικού λογαριασμού προς Κύκνο (a.alexandraki@) — [[marina-papanastasiou]] — έως 2026-11-06 (συμπληρώθηκε από SK Advisors 2026-11-02, αποστολή ασαφής) ([[2026-11-02-kyknos-stoixeia-synergaton]], [[2026-11-02-sk-advisors-epikairopoiisi-stoixeion]])
@@ -33,6 +35,7 @@ updated: 2026-11-28
 - 2026-09-10/11: εγκρίθηκαν τα 4 βίντεο από Κύκνο και ATTP ([[2026-08-26-kyknos-4-videos-sxolia]]).
 
 ## Χρονολόγιο
+- **2026-11-30** — Η Χρύσα Παστρικού **αποδέχτηκε την προσφορά** νέου content (14+8 reels + φωτογραφίες)· θα κλείσει συνάντηση brief με την attp ([[2026-11-23-kyknos-new-content-prosfora-update-2026-12-01]]).
 - 2026-11-25 — Βασιλική έστειλε οικονομική προσφορά για 14 + 8 reels & photos (GrowAgency_Offer.pdf) ([[2026-11-23-kyknos-new-content-prosfora-update-2026-11-26]])
 - **2026-11-23 12:15** — Chrisa Pastrikou ζητά προσφορά για **14 reels & photos** (Content Kyknos, χέρια Γιώργου) + **8 reels & photos** (George & Kyknos)· η Βασιλική: «να δούμε κι αυτό αύριο» ([[2026-11-23-kyknos-new-content-prosfora]]).
 - **2026-11-20 13:43** — Η Ελένη Κατσαρή ενέκρινε το video chicken pasta (💭 το τελευταίο από τα 4) ([[2026-08-26-kyknos-4-videos-sxolia-update-2026-11-23]]).

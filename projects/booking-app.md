@@ -3,7 +3,7 @@ type: project
 title: "Booking App (UK)"
 aliases: [Booking App, APP UK, growagency.online/services/booking-app]
 status: ενεργός
-updated: 2026-11-30
+updated: 2026-12-01
 ---
 # Booking App (UK)
 > Γραμμή υπηρεσίας της GROW: εφαρμογή online κρατήσεων για studios (κυρίως pilates/wellness), με landing στο growagency.online/services/booking-app/ και leads από φόρμα και Meta Ads (Calendly «meta-ads-embed»), κυρίως από UK.
@@ -46,6 +46,7 @@ updated: 2026-11-30
 - 2026-11-27 — Online πληρωμές στο app: **Stripe ή Viva, όπως αποφασίσει κάθε studio**, με δικό του λογαριασμό ανά studio (απόφαση Δήμου) ([[log]]).
 
 ## Χρονολόγιο
+- **2026-11-30** — Μαρίνα: demo στη Σοφία (The Breathe Studio) μετά από τηλέφωνο ([[2026-11-24-booking-app-breathe-studio-prosfora-update-2026-12-01]]).
 - **2026-11-30** — Calls: Καϊάφα 13:00 (μεταφέρθηκε από 27/11), Κοντομάρη 14:00 (⚠️ ίδια ώρα με Tsimentodomi)· 2/12 Λαζόπουλος 17:00 ([[2026-11-30_2026-12-07]]).
 - **2026-11-27** — Μαρίνα: προσφορά στην Εμμανουέλα MUA με και χωρίς online πληρωμή + demo (cc Βάσια Σ.)· το call Μελικίδη 10:00 δεν έγινε· Καϊάφα → 30/11 13:00 ([[2026-11-27-booking-app-emmanouela-prosfora-melikidis]]). Calls Maria Pavlova Hair Extensions 11:00 (νέο, «μιλάμε με τη Σοφία στο μαγαζί»), Γκότσης 12:00, Μίχου 15:00 ([[2026-11-27_2026-12-04]]). Εβδομάδα 23–27/11: 6 προσφορές, 9 calls, καμία αποδοχή· Meta Booking Reels GR 19,17 €/lead (από 7,46), UK σε παύση ([[2026-11-27-weekly-report-data]]). **Demo:** online αγορά πακέτων με **Stripe Checkout** (κάρτα/Apple Pay/Google Pay) — τιμές ανά πακέτο στις ρυθμίσεις, διακόπτης «online πληρωμές», επιβεβαίωση με επιστροφή από Stripe + έλεγχος κάθε λεπτό, ειδοποίηση στον ιδιοκτήτη· το demo δέχεται μόνο Stripe test key (μπαίνει ως Cloudflare secret από το .command, ποτέ σε αρχείο)· για πραγματικούς πελάτες δικός τους λογαριασμός Stripe ανά studio· οι αγορές για δια ζώσης συνεδρίες δεν έχουν προμήθεια Apple (guideline 3.1.3(e)). Ο Δήμος ζήτησε Stripe ή Viva ανά studio: προστέθηκε **Viva Smart Checkout** (OAuth Client ID/Secret + payment source με Success URL «buy/done» και Failure URL «buy/failed»· προαιρετικά Merchant ID + API key για έλεγχο πληρωμών χωρίς επιστροφή)· αν είναι ρυθμισμένα και τα δύο, ο ιδιοκτήτης διαλέγει στις Ρυθμίσεις· ελέγχθηκε τοπικά με προσομοίωση. Ανοίχτηκαν λογαριασμοί GROW: Stripe (test mode, dimos@growagency.online) και Viva demo (payment source 1341 για το demo)· τα κλειδιά μπήκαν ως Cloudflare secrets από τον Δήμο [στοιχεία παραλείφθηκαν]. Στο live demo δουλεύει άνοιγμα/κλείσιμο πληρωμής και με τα δύο (15:15 Stripe → 15:55 Viva → 16:20 live) ([[log]]).
 - **2026-11-26** — Μαρίνα: προσφορές σε Αθανασία (11:21, basic χωρίς online πληρωμή, μετά το call Καραγιάννη 10:00) και Bosoultherapy (13:39) ([[2026-11-26-booking-app-prosfores-marina]]). Calls Καραγιάννη 10:00, Εμμανουέλα 14:30, Κουντούρης 17:00 ([[2026-11-27-weekly-report-data]]). Νέα calls (Μαρίνα/Βάσια Σ.): Pavlova 27/11, Κοντομάρη 30/11, Λαζόπουλος 2/12 ([[2026-11-27_2026-12-04]]).

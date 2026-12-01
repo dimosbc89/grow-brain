@@ -3,7 +3,7 @@ type: client
 title: "Knack & Snack"
 aliases: [Knack, Knack and Snack, Knack & Snack, @knackandsnack, knackandsnack@gmail.com]
 status: ενεργός
-updated: 2026-11-30
+updated: 2026-12-01
 ---
 # Knack & Snack
 > Πελάτης εστίασης της GROW για σχεδόν έναν χρόνο (στις 2026-08): Google Ads, social media management και γυρίσματα· από εδώ βγήκε ο κανόνας του Δήμου για τα κείμενα διαφημίσεων.
@@ -15,6 +15,7 @@ updated: 2026-11-30
 - **IG:** @knackandsnack ([[2026-10-20-prohgoumenes-synomilies-claude]]).
 
 ## Τρέχουσα κατάσταση
+- **Στις 2026-12-01:** στάλθηκαν shortlist + κείμενα site (30/11)· εκκρεμούν calendar Δεκ., παρουσίαση/newsletter και mail Δήμου για social/deadlines. XMAS dinner 15/12 (όχι 22/12), χωρίς post από εμάς ([[2026-11-17-knack-follow-up-next-steps-update-2026-12-01]]).
 Στις 2026-11-26:
 - Στις 2026-11-23 η [[vassiliki-giannopoulou]] έστειλε Year in Review + Strategic Growth Plan 2027 + 1ο draft site (knack-athens.pages.dev)· η Βίκυ Φίλη απάντησε 2026-11-26: website «σε πολύ καλό δρόμο, μπράβο!» ([[2026-11-17-knack-follow-up-next-steps-update-2026-11-24]], [[2026-11-17-knack-follow-up-next-steps-update-2026-11-27]]).
 - **Παράπονο 2026-11-26 20:28:** το posting calendar Δεκεμβρίου «το είχαμε ζητήσει από την συνάντηση… 9/11… Αλλά δεν το είδαμε» + λίστα 9 παραδοτέων 2026-11-27 → 2026-12-14, τα 3 (short-list 20×3, posting calendar, παρουσίαση + newsletter) τη Δευτέρα 2026-11-30 ([[2026-11-17-knack-follow-up-next-steps-update-2026-11-27]]).
@@ -22,6 +23,10 @@ updated: 2026-11-30
 - Επικοινωνία απευθείας με Βίκυ Φίλη & Βασιλική Νιάσσου (από 2026-11-16)· υπόλοιπο καρτέλας **1.436,00 €** (2026-11-11) ([[2026-11-16-knack-snack-praktika-synantisis]], [[2026-11-11-knack-snack-kartela]]).
 
 ## Ανοιχτά & επόμενα βήματα
+- [ ] **Mail Δήμου στη Knack: social media + deadlines** (υπόσχεση Βασιλικής 30/11) — Δήμος — άμεσα ([[2026-11-17-knack-follow-up-next-steps-update-2026-12-01]])
+- [ ] Γνώμη για rename KNACK Athens (τώρα ή μετά τις γιορτές) + αλλαγή σελίδας & Google location πριν το dinner 15/12 — Δήμος/Βασιλική ([[2026-11-17-knack-follow-up-next-steps-update-2026-12-01]])
+- [ ] Posting calendar Δεκεμβρίου + αναθεωρημένη παρουσίαση + newsletter Δεκ. (ζητήθηκαν για 30/11, δεν φαίνονται) — Βασιλική
+- [x] ✓ 2026-11-30 Shortlist 20×3 + κείμενα site (Word) — Βασιλική ([[2026-11-17-knack-follow-up-next-steps-update-2026-12-01]])
 - [ ] Επιλογή συνδρομητικού πακέτου myvenue.gr (απαραίτητο για την καταχώρηση) — Knack — η Βασιλική έστειλε επιλογές 2026-11-27· «για τα υπόλοιπα θα επανέλθουμε σύντομα» ([[2026-11-17-knack-follow-up-next-steps-update-2026-11-30]])
 - [ ] **ΣΗΜΕΡΑ 30/11:** short-list top 20 × 3 «νωρίς μέσα στη μέρα» · posting calendar Δεκ. (excel) · εταιρική παρουσίαση + newsletter Δεκ. — [[vassiliki-giannopoulou]] ([[2026-11-17-knack-follow-up-next-steps-update-2026-11-27]])
 **Τρέχοντα — λίστα Βίκυς 2026-11-26 ([[2026-11-17-knack-follow-up-next-steps-update-2026-11-27]])**
@@ -72,6 +77,7 @@ updated: 2026-11-30
 - Προτεινόμενη δομή παραδοτέων (2026-08-06, αναμένει αποδοχή): Meta 3–4 posts/εβδ. + 7 Stories/εβδ.· TikTok 3–4 posts/εβδ.· 1–2 επαγγελματικά γυρίσματα/μήνα με τη Σήλια (14–16 προϊοντικά βίντεο + 20–25 φωτογραφίες ανά γύρισμα)· 1–2 γυρίσματα Reels/TikTok/μήνα από GROW ([[2026-08-06-knack-snack-organosi-synergasias]]).
 
 ## Χρονολόγιο
+- **2026-11-30** — Βασιλική: ✓ αναθεωρημένη shortlist 20×3 · ✓ κείμενα site (Word, πριν τις 2/12) · «για social media & deadlines θα ενημερωθείτε από τον Δήμο»· posting calendar Δεκ. + παρουσίαση/newsletter δεν φαίνονται. Knack 21:47: Xmas dinner → **15/12** (πείραμα με influencers, χωρίς αφίσα)· ζητά rename σε **KNACK Athens** + Google location έως τότε — και γνώμη: τώρα ή μετά τις γιορτές ([[2026-11-17-knack-follow-up-next-steps-update-2026-12-01]]).
 - **2026-11-27** — Βασιλική: για το myvenue χρειάζεται επιλογή πακέτου (στάλθηκαν επιλογές)· τα υπόλοιπα «σύντομα» ([[2026-11-17-knack-follow-up-next-steps-update-2026-11-30]]).
 - **2026-11-26** — Βίκυ: προτεραιότητες με προθεσμίες 27/11–14/12 (myvenue.gr, short-list 20×3, posting calendar, one brand KNACK Athens, κείμενα site, creator circle, Xmas dinner 22/12)· παράπονο για posting calendar Δεκ. που ζητήθηκε από 9/11· website «μπράβο»  ([[2026-11-17-knack-follow-up-next-steps-update-2026-11-27]]). KNACK Studio: τιμολόγια Yiayia & Αντεμισάρη ([[2026-11-26-knack-timologia-yiayia-antemisaris]]).
 - 2026-11-25 — Knack προχωρά με 3 ανταποδοτικούς creators (@badtimemanager, @flseats, @randefood)· ανοιχτοί σε περισσότερους lifestyle/«τι παίζει στην πόλη» ([[2026-11-17-knack-follow-up-next-steps-update-2026-11-26]])

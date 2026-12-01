@@ -3,7 +3,7 @@ type: client
 title: "The Circle of Dining (Δημήτρης Γεωργιάδης)"
 aliases: [The Circle of Dining, The Dining Society, Circle of Dinning, cycle of dinning, thecircleofdining, Georgiadis chef, Hilton σεφ]
 status: ενεργός
-updated: 2026-11-28
+updated: 2026-12-01
 ---
 # The Circle of Dining (Δημήτρης Γεωργιάδης)
 > Ο Executive Chef [[dimitris-georgiadis]] (Hilton) — η GROW δουλεύει το προσωπικό του brand (social, media kit, podcast/γυρίσματα) και το redesign + SEO του site The Circle of Dining.
@@ -61,6 +61,7 @@ updated: 2026-11-28
 - 2026-09/10: αν δεν υπάρχουν videos → AI videos· testimonials και γραπτά ([[2026-10-01-circle-of-dining-redesign]]).
 
 ## Χρονολόγιο
+- **2026-11-30** — Ιωάννα: 3 προτάσεις υπογραφής email ([[2026-11-19-circle-of-dining-ypografi-email-update-2026-12-01]])· αίτημα προσφοράς neon flex 35–40 cm σε Craftware Signs ([[2026-11-30-circle-of-dining-neon-flex-craftware]]).
 - **2026-11-27** — 17:00 «Γεωργιάδης Hilton» (Ιωάννα, νέο ραντεβού από 2026-11-25) — αποτέλεσμα ασαφές ([[2026-11-26_2026-12-03]], [[2026-11-27_2026-12-04]]).
 - 2026-11-25 — Hospitality Jam: 17:30 γύρισμα με Άρη Σκλαβενίτη ([[2026-11-25_2026-12-02]])· πακέτο 8+1 Signature Episodes «καλύφθηκε από άλλη εταιρεία» (ποια: ασαφές)· ❌ Domino's. Νέο στο ημερολόγιο: Γεωργιάδης Hilton 27/11 17:00 ([[2026-10-19-hospitality-jam-dominos-update-2026-11-26]], [[2026-11-26_2026-12-03]])
 - **2026-11-24** — Mediterranean College απαντά την επόμενη εβδομάδα· πλατό Global Foods για γύρισμα 25/11 ([[2026-10-20-hospitality-jam-mediterranean-college-update-2026-11-25]], [[2026-11-24-hospitality-jam-sklavenitis-plato]]). 13:01 ο Γεωργιάδης στέλνει στον Δήμο την προσφορά Rodopou & Beyond («σε ισχύ το option 2»), Καρδερίνος ~3.000 €/σεζόν, social όλων των venues 700–800 €, «προσθέσαμε και google ads» ([[2026-11-24-georgiadis-rodopou-prosfora-option2]]).

@@ -3,7 +3,7 @@ type: client
 title: "Hellenic Heritage Evolution (HHE) — Heritage Escape / Τσικλητήρεια"
 aliases: [HHE, ΗΗΕ, Hellenic Heritage Evolution, Heritage Escape, Τσικλητήρεια, Tsiklitiria, hellenicheritageevolution.com, Δ. Καραμπάτσος]
 status: ενεργός
-updated: 2026-11-28
+updated: 2026-12-01
 ---
 # Hellenic Heritage Evolution (HHE): Heritage Escape / Τσικλητήρεια
 > Πελάτης της ομάδας της Δέσποινας με events. Το Heritage Escape ήταν τριήμερο στο Costa Navarino, 18–20/9/2026, και τα Τσικλητήρεια είναι αγώνας με εγγραφές. Η GROW κάνει Meta Ads, αναζήτηση sponsors και συναντήσεις follow-up κάθε 1–2 εβδομάδες. Βασική επαφή είναι ο Δημήτρης Καραμπάτσος.
@@ -31,6 +31,8 @@ updated: 2026-11-28
 - Τσικλητήρεια: εκκρεμεί αποδεικτικό πληρωμής Print Kong (από 2026-11-11) και αποπληρωμή ΕΟΤ ([[2026-11-11-hhe-timologia-tsiklitiria-printkong]], [[2026-11-04-hhe-eot-tsiklitiria-arxeia]]).
 
 ## Ανοιχτά & επόμενα βήματα
+- [ ] Online meeting METLEN (Boudali) 2026-12-15 13:00 — Μαρίνα — πρόσκληση δεν φαίνεται ακόμα ([[2026-11-20-heritage-escape-outreach-energy-corporates-update-2026-12-01]])
+- [ ] Απάντηση L'Oréal: υπάρχει moment Τένις στο πλάνο 2027; — Δέσποινα/Δήμος ([[2026-11-30-heritage-escape-loreal-matellas]])
 **Heritage Escape 2027**
 - [ ] Υπογεγραμμένο συμφωνητικό + κατεύθυνση activation (πέρα από κύβους/beach flags) — Avance — ζητήθηκε ξανά 2026-11-25 ([[2026-11-13-heritage-escape-2027-avance-update-2026-11-26]])
 - [ ] Νέα συμφωνητικά confirmed partners (νέες ημερομηνίες) · πακέτα στο booking site — Δέσποινα ([[2026-11-23-heritage-escape-follow-up-call]])
@@ -73,6 +75,7 @@ updated: 2026-11-28
 - Ο πελάτης δεν δέχτηκε την custom πλατφόρμα εγγραφών της GROW και χρησιμοποιεί Reventy ([[2026-08-09-tsikliteria-meta-campaigns-report]]).
 
 ## Χρονολόγιο
+- **2026-11-30** — METLEN (Boudali) ζήτησε online συνάντηση → **15/12 13:00** ([[2026-11-20-heritage-escape-outreach-energy-corporates-update-2026-12-01]])· L'Oréal (Ματέλλας, τώρα LRP & CeraVe) θα το μελετήσει, ρωτά για **moment Τένις 2027** ([[2026-11-30-heritage-escape-loreal-matellas]])· outreach Δέσποινας σε «Κατερίνα» ([[2026-11-30-heritage-escape-katerina-outreach]])· Indevin: ✓ αλλαγή στο site ([[2026-11-25-hhe-indevin-allagi-imerominias-update-2026-12-01]]).
 - 2026-11-25 — Heritage Escape 2027 οριστικά **16–18/4/2027**· recap Avance (SUV + van με οδηγό, golf clinics, talks, gala, wellness) και ξανά αποστολή συμφωνητικού · 16:18 ❌ Vodafone («δεν εντάσσεται στις προτεραιότητες… για το 2027») · 14:35 ευχαριστήριο Optima + εταιρική παρουσίαση · 16:41 Coffee Lab (Στέλιος Ρουμελιώτης): το marketing θα επικοινωνήσει · 14:11 IN.DEV.IN: αλλαγή ημερομηνίας στο site ([[2026-11-13-heritage-escape-2027-avance-update-2026-11-26]], [[2026-11-25-heritage-escape-vodafone-arnisi]], [[2026-11-25-heritage-escape-coffee-lab]], [[2026-11-25-hhe-indevin-allagi-imerominias]], [[2026-11-24-optima-heritage-escape-arnisi-update-2026-11-26]])
 - 2026-11-24 — 10:39 Optima Bank: όχι χορηγία ([[2026-11-24-optima-heritage-escape-arnisi]]) · 11:00 συνάντηση Avance στα γραφεία της (Δέσποινα) · 13:00 HE follow up (Meet, Δέσποινα/Ιωάννα + HHE· ο Δήμος όχι attendee) ([[2026-11-24_2026-12-01]], [[2026-11-13-heritage-escape-2027-avance-update-2026-11-26]]).
 - 2026-11-23 13:01–13:03 — Δέσποινα: recap call (αποκλειστικότητες: νερό μ, Βίκος/Blu, Access, Tesla/Avance· νέα συμφωνητικά με νέες ημερομηνίες· heritageescape.online live με Viva Wallet) + παρουσιάσεις για brands (με πακέτα) και θεσμικούς (χωρίς) ([[2026-11-23-heritage-escape-follow-up-call]], [[2026-11-23-heritage-escape-presentations-thesmikon]], [[2026-11-23-heritage-escape-mail-body-presentations]]).

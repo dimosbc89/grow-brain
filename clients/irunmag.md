@@ -3,7 +3,7 @@ type: client
 title: "iRun magazine (irunmag.gr)"
 aliases: [iRunMag, iRun, irunmag, irunmag.gr, iRun magazine]
 status: ενεργός
-updated: 2026-10-20
+updated: 2026-12-01
 ---
 # iRun magazine
 > Online περιοδικό (irunmag.gr) του Αργύρη Κριθαρούλα. Η GROW κάνει τα τεχνικά του site, το AdSense monetization, την ένταξη στο Google News και το Box Now. Υπάρχουν πολλές εκκρεμότητες από τη δική μας πλευρά και ο πελάτης πιέζει.
@@ -32,6 +32,7 @@ updated: 2026-10-20
 - ⚠️ Αντίφαση: στις 2026-08-07 ο Δήμος γράφει ότι «με Google News είναι οκ» ([[2026-08-07-irunmag-adsense-verification]]). Στις 2026-09-22 ο Αργύρης γράφει ότι περιμένει ακόμα την ενεργοποίηση του Google News ([[2026-09-22-irun-pending-adsense-boxnow]]).
 
 ## Ανοιχτά & επόμενα βήματα
+- [ ] Απάντηση στην Άννα: Box Now + υπόλοιπο ποσό — Δήμος — από 2026-11-30 ([[2026-09-22-irun-pending-adsense-boxnow-update-2026-12-01]])
 - [ ] Ενημέρωση για το Box Now voucher μετά το debugging (δεν έβγαζε voucher) — Δήμος (υπόσχεση 2026-09-22) — χωρίς ημερομηνία ([[2026-09-22-irun-pending-adsense-boxnow]])
 - [ ] Πρόσβαση του Αργύρη στο AdSense: με το argiris@irunmag.gr δεν βλέπει λογαριασμό και ζητά βοήθεια remote ή τηλεφωνικά — Δήμος — περιμένει από 2026-08-10 και ξανά από 2026-09-04 ([[2026-09-04-irunmag-adsense-setup]])
 - [ ] Έλεγχος του AdSense verification και των σημάνσεων/«συμβάσεων» στο site — Δήμος (υπόσχεση 2026-08-07, «δώσε μου λίγο να το δω») ([[2026-08-07-irunmag-adsense-verification]])
@@ -56,6 +57,7 @@ updated: 2026-10-20
 - 2026-09-04: οι διαφημίσεις δεν απενεργοποιούνται. Το «χάος» στο κινητό ήταν σπασμένη φόρτωση του site στη συσκευή του πελάτη και όχι οι διαφημίσεις. Σε 2 άλλους συνεργάτες του το site φαινόταν κανονικά ([[2026-09-04-irunmag-mobile-screenshots-ads]]).
 
 ## Χρονολόγιο
+- **2026-11-30** — Άννα: να διευθετηθεί η εκκρεμότητα Box Now και μετά να τους πει ο Δήμος το υπόλοιπο ποσό ([[2026-09-22-irun-pending-adsense-boxnow-update-2026-12-01]]).
 - 2026-10-14 — Η Άννα υπενθυμίζει στις 2026-10-13 το confirm του Google News («εδώ το προχωράμε;») και φοβάται scam. Ο Δήμος απαντά «Ναι» ([[2026-10-14-irunmag-google-news-subscription]]).
 - 2026-09-22 — Ο Δήμος στέλνει status για AdSense (πιθανός περιορισμός τοποθετήσεων, −~30%) και Box Now (debugging). Ο Αργύρης απαντά με όσα περιμένει ([[2026-09-22-irun-pending-adsense-boxnow]]).
 - 2026-09-04 — Ο Αργύρης στέλνει screenshots από το κινητό. Ο Δήμος: «αυτά είναι σπασμένο site δεν έχει σχέση με τις διαφημίσεις» ([[2026-09-04-irunmag-mobile-screenshots-ads]]). Την ίδια μέρα ζητά ξανά βοήθεια για την πρόσβαση στο AdSense ([[2026-09-04-irunmag-adsense-setup]]).

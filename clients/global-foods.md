@@ -3,7 +3,7 @@ type: client
 title: "Global Foods"
 aliases: [Global Foods, globalfoods.gr, app.globalfoods.gr, Globalapp]
 status: ενεργός
-updated: 2026-11-28
+updated: 2026-12-01
 ---
 # Global Foods
 > Εταιρεία τροφίμων/πρώτων υλών (άλευρα, μαγιά κ.ά.) με B2B εφαρμογή παραγγελιών app.globalfoods.gr («Globalapp, Built by GROW Agency»)· η GROW κάνει app, Google Ads, event content και γραφιστικά.
@@ -26,6 +26,8 @@ updated: 2026-11-28
 - Security: FASTPATH βρήκε backdoor στο wordpress-backups/ του globalfoods.gr (2026-11-23) — καθαρισμός «άμεσα», ολοκλήρωση δεν φαίνεται ([[2026-11-23-fastpath-malware-hosting]]).
 
 ## Ανοιχτά & επόμενα βήματα
+- [ ] Christmas Selection στα apps Global + Unique (νέα προϊόντα + εικονίδιο) — Δήμος/Βάσια Κ. ([[2026-11-30-globalfoods-christmas-selection-apps]])
+- [x] ✓ 2026-11-30 Λογαριασμοί υποκαταστημάτων ΧΑΜΠ & CRUST, διορθώσεις email πελατών app — Δήμος ([[2026-11-30-globalfoods-app-logariasmoi-pelaton]])
 **Τρέχοντα (στις 2026-11-27)**
 - [ ] **Απάντηση στην Εύη για «[UniqueApp] τεχνικό ζήτημα»** — Δήμος — από 2026-11-26 16:09 ([[2026-11-26-globalfoods-uniqueapp-techniko-zitima]])
 - [ ] **Πρόταση προβολής μέσω Ιταλοελληνικού Επιμελητηρίου** (Εύη 2026-11-23 «Έχουμε κάποια εξέλιξη;», Ελπίδα 2026-11-24 «πως θα προβληθούμε») — Δήμος/Δέσποινα — αναπάντητο ([[2026-11-23-globalfoods-italoelliniko-epimelitirio]], [[2026-11-24-globalfoods-italia-gr-epimelitirio-site]])· σχετικό: «SOS» πιο έντονη παρουσίαση στο italia.gr (από 2026-11-09) ([[2026-11-09-globalfoods-sos-italiko-epimelitirio]])
@@ -85,6 +87,7 @@ updated: 2026-11-28
 - Φυλλάδιο χωρίς φωτογραφίες συνταγών, με φωτογραφίες αλεύρων, μαγιάς και Lemady ([[2026-10-05-globalfoods-fylladio-seminario-detroit]]).
 
 ## Χρονολόγιο
+- **2026-11-30** — Εύη: άνοιγμα **Christmas Selection** σε Global + Unique app (νέα προϊόντα· φωτό WeTransfer)· Asana εικονίδιο κατηγορίας (Βάσια Κ., 1/12) ([[2026-11-30-globalfoods-christmas-selection-apps]]). Δήμος ✓ λογαριασμοί υποκαταστημάτων ΧΑΜΠ (εκκρεμούσε από 17/09) + CRUST + 2 διορθώσεις email ([[2026-11-30-globalfoods-app-logariasmoi-pelaton]]). Tips site: βίντεο Bella atmosfera + φωτό στη Μαρίνα ([[2026-10-09-globalfoods-tips-site-update-2026-12-01]]).
 - **2026-11-26** — ✓ 4σέλιδο για εκτύπωση (Μαρίνα)· UniqueApp ειδοποίηση (Εύη → Δήμος)· φωτογραφίες Masterclass Detroit ([[2026-11-18-globalfoods-4selido-atzenta-2027-update-2026-11-27]], [[2026-11-26-globalfoods-uniqueapp-techniko-zitima]], [[2026-11-24-globalfoods-detroit-masterclass-stories-update-2026-11-27]]).
 - 2026-11-25 — 4σέλιδο ατζέντας: νέο pdf (Δέσποινα)· η Ελπίδα περιμένει τις αλλαγές στο WhatsApp, μετά στην Εύη για εκτύπωση· επόμενο: Θεσσαλονίκη ([[2026-11-18-globalfoods-4selido-atzenta-2027-update-2026-11-26]])
 - **2026-11-24** — Ελπίδα: site Επιμελητηρίου «πως θα προβληθούμε»· Εύη: stories Detroit masterclass· Ιωάννα: πλατό για γύρισμα Σκλαβενίτη· Δέσποινα → Δήμος: logos El Pastor & Alo Puglia· ✓ site updates στο Asana (Website Updates, CSR section, New Products icon, Exclusive Brands, κατάλογος 2026, Tips Section) ([[2026-11-24-globalfoods-italia-gr-epimelitirio-site]], [[2026-11-24-globalfoods-detroit-masterclass-stories]], [[2026-11-24-hospitality-jam-sklavenitis-plato]], [[2026-11-24-despina-logos-el-pastor-alo-puglia]], [[2026-11-25]]).

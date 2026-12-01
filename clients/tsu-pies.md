@@ -3,7 +3,7 @@ type: client
 title: "TSU Greek Pies and Coffee"
 aliases: [TSU, TSU Pies, TSUPIES, TSU Pies BV, TSU Pies SARL, Grandpas SARL-s, tsupies.com]
 status: ενεργός
-updated: 2026-11-28
+updated: 2026-12-01
 ---
 # TSU Greek Pies and Coffee
 > Αλυσίδα ελληνικής πίτας και καφέ με 3 καταστήματα στο Λουξεμβούργο· ήρθε ως lead τον Αύγουστο 2026 και από τον Σεπτέμβριο έχει τακτικές συναντήσεις με τη GROW, μαζί και «Kick-off call».
@@ -53,6 +53,7 @@ updated: 2026-11-28
 - 2026-08: briefing call μέσω Google Meet στις 16:00 ώρα Ελλάδας (15:00 Λουξεμβούργου), invite από τη Βασιλική ([[2026-08-10-tsu-pies-briefing-call]]).
 
 ## Χρονολόγιο
+- **2026-11-30** — Μαρίνα: παρουσίαση ετικέτας PL σακούλας καφέ στον Κώστα ([[2026-11-30-tsu-pl-coffee-bag-presentation]])· Looxi: ανανεωμένο demo Spin the Wheel ([[2026-11-27-tsu-paper-bag-proposals-update-2026-12-01]])· call Rahma (Leiden/Amstelveen) **1/12 13:00** ([[2026-10-27-tsu-pies-intro-leiden-amstelveen-update-2026-12-01]]).
 - **2026-11-27** — Μαρίνα: προτάσεις (σχέδια) για τη χαρτοσακούλα Tsu στον Κώστα· ξανάστειλε τα δώρα «Spin the Wheel» στη Looxi ([[2026-11-27-tsu-paper-bag-proposals]]).
 - **2026-11-26** — Μαρίνα: Logo Reveal video στη Vicky· ζήτησε διαθεσιμότητα για video call με Rahma (Leiden/Amstelveen) ([[2026-11-26-team-misc-timologia-logo-kartela]]).
 - **2026-11-20** — Η Βίκη έστειλε προδιαγραφές ετικέτας private label καφέ (Scarlet's Coffee: 1 ετικέτα/κωδικό, max 90×200mm, offset, ρολό φ76, πρόταση εργοστάσιο Ερμής)· η Μαρίνα «ξεκινάμε». ⚠️ Νέα δουλειά ενώ το marketing ήταν σε αναμονή λόγω απλήρωτου τιμολογίου (10/11) ([[2026-11-20-tsu-private-label-kafe-etiketa]]).

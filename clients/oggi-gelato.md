@@ -3,7 +3,7 @@ type: client
 title: "Oggi Gelato"
 aliases: [Oggi]
 status: ενεργός
-updated: 2026-11-30
+updated: 2026-12-01
 ---
 # Oggi Gelato
 > Πελάτης Google Ads της GROW (παγωτό)· τον Σεπτέμβριο 2026 ετοιμάστηκε lifetime report της καμπάνιας.
@@ -20,6 +20,7 @@ updated: 2026-11-30
 - Asana: κουτιά τιραμισού, «GelatΟ videO», «gelato vs παγωτό» εκπρόθεσμα· mockups T-shirts μετά την έγκριση του moodboard (2026-10-27) ([[2026-10-21-asana-snapshot]], [[2026-10-27-asana-eidopoiiseis]]).
 
 ## Ανοιχτά & επόμενα βήματα
+- [ ] Απόφαση T-shirts με τις τελικές τιμές Fratelli — Δέσποινα/Δήμος ([[2026-11-17-tshirts-prosfores-fratelli-printkong-update-2026-12-01]])
 - [ ] T-shirts: τελική τιμή/τμχ με εκτύπωση για **1 σχέδιο, 20 τμχ (6 S / 10 M / 4 L)**, option 1 μπροστά + σχέδιο πίσω — Fratelli — ζητήθηκε 2026-11-27 από [[despina-velissariou]]· ⚠️ ελάχιστη παραγγελία Fratelli 500 € καθαρά ([[2026-11-17-tshirts-prosfores-fratelli-printkong-update-2026-11-30]])
 - [ ] Προσφορά Print Kong για εκτύπωση πάνω στα επιλεγμένα SOL'S (Livardas) — Print Kong → Δέσποινα — από 2026-11-17, εξειδίκευση 2026-11-19 ([[2026-11-17-tshirts-prosfores-fratelli-printkong-update-2026-11-20]])
 - [ ] Ποιος προμηθεύει τα blanks SOL'S (Livardas απευθείας ή μέσω Print Kong) + τελικές ποσότητες (⚠️ 10+5+5 vs 10+10+10) — Δέσποινα — ασαφές ([[2026-11-17-tshirts-prosfores-fratelli-printkong-update-2026-11-20]])
@@ -38,6 +39,7 @@ updated: 2026-11-30
 - —
 
 ## Χρονολόγιο
+- **2026-11-30** — Fratelli: τελικές τιμές δοκιμαστικής παραγγελίας T-shirts ([[2026-11-17-tshirts-prosfores-fratelli-printkong-update-2026-12-01]])· Δέσποινα → Openline: αυτοκόλλητα tiramisu 3×12 cm, 6 γεύσεις ([[2026-11-30-oggi-stickers-tiramisu-openline]]).
 - **2026-11-27** — Oggi: ξεκινά με ένα σχέδιο T-shirt (20 τμχ) για δοκιμή ποιότητας· η Δέσποινα ζητά τελική τιμή από Fratelli ([[2026-11-17-tshirts-prosfores-fratelli-printkong-update-2026-11-30]]).
 - 2026-11-19 — Η Δέσποινα στέλνει στην Print Kong τα SOL'S μοντέλα (Livardas) που επέλεξε ο πελάτης + θέσεις στάμπας ([[2026-11-17-tshirts-prosfores-fratelli-printkong-update-2026-11-20]]).
 - 2026-11-18 — Fratelli: τιμές oversized T-shirts + λογοτύπηση, ελάχ. παραγγελία 500 €· η Δέσποινα ζητά 10 + 10 + 10 τμχ· Print Kong χωρίς απάντηση ([[2026-11-17-tshirts-prosfores-fratelli-printkong-update-2026-11-19]]).

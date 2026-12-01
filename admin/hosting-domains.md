@@ -3,7 +3,7 @@ type: admin
 title: "Hosting, servers & domains"
 aliases: [hosting, servers, domains, cloud.growagency.online, Plesk, Fastpath, Cretaforce, Papaki, Enartia]
 status: ενεργός
-updated: 2026-11-30
+updated: 2026-12-01
 ---
 # Hosting, servers & domains
 > Οι servers της GROW (Plesk στη [[fastpath]]) και οι registrars ([[papaki]]/[[enartia]], [[cretaforce]]) όπου η GROW κρατά τα domains των πελατών. Κάθε ανανέωση domain ξανατιμολογείται στον πελάτη.
@@ -49,6 +49,8 @@ updated: 2026-11-30
 - Το ticket 004632 για SSH στα mailboxes του academicals.gr περιμένει ακόμη απάντηση ([[2026-09-28-fastpath-ticket-ssh-academicals]]).
 
 ## Ανοιχτά & επόμενα βήματα
+- [ ] **chefmanousakis.gr: web shell** — έλεγχος Imunify στο Plesk, καθάρισμα, update WP/plugins, αλλαγή κωδικών admin/FTP/DB — Δήμος — άμεσα ([[2026-11-30-fastpath-malware-chefmanousakis]])
+- [ ] Ανανέωση Semi Dedicated finders.com.cy — λήξη 2026-12-16 (ανανέωση ≥7 ημ. πριν) ([[2026-12-01-admin-eidopoiiseis]])
 - [ ] finders.com.cy: disk 82,87% (33,15/40 GB) — έλεγχος/καθάρισμα ή αύξηση — GROW — ειδοποίηση cPanel 2026-11-28 ([[2026-11-30-admin-eidopoiiseis]])
 - [ ] Papaki: domain(s) λήγουν σε 90 ημέρες — ποια: ασαφές — ειδοποίηση 2026-11-30 ([[2026-11-30-admin-eidopoiiseis]])
 **Νέα στις 2026-11-27**
@@ -81,6 +83,7 @@ updated: 2026-11-30
 - Κάθε ανανέωση domain πελάτη ξανατιμολογείται στον πελάτη (π.χ. «Τιμολόγιο Πανόπουλος», «25 + fpa to kathena») ([[2026-09-07-cretaforce-pharmacypan-domain-renewal]], [[2026-09-10-invoice-nikas-barista-domains]]).
 
 ## Χρονολόγιο
+- **2026-11-30** — FASTPATH: **web shell στο chefmanousakis.gr** (cloud.growagency.online, httpdocs/) — καθάρισμα + ενημερώσεις + αλλαγή κωδικών ([[2026-11-30-fastpath-malware-chefmanousakis]]). Pointer: finders.com.cy Semi Dedicated λήγει **16/12** ([[2026-12-01-admin-eidopoiiseis]]).
 - **2026-11-28/30** — cPanel finders.com.cy 82,87% disk · Papaki 90 ημέρες ([[2026-11-30-admin-eidopoiiseis]]).
 - **2026-11-27** — Papaki: jerryvasiliki.online λήγει 2026-12-01 ([[2026-11-26-admin-eidopoiiseis]])· 2026-11-26 τιμολόγιο ανανέωσης eu-turbo.com προς Turbomed ([[2026-11-26-team-misc-timologia-logo-kartela]]).
 - **2026-11-25** — FORTH: επιβεβαίωση posidonioathens.gr (λήξη 2028-11-18) ([[2026-11-25-posidonioathens-domain-kataxorisi]])· lucaffe.gr έληξε ([[2026-11-25-lucaffe-domain-ligmeno]]).
