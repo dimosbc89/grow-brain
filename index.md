@@ -71,7 +71,8 @@ updated: 2026-12-01
 - [[yourclima|Yourclima]] · _ενεργός_ — Πελάτης της GROW για εταιρικά email/hosting στο yourclima.com· επαφές ο christos-tsamis και ο manolis-kalomoiris.
 - [[brewhub|Brewhub]] · _ενεργός_ — Coffee shop (Brewhub Athens, Βασίλης Ζιούπας)· η GROW έφτιαξε Christmas creatives (cup, stickers) τον Νοέμβριο 2026.
 
-## Leads (30)
+## Leads (31)
+- [[gossip-nails|Gossip Nail Cosmetics]] · _prospect_ — περίπτερο ~20 τ.μ. για Beauty @ MEC Παιανίας (φθινόπωρο 2027)· ζητά ενδεικτικό κόστος (2026-12-01).
 - [[olympicnature|Olympicnature]] · _prospect_ — πρώτη συνάντηση 2026-11-16 11:00 (Meet, από Μαρίνα)· αντικείμενο ασαφές.
 - [[papavergos|Παπαβέργος]] · _prospect_ — εκθεσιακό περίπτερο· η Μαρίνα στέλνει πρώτο σχέδιο εβδομάδα 16–20/11.
 - [[elmon|ELMON SA]] · _prospect_ — περίπτερο DEFEA 2027, προσφορά 2026-11-10.

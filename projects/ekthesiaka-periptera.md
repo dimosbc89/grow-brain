@@ -3,7 +3,7 @@ type: project
 title: "Εκθεσιακά περίπτερα (booth design & build)"
 aliases: [εκθεσιακά περίπτερα, περίπτερα, booths, expo design & build, expo booths]
 status: ενεργός
-updated: 2026-11-30
+updated: 2026-12-02
 ---
 # Εκθεσιακά περίπτερα
 > Γραμμή υπηρεσιών της GROW για σχεδιασμό και κατασκευή custom εκθεσιακών περιπτέρων, μαζί με περιφερειακές υπηρεσίες. Εδώ συγκεντρώνονται όλοι οι πελάτες και τα leads περιπτέρων.
@@ -83,6 +83,7 @@ updated: 2026-11-30
 - Πρώτα στέλνουμε δημιουργικό πλαίσιο (κάτοψη, φωτορεαλιστικό, activations) και αναλυτική κοστολόγηση μετά το feedback (GameStuff, 2026-09-07) ([[2026-09-07-gamestuff-fantasy-festival-booth]]).
 
 ## Χρονολόγιο
+- 2026-12-01 — Νέο lead [[gossip-nails]]: Beauty @ MEC Παιανίας 2027, ~20 τ.μ., ζητά ενδεικτικό κόστος ([[2026-12-01-gossip-nails-periptero-beauty-mec]]).
 - **2026-11-27** — [[krimatoglou]]: η γραμματεία περιμένει το προσχέδιο «εντός της ημέρας»· Βάσια Κ. → audio-tech: προσφορά LED/πάνελ κολώνας· Μαρίνα στο Asana: ιδέα lounge ([[2026-11-12-krimatoglou-horeca-2027-fotografies-update-2026-11-27]]).
 - 2026-11-23 — XENIA: τιμολόγια εξόφλησης #1335 (σχεδιασμός & κατασκευή περιπτέρου) και #1336 (τρίπτυχο) προς Antemisaris (Ιωάννα) ([[2026-11-23-xenia-timologia-exoflisis]]).
 - **2026-11-26** — Νέο: **Expo Booth Meeting | Tsimentodomi 2026-11-30 14:00** (petros.r@tsimentodomi.gr αποδέχτηκε) ([[2026-11-27_2026-12-04]])· Δήμος forward τιμολογίου Expopiece στη Βασιλική ([[2026-11-26-admin-eidopoiiseis]]). Asana Βάσια Κ.: προσχέδιο περιπτέρου HoReCa (26/11), κάτοψη (27/11).

@@ -5,7 +5,7 @@ aliases: [Oggi]
 status: ενεργός
 health: 🟢
 health_updated: 2026-12-01
-updated: 2026-12-01
+updated: 2026-12-02
 ---
 # Oggi Gelato
 > Πελάτης Google Ads της GROW (παγωτό)· τον Σεπτέμβριο 2026 ετοιμάστηκε lifetime report της καμπάνιας.
@@ -16,12 +16,14 @@ updated: 2026-12-01
 - **Ομάδα GROW:** ο Δήμος· [[despina-velissariou]] ([[2026-09-10-oggi-google-ads-lifetime-report]])· στο Asana επίσης [[vassia-kataki]], [[marianna-vourna]], [[fotini]] ([[2026-10-21-asana-snapshot]]).
 
 ## Τρέχουσα κατάσταση (στις 2026-11-19)
+- **Στις 2026-12-02:** ✓ **Δοκιμαστική παραγγελία T-shirts στη Fratelli:** 20 τμχ (6S/10M/4L), option 1, «10,50 €/τμχ» με εκτύπωση κατά Δέσποινα, τιμολόγηση απευθείας στην Oggi· η Fratelli τη δέχτηκε **κατ' εξαίρεση** κάτω από το ελάχιστο 500 € (εντολή παραγγελίας 1/12 18:17). ⚠️ Η τελευταία τιμή Fratelli για τον κωδικό ήταν 7,50 € (όχι 6,50 €) — έλεγχος εντολής ([[2026-11-17-tshirts-prosfores-fratelli-printkong-update-2026-12-02]]).
 - **T-shirts:** 2026-11-19 14:12 η [[despina-velissariou]] έστειλε στην **Print Kong** τα SOL'S μοντέλα του **Livardas** που επέλεξε ο πελάτης (μακρυμάνικο Monarch ή Legacy LSL· κοντομάνικο Legacy ή Boxy Men) + θέσεις στάμπας (1 στο μαύρο κοντομάνικο, 2 στα λευκά μακρυμάνικα) — τιμή Print Kong ακόμη καμία ([[2026-11-17-tshirts-prosfores-fratelli-printkong-update-2026-11-20]]).
 - **Τιμές που έχουμε:** Fratelli (2026-11-18) oversized 6,50–9,45 €/τμχ (30 τμχ) ή 11,70 €/τμχ (10–30) + λογοτύπηση 3,50–5,00 €/τμχ, ελάχ. παραγγελία 500 € — χωρίς τιμή μακρυμάνικων· [[epilogin]] (2026-11-10) 11,8–15,8 €/τμχ + ΦΠΑ, αν περιλαμβάνει εκτύπωση: ασαφές ([[2026-11-17-tshirts-prosfores-fratelli-printkong-update-2026-11-19]], [[2026-11-10-oggi-mplouzakia-epilogi-update-2026-11-13]]).
 - ⚠️ Ποσότητες: 10 + 5 + 5 (2026-11-17) vs 10 + 10 + 10 (2026-11-18) ([[2026-11-17-tshirts-prosfores-fratelli-printkong]], [[2026-11-17-tshirts-prosfores-fratelli-printkong-update-2026-11-19]]).
 - Asana: κουτιά τιραμισού, «GelatΟ videO», «gelato vs παγωτό» εκπρόθεσμα· mockups T-shirts μετά την έγκριση του moodboard (2026-10-27) ([[2026-10-21-asana-snapshot]], [[2026-10-27-asana-eidopoiiseis]]).
 
 ## Ανοιχτά & επόμενα βήματα
+- [ ] Έλεγχος ποσού στην εντολή Fratelli (6,50 vs 7,50 €/τμχ) + προκαταβολή 30% — Δέσποινα/Βασιλική ([[2026-11-17-tshirts-prosfores-fratelli-printkong-update-2026-12-02]])
 - [ ] Απόφαση T-shirts με τις τελικές τιμές Fratelli — Δέσποινα/Δήμος ([[2026-11-17-tshirts-prosfores-fratelli-printkong-update-2026-12-01]])
 - [ ] T-shirts: τελική τιμή/τμχ με εκτύπωση για **1 σχέδιο, 20 τμχ (6 S / 10 M / 4 L)**, option 1 μπροστά + σχέδιο πίσω — Fratelli — ζητήθηκε 2026-11-27 από [[despina-velissariou]]· ⚠️ ελάχιστη παραγγελία Fratelli 500 € καθαρά ([[2026-11-17-tshirts-prosfores-fratelli-printkong-update-2026-11-30]])
 - [ ] Προσφορά Print Kong για εκτύπωση πάνω στα επιλεγμένα SOL'S (Livardas) — Print Kong → Δέσποινα — από 2026-11-17, εξειδίκευση 2026-11-19 ([[2026-11-17-tshirts-prosfores-fratelli-printkong-update-2026-11-20]])
@@ -41,6 +43,7 @@ updated: 2026-12-01
 - —
 
 ## Χρονολόγιο
+- 2026-12-01 — Παραγγελία 20 T-shirts στη Fratelli (δοκιμαστική, κατ' εξαίρεση) ([[2026-11-17-tshirts-prosfores-fratelli-printkong-update-2026-12-02]]).
 - **2026-11-30** — Fratelli: τελικές τιμές δοκιμαστικής παραγγελίας T-shirts ([[2026-11-17-tshirts-prosfores-fratelli-printkong-update-2026-12-01]])· Δέσποινα → Openline: αυτοκόλλητα tiramisu 3×12 cm, 6 γεύσεις ([[2026-11-30-oggi-stickers-tiramisu-openline]]).
 - **2026-11-27** — Oggi: ξεκινά με ένα σχέδιο T-shirt (20 τμχ) για δοκιμή ποιότητας· η Δέσποινα ζητά τελική τιμή από Fratelli ([[2026-11-17-tshirts-prosfores-fratelli-printkong-update-2026-11-30]]).
 - 2026-11-19 — Η Δέσποινα στέλνει στην Print Kong τα SOL'S μοντέλα (Livardas) που επέλεξε ο πελάτης + θέσεις στάμπας ([[2026-11-17-tshirts-prosfores-fratelli-printkong-update-2026-11-20]]).

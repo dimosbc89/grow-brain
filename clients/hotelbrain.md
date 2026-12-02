@@ -5,7 +5,7 @@ aliases: [HOTELBRAIN S.A., Hotelbrain, Hotel Brain, hotelbrain.com, hotelbraingr
 status: ενεργός
 health: 🟢
 health_updated: 2026-12-01
-updated: 2026-12-01
+updated: 2026-12-02
 ---
 # HotelBrain
 > Η HOTELBRAIN S.A. είναι η πλευρά πελάτη για τα hotel websites που φτιάχνει και υποστηρίζει τεχνικά η GROW ([[mr-mrs-white]], [[anayia]], September City Living, GHH) και τώρα για το νέο corporate site της ίδιας της HotelBrain.
@@ -19,6 +19,7 @@ updated: 2026-12-01
 - **Vendor:** [[webhotelier]], η πηγή των δεδομένων των ξενοδοχείων και το booking engine ([[2026-09-14-hotelbrain-webhotelier-api]]).
 
 ## Τρέχουσα κατάσταση
+- **Στις 2026-12-02:** η Νίκη (1/12 11:42) **συμφωνεί για social media των 4 brands** και ζητά **σύμβαση**· θα στείλει στοιχεία WebHotelier. Ο Πάνος (11:55): «**Περιμένουμε παρουσίαση για hotelbrain πρώτα. Μετά υπογραφή**». Το updated design (υπόσχεση 27/11) δεν φαίνεται ακόμα ([[2026-11-24-hotelbrain-updates-niki-update-2026-12-02]]).
 - Στις 2026-11-27: ο Δήμος απάντησε συγκεντρωτικά στη Νίκη 2026-11-26 (μετά από κυνήγι 2026-11-20 → 24 και τηλεφώνημα)· υποσχέθηκε **updated design hotelbrain.com την Παρασκευή 2026-11-27** — αποστολή δεν φαίνεται στις πηγές (η αναφορά εβδομάδας το γράφει «Άργησες») ([[2026-11-24-hotelbrain-updates-niki]], [[2026-11-24-hotelbrain-updates-niki-update-2026-11-27]]).
 - HotelBrain Academy: ✓ εγκρίθηκε 2026-11-20 στα 1.150 € + ΦΠΑ· πρόταση site «αρχές της επόμενης εβδομάδας» (από 2026-11-30)· νέες φωτό αρχές 2026-12 ([[2026-11-11-hotelbrain-academy-prosfora-update-2026-11-20]], [[2026-11-24-hotelbrain-updates-niki-update-2026-11-27]]).
 - Social HotelBrain Collection (4 brands): ο Δήμος όρισε πλαίσιο = διαχείριση + awareness ads, **όχι** performance/ROAS (tracking κρατήσεων WebHotelier = ξεχωριστή υπηρεσία)· περιμένει δεδομένα WebHotelier + workshop· έγκριση προσφοράς εκκρεμεί ([[2026-11-24-hotelbrain-updates-niki-update-2026-11-27]], [[2026-11-20-hotelbrain-collection-social-diefkriniseis]]).
@@ -26,6 +27,8 @@ updated: 2026-12-01
 - ✓ 2026-11-26 OXYGEN, FAVIE, FAVIE SUZANNE εκτός ghh.gr/hotels· ανοιχτά favicon + εικονίδιο B2B στο hotelbraingroup.com (από 2026-11-20) ([[2026-11-26-hotelbrain-hotels-removal-ghh]], [[2026-11-18-hotelbraingroup-ssl-allages-update-2026-11-23]]).
 
 ## Ανοιχτά & επόμενα βήματα
+- [ ] Παρουσίαση/updated design hotelbrain → Πάνος/Νίκη — Δήμος — **εκπρόθεσμο από 2026-11-27**, προϋπόθεση υπογραφής ([[2026-11-24-hotelbrain-updates-niki-update-2026-12-02]])
+- [ ] Σύμβαση social media 4 brands → Νίκη — Δήμος ([[2026-11-24-hotelbrain-updates-niki-update-2026-12-02]])
 - [ ] **Απάντηση στη Νίκη + updated design hotelbrain.com** (υπόσχεση για 27/11· υπενθύμιση 30/11) — Δήμος ([[2026-11-24-hotelbrain-updates-niki-update-2026-12-01]])
 **Τρέχοντα (στις 2026-11-27)**
 - [ ] **Αποστολή updated design hotelbrain.com** (παλ, 3 sections, χωρίς προσφορές, transparent logo στο hero) — Δήμος — υπόσχεση **2026-11-27** («αύριο, Παρασκευή»), αποστολή δεν φαίνεται ([[2026-11-24-hotelbrain-updates-niki-update-2026-11-27]], [[2026-11-16-hotelbrain-design-odigies-niki]])
@@ -68,6 +71,7 @@ updated: 2026-12-01
 - 2026-10-27: το go-live του hotelbraingroup.com γίνεται με αλλαγή μόνο των DNS records του site (όχι name servers), από τον διαχειριστή domains της HotelBrain ([[2026-10-12-hotelbrain-corporate-website-update-2026-10-28]]).
 
 ## Χρονολόγιο
+- 2026-12-01 — Νίκη: σύμφωνοι για social media 4 brands, «θα μας στείλεις την σύμβαση;»· Πάνος: «παρουσίαση για hotelbrain πρώτα, μετά υπογραφή» ([[2026-11-24-hotelbrain-updates-niki-update-2026-12-02]]).
 - **2026-11-30** — Νίκη: «Έχετε κάποιο νεότερο σχετικά με το updated σχεδιαστικό του σάιτ?» (cc Πάνος, Σπυρίδης) — απάντηση δεν φαίνεται ([[2026-11-24-hotelbrain-updates-niki-update-2026-12-01]]).
 - **2026-11-27** — Η υπόσχεση για updated design hotelbrain.com (2026-11-27) δεν φαίνεται να τηρήθηκε στις πηγές ([[2026-11-24-hotelbrain-updates-niki-update-2026-11-27]]). Ο Π. Σπυρόπουλος ([[escape-game-over]]) έστειλε video + παρουσίαση CUBE Challenges Arena για τα ξενοδοχεία της HotelBrain και ζητά κοινό call. Ως τις 16:00 δεν φαίνεται αποστολή του updated design hotelbrain.com που υποσχέθηκε ο Δήμος για σήμερα ([[2026-11-27-cube-challenge-hotels-escapegameover]]).
 - **2026-11-26** — 09:12 Νίκη → Βάσια: αφαίρεση OXYGEN, FAVIE, FAVIE SUZANNE από ghh.gr/hotels → Δήμος 10:09 «έτοιμο» ([[2026-11-26-hotelbrain-hotels-removal-ghh]]). Δήμος: απάντηση σε όλα τα ανοιχτά της Νίκης (design Παρασκευή 27/11, Academy αρχές εβδομάδας, 6 social σημεία με πλαίσιο awareness) ([[2026-11-24-hotelbrain-updates-niki-update-2026-11-27]])· αφαίρεση 3 ξενοδοχείων από ghh.gr/hotels «έτοιμο» ([[2026-11-26-hotelbrain-hotels-removal-ghh]]).

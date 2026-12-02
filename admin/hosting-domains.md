@@ -3,7 +3,7 @@ type: admin
 title: "Hosting, servers & domains"
 aliases: [hosting, servers, domains, cloud.growagency.online, Plesk, Fastpath, Cretaforce, Papaki, Enartia]
 status: ενεργός
-updated: 2026-12-01
+updated: 2026-12-02
 ---
 # Hosting, servers & domains
 > Οι servers της GROW (Plesk στη [[fastpath]]) και οι registrars ([[papaki]]/[[enartia]], [[cretaforce]]) όπου η GROW κρατά τα domains των πελατών. Κάθε ανανέωση domain ξανατιμολογείται στον πελάτη.
@@ -83,6 +83,7 @@ updated: 2026-12-01
 - Κάθε ανανέωση domain πελάτη ξανατιμολογείται στον πελάτη (π.χ. «Τιμολόγιο Πανόπουλος», «25 + fpa to kathena») ([[2026-09-07-cretaforce-pharmacypan-domain-renewal]], [[2026-09-10-invoice-nikas-barista-domains]]).
 
 ## Χρονολόγιο
+- 2026-12-02 — chefmanousakis.gr: spam σχόλιο σε αναμονή· Wordfence alerts castrum-milos.com, baristacademy.gr, logaraslaw.com ([[2026-12-02-admin-eidopoiiseis]]).
 - **2026-11-30** — FASTPATH: **web shell στο chefmanousakis.gr** (cloud.growagency.online, httpdocs/) — καθάρισμα + ενημερώσεις + αλλαγή κωδικών ([[2026-11-30-fastpath-malware-chefmanousakis]]). Pointer: finders.com.cy Semi Dedicated λήγει **16/12** ([[2026-12-01-admin-eidopoiiseis]]).
 - **2026-11-28/30** — cPanel finders.com.cy 82,87% disk · Papaki 90 ημέρες ([[2026-11-30-admin-eidopoiiseis]]).
 - **2026-11-27** — Papaki: jerryvasiliki.online λήγει 2026-12-01 ([[2026-11-26-admin-eidopoiiseis]])· 2026-11-26 τιμολόγιο ανανέωσης eu-turbo.com προς Turbomed ([[2026-11-26-team-misc-timologia-logo-kartela]]).

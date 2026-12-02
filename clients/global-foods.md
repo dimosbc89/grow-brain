@@ -5,7 +5,7 @@ aliases: [Global Foods, globalfoods.gr, app.globalfoods.gr, Globalapp]
 status: ενεργός
 health: 🟡
 health_updated: 2026-12-01
-updated: 2026-12-01
+updated: 2026-12-02
 ---
 # Global Foods
 > Εταιρεία τροφίμων/πρώτων υλών (άλευρα, μαγιά κ.ά.) με B2B εφαρμογή παραγγελιών app.globalfoods.gr («Globalapp, Built by GROW Agency»)· η GROW κάνει app, Google Ads, event content και γραφιστικά.
@@ -21,6 +21,7 @@ updated: 2026-12-01
 - **Ομάδα GROW:** ο Δήμος (app, Ads report, προτάσεις)· [[marina-papanastasiou]] (συντονισμός event)· [[despina-velissariou]] (event, φυλλάδιο, βιντεογράφος) ([[2026-10-02-globalfoods-live-projector-videographer]], [[2026-10-05-globalfoods-fylladio-seminario-detroit]]).
 
 ## Τρέχουσα κατάσταση
+- **Στις 2026-12-02:** στάλθηκαν προτεινόμενες xmas φωτογραφίες προφίλ Global/Unique και τιμολόγια Νοεμβρίου + τιμολόγιο χορηγίας podcast· η Εύη έστειλε φωτογραφίες Rummo για social ([[2026-12-01-globalfoods-rummo-profile-timologia]]).
 - Στις 2026-11-27: ✓ το τελικό 4σέλιδο Ατζέντας 2027 (17×24, με Meatmarkt) στάλθηκε 2026-11-26 από τη Μαρίνα στην Εύη για εκτύπωση, μετά από 4 εκδοχές και τηλέφωνο με την Ελπίδα ([[2026-11-18-globalfoods-4selido-atzenta-2027-update-2026-11-27]]).
 - Αναπάντητα από GROW: πρόταση προβολής μέσω Ιταλοελληνικού Επιμελητηρίου (Εύη 2026-11-23, Ελπίδα 2026-11-24) και «[UniqueApp] τεχνικό ζήτημα» (Εύη 2026-11-26) — και τα δύο στον Δήμο ([[2026-11-23-globalfoods-italoelliniko-epimelitirio]], [[2026-11-24-globalfoods-italia-gr-epimelitirio-site]], [[2026-11-26-globalfoods-uniqueapp-techniko-zitima]]).
 - The Hospitality Jam: συμφωνητικό 8+1 επεισοδίων (8.000 €) περιμένει υπογραφή από 2026-11-19· product placement GF σε γύρισμα Σκλαβενίτη 2026-11-25 και Μούτσου 2026-12-01 ([[2026-11-10-globalfoods-podcast-georgiadis-protasi-update-2026-11-24]], [[2026-11-24-hospitality-jam-sklavenitis-plato]]).
@@ -89,6 +90,7 @@ updated: 2026-12-01
 - Φυλλάδιο χωρίς φωτογραφίες συνταγών, με φωτογραφίες αλεύρων, μαγιάς και Lemady ([[2026-10-05-globalfoods-fylladio-seminario-detroit]]).
 
 ## Χρονολόγιο
+- 2026-12-01 — Φωτογραφίες προφίλ, τιμολόγια + καρτέλες, υλικό Rummo ([[2026-12-01-globalfoods-rummo-profile-timologia]]).
 - **2026-11-30** — Εύη: άνοιγμα **Christmas Selection** σε Global + Unique app (νέα προϊόντα· φωτό WeTransfer)· Asana εικονίδιο κατηγορίας (Βάσια Κ., 1/12) ([[2026-11-30-globalfoods-christmas-selection-apps]]). Δήμος ✓ λογαριασμοί υποκαταστημάτων ΧΑΜΠ (εκκρεμούσε από 17/09) + CRUST + 2 διορθώσεις email ([[2026-11-30-globalfoods-app-logariasmoi-pelaton]]). Tips site: βίντεο Bella atmosfera + φωτό στη Μαρίνα ([[2026-10-09-globalfoods-tips-site-update-2026-12-01]]).
 - **2026-11-26** — ✓ 4σέλιδο για εκτύπωση (Μαρίνα)· UniqueApp ειδοποίηση (Εύη → Δήμος)· φωτογραφίες Masterclass Detroit ([[2026-11-18-globalfoods-4selido-atzenta-2027-update-2026-11-27]], [[2026-11-26-globalfoods-uniqueapp-techniko-zitima]], [[2026-11-24-globalfoods-detroit-masterclass-stories-update-2026-11-27]]).
 - 2026-11-25 — 4σέλιδο ατζέντας: νέο pdf (Δέσποινα)· η Ελπίδα περιμένει τις αλλαγές στο WhatsApp, μετά στην Εύη για εκτύπωση· επόμενο: Θεσσαλονίκη ([[2026-11-18-globalfoods-4selido-atzenta-2027-update-2026-11-26]])

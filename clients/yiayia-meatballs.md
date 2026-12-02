@@ -5,7 +5,7 @@ aliases: [Υιάγια, Yiayia, Yiayia Meatballs, Υιάγια Home of Meatballs
 status: ενεργός
 health: 🟢
 health_updated: 2026-12-01
-updated: 2026-12-01
+updated: 2026-12-02
 ---
 # Υιάγια (Yiayia Meatballs)
 > Εστιατόριο με κεφτεδάκια («Home of Meatballs») της [[maria-drouza]]· πελάτης full-service της GROW: site, web game, εταιρικά email, social/TikTok & influencers, μενού, packaging και γυρίσματα.
@@ -18,6 +18,7 @@ updated: 2026-12-01
 - **Domains:** yiayiameatballs.gr· foodhugs.gr = άλλο project της Μαρίας ([[2026-10-20-yiayia-website-new-version]]).
 
 ## Τρέχουσα κατάσταση
+- **Στις 2026-12-02:** ✓ η παρουσίαση Loyalty App στάλθηκε 1/12 08:33 (Βασιλική)· η Μαρία: «Είναι φανταστικό!» — ερωτήσεις για κωδικούς ταμιών, Wolt/efood, σύνδεση Comnet· ο Δήμος απάντησε και **υποσχέθηκε τιμές + μοντέλα display οθονών**. Stickers Umami: «όλα ΤΕΛΕΙΑ» + μία διόρθωση (μπιλάκι κολιέ) ([[2026-12-01-yiayia-loyalty-app-drouza-erotiseis]], [[2026-12-01-umami-stickers-xmas-profile]]).
 Στις 2026-11-25:
 - **Take away menu:** ✓ εγκρίθηκε 2026-11-25· τυπώνει ο ίδιος ο πελάτης (παραλαβή 2026-11-26)· το «Υιάγια Umami» μπαίνει με αυτοκόλλητο — η Βασιλική έστειλε τα ανανεωμένα εκτυπωτικά για έλεγχο ([[2026-11-13-yiayia-take-away-menu-allages-timon-update-2026-11-26]]).
 - **Christmas campaign 2026:** η πρόταση στάλθηκε 2026-11-23 14:21 (υπόσχεση ήταν «έως τέλος 2026-11-20») και συζητήθηκε στη συνάντηση 2026-11-24 14:30 στο γραφείο· απόφαση πελάτη: ασαφές ([[2026-11-20-yiayia-synantisi-christmas-campaign-update-2026-11-24]], [[2026-11-20-yiayia-synantisi-christmas-campaign]]).
@@ -26,6 +27,9 @@ updated: 2026-12-01
 - **Ανοιχτά από Δήμο:** online menu (Asana έως 2026-11-27)· Meta ad account Yiayia Food Hugs disabled από 2026-11-10· login εταιρικών email (από 2026-10-31)· «ΔΤ αποστολή» (από 2026-10-23) ([[2026-11-10-meta-yiayia-ad-account-plirwmi]], [[2026-10-09-yiayiameatballs-etairika-emails-update-2026-11-02]], [[2026-11-02-asana-yiayia-dt-apostoli]]).
 
 ## Ανοιχτά & επόμενα βήματα
+- [ ] Τιμές + μοντέλα display οθονών (μέσω εταιρείας audiovisual) → Μαρία Δρούζα — Δήμος — υπόσχεση 2026-12-01 ([[2026-12-01-yiayia-loyalty-app-drouza-erotiseis]])
+- [ ] Σύνδεση loyalty app με Comnet (POS) — έλεγχος ([[2026-12-01-yiayia-loyalty-app-drouza-erotiseis]])
+- [ ] Διόρθωση sticker Umami (μπιλάκι κολιέ γιαγιάς) + επιλογή — Μαριάννα/Βασιλική ([[2026-12-01-umami-stickers-xmas-profile]])
 - [ ] Αποστολή παρουσίασης loyalty app (οθόνες) στη Yiayia — Βασιλική — **1/12 πρωί** ([[2026-12-01-yiayia-loyalty-app-presentation]])
 **Τρέχοντα (στις 2026-11-27)**
 - [ ] Έλεγχος αυτοκόλλητου «Υιάγια Umami» + ανανεωμένων εκτυπωτικών πριν σταλούν — Μαρία/Τζεβελέκος — από 2026-11-25 12:23 ([[2026-11-13-yiayia-take-away-menu-allages-timon-update-2026-11-26]])
@@ -117,7 +121,9 @@ updated: 2026-12-01
 - 2026-10-20: κατηγορία μενού «Meatballs on Pasta»· το μενού διανομής δεν τυπώνεται· μουσική game «videogames music 8bit sick robot» (2η επιλογή «8-bit arcade»)· τα βίντεο των creators μένουν ως repost/UGC στο TikTok ([[2026-10-20-yiayia-website-new-version]]).
 
 ## Χρονολόγιο
-- **2026-12-01** — Δήμος → Βασιλική: «στείλ' το το πρωί» — PDF οθόνες loyalty app ([[2026-12-01-yiayia-loyalty-app-presentation]]).
+- 2026-12-01 — Παρουσίαση Loyalty App στάλθηκε· Μαρία ενθουσιασμένη, ερωτήσεις· Δήμος: «Μόλις έχω τιμές και μοντέλα [οθονών] σας τα προωθώ» ([[2026-12-01-yiayia-loyalty-app-drouza-erotiseis]]).
+- 2026-12-01 — Stickers Umami: «όλα ΤΕΛΕΙΑ», μικρή διόρθωση ([[2026-12-01-umami-stickers-xmas-profile]]).
+- **2026-12-01** — Δήμος → Βασιλική: «στείλ' το το πρωί (✓ στάλθηκε 1/12 08:33)» — PDF οθόνες loyalty app ([[2026-12-01-yiayia-loyalty-app-presentation]]).
 - **2026-11-26** — KNACK Studio: τιμολόγιο Yiayia ([[2026-11-26-knack-timologia-yiayia-antemisaris]]). Asana (Δήμος): «ενημέρωση online menu» λήγει 27/11.
 - **2026-11-24 14:30** — Συνάντηση «Υιάγια εδώ» στο γραφείο GROW (Βασιλική): Christmas campaign· το monthly report δεν προλάβαν ([[2026-11-23_2026-11-30]], [[2026-11-25-yiayia-monthly-report-oct-nov]]).
 - 2026-11-25 — Take away menu εγκρίθηκε· τυπώνει ο πελάτης (παραλαβή 26/11)· αυτοκόλλητο «Υιάγια Umami» στάλθηκε για έλεγχο· monthly report Οκτ–Νοε στάλθηκε ([[2026-11-13-yiayia-take-away-menu-allages-timon-update-2026-11-26]], [[2026-11-25-yiayia-monthly-report-oct-nov]])
