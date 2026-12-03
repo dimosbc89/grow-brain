@@ -5,7 +5,7 @@ aliases: [TSU, TSU Pies, TSUPIES, TSU Pies BV, TSU Pies SARL, Grandpas SARL-s, t
 status: ενεργός
 health: 🟡
 health_updated: 2026-12-01
-updated: 2026-12-02
+updated: 2026-12-03
 ---
 # TSU Greek Pies and Coffee
 > Αλυσίδα ελληνικής πίτας και καφέ με 3 καταστήματα στο Λουξεμβούργο· ήρθε ως lead τον Αύγουστο 2026 και από τον Σεπτέμβριο έχει τακτικές συναντήσεις με τη GROW, μαζί και «Kick-off call».
@@ -17,6 +17,7 @@ updated: 2026-12-02
 - **Υπηρεσίες:** ασαφές — ο Δήμος πρότεινε briefing για «στόχους και επόμενο στάδιο ανάπτυξης» ([[2026-08-10-tsu-pies-briefing-call]]). Από το Asana: social content (posts, reels, giveaway), Google Business Profile, έντυπα (poster, roll-up) ([[2026-10-21-asana-snapshot]]).
 
 ## Τρέχουσα κατάσταση
+- **Στις 2026-12-03:** ο Κώστας (2/12): **«Έχει ήδη γίνει η πρώτη πληρωμή: ένα τιμολόγιο από κάθε εταιρεία»** + δέσμευση για **νέα πληρωμή «μέσα στις επόμενες μέρες»** (ποσά ασαφή)· θέλει να ξαναξεκινήσει το marketing «δυνατά», προτεραιότητα **Christmas lunch στο Grandpa's**. Call **σήμερα 10:00** (Μαρίνα + Κώστας/Vicky) ([[2026-12-01-tsupies-plano-apopliromis-update-2026-12-03]]).
 - **Στις 2026-12-02:** ο Δήμος (1/12 12:29) έγραψε σε Κώστα & Βίκη ότι **δεν έχει γίνει καμία πληρωμή** σε 3 μήνες συνεργασίας και ζήτησε **πλάνο αποπληρωμής** (ημερομηνία 1ης καταβολής + χρονοδιάγραμμα) και κλήση μέσα στην εβδομάδα. Απάντηση: δεν φαίνεται. Ημερολόγιο: «Grow x Tsou Follow Up Meeting» 2026-12-03 13:00 (Μαρίνα) ([[2026-12-01-tsupies-plano-apopliromis]]).
 Στις 2026-11-27:
 - **Η δουλειά ξανατρέχει:** 2026-11-20 η Βίκη ανέθεσε ετικέτα private label καφέ (Scarlet's Coffee) και η Μαρίνα «ξεκινάμε»· 2026-11-26 Logo Reveal video στη Βίκη· 2026-11-27 προτάσεις χαρτοσακούλας στον Κώστα και δώρα Spin the Wheel ξανά στη Looxi ([[2026-11-20-tsu-private-label-kafe-etiketa]], [[2026-11-26-team-misc-timologia-logo-kartela]], [[2026-11-27-tsu-paper-bag-proposals]]).
@@ -25,6 +26,9 @@ updated: 2026-12-02
 - **Ads:** Meta ad account Tsu Pies disabled από 2026-11-02 — χωρίς ενέργεια σε πηγή ([[2026-11-02-admin-eidopoiiseis]]).
 
 ## Ανοιχτά & επόμενα βήματα
+- [ ] Επιβεβαίωση πληρωμής (ποια τιμολόγια, ποσά) — Βασιλική/λογιστήριο ([[2026-12-01-tsupies-plano-apopliromis-update-2026-12-03]])
+- [ ] 2η πληρωμή «μέσα στις επόμενες μέρες» — Κώστας — παρακολούθηση έως ~10/12 ([[2026-12-01-tsupies-plano-apopliromis-update-2026-12-03]])
+- [ ] Call 3/12 10:00: Christmas lunch Grandpa's + χριστουγεννιάτικες δράσεις + feedback packaging — Μαρίνα ([[2026-12-01-tsupies-plano-apopliromis-update-2026-12-03]])
 - [ ] Απάντηση Tsu Pies για πλάνο αποπληρωμής + κλήση εβδομάδας — Κώστας/Βίκη ([[2026-12-01-tsupies-plano-apopliromis]])
 **Τρέχοντα (στις 2026-11-27)**
 - [ ] Σχέδιο ετικέτας private label καφέ (μία ανά κωδικό, max 90×200 mm, offset, ρολό φ76· παραγωγή πρόταση Ερμής) — Μαρίνα / ομάδα GROW — από 2026-11-20, χωρίς προθεσμία ([[2026-11-20-tsu-private-label-kafe-etiketa]])
@@ -57,6 +61,7 @@ updated: 2026-12-02
 - 2026-08: briefing call μέσω Google Meet στις 16:00 ώρα Ελλάδας (15:00 Λουξεμβούργου), invite από τη Βασιλική ([[2026-08-10-tsu-pies-briefing-call]]).
 
 ## Χρονολόγιο
+- 2026-12-02 — Κώστας: 1η πληρωμή έγινε (1 τιμολόγιο ανά εταιρεία), νέα σύντομα· call 3/12 10:00 ([[2026-12-01-tsupies-plano-apopliromis-update-2026-12-03]]).
 - 2026-12-01 — Δήμος: «δεν έχουμε λάβει κάποια πληρωμή» — ζητά πλάνο αποπληρωμής + κλήση ([[2026-12-01-tsupies-plano-apopliromis]]).
 - **2026-11-30** — Μαρίνα: παρουσίαση ετικέτας PL σακούλας καφέ στον Κώστα ([[2026-11-30-tsu-pl-coffee-bag-presentation]])· Looxi: ανανεωμένο demo Spin the Wheel ([[2026-11-27-tsu-paper-bag-proposals-update-2026-12-01]])· call Rahma (Leiden/Amstelveen) **1/12 13:00** ([[2026-10-27-tsu-pies-intro-leiden-amstelveen-update-2026-12-01]]).
 - **2026-11-27** — Μαρίνα: προτάσεις (σχέδια) για τη χαρτοσακούλα Tsu στον Κώστα· ξανάστειλε τα δώρα «Spin the Wheel» στη Looxi ([[2026-11-27-tsu-paper-bag-proposals]]).

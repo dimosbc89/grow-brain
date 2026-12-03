@@ -3,7 +3,7 @@ type: team
 title: "Μαριάννα Βούρνα"
 aliases: [Marianna Vourna, Μαριάννα, Marianna, marianna@growagency.online]
 status: ενεργός
-updated: 2026-11-30
+updated: 2026-12-03
 ---
 # Μαριάννα Βούρνα
 > Graphic Designer της GROW. Κάνει video edit, λογότυπα και κατόψεις/φωτορεαλιστικά περιπτέρων.
@@ -36,6 +36,7 @@ updated: 2026-11-30
 - 2026-09-02: δεν χρησιμοποιήθηκε επί πληρωμή AI upscaling (Magnific, 47.000 credits). Το βίντεο βελτιώθηκε όσο γινόταν ([[2026-09-02-sk-video-2-edit-feedback]]).
 
 ## Χρονολόγιο
+- 2026-12-02 — Άδεια 16–18/12 εγκρίθηκε, 28–29/12 όχι· αιτήματα άδειας 25–30 ημέρες νωρίτερα (Μαρίνα) ([[2026-12-02-omada-routines]]).
 - **2026-11-29** — Αίτηση άδειας 16–18/12 και 28–29/12 ([[2026-11-30-admin-eidopoiiseis]]) · 2026-11-27 δείγμα μενού [[enoteca]] ([[2026-11-13-enoteca-prosfora-entypon-epilogi-printkong-update-2026-11-30]]).
 - 2026-11-18 — Εικόνες «GTA 6 – Overoll» → reel v2 από τον Δήμο ([[2026-11-18-overoll-gta-reel]]).
 - 2026-11-13 — Αίτημα προσφοράς εντύπων [[enoteca]] σε Epilogi και Print Kong ([[2026-11-13-enoteca-prosfora-entypon-epilogi-printkong]]).

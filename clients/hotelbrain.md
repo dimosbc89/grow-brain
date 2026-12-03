@@ -5,7 +5,7 @@ aliases: [HOTELBRAIN S.A., Hotelbrain, Hotel Brain, hotelbrain.com, hotelbraingr
 status: ενεργός
 health: 🟢
 health_updated: 2026-12-01
-updated: 2026-12-02
+updated: 2026-12-03
 ---
 # HotelBrain
 > Η HOTELBRAIN S.A. είναι η πλευρά πελάτη για τα hotel websites που φτιάχνει και υποστηρίζει τεχνικά η GROW ([[mr-mrs-white]], [[anayia]], September City Living, GHH) και τώρα για το νέο corporate site της ίδιας της HotelBrain.
@@ -19,6 +19,7 @@ updated: 2026-12-02
 - **Vendor:** [[webhotelier]], η πηγή των δεδομένων των ξενοδοχείων και το booking engine ([[2026-09-14-hotelbrain-webhotelier-api]]).
 
 ## Τρέχουσα κατάσταση
+- **Στις 2026-12-03:** ✓ ο Δήμος αφαίρεσε Black Coast + ενότητα «Σαντορίνη» από το ghh.gr/hotels (αίτημα Νίκης 2/12, ίδια μέρα). Updated design/παρουσίαση hotelbrain (υπόσχεση 27/11): ακόμα δεν φαίνεται — 6 ημ. ([[2026-12-02-hotelbrain-black-coast-removal]]).
 - **Στις 2026-12-02:** η Νίκη (1/12 11:42) **συμφωνεί για social media των 4 brands** και ζητά **σύμβαση**· θα στείλει στοιχεία WebHotelier. Ο Πάνος (11:55): «**Περιμένουμε παρουσίαση για hotelbrain πρώτα. Μετά υπογραφή**». Το updated design (υπόσχεση 27/11) δεν φαίνεται ακόμα ([[2026-11-24-hotelbrain-updates-niki-update-2026-12-02]]).
 - Στις 2026-11-27: ο Δήμος απάντησε συγκεντρωτικά στη Νίκη 2026-11-26 (μετά από κυνήγι 2026-11-20 → 24 και τηλεφώνημα)· υποσχέθηκε **updated design hotelbrain.com την Παρασκευή 2026-11-27** — αποστολή δεν φαίνεται στις πηγές (η αναφορά εβδομάδας το γράφει «Άργησες») ([[2026-11-24-hotelbrain-updates-niki]], [[2026-11-24-hotelbrain-updates-niki-update-2026-11-27]]).
 - HotelBrain Academy: ✓ εγκρίθηκε 2026-11-20 στα 1.150 € + ΦΠΑ· πρόταση site «αρχές της επόμενης εβδομάδας» (από 2026-11-30)· νέες φωτό αρχές 2026-12 ([[2026-11-11-hotelbrain-academy-prosfora-update-2026-11-20]], [[2026-11-24-hotelbrain-updates-niki-update-2026-11-27]]).
@@ -71,6 +72,7 @@ updated: 2026-12-02
 - 2026-10-27: το go-live του hotelbraingroup.com γίνεται με αλλαγή μόνο των DNS records του site (όχι name servers), από τον διαχειριστή domains της HotelBrain ([[2026-10-12-hotelbrain-corporate-website-update-2026-10-28]]).
 
 ## Χρονολόγιο
+- 2026-12-02 — ✓ Αφαίρεση Black Coast + Σαντορίνη από ghh.gr/hotels (Νίκη → Δήμος, 25′) ([[2026-12-02-hotelbrain-black-coast-removal]]).
 - 2026-12-01 — Νίκη: σύμφωνοι για social media 4 brands, «θα μας στείλεις την σύμβαση;»· Πάνος: «παρουσίαση για hotelbrain πρώτα, μετά υπογραφή» ([[2026-11-24-hotelbrain-updates-niki-update-2026-12-02]]).
 - **2026-11-30** — Νίκη: «Έχετε κάποιο νεότερο σχετικά με το updated σχεδιαστικό του σάιτ?» (cc Πάνος, Σπυρίδης) — απάντηση δεν φαίνεται ([[2026-11-24-hotelbrain-updates-niki-update-2026-12-01]]).
 - **2026-11-27** — Η υπόσχεση για updated design hotelbrain.com (2026-11-27) δεν φαίνεται να τηρήθηκε στις πηγές ([[2026-11-24-hotelbrain-updates-niki-update-2026-11-27]]). Ο Π. Σπυρόπουλος ([[escape-game-over]]) έστειλε video + παρουσίαση CUBE Challenges Arena για τα ξενοδοχεία της HotelBrain και ζητά κοινό call. Ως τις 16:00 δεν φαίνεται αποστολή του updated design hotelbrain.com που υποσχέθηκε ο Δήμος για σήμερα ([[2026-11-27-cube-challenge-hotels-escapegameover]]).

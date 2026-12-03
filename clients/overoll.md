@@ -5,7 +5,7 @@ aliases: [Overoll, Overoll Croissanterie A.E., overoll.gr, overoll.us, overoll.s
 status: ενεργός
 health: 🟡
 health_updated: 2026-12-01
-updated: 2026-11-28
+updated: 2026-12-03
 ---
 # Overoll Croissanterie
 > Αλυσίδα croissanterie με franchise· η GROW φτιάχνει τρία νέα websites (B2C, Global, B2B χονδρικής), κάνει γυρίσματα και Google Ads.
@@ -88,6 +88,7 @@ updated: 2026-11-28
 - Η πρόταση ακινήτου στην Ξάνθη προωθήθηκε στην Overoll χωρίς σύσταση από τον Δήμο (2026-07-23) ([[2026-07-23-overoll-akinito-xanthi]]).
 
 ## Χρονολόγιο
+- 2026-12-02 — Αναφορά κριτικών καταστημάτων 23–29/11 (Βάσια Σ.) ([[2026-12-02-omada-routines]]).
 - **2026-11-27** — 09:00 xmas shooting Γλυφάδα (GROW Agency Calendar, Βασιλική) ([[2026-11-27_2026-12-04]]).
 - **2026-11-26** — Κριτικές 16–22/11: καμία αρνητική ([[2026-11-26-team-misc-timologia-logo-kartela]]).
 - 2026-11-25 — Ο Δήμος έστειλε στη Σοφία link iCloud «kikiras» χωρίς κείμενο — περιεχόμενο ασαφές ([[2026-11-25-sofia-icloud-link-kikiras]]).

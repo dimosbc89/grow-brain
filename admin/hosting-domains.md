@@ -3,7 +3,7 @@ type: admin
 title: "Hosting, servers & domains"
 aliases: [hosting, servers, domains, cloud.growagency.online, Plesk, Fastpath, Cretaforce, Papaki, Enartia]
 status: ενεργός
-updated: 2026-12-02
+updated: 2026-12-03
 ---
 # Hosting, servers & domains
 > Οι servers της GROW (Plesk στη [[fastpath]]) και οι registrars ([[papaki]]/[[enartia]], [[cretaforce]]) όπου η GROW κρατά τα domains των πελατών. Κάθε ανανέωση domain ξανατιμολογείται στον πελάτη.
@@ -49,6 +49,7 @@ updated: 2026-12-02
 - Το ticket 004632 για SSH στα mailboxes του academicals.gr περιμένει ακόμη απάντηση ([[2026-09-28-fastpath-ticket-ssh-academicals]]).
 
 ## Ανοιχτά & επόμενα βήματα
+- [ ] **FASTPATH #62689 — 507,78 € (λήξη 1/12), διακοπή σε 5 ημέρες** — Δήμος/Βασιλική — έως ~8/12 ([[2026-12-03-admin-eidopoiiseis]])
 - [ ] **chefmanousakis.gr: web shell** — έλεγχος Imunify στο Plesk, καθάρισμα, update WP/plugins, αλλαγή κωδικών admin/FTP/DB — Δήμος — άμεσα ([[2026-11-30-fastpath-malware-chefmanousakis]])
 - [ ] Ανανέωση Semi Dedicated finders.com.cy — λήξη 2026-12-16 (ανανέωση ≥7 ημ. πριν) ([[2026-12-01-admin-eidopoiiseis]])
 - [ ] finders.com.cy: disk 82,87% (33,15/40 GB) — έλεγχος/καθάρισμα ή αύξηση — GROW — ειδοποίηση cPanel 2026-11-28 ([[2026-11-30-admin-eidopoiiseis]])
@@ -83,6 +84,7 @@ updated: 2026-12-02
 - Κάθε ανανέωση domain πελάτη ξανατιμολογείται στον πελάτη (π.χ. «Τιμολόγιο Πανόπουλος», «25 + fpa to kathena») ([[2026-09-07-cretaforce-pharmacypan-domain-renewal]], [[2026-09-10-invoice-nikas-barista-domains]]).
 
 ## Χρονολόγιο
+- 2026-12-03 — FASTPATH υπενθύμιση ληξιπρόθεσμου #62689 507,78 € · Wordfence ×8 · Cloudflare bot traffic yiayiameatballs.gr · spam σχόλιο chefmanousakis.gr ([[2026-12-03-admin-eidopoiiseis]]).
 - 2026-12-02 — chefmanousakis.gr: spam σχόλιο σε αναμονή· Wordfence alerts castrum-milos.com, baristacademy.gr, logaraslaw.com ([[2026-12-02-admin-eidopoiiseis]]).
 - **2026-11-30** — FASTPATH: **web shell στο chefmanousakis.gr** (cloud.growagency.online, httpdocs/) — καθάρισμα + ενημερώσεις + αλλαγή κωδικών ([[2026-11-30-fastpath-malware-chefmanousakis]]). Pointer: finders.com.cy Semi Dedicated λήγει **16/12** ([[2026-12-01-admin-eidopoiiseis]]).
 - **2026-11-28/30** — cPanel finders.com.cy 82,87% disk · Papaki 90 ημέρες ([[2026-11-30-admin-eidopoiiseis]]).

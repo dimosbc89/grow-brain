@@ -5,7 +5,7 @@ aliases: [HHE, ΗΗΕ, Hellenic Heritage Evolution, Heritage Escape, Τσικλ�
 status: ενεργός
 health: 🟢
 health_updated: 2026-12-01
-updated: 2026-12-02
+updated: 2026-12-03
 ---
 # Hellenic Heritage Evolution (HHE): Heritage Escape / Τσικλητήρεια
 > Πελάτης της ομάδας της Δέσποινας με events. Το Heritage Escape ήταν τριήμερο στο Costa Navarino, 18–20/9/2026, και τα Τσικλητήρεια είναι αγώνας με εγγραφές. Η GROW κάνει Meta Ads, αναζήτηση sponsors και συναντήσεις follow-up κάθε 1–2 εβδομάδες. Βασική επαφή είναι ο Δημήτρης Καραμπάτσος.
@@ -26,6 +26,7 @@ updated: 2026-12-02
 - **Σχετικά:** [[karampatsos-law]], με ασαφή σχέση. Βλ. Σημειώσεις.
 
 ## Τρέχουσα κατάσταση
+- **Στις 2026-12-03:** ✓ Kafea Terra meeting έγινε 2/12· η Δέσποινα έστειλε metrics WGD 2025 + brands (μ/Βίκος, Avance, **Tesla**, Access Fashion, MAD) και περιμένει «τις σκέψεις σας» για πακέτο ([[2026-12-01-heritage-escape-kafea-terra-update-2026-12-03]]). **Coffee Island: όχι** (χορηγίες 2027 κλεισμένες) ([[2026-12-02-heritage-escape-coffee-island-arnisi]]). Νέα πρόταση σε **Arma Beauty** (κ. Στεφανής) ([[2026-12-02-heritage-escape-arma-beauty]]). Δέσποινα off 3–7/12· ΗΗΕ follow up 8/12 12:00.
 - **Στις 2026-12-02:** **L'Oréal: όχι στο γκολφ** — ζητά πρόταση για **γήπεδα τέννις** (event + ευρύτερη συνεργασία) ([[2026-11-30-heritage-escape-loreal-matellas-update-2026-12-02]])· **LactaFilms: αρνήθηκε** χορηγία ([[2026-12-01-heritage-escape-lactafilms-arnisi]])· **Kafea Terra: meeting σήμερα 11:00** (Φιλιώ Χατζηδάκη) ([[2026-12-01-heritage-escape-kafea-terra]])· «ΗΗΕ follow up» 2026-12-08 12:00 ([[2026-12-02_2026-12-09]]).
 Στις 2026-11-25:
 - Heritage Escape 2027 κλείδωσε **16–18/4/2027** (Costa Navarino)· booking site heritageescape.online live με Viva Wallet, λείπουν τα πακέτα· κάποιοι confirmed partners θέλουν νέα συμφωνητικά με τις νέες ημερομηνίες ([[2026-11-23-heritage-escape-follow-up-call]], [[2026-11-13-heritage-escape-2027-avance-update-2026-11-26]]).
@@ -34,6 +35,8 @@ updated: 2026-12-02
 - Τσικλητήρεια: εκκρεμεί αποδεικτικό πληρωμής Print Kong (από 2026-11-11) και αποπληρωμή ΕΟΤ ([[2026-11-11-hhe-timologia-tsiklitiria-printkong]], [[2026-11-04-hhe-eot-tsiklitiria-arxeia]]).
 
 ## Ανοιχτά & επόμενα βήματα
+- [ ] Απάντηση Kafea Terra για πακέτο χορηγίας — Φιλιώ Χατζηδάκη ([[2026-12-01-heritage-escape-kafea-terra-update-2026-12-03]])
+- [ ] Απάντηση Arma Beauty (κ. Στεφανής) — follow up μετά 7/12 — Δέσποινα ([[2026-12-02-heritage-escape-arma-beauty]])
 - [ ] Πρόταση tennis για L'Oréal (La Roche-Posay/CeraVe) — Δέσποινα (off 3–7/12) / ασαφές ποιος ([[2026-11-30-heritage-escape-loreal-matellas-update-2026-12-02]])
 - [ ] Follow-up μετά το meeting Kafea Terra 2/12 ([[2026-12-01-heritage-escape-kafea-terra]])
 - [ ] Online meeting METLEN (Boudali) 2026-12-15 13:00 — Μαρίνα — πρόσκληση δεν φαίνεται ακόμα ([[2026-11-20-heritage-escape-outreach-energy-corporates-update-2026-12-01]])
@@ -80,6 +83,7 @@ updated: 2026-12-02
 - Ο πελάτης δεν δέχτηκε την custom πλατφόρμα εγγραφών της GROW και χρησιμοποιεί Reventy ([[2026-08-09-tsikliteria-meta-campaigns-report]]).
 
 ## Χρονολόγιο
+- 2026-12-02 — Kafea Terra meeting ✓ + metrics ([[2026-12-01-heritage-escape-kafea-terra-update-2026-12-03]]) · Coffee Island όχι ([[2026-12-02-heritage-escape-coffee-island-arnisi]]) · pitch Arma Beauty ([[2026-12-02-heritage-escape-arma-beauty]]).
 - 2026-12-01 — L'Oréal: γκολφ εκτός πλαισίου, ενδιαφέρον για tennis ([[2026-11-30-heritage-escape-loreal-matellas-update-2026-12-02]])· LactaFilms: όχι· Kafea Terra: meeting 2/12 11:00.
 - **2026-11-30** — METLEN (Boudali) ζήτησε online συνάντηση → **15/12 13:00** ([[2026-11-20-heritage-escape-outreach-energy-corporates-update-2026-12-01]])· L'Oréal (Ματέλλας, τώρα LRP & CeraVe) θα το μελετήσει, ρωτά για **moment Τένις 2027** ([[2026-11-30-heritage-escape-loreal-matellas]])· outreach Δέσποινας σε «Κατερίνα» ([[2026-11-30-heritage-escape-katerina-outreach]])· Indevin: ✓ αλλαγή στο site ([[2026-11-25-hhe-indevin-allagi-imerominias-update-2026-12-01]]).
 - 2026-11-25 — Heritage Escape 2027 οριστικά **16–18/4/2027**· recap Avance (SUV + van με οδηγό, golf clinics, talks, gala, wellness) και ξανά αποστολή συμφωνητικού · 16:18 ❌ Vodafone («δεν εντάσσεται στις προτεραιότητες… για το 2027») · 14:35 ευχαριστήριο Optima + εταιρική παρουσίαση · 16:41 Coffee Lab (Στέλιος Ρουμελιώτης): το marketing θα επικοινωνήσει · 14:11 IN.DEV.IN: αλλαγή ημερομηνίας στο site ([[2026-11-13-heritage-escape-2027-avance-update-2026-11-26]], [[2026-11-25-heritage-escape-vodafone-arnisi]], [[2026-11-25-heritage-escape-coffee-lab]], [[2026-11-25-hhe-indevin-allagi-imerominias]], [[2026-11-24-optima-heritage-escape-arnisi-update-2026-11-26]])

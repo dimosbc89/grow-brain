@@ -3,7 +3,7 @@ type: team
 title: "Βάσια Σ. (vasia_s@)"
 aliases: [Vasia S, Vasia S., Βάσια Σ., vasia_s@growagency.online]
 status: ενεργός
-updated: 2026-11-20
+updated: 2026-12-03
 ---
 # Βάσια Σ. (vasia_s@)
 > Μέλος της ομάδας GROW με email vasia_s@growagency.online, διαφορετικό πρόσωπο από τη [[vassia-kataki]]. Ο ρόλος της είναι ασαφής· εμφανίζεται σε call με νέο πελάτη gelato και σε media kits.
@@ -38,6 +38,7 @@ updated: 2026-11-20
 - —
 
 ## Χρονολόγιο
+- 2026-12-02 — 31/12: η GROW κλειστή (Μαρίνα) ([[2026-12-02-omada-routines]]).
 - 2026-11-19 — Προσφορές εκτύπωσης Enoteca στον Salvatore (15:57 / 16:20 ορθή επανάληψη / 17:21)· παίρνει κείμενο απάντησης κριτικής Overoll ([[2026-11-13-enoteca-prosfora-entypon-epilogi-printkong-update-2026-11-20]], [[2026-11-19-enoteca-orthi-epanalipsi-prosfora-ektypotikon]], [[2026-11-19-enoteca-prosfora-ektypotika-neou-menu]], [[2026-11-16-overoll-kritikes-8-15-11-update-2026-11-20]]).
 - 2026-11-13 — Παραγγελία εκτύπωσης menu [[jardin-alldaystories]] (50 κύρια + 50 special 27/11) στο dkagialis· υπογράφει ως **Account Manager** ([[2026-11-13-jardin-ektypotika-menu]]).
 - 2026-11-12 — Στέλνει στον Salvatore Andolina (💭 forodiagnosi) τα σχεδιαστικά νέου menu και folders λογαριασμών ([[2026-11-12-andolina-menu-folders]]).

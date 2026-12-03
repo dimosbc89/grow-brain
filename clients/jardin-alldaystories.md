@@ -5,7 +5,7 @@ aliases: [Jardin, Jardin_Alldaystories, Alldaystories, Jardin All Day Stories]
 status: ενεργός
 health: 🟢
 health_updated: 2026-12-01
-updated: 2026-11-21
+updated: 2026-12-03
 ---
 # Jardin All Day Stories
 > Πελάτης της GROW (💭 Υπόθεση: all-day εστίαση, με βάση τα tasks για menu, καφέ, σουπλά) για τον οποίο η GROW κάνει social content, μενού, έντυπα αναλώσιμα και χορηγικό υλικό· το Asana project έχει πολλή κίνηση τον Οκτώβριο 2026.
@@ -30,6 +30,7 @@ updated: 2026-11-21
 - —
 
 ## Χρονολόγιο
+- 2026-12-02 — Χριστουγεννιάτικο μενού στο τυπογραφείο: 100 flyer + 10 αφίσες (Βάσια Σ.) ([[2026-12-02-omada-routines]]).
 - 2026-11-16 — Η Vasia ζήτησε από το dkagialis flyers Brunch & Dine & Wine (50+50, A5) και 50 special day menu ([[2026-11-16-jardin-flyers-brunch-wine]]).
 - 2026-11-14 — Κριτική 4★ στο Google Business Profile ([[2026-11-16-admin-eidopoiiseis]]).
 - 2026-11-13 — Αίτημα εκτύπωσης κύριου και special menu (27/11) στο dkagialis ([[2026-11-13-jardin-ektypotika-menu]]).

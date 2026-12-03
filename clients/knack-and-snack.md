@@ -5,7 +5,7 @@ aliases: [Knack, Knack and Snack, Knack & Snack, @knackandsnack, knackandsnack@g
 status: ενεργός
 health: 🟡
 health_updated: 2026-12-01
-updated: 2026-12-02
+updated: 2026-12-03
 ---
 # Knack & Snack
 > Πελάτης εστίασης της GROW για σχεδόν έναν χρόνο (στις 2026-08): Google Ads, social media management και γυρίσματα· από εδώ βγήκε ο κανόνας του Δήμου για τα κείμενα διαφημίσεων.
@@ -17,6 +17,7 @@ updated: 2026-12-02
 - **IG:** @knackandsnack ([[2026-10-20-prohgoumenes-synomilies-claude]]).
 
 ## Τρέχουσα κατάσταση
+- **Στις 2026-12-03:** ✓ γύρισμα **Δευτέρα 2026-12-07 13:00** (νέα πιάτα + top-down πίτσες για το site)· moodboard από Βασιλική «αύριο» = 3/12· ✓ rename **KNACK Athens εφαρμόστηκε σε όλες τις πλατφόρμες**· ✓ newsletter + πρόταση προσωπικού email με split test 50-50 στάλθηκαν 2/12. Η Knack ζητά **thumbnail KNACK Athens (θα γίνει και αυτοκόλλητο ταμπέλας)** + **video/post ανακοίνωσης rename**. Ο Δήμος έστειλε workshop site (full booked Δεκ.) + pizza catering site· η Knack: «Είναι μια χαρά!!», **παγώνουν τα σεμινάρια πίτσας** ([[2026-11-17-knack-follow-up-next-steps-update-2026-12-03]], [[2026-12-02-knack-extra-sites]]).
 - **Στις 2026-12-02:** η Βασιλική (1/12) συμφώνησε με το **rename σε KNACK Athens** (social + Google άμεσα)· MyVenue ετήσια 210 € + ΦΠΑ (η Knack: «πάρα πολύ καλή», θα απαντήσει)· η Knack προτείνει **γύρισμα Δευτέρα 2026-12-07 μετά τις 13:00** + βραδινό γύρισμα και θέλει ιδέες για πιο lifestyle/raw social· περιμένει **newsletter** (με αλλαγές μενού/σαλάτα). Posting calendar, παρουσίαση, newsletter (για 30/11) και mail Δήμου για social media/deadlines: δεν φαίνονται ([[2026-11-17-knack-follow-up-next-steps-update-2026-12-02]]).
 - **Στις 2026-12-01:** στάλθηκαν shortlist + κείμενα site (30/11)· εκκρεμούν calendar Δεκ., παρουσίαση/newsletter και mail Δήμου για social/deadlines. XMAS dinner 15/12 (όχι 22/12), χωρίς post από εμάς ([[2026-11-17-knack-follow-up-next-steps-update-2026-12-01]]).
 Στις 2026-11-26:
@@ -26,11 +27,16 @@ updated: 2026-12-02
 - Επικοινωνία απευθείας με Βίκυ Φίλη & Βασιλική Νιάσσου (από 2026-11-16)· υπόλοιπο καρτέλας **1.436,00 €** (2026-11-11) ([[2026-11-16-knack-snack-praktika-synantisis]], [[2026-11-11-knack-snack-kartela]]).
 
 ## Ανοιχτά & επόμενα βήματα
-- [ ] Επιβεβαίωση γυρίσματος Δευτέρα 2026-12-07 μετά 13:00 + βραδινό γύρισμα — Βασιλική ([[2026-11-17-knack-follow-up-next-steps-update-2026-12-02]])
+- [ ] Moodboard γυρίσματος 7/12 — Βασιλική — 2026-12-03 ([[2026-11-17-knack-follow-up-next-steps-update-2026-12-03]])
+- [ ] Thumbnail «KNACK Athens» (+ αρχείο για αυτοκόλλητο ταμπέλας, «Athens» πιο λεπτά) — Βασιλική/γραφιστικό — ζητήθηκε 2/12 ([[2026-11-17-knack-follow-up-next-steps-update-2026-12-03]])
+- [ ] Video ή post ανακοίνωσης rename σε KNACK Athens — GROW — ζητήθηκε 2/12 ([[2026-11-17-knack-follow-up-next-steps-update-2026-12-03]])
+- [ ] Προσωπικό email (με αναφορά σε εταιρικά events) + split test 50-50 με newsletter — Βασιλική/Knack ([[2026-11-17-knack-follow-up-next-steps-update-2026-12-03]])
+- [ ] Review Knack στο pizza catering site (μόνο αισθητικές αλλαγές, όχι δομικές — SEO) — Knack — «Αναμένω από σας» (Δήμος 2/12) ([[2026-12-02-knack-extra-sites]])
+- [x] ✓ 2026-12-02 γύρισμα Δευτέρα 2026-12-07 13:00 (βραδινό: ασαφές) — Βασιλική ([[2026-11-17-knack-follow-up-next-steps-update-2026-12-02]])
 - [ ] Ιδέες μετάβασης social σε KNACK Athens (lifestyle/raw) — Δήμος/Βασιλική ([[2026-11-17-knack-follow-up-next-steps-update-2026-12-02]])
-- [ ] Newsletter Δεκεμβρίου (+ αλλαγές μενού/σαλάτα στο What's cooking) — Βασιλική — εκπρόθεσμο από 30/11 ([[2026-11-17-knack-follow-up-next-steps-update-2026-12-02]])
+- [x] ✓ 2026-12-02 Newsletter Δεκεμβρίου στάλθηκε (2 μέρες μετά το 30/11) — Βασιλική ([[2026-11-17-knack-follow-up-next-steps-update-2026-12-02]])
 - [ ] **Mail Δήμου στη Knack: social media + deadlines** (υπόσχεση Βασιλικής 30/11) — Δήμος — άμεσα ([[2026-11-17-knack-follow-up-next-steps-update-2026-12-01]])
-- [ ] Γνώμη για rename KNACK Athens (τώρα ή μετά τις γιορτές) + αλλαγή σελίδας & Google location πριν το dinner 15/12 — Δήμος/Βασιλική ([[2026-11-17-knack-follow-up-next-steps-update-2026-12-01]])
+- [x] ✓ 2026-12-02 rename εφαρμόστηκε σε όλες τις πλατφόρμες (Βασιλική) — Γνώμη για rename KNACK Athens (τώρα ή μετά τις γιορτές) + αλλαγή σελίδας & Google location πριν το dinner 15/12 — Δήμος/Βασιλική ([[2026-11-17-knack-follow-up-next-steps-update-2026-12-01]])
 - [ ] Posting calendar Δεκεμβρίου + αναθεωρημένη παρουσίαση + newsletter Δεκ. (ζητήθηκαν για 30/11, δεν φαίνονται) — Βασιλική
 - [x] ✓ 2026-11-30 Shortlist 20×3 + κείμενα site (Word) — Βασιλική ([[2026-11-17-knack-follow-up-next-steps-update-2026-12-01]])
 - [ ] Επιλογή συνδρομητικού πακέτου myvenue.gr (απαραίτητο για την καταχώρηση) — Knack — η Βασιλική έστειλε επιλογές 2026-11-27· «για τα υπόλοιπα θα επανέλθουμε σύντομα» ([[2026-11-17-knack-follow-up-next-steps-update-2026-11-30]])
@@ -83,6 +89,7 @@ updated: 2026-12-02
 - Προτεινόμενη δομή παραδοτέων (2026-08-06, αναμένει αποδοχή): Meta 3–4 posts/εβδ. + 7 Stories/εβδ.· TikTok 3–4 posts/εβδ.· 1–2 επαγγελματικά γυρίσματα/μήνα με τη Σήλια (14–16 προϊοντικά βίντεο + 20–25 φωτογραφίες ανά γύρισμα)· 1–2 γυρίσματα Reels/TikTok/μήνα από GROW ([[2026-08-06-knack-snack-organosi-synergasias]]).
 
 ## Χρονολόγιο
+- 2026-12-02 — Βασιλική: ✓ γύρισμα 7/12 13:00, ✓ rename σε όλες τις πλατφόρμες, newsletter + προσωπικό email (split test)· Knack: thumbnail/αυτοκόλλητο + post rename ([[2026-11-17-knack-follow-up-next-steps-update-2026-12-03]]). Δήμος: workshop site full booked Δεκ. + pizza catering site· Knack ΟΚ, σεμινάρια πίτσας σε παύση ([[2026-12-02-knack-extra-sites]]).
 - 2026-12-01 — ✓ απόφαση rename KNACK Athens (Βασιλική)· MyVenue 210 €+ΦΠΑ/έτος· Knack: γύρισμα Δευ 7/12 μετά 13:00, θέλει newsletter + ιδέες μετάβασης ([[2026-11-17-knack-follow-up-next-steps-update-2026-12-02]]).
 - **2026-11-30** — Βασιλική: ✓ αναθεωρημένη shortlist 20×3 · ✓ κείμενα site (Word, πριν τις 2/12) · «για social media & deadlines θα ενημερωθείτε από τον Δήμο»· posting calendar Δεκ. + παρουσίαση/newsletter δεν φαίνονται. Knack 21:47: Xmas dinner → **15/12** (πείραμα με influencers, χωρίς αφίσα)· ζητά rename σε **KNACK Athens** + Google location έως τότε — και γνώμη: τώρα ή μετά τις γιορτές ([[2026-11-17-knack-follow-up-next-steps-update-2026-12-01]]).
 - **2026-11-27** — Βασιλική: για το myvenue χρειάζεται επιλογή πακέτου (στάλθηκαν επιλογές)· τα υπόλοιπα «σύντομα» ([[2026-11-17-knack-follow-up-next-steps-update-2026-11-30]]).

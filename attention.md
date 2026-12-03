@@ -1,34 +1,34 @@
 ---
 type: attention
 title: "Τι απασχολεί τον Δήμο τώρα"
-updated: 2026-12-02
+updated: 2026-12-03
 ---
-# Attention — 2026-12-02
+# Attention — 2026-12-03
 
 > Τα 5 projects που απασχολούν πραγματικά τον Δήμο, από τα email που έστειλε, τα εισερχόμενα και το ημερολόγιο. Το ξαναγράφει η πρωινή ενημέρωση κάθε μέρα.
 
-## 1. [[hotelbrain]] — ναι για social, αλλά «παρουσίαση πρώτα»
-- **Κατάσταση:** 1/12 η Νίκη συμφώνησε για **social media 4 brands** και ζητά σύμβαση· ο Πάνος: «**Περιμένουμε παρουσίαση για hotelbrain πρώτα. Μετά υπογραφή**». Το updated design (υπόσχεση 27/11) είναι 5 ημέρες εκπρόθεσμο· Asana «Hotel Brain Rebranding» (Βάσια Κ.) από 27/11 ([[2026-11-24-hotelbrain-updates-niki-update-2026-12-02]]).
-- **Επόμενο βήμα (Δήμος):** παρουσίαση/design hotelbrain → μετά σύμβαση.
+## 1. [[tandem-concept]] — meeting σήμερα 15:00 + ροή BIZ
+- **Κατάσταση:** BIZ επιβεβαίωσε **booking 810028142** (48 ζεύγη Vanessa Wu)· τα 6 κουτιά είναι στο Κολωνάκι, «Missing» στο WooCommerce. Η Tandem θα παραλαμβάνει πρώτα στο κατάστημα (έλεγχος SKU) και μετά στη BIZ — ζητά συγχρονισμό WooCommerce/Epsilon/3PL. Η BIZ θέλει νέο booking για νέους κωδικούς· το plugin δεν αποθηκεύει το packing list. Ερώτηση Δήμου (2/12 17:11) αναπάντητη ([[2026-12-02-tandem-biz-booking-810028142]]).
+- **Επόμενο βήμα (Δήμος):** meeting 15:00 με Caroline & George — διαδικασία booking/packing list ανά αποστολή · opening 8/12 19:00.
 
-## 2. [[knack-and-snack]] — rename ✓, εκκρεμούν calendar/newsletter + mail Δήμου
-- **Κατάσταση:** 1/12 ✓ συμφωνία rename **KNACK Athens** (Βασιλική)· MyVenue 210 €+ΦΠΑ/έτος (η Knack θετική)· η Knack προτείνει γύρισμα **Δευ 7/12 μετά 13:00** + βραδινό και θέλει ιδέες για lifestyle/raw social. Posting calendar, παρουσίαση, newsletter (30/11) και mail Δήμου για social media/deadlines δεν φαίνονται ([[2026-11-17-knack-follow-up-next-steps-update-2026-12-02]]).
-- **Επόμενο βήμα:** mail Δήμου (social + deadlines + ιδέες μετάβασης) · newsletter · 4/12 επαφές εταιρειών + creators.
+## 2. [[hotelbrain]] — «παρουσίαση πρώτα, μετά υπογραφή»
+- **Κατάσταση:** Νίκη ναι σε social 4 brands + σύμβαση· Πάνος: παρουσίαση hotelbrain πρώτα. Updated design (υπόσχεση 27/11) **6 ημέρες εκπρόθεσμο**· Asana «Hotel Brain Rebranding» (Βάσια Κ.). ✓ 2/12 Black Coast/Σαντορίνη αφαιρέθηκαν από ghh.gr ([[2026-12-02-hotelbrain-black-coast-removal]]).
+- **Επόμενο βήμα (Δήμος):** παρουσίαση/design → σύμβαση.
 
-## 3. Οικονομικά GROW — πληρωμές πελατών & οφειλές
-- **Κατάσταση:** Δήμος → [[tsu-pies]] (1/12): **καμία πληρωμή σε 3 μήνες**, ζητά πλάνο αποπληρωμής + κλήση εβδομάδας ([[2026-12-01-tsupies-plano-apopliromis]]). SK Advisors (1/12): συνολικές οφειλές 207.556,74 € (ληξιπρόθεσμα 180.592,56 €) ([[forologika-asfalistika]]). Τιμολόγια Νοεμβρίου στάλθηκαν (Antemisaris υπόλοιπο 14.266,20 €, Global + χορηγία podcast). METALEASE μίσθωμα σήμερα.
-- **Επόμενο βήμα:** απάντηση Tsu Pies / Tsou meeting 3/12 13:00 · πλάνο ληξιπρόθεσμων με Σοφία.
+## 3. [[knack-and-snack]] — KNACK Athens σε όλες τις πλατφόρμες, γύρισμα 7/12
+- **Κατάσταση:** ✓ rename εφαρμόστηκε· ✓ newsletter + προσωπικό email (split test)· γύρισμα **Δευ 7/12 13:00**, moodboard σήμερα (Βασιλική). Η Knack ζητά **thumbnail/αυτοκόλλητο ταμπέλας KNACK Athens** + **post/video ανακοίνωσης**. Workshop site «full booked Δεκ.», σεμινάρια πίτσας σε παύση· pizza catering site — review από Knack ([[2026-11-17-knack-follow-up-next-steps-update-2026-12-03]], [[2026-12-02-knack-extra-sites]]).
+- **Επόμενο βήμα:** mail Δήμου για social/deadlines (ακόμα δεν φαίνεται) · thumbnail + post rename.
 
-## 4. [[hellenic-heritage-evolution]] — χορηγοί 2027
-- **Κατάσταση:** L'Oréal όχι στο γκολφ, ζητά πρόταση **tennis**· LactaFilms όχι· **Kafea Terra meeting σήμερα 11:00**· METLEN 15/12 13:00· «ΗΗΕ follow up» 8/12 12:00. Δέσποινα off 3–7/12 ([[2026-11-30-heritage-escape-loreal-matellas-update-2026-12-02]], [[2026-12-01-heritage-escape-kafea-terra]]).
-- **Επόμενο βήμα:** πρόταση tennis (ποιος την αναλαμβάνει όσο λείπει η Δέσποινα) · Asana «New contacts Heritage» (Δήμος, από 27/11).
+## 4. Οικονομικά GROW — πληρωμές & οφειλές
+- **Κατάσταση:** [[tsu-pies]]: Κώστας «έχει ήδη γίνει η πρώτη πληρωμή: ένα τιμολόγιο από κάθε εταιρεία» + νέα «μέσα στις επόμενες μέρες»· call σήμερα 10:00 (Μαρίνα) ([[2026-12-01-tsupies-plano-apopliromis-update-2026-12-03]]). **FASTPATH 507,78 €** ληξιπρόθεσμο — διακοπή σε 5 ημέρες· **Your Company Formations £304,80** — υπηρεσίες [[grow-360-ltd]] σε αναστολή· Revolut GRGL-2 750 € ✓ ([[2026-12-03-admin-eidopoiiseis]]). Λογιστής UK: «I would suspect this tax will occur in Greece» ([[2026-12-02-grow360-pandle-forologia]]).
+- **Επόμενο βήμα:** πληρωμή FASTPATH + YCF · απόφαση φορολόγησης GROW 360 με SK Advisors · πλάνο ληξιπρόθεσμων ([[forologika-asfalistika]]).
 
-## 5. [[yiayia-meatballs]] loyalty + [[tandem-concept]]
-- **Yiayia:** ✓ παρουσίαση loyalty στάλθηκε 1/12· η Μαρία «Είναι φανταστικό!»· Δήμος υποσχέθηκε **τιμές + μοντέλα display οθονών**· έλεγχος σύνδεσης Comnet ([[2026-12-01-yiayia-loyalty-app-drouza-erotiseis]]).
-- **Tandem:** meeting **3/12 15:00** με Caroline & George· opening 8/12 19:00 (ημερολόγιο)· εκκρεμούν «ok to deliver», διορθώσεις site, Asana «Photos change» (Δήμος).
-- **Επόμενο βήμα:** τιμές οθονών → Μαρία · προετοιμασία meeting Tandem.
+## 5. [[global-foods]] + [[hellenic-heritage-evolution]] — όσο λείπει η Δέσποινα (3–7/12)
+- **Global:** κλιμάκωση Ελπίδας «δεν έχουμε ανεβάσει? Πρέπει να έχουμε ροή...» για posts Unique · νέο αίτημα κάλυψης **Bazaar Ιταλικής Πρεσβείας, Γκάζι 5–6/12** ([[2026-12-02-globalfoods-unique-post-roi]], [[2026-12-02-globalfoods-bazaar-italikis-presveias]]).
+- **Heritage:** ✓ Kafea Terra meeting + metrics — περιμένουμε σκέψεις· Coffee Island όχι· pitch Arma Beauty· L'Oréal θέλει πρόταση tennis· ΗΗΕ follow up 8/12 12:00.
+- **Επόμενο βήμα:** ποιος ανεβάζει Unique και ποιος καλύπτει το Bazaar (Μαρίνα/Ιωάννα).
 
 ## Στο ραντάρ
-- Νέο lead [[gossip-nails]]: περίπτερο ~20 τ.μ. Beauty @ MEC 2027 — Δήμος ζήτησε τηλέφωνο.
-- [[greenmart-antemisaris]]: συνάντηση HQ αύριο 3/12 11:00. [[oggi-gelato]]: παραγγελία 20 T-shirts Fratelli (⚠️ τιμή). [[dimitris-georgiadis]]: συμφωνητικό Rodopou & Beyond προς υπογραφή.
-- [[booking-app]]: Λαζόπουλος (Misi Beaute) σήμερα 17:00. Hosting: web shell chefmanousakis.gr (30/11) + νέο spam σχόλιο.
+- [[greenmart-antemisaris]]: HQ σήμερα 11:00 (showroom Κορωπί, κατάλογος, signage). [[yiayia-meatballs]]: τιμές/μοντέλα οθονών (υπόσχεση 1/12).
+- [[nikas-coffee-expert]]: η Βασιλική περιμένει άποψη για τις ερωτήσεις podcast (γύρισμα 7/12). [[dimitris-georgiadis]]: συμφωνητικό χορηγίας Global προς υπογραφή · ΣΚΑΪ/Cookout ζητά γεύματα Rodopou & Beyond.
+- Leads περιπτέρων: [[gossip-nails]] κλήση 7/12 12:00 · [[nikolaou-periptero]]. GROW κλειστή 31/12.

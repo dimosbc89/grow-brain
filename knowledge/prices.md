@@ -1,7 +1,7 @@
 ---
 type: knowledge
 title: "Μνήμη τιμών"
-updated: 2026-12-02
+updated: 2026-12-03
 ---
 # Μνήμη τιμών
 > Τι προσφέραμε, τι έγινε δεκτό, τι χρεώνουν οι vendors. Μόνο αριθμοί από πηγές. Γράφεται από την εβδομαδιαία σύνθεση.
@@ -48,6 +48,8 @@ _Min–max από τις γραμμές του [[prices]] ως 2026-11-30 (μη�
 ## Κόστη vendors
 | Ημ/νία | Vendor | Τι | Τιμή | Για | Πηγή |
 |---|---|---|---|---|---|
+| 2026-12-03 | FASTPATH | Special Managed Services cloud.growagency.online (μήνας) + Plesk License VPS | 387,50 € + 22,00 € = 409,50 € + ΦΠΑ (507,78 €)/μήνα | GROW hosting | [[2026-12-03-admin-eidopoiiseis]] |
+| 2026-12-02 | Your Company Formations | Director's Service Address £28 · Mail Forwarding £98 · Premium Company Filing £128 (12 μήνες) | £254 + VAT (£304,80)/έτος | [[grow-360-ltd]] | [[2026-12-03-admin-eidopoiiseis]] |
 | 2026-12-01 | MyVenue | Ετήσια καταχώρηση χώρου (με έκπτωση, ίδια στις ανανεώσεις)· προνομιακές θέσεις 5–8: 700 €/έτος ή 400 €/εξάμηνο, 9–12: 600 €, 13–16: 500 € (1–4: 900 €, μη διαθέσιμες) | 210 € + ΦΠΑ/έτος | [[knack-and-snack]] | [[2026-11-17-knack-follow-up-next-steps-update-2026-12-02]] |
 | 2026-12-01 | Fratelli | T-shirt option 1 + ψηφιακή εκτύπωση, 20 τμχ (δοκιμαστική, κάτω από ελάχιστο 500 €) — ⚠️ Fratelli 30/11: 7,50 €/τμχ + 4,00 € εκτύπωση | 6,50 + 4,00 = 10,50 €/τμχ (κατά Δέσποινα) | [[oggi-gelato]] | [[2026-11-17-tshirts-prosfores-fratelli-printkong-update-2026-12-02]] |
 | 2026-11-24 | Rodopou & Beyond | «The Rooftop Edit» pop-up (Σάββατα Δεκ.) | 0 € (δωρεάν συμμετοχή) | [[tandem-concept]] | [[2026-11-24-tandem-rooftop-edit-popup-hilton]] |
