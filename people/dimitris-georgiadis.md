@@ -3,7 +3,7 @@ type: person
 title: "Δημήτρης Γεωργιάδης"
 aliases: [Dimitris Georgiadis, Georgiadis chef, Hilton σεφ, Dimitris.Georgiadis@hilton.com]
 status: ενεργός
-updated: 2026-12-03
+updated: 2026-12-04
 ---
 # Δημήτρης Γεωργιάδης
 > Executive Chef στα Hilton Garden Inn Athens Syggrou / Chania City και ÉRA Hotel Heraklion· πελάτης της GROW για το προσωπικό του brand και το [[circle-of-dining]].
@@ -35,6 +35,7 @@ updated: 2026-12-03
 - Βλ. [[circle-of-dining]], [[2026-08-11-circle-of-dining-apodoxi-450]].
 
 ## Χρονολόγιο
+- 2026-12-04 — Ask Office (λογιστές) έστειλε σε Ιωάννα/Δήμο ΤΠΥ «για το συμφωνητικό μεταξύ Grow και κ. Γεωργιάδη»· ποσό/κατεύθυνση ασαφή ([[2026-12-04-mikra-apogevma]]).
 - 2026-12-02 — Συμφωνητικό χορηγίας Global Foods στάλθηκε (Ιωάννα) ([[2026-12-02-georgiadis-symfonitiko-xorigias-globalfoods]]) · ΣΚΑΪ/Cookout ζητά γεύματα Rodopou & Beyond για εορταστικά giveaways ([[2026-12-02-rodopou-skai-cookout-giveaway]]).
 - 2026-12-01 — Συμφωνητικό προς υπογραφή (Ιωάννα)· Humanity Greece ευχαριστεί για το pop-up market ([[2026-12-01-rodopou-beyond-symfonitiko-pop-up]]).
 - **2026-11-24** — Προσφορά Rodopou & Beyond (option 2) + κόστη ([[2026-11-24-georgiadis-rodopou-prosfora-option2]]).

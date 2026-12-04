@@ -3,7 +3,7 @@ type: project
 title: "Εκθεσιακά περίπτερα (booth design & build)"
 aliases: [εκθεσιακά περίπτερα, περίπτερα, booths, expo design & build, expo booths]
 status: ενεργός
-updated: 2026-12-02
+updated: 2026-12-04
 ---
 # Εκθεσιακά περίπτερα
 > Γραμμή υπηρεσιών της GROW για σχεδιασμό και κατασκευή custom εκθεσιακών περιπτέρων, μαζί με περιφερειακές υπηρεσίες. Εδώ συγκεντρώνονται όλοι οι πελάτες και τα leads περιπτέρων.
@@ -33,6 +33,7 @@ updated: 2026-12-02
 | [[greenmart-antemisaris]] | Xenia 2026-11-21 → 23, Hall 2 A23-B25/A26-B27 | νησίδα 8,5 × 11 = 93,5 τ.μ. (από 2026-10-26) | **Ολοκληρώθηκε:** προσφορά GROW 19.000 € (2026-10-30)· μάζεμα 2026-11-24· τιμολόγιο εξόφλησης #1335 2026-11-23· Expopiece τελικό 9.170 € + ΦΠΑ, υπόλοιπο 6.785,80 € προς πληρωμή | [[2026-10-23-antemisaris-xenia-periptero-protaseis-update-2026-11-03]], [[2026-11-23-xenia-timologia-exoflisis]], [[2026-11-25-expopiece-xenia-ypoloipo]] |
 | [[krimatoglou]] | HORECA 2027, Hall 3 C22 + C24/D27 | 92,75 τ.μ. | Agency Fee 2026-11-17· προσχέδιο ζητήθηκε «εντός» 2026-11-27 — αποστολή δεν φαίνεται· συνάντηση 2026-12-01 15:00 | [[2026-11-12-krimatoglou-horeca-2027-fotografies-update-2026-11-27]] |
 | Tsimentodomi | ασαφές | ασαφές | Expo Booth Meeting 2026-11-30 14:00 (νέο, Μαρίνα 26/11) | [[2026-11-27_2026-12-04]] |
+| [[greenfence]] | ασαφές | ασαφές | Expo Booth meeting 2026-12-08 11:00 (Μαρίνα, 4/12) | [[2026-12-04-mikra-apogevma]] |
 | [[elmon]] | DEFEA 2027 | ασαφές | Προσφορά 2026-11-10 (Μαρίνα)· αναμονή | [[2026-11-10-elmon-defea-2027-prosfora-periptero]] |
 | Σγουρομάλλης | Souvenir Expo Greece 2027 | ασαφές | Agency Fee 2026-11-17 (Μαρίνα)· αναμονή | [[2026-11-17-periptero-prosfora-sgouromallis]] |
 | [[afrokoptiki]] | ασαφές | ασαφές | Παρουσίαση 2026-11-17· 2026-11-18 ζητά λεπτομέρειες κατασκευής/πατώματος | [[2026-11-17-periptero-afrokoptiki-xaris-update-2026-11-19]] |
@@ -42,6 +43,7 @@ updated: 2026-12-02
 Από παλαιότερες συνομιλίες: ιδέες περιπτέρου για την Kouvelas S.A. ([[2026-10-20-prohgoumenes-synomilies-claude]]).
 
 ## Τρέχουσα κατάσταση
+- **Στις 2026-12-04:** νέο lead [[greenfence]] — meeting 8/12 11:00. Meta «Expo Stands GR» 30/11–4/12: 86,21 € / 7 leads (12,32 €/lead, από 14,82). Κριμάτογλου: η Βάσια Κ. πιέζει την audio-tech για προσφορά ντυσίματος κολόνας ([[2026-12-04-mikra-apogevma]], [[2026-12-04-weekly-report-data]]).
 - Στις 2026-11-30: Tsimentodomi Expo Booth Meeting σήμερα 14:00 (accepted) ([[2026-11-30_2026-12-07]]). Vendor: η GoodWork (Μαστορόπουλος, gwt.gr) ξαναέστειλε παρουσίαση στη Δέσποινα 27/11 — περίπτερα/σήμανση· 2025 προσφορά 15.500–16.700 € για XENIA, απορρίφθηκε ως εκτός budget ([[2026-11-27-goodwork-parousiasi-despina]]).
 - **Στις 2026-11-27:** η XENIA ([[greenmart-antemisaris]]) ολοκληρώθηκε (21–23/11, μάζεμα 24/11)· στάλθηκε τιμολόγιο εξόφλησης #1335· ο Δήμος ενέκρινε 2026-11-25 το τελικό κόστος [[expopiece]] 9.170 € + ΦΠΑ (υπόλοιπο 6.785,80 €) ([[2026-11-23-xenia-timologia-exoflisis]], [[2026-11-25-expopiece-xenia-ypoloipo]]).
 - **[[krimatoglou]]:** περίμεναν το προσχέδιο «εντός της ημέρας» 2026-11-27 — ως τις ~15:50 δεν φαίνεται αποστολή· η Βάσια Κ. ζήτησε από [[audio-tech]] προσφορά LED/επένδυσης κολώνας· συνάντηση **2026-12-01 15:00** ([[2026-11-12-krimatoglou-horeca-2027-fotografies-update-2026-11-27]]).
@@ -83,6 +85,7 @@ updated: 2026-12-02
 - Πρώτα στέλνουμε δημιουργικό πλαίσιο (κάτοψη, φωτορεαλιστικό, activations) και αναλυτική κοστολόγηση μετά το feedback (GameStuff, 2026-09-07) ([[2026-09-07-gamestuff-fantasy-festival-booth]]).
 
 ## Χρονολόγιο
+- 2026-12-04 — Νέο lead GreenFence (call 8/12)· Expo Stands 7 leads την εβδομάδα ([[2026-12-04-mikra-apogevma]]).
 - 2026-12-01 — Νέο lead [[gossip-nails]]: Beauty @ MEC Παιανίας 2027, ~20 τ.μ., ζητά ενδεικτικό κόστος ([[2026-12-01-gossip-nails-periptero-beauty-mec]]).
 - **2026-11-27** — [[krimatoglou]]: η γραμματεία περιμένει το προσχέδιο «εντός της ημέρας»· Βάσια Κ. → audio-tech: προσφορά LED/πάνελ κολώνας· Μαρίνα στο Asana: ιδέα lounge ([[2026-11-12-krimatoglou-horeca-2027-fotografies-update-2026-11-27]]).
 - 2026-11-23 — XENIA: τιμολόγια εξόφλησης #1335 (σχεδιασμός & κατασκευή περιπτέρου) και #1336 (τρίπτυχο) προς Antemisaris (Ιωάννα) ([[2026-11-23-xenia-timologia-exoflisis]]).

@@ -18,6 +18,7 @@ updated: 2026-12-04
 - **Φορολογική κατοικία / μόνιμη εγκατάσταση στην Ελλάδα:** κατά τη DMP είναι εκτός πακέτου UK λογιστή και θέλει Έλληνα φοροτεχνικό ([[2026-10-19-dmp-accountants-grow360-quote]]). Σχετικά: [[forologika-asfalistika]].
 
 ## Τρέχουσα κατάσταση
+- **Στις 2026-12-04:** η Your Company Formations έχει **Statutory Letter** για τη GROW 360 LTD αλλά δεν το προωθεί (πρόβλημα λογαριασμού)· **κρατά το πρωτότυπο 14 ημέρες** (≈ ως 2026-12-18) και μετά το καταστρέφει. Η Μαρίνα ρώτησε τον Jamie πώς να προχωρήσουν ([[2026-12-04-grow360-statutory-letter]]).
 - **Στις 2026-12-04:** η Μαρίνα έγραψε στον Jamie (3/12) ότι «Our accountant here said that there is no need to be taxed in Greece» και **επιβεβαίωσε** ότι όλος ο εταιρικός φόρος περνά από UK tax return «as a standard UK company». Ο λογαριασμός Pandle στήθηκε «outside of the UK» → Jamie + Pandle support το διορθώνουν ([[2026-12-02-grow360-pandle-forologia-update-2026-12-04]]).
 - **Στις 2026-12-03:** ο λογιστής (Jamie, 2/12): η φορολόγηση «would be a strict selection… **I would suspect this tax will occur in Greece**» — αντίθετο με τον λόγο ίδρυσης (Μαρίνα: θέλουμε φορολόγηση στο UK). Pandle λογαριασμός ✓ (Μαρίνα συμπληρώνει business info → Pro) ([[2026-12-02-grow360-pandle-forologia]]). **Your Company Formations: ανανέωση απέτυχε (κάρτα 10/11), υπηρεσίες σε αναστολή — £304,80** ([[2026-12-03-admin-eidopoiiseis]]). Revolut: τιμολόγιο GRGL-2 750 € εξοφλήθηκε 2/12.
 Στις 2026-11-25:
@@ -63,6 +64,7 @@ updated: 2026-12-04
 - Η YCF θα ανανεώσει αυτόματα τις υπηρεσίες της στις 2026-11-10, αν δεν ακυρωθούν ([[2026-10-13-yourcompanyformations-renewal]]).
 
 ## Ανοιχτά & επόμενα βήματα
+- [ ] **Statutory Letter στη YCF — παραλαβή πριν καταστραφεί (~2026-12-18)**· πιθανώς απαιτεί πληρωμή ανανέωσης £304,80 — Δήμος/Μαρίνα/Jamie ([[2026-12-04-grow360-statutory-letter]])
 - [ ] **Πληρωμή ανανέωσης Your Company Formations £304,80 (υπηρεσίες σε αναστολή)** — Δήμος ([[2026-12-03-admin-eidopoiiseis]])
 - [ ] Απόφαση φορολόγησης UK vs Ελλάδα με Έλληνα λογιστή (SK Advisors) — Δήμος ([[2026-12-02-grow360-pandle-forologia]])
 **Νέα στις 2026-11-27**
@@ -110,6 +112,7 @@ updated: 2026-12-04
 - 2026-10-02 — Η Μαρίνα αναλαμβάνει να επιλέξει λογιστή και να ρωτήσει αν ακυρώνονται οι υπηρεσίες YCF ([[2026-10-02-grow360-ycf-renewal-accounting]]).
 
 ## Χρονολόγιο
+- 2026-12-04 — YCF: Statutory Letter σε αναμονή 14 ημερών λόγω προβλήματος λογαριασμού· Μαρίνα → Jamie ([[2026-12-04-grow360-statutory-letter]]).
 - 2026-12-03 — Μαρίνα ↔ Jamie: επιβεβαίωση φορολόγησης στο UK· Pandle «outside the UK» ([[2026-12-02-grow360-pandle-forologia-update-2026-12-04]]).
 - 2026-12-02 — Jamie: φόρος πιθανώς στην Ελλάδα· Pandle ✓ ([[2026-12-02-grow360-pandle-forologia]]) · YCF renewal απέτυχε £304,80 · GRGL-2 750 € εξοφλήθηκε ([[2026-12-03-admin-eidopoiiseis]]).
 - 2026-12-01 — Revolut: ο Business λογαριασμός έγινε current account στη Revolut Bank UK Ltd ([[2026-12-02-admin-eidopoiiseis]]).
