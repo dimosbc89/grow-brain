@@ -3,7 +3,7 @@ type: admin
 title: "GROW 360 LTD (UK εταιρεία)"
 aliases: [GROW 360, GROW 360 LTD, UK εταιρεία, UK company, βρετανική εταιρεία]
 status: ενεργός
-updated: 2026-12-03
+updated: 2026-12-04
 ---
 # GROW 360 LTD
 > Η βρετανική εταιρεία του Δήμου (μοναδικός director/shareholder, κάτοικος Ελλάδας). Τον Οκτώβριο 2026 πέρασε σε νέο λογιστή, την [[the-accountancy-partnership]], και τον Νοέμβριο 2026 έχει τις πρώτες προθεσμίες της στην Companies House.
@@ -18,6 +18,7 @@ updated: 2026-12-03
 - **Φορολογική κατοικία / μόνιμη εγκατάσταση στην Ελλάδα:** κατά τη DMP είναι εκτός πακέτου UK λογιστή και θέλει Έλληνα φοροτεχνικό ([[2026-10-19-dmp-accountants-grow360-quote]]). Σχετικά: [[forologika-asfalistika]].
 
 ## Τρέχουσα κατάσταση
+- **Στις 2026-12-04:** η Μαρίνα έγραψε στον Jamie (3/12) ότι «Our accountant here said that there is no need to be taxed in Greece» και **επιβεβαίωσε** ότι όλος ο εταιρικός φόρος περνά από UK tax return «as a standard UK company». Ο λογαριασμός Pandle στήθηκε «outside of the UK» → Jamie + Pandle support το διορθώνουν ([[2026-12-02-grow360-pandle-forologia-update-2026-12-04]]).
 - **Στις 2026-12-03:** ο λογιστής (Jamie, 2/12): η φορολόγηση «would be a strict selection… **I would suspect this tax will occur in Greece**» — αντίθετο με τον λόγο ίδρυσης (Μαρίνα: θέλουμε φορολόγηση στο UK). Pandle λογαριασμός ✓ (Μαρίνα συμπληρώνει business info → Pro) ([[2026-12-02-grow360-pandle-forologia]]). **Your Company Formations: ανανέωση απέτυχε (κάρτα 10/11), υπηρεσίες σε αναστολή — £304,80** ([[2026-12-03-admin-eidopoiiseis]]). Revolut: τιμολόγιο GRGL-2 750 € εξοφλήθηκε 2/12.
 Στις 2026-11-25:
 - ✓ **AML passed** (Natalie Hughes 2026-11-24 12:03) μετά το proof of address του Δήμου ([[2026-11-23-grow360-tap-urgent-filing-verification-update-2026-11-25]]).
@@ -109,6 +110,7 @@ updated: 2026-12-03
 - 2026-10-02 — Η Μαρίνα αναλαμβάνει να επιλέξει λογιστή και να ρωτήσει αν ακυρώνονται οι υπηρεσίες YCF ([[2026-10-02-grow360-ycf-renewal-accounting]]).
 
 ## Χρονολόγιο
+- 2026-12-03 — Μαρίνα ↔ Jamie: επιβεβαίωση φορολόγησης στο UK· Pandle «outside the UK» ([[2026-12-02-grow360-pandle-forologia-update-2026-12-04]]).
 - 2026-12-02 — Jamie: φόρος πιθανώς στην Ελλάδα· Pandle ✓ ([[2026-12-02-grow360-pandle-forologia]]) · YCF renewal απέτυχε £304,80 · GRGL-2 750 € εξοφλήθηκε ([[2026-12-03-admin-eidopoiiseis]]).
 - 2026-12-01 — Revolut: ο Business λογαριασμός έγινε current account στη Revolut Bank UK Ltd ([[2026-12-02-admin-eidopoiiseis]]).
 - 2026-11-27 — Κανείς από την TAP δεν μπήκε στο initial call 13:30· η Μαρίνα ρώτησε Jamie/Natalie/Jennifer· νέο event «Call Jamie Marina» 1/12 12:00 ([[2026-11-27-grow360-jamie-call-no-show]])

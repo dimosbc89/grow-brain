@@ -5,7 +5,7 @@ aliases: [Panagiotis Nikas, Νίκας, P. Nikas, Coffee Expert, CoffeeXpert, Κ
 status: ενεργός
 health: 🟡
 health_updated: 2026-12-01
-updated: 2026-12-03
+updated: 2026-12-04
 ---
 # Panagiotis Nikas / CoffeeXpert / Barista Academy
 > Ο [[panagiotis-nikas]] και οι επιχειρήσεις του (CoffeeXpert, Barista Academy, προσωπικό brand): η GROW τρέχει Meta Ads, κρατά τα sites/domains και λειτουργεί στην πράξη ως το IT/security help desk του — πολλά «copyright» phishing.
@@ -19,6 +19,7 @@ updated: 2026-12-03
 - **Σχετικά:** lead [[avek]] (συνάντηση «P. Nikas X AVEK» 2026-10-19)· 2box (kimon@2box.gr, «P. Nikas X 2box» 2026-08-05) ([[2026-07-20_2026-11-03]]).
 
 ## Τρέχουσα κατάσταση
+- **Στις 2026-12-04:** η Βασιλική ξαναρώτησε 3/12 «Μήπως τα είδατε;»· ο Δήμος: **«Αύριο πρωί όπως και δήποτε να τα δούμε! θυμάστε μου»** → σήμερα 4/12 πρωί ([[2026-10-31-nikas-podcast-update-2026-12-04]]).
 - Στις 2026-11-27: ✓ το lucaffe.gr έληξε 2026-11-24 23:59 UTC και ανανεώθηκε από τον Δήμο 2026-11-25 15:18, αφού ο πελάτης ρώτησε «Αυτό δεν το ανανεώσαμε;» (papaki «έχει αλλάξει πλατφόρμα και υπάρχει ένα χάος») ([[2026-11-25-lucaffe-domain-ligmeno]], [[2026-11-25-lucaffe-domain-ligmeno-update-2026-11-26]]).
 - Nikas Podcast: γύρισμα 2026-12-07· η Βασιλική ζήτησε 2026-11-26 διαδικασία/στοιχεία καλεσμένου, ο Δήμος: «γράψτα» ([[2026-10-31-nikas-podcast-update-2026-11-27]]) — ⚠️ βλ. αντίφαση 7/12 vs 5/12 στις Σημειώσεις.
 - Asana «follow up mail» [NIKAS] (Δήμος, λήξη 2026-11-24) εκπρόθεσμο στα briefs 2026-11-25 → 27 ([[2026-11-24]], [[2026-11-27]]).
@@ -62,6 +63,7 @@ updated: 2026-12-03
 - Όλα τα «copyright/DMCA» και «Microsoft 365» emails χαρακτηρίστηκαν spam/phishing — καμία ενέργεια ([[2026-08-21-ninja-tune-copyright-spam-nikas]], [[2026-08-31-nikas-copyright-phishing-scam]], [[2026-09-01-coffeexpert-m365-phishing-check]], [[2026-09-15-barista-academy-copyright-spam]], [[2026-10-19-panagiotisnikas-copyright-spam]]).
 
 ## Χρονολόγιο
+- 2026-12-03 — Δήμος υπόσχεται να δουν τις ερωτήσεις podcast 4/12 πρωί ([[2026-10-31-nikas-podcast-update-2026-12-04]]).
 - 2026-12-02 — Βασιλική ξανάγραψε τις ερωτήσεις podcast, ζητά άποψη Δήμου ([[2026-10-31-nikas-podcast-update-2026-12-03]]).
 - **2026-11-26** — Nikas Podcast: η Βασιλική ρωτά διαδικασία/στοιχεία καλεσμένου· Δήμος «γράψτα»· γύρισμα 2026-12-07 ([[2026-10-31-nikas-podcast-update-2026-11-27]]).
 - 2026-11-25 — ✓ lucaffe.gr ανανεώθηκε από τον Δήμο («κολλάει το παπάκι… έχει αλλάξει πλατφόρμα») ([[2026-11-25-lucaffe-domain-ligmeno-update-2026-11-26]])

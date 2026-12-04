@@ -5,7 +5,7 @@ aliases: [TANDEM, Tandem, TANDEM CONCEPT Ι.Κ.Ε., Tandem Boutique, tandemconce
 status: ενεργός
 health: 🟢
 health_updated: 2026-12-01
-updated: 2026-12-03
+updated: 2026-12-04
 ---
 # Tandem Concept
 > Μπουτίκ στο Κολωνάκι (Vanessa Wu, Christian Villa, SU κ.ά.) των [[caroline-hafouri]] και [[george-chalhoub]]. Η GROW στήνει το WooCommerce e-shop tandemconcept.gr με όλες τις διασυνδέσεις (Viva, Epsilon, BIZ Courier, BOX NOW) και ετοιμάζει video content με τους ιδρυτές.
@@ -22,6 +22,7 @@ updated: 2026-12-03
 - **Ομάδα GROW:** ο Δήμος (integrations, Epsilon, προϊόντα, κύρια επικοινωνία)· [[despina-velissariou]] και [[vassia-kataki]] (review design/περιεχομένου με τον developer) ([[2026-10-08-tandem-review-eshop-developer]])· η [[despina-velissariou]] έχει και τον οδηγό της συνέντευξης ([[2026-10-19-tandem-interview-questions]])· [[vassiliki-giannopoulou]] σε cc ([[2026-10-08-tandem-review-eshop-developer]]).
 
 ## Τρέχουσα κατάσταση
+- **Στις 2026-12-04:** BIZ (3/12 09:29): email χρειάζεται μόνο αν το packing list δεν είναι συνημμένο στο inbound· το PL κατεβαίνει από BIZ LiNK Supplies τη στιγμή του booking· ζητά screenshots/βίντεο των προβλημάτων ([[2026-12-02-tandem-biz-booking-810028142-update-2026-12-04]]). Η Δέσποινα έστειλε **Tandem_90_Day_Strategy_2027.pptx** στον Δήμο ([[2026-12-03-tandem-90-day-strategy]]). Meeting 3/12 15:00 — αποτέλεσμα: ασαφές (καμία πηγή).
 - **Στις 2026-12-03:** BIZ: τα 48 ζεύγη Vanessa Wu = **booking 810028142** (σωστό, επιβεβαίωση BIZ 2/12)· τα **6 κουτιά είναι στο Κολωνάκι**, στο WooCommerce 3PL status «Missing». Η Tandem αλλάζει διαδικασία: **παραλαβή στο κατάστημα → έλεγχος SKU/ποσοτήτων → αποστολή στη BIZ** και ζητά συγχρονισμό WooCommerce/Epsilon/3PL. Η BIZ θέλει booking number/packing list σε κάθε email και **νέο booking για νέους κωδικούς**· το plugin δεν αποθηκεύει το packing list (κατέβασμα χειροκίνητα μετά το Submit). Ερώτηση Δήμου προς BIZ (17:11) «should we also forward an email to you?» — αναπάντητη. Meeting **σήμερα 15:00** ([[2026-12-02-tandem-biz-booking-810028142]]).
 - **Στις 2026-12-02:** στο ημερολόγιο **«Tandem x Grow Agency» 2026-12-03 15:00** (Meet· Δήμος, Caroline, George — δημιουργία Δέσποινα 1/12)· «Tandem opening» παραμένει 2026-12-08 19:00 ([[2026-12-02_2026-12-09]]).
 - ⚠️ Αντίφαση: το GROW Agency Calendar έχει «Tandem opening» **2026-12-08 19:00**· εδώ γράφεται 2026-12-01 — ποια ισχύει; ([[2026-12-01_2026-12-08]])
@@ -36,6 +37,8 @@ updated: 2026-12-03
 - Πρόσκληση «The Rooftop Edit» (Σάββατα Δεκ., δωρεάν) — αναμονή ημερομηνιών ([[2026-11-24-tandem-rooftop-edit-popup-hilton]]).
 
 ## Ανοιχτά & επόμενα βήματα
+- [ ] Screenshots/βίντεο προβλημάτων plugin BIZ → BIZ support — Δήμος — από 2026-12-03 ([[2026-12-02-tandem-biz-booking-810028142-update-2026-12-04]])
+- [ ] Review Tandem 90 Day Strategy 2027 (pptx Δέσποινας) — Δήμος ([[2026-12-03-tandem-90-day-strategy]])
 - [ ] Απάντηση BIZ: πώς παίρνουμε booking number/packing list ανά αποστολή (plugin δεν αποθηκεύει) — BIZ — ρώτησε ο Δήμος 2/12 17:11 ([[2026-12-02-tandem-biz-booking-810028142]])
 - [ ] Νέα ροή παραλαβών (κατάστημα → έλεγχος → BIZ) συγχρονισμένη με WooCommerce/Epsilon/3PL — Δήμος + George — meeting 3/12 15:00 ([[2026-12-02-tandem-biz-booking-810028142]])
 - [ ] Ετικέτες 6 κουτιών Κολωνάκι με booking 810028142 + αποστολή στη BIZ + screenshot «Missing» — Caroline ([[2026-12-02-tandem-biz-booking-810028142]])
@@ -129,6 +132,7 @@ updated: 2026-12-03
 - Ο Δήμος διαφώνησε με την προσθήκη «KLK» σε διπλά SKU (διαφορετικοί κωδικοί για το ίδιο προϊόν μπορεί να φέρουν προβλήματα)· η Caroline το είχε ήδη κάνει ([[2026-10-16-tandem-eshop-bags-epsilon]]).
 
 ## Χρονολόγιο
+- 2026-12-03 — BIZ: οδηγίες packing list + αίτημα screenshots· Δέσποινα: 90 Day Strategy 2027 ([[2026-12-02-tandem-biz-booking-810028142-update-2026-12-04]], [[2026-12-03-tandem-90-day-strategy]]).
 - 2026-12-02 — BIZ booking 810028142 (Vanessa Wu 48 ζεύγη)· νέα ροή παραλαβής Tandem· η BIZ ζητά νέο booking για νέους κωδικούς· ερώτηση Δήμου αναπάντητη ([[2026-12-02-tandem-biz-booking-810028142]]).
 - 2026-12-01 — Κλείστηκε meeting Tandem x Grow 3/12 15:00 ([[2026-12-02_2026-12-09]]).
 - **2026-12-01** — GROW Agency Calendar: «**Tandem opening» 2026-12-08 19:00** (δημιουργία 24/11 Δέσποινα, ενημ. 25/11) — ⚠️ Αντίφαση με «opening 2026-12-01» σε αυτή τη σελίδα ([[2026-12-01_2026-12-08]]).

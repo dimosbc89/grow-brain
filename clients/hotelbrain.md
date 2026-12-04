@@ -5,7 +5,7 @@ aliases: [HOTELBRAIN S.A., Hotelbrain, Hotel Brain, hotelbrain.com, hotelbraingr
 status: ενεργός
 health: 🟢
 health_updated: 2026-12-01
-updated: 2026-12-03
+updated: 2026-12-04
 ---
 # HotelBrain
 > Η HOTELBRAIN S.A. είναι η πλευρά πελάτη για τα hotel websites που φτιάχνει και υποστηρίζει τεχνικά η GROW ([[mr-mrs-white]], [[anayia]], September City Living, GHH) και τώρα για το νέο corporate site της ίδιας της HotelBrain.
@@ -19,6 +19,7 @@ updated: 2026-12-03
 - **Vendor:** [[webhotelier]], η πηγή των δεδομένων των ξενοδοχείων και το booking engine ([[2026-09-14-hotelbrain-webhotelier-api]]).
 
 ## Τρέχουσα κατάσταση
+- **Στις 2026-12-04:** ✓ ο Δήμος έστειλε 3/12 (22:24) στη Νίκη (cc Πάνος, Μαρίνα) **2 σχέδια hotelbrain.com** (hotelbrain-preview / hotelbrain-redesign .pages.dev) με συγγνώμη για την καθυστέρηση (Xenia) + **συμφωνητικό social 4 brands** (GHH, ANAYIA, Mr & Mrs White, September) + λίστα έναρξης (προσβάσεις Meta/TikTok, φάκελος υλικού, υπεύθυνος εγκρίσεων, WebHotelier δεδομένα). Νωρίτερα (14:09) **6 προτάσεις αρχικής HotelBrain Academy**. Περιμένουμε: επιλογή πρότασης, υπογραφή, 2–3 ώρες για παρουσίαση + workshop ([[2026-12-03-hotelbrain-protaseis-symvasi]]).
 - **Στις 2026-12-03:** ✓ ο Δήμος αφαίρεσε Black Coast + ενότητα «Σαντορίνη» από το ghh.gr/hotels (αίτημα Νίκης 2/12, ίδια μέρα). Updated design/παρουσίαση hotelbrain (υπόσχεση 27/11): ακόμα δεν φαίνεται — 6 ημ. ([[2026-12-02-hotelbrain-black-coast-removal]]).
 - **Στις 2026-12-02:** η Νίκη (1/12 11:42) **συμφωνεί για social media των 4 brands** και ζητά **σύμβαση**· θα στείλει στοιχεία WebHotelier. Ο Πάνος (11:55): «**Περιμένουμε παρουσίαση για hotelbrain πρώτα. Μετά υπογραφή**». Το updated design (υπόσχεση 27/11) δεν φαίνεται ακόμα ([[2026-11-24-hotelbrain-updates-niki-update-2026-12-02]]).
 - Στις 2026-11-27: ο Δήμος απάντησε συγκεντρωτικά στη Νίκη 2026-11-26 (μετά από κυνήγι 2026-11-20 → 24 και τηλεφώνημα)· υποσχέθηκε **updated design hotelbrain.com την Παρασκευή 2026-11-27** — αποστολή δεν φαίνεται στις πηγές (η αναφορά εβδομάδας το γράφει «Άργησες») ([[2026-11-24-hotelbrain-updates-niki]], [[2026-11-24-hotelbrain-updates-niki-update-2026-11-27]]).
@@ -28,9 +29,12 @@ updated: 2026-12-03
 - ✓ 2026-11-26 OXYGEN, FAVIE, FAVIE SUZANNE εκτός ghh.gr/hotels· ανοιχτά favicon + εικονίδιο B2B στο hotelbraingroup.com (από 2026-11-20) ([[2026-11-26-hotelbrain-hotels-removal-ghh]], [[2026-11-18-hotelbraingroup-ssl-allages-update-2026-11-23]]).
 
 ## Ανοιχτά & επόμενα βήματα
-- [ ] Παρουσίαση/updated design hotelbrain → Πάνος/Νίκη — Δήμος — **εκπρόθεσμο από 2026-11-27**, προϋπόθεση υπογραφής ([[2026-11-24-hotelbrain-updates-niki-update-2026-12-02]])
-- [ ] Σύμβαση social media 4 brands → Νίκη — Δήμος ([[2026-11-24-hotelbrain-updates-niki-update-2026-12-02]])
-- [ ] **Απάντηση στη Νίκη + updated design hotelbrain.com** (υπόσχεση για 27/11· υπενθύμιση 30/11) — Δήμος ([[2026-11-24-hotelbrain-updates-niki-update-2026-12-01]])
+- [ ] Υπογραφή συμφωνητικού social + επιλογή σχεδίου hotelbrain.com + 2–3 ώρες για παρουσίαση/workshop — Νίκη/Πάνος — από 2026-12-03 ([[2026-12-03-hotelbrain-protaseis-symvasi]])
+- [ ] Προσβάσεις Meta Business Portfolio + TikTok, links λογαριασμών, υπεύθυνος εγκρίσεων, φάκελος υλικού ανά brand, δεδομένα WebHotelier — HotelBrain ([[2026-12-03-hotelbrain-protaseis-symvasi]])
+- [ ] Επιλογή πρότασης HotelBrain Academy (1–6 ή συνδυασμός) + στοιχεία (δίδακτρα, ημερομηνίες, όροι) — Νίκη ([[2026-12-03-hotelbrain-protaseis-symvasi]])
+- [x] ✓ 2026-12-03 Παρουσίαση/updated design hotelbrain → Πάνος/Νίκη — Δήμος — στάλθηκαν 2 σχέδια ([[2026-12-03-hotelbrain-protaseis-symvasi]]) — ήταν εκπρόθεσμο από 2026-11-27, προϋπόθεση υπογραφής ([[2026-11-24-hotelbrain-updates-niki-update-2026-12-02]])
+- [x] ✓ 2026-12-03 Σύμβαση social media 4 brands στάλθηκε → Νίκη — Δήμος ([[2026-12-03-hotelbrain-protaseis-symvasi]]) ([[2026-11-24-hotelbrain-updates-niki-update-2026-12-02]])
+- [x] ✓ 2026-12-03 **Απάντηση στη Νίκη + updated design hotelbrain.com** (υπόσχεση για 27/11· υπενθύμιση 30/11) — Δήμος ([[2026-11-24-hotelbrain-updates-niki-update-2026-12-01]])
 **Τρέχοντα (στις 2026-11-27)**
 - [ ] **Αποστολή updated design hotelbrain.com** (παλ, 3 sections, χωρίς προσφορές, transparent logo στο hero) — Δήμος — υπόσχεση **2026-11-27** («αύριο, Παρασκευή»), αποστολή δεν φαίνεται ([[2026-11-24-hotelbrain-updates-niki-update-2026-11-27]], [[2026-11-16-hotelbrain-design-odigies-niki]])
 - [ ] ⚠️ COPYTRACK Case 668D3B: απόδειξη άδειας ή απόφαση (άδεια 481,50 € / αποζημίωση 350 € / αμφισβήτηση) — HotelBrain, η GROW να ξεκαθαρίσει προέλευση της εικόνας — **πληρωμή έως 2026-11-28, απάντηση έως 2026-11-29** ([[2026-11-19-hotelbrain-copytrack-tinos-eikona]])
@@ -72,6 +76,7 @@ updated: 2026-12-03
 - 2026-10-27: το go-live του hotelbraingroup.com γίνεται με αλλαγή μόνο των DNS records του site (όχι name servers), από τον διαχειριστή domains της HotelBrain ([[2026-10-12-hotelbrain-corporate-website-update-2026-10-28]]).
 
 ## Χρονολόγιο
+- 2026-12-03 — Δήμος → Νίκη: 6 προτάσεις αρχικής Academy (14:09)· 2 σχέδια hotelbrain.com + συμφωνητικό social 4 brands + λίστα έναρξης (22:24) ([[2026-12-03-hotelbrain-protaseis-symvasi]]).
 - 2026-12-02 — ✓ Αφαίρεση Black Coast + Σαντορίνη από ghh.gr/hotels (Νίκη → Δήμος, 25′) ([[2026-12-02-hotelbrain-black-coast-removal]]).
 - 2026-12-01 — Νίκη: σύμφωνοι για social media 4 brands, «θα μας στείλεις την σύμβαση;»· Πάνος: «παρουσίαση για hotelbrain πρώτα, μετά υπογραφή» ([[2026-11-24-hotelbrain-updates-niki-update-2026-12-02]]).
 - **2026-11-30** — Νίκη: «Έχετε κάποιο νεότερο σχετικά με το updated σχεδιαστικό του σάιτ?» (cc Πάνος, Σπυρίδης) — απάντηση δεν φαίνεται ([[2026-11-24-hotelbrain-updates-niki-update-2026-12-01]]).

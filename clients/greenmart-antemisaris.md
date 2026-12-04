@@ -5,7 +5,7 @@ aliases: [Antemisaris, Αντεμισάρης, Greenmart, greenmart.gr, antemisa
 status: ενεργός
 health: 🟡
 health_updated: 2026-12-01
-updated: 2026-12-02
+updated: 2026-12-04
 ---
 # Greenmart / Antemisaris
 > Η εταιρεία Antemisaris με το e-shop Greenmart (κήπος/φυτά/εργαλεία, π.χ. βολβοί, Stihl)· η GROW κάνει social posts, γυρίσματα, υποστήριξη σε εκθέσεις (XENIA 2026, Olympic Yacht Show) και τοποθέτηση προϊόντων στο Κορωπί.
@@ -17,6 +17,7 @@ updated: 2026-12-02
 - **Τρίτοι:** [[expopiece]] (κατασκευή XENIA)· [[neon-arrow]] (plexi + αυτοκόλλητα τοίχου XENIA)· Audio-tech (LED wall XENIA, [[2026-10-16-audiotech-led-xenia]])· [[expowork]] (αρχική πρόταση περιπτέρου XENIA)· tsougrana.gr (συνάντηση συνεργασίας 2026-10-02)· Kathimerini (συνάντηση 2026-09-23) ([[2026-07-20_2026-11-03]]).
 
 ## Τρέχουσα κατάσταση
+- **Στις 2026-12-04:** μετά το HQ meeting 3/12, ο Ζάχος έστειλε **Harmony Showroom.pptx** ([[2026-12-03-antemisaris-harmony-showroom]]). Καθημερινή/Γαστρονόμος: **εντολή δημοσίευσης προς υπογραφή/σφραγίδα** (δωρεάν προβολή, χωρίς τιμολόγιο) ([[2026-10-20-antemisaris-kathimerini-entoli-update-2026-12-04]]). Επόμενο: «Antemisaris εδώ» 2026-12-10 11:00 ([[2026-12-04_2026-12-11]]).
 - **Στις 2026-12-02:** τιμολόγιο + καρτέλα στάλθηκαν 1/12, **υπόλοιπο 14.266,20 €**· Ιωάννα έστειλε social accounts στον Γαστρονόμο και περιμένει live link advertorial· **συνάντηση HQ αύριο 2026-12-03 11:00** ([[2026-12-01-antemisaris-timologio-gastronomos]]).
 - Στις 2026-11-27: η XENIA (2026-11-21 → 23, Metropolitan, νησίδα 8,5 × 11) ολοκληρώθηκε· η GROW έστειλε τιμολόγια εξόφλησης #1335 (περίπτερο) / #1336 (τρίπτυχο) και #1338 (Α5 Συνεδρίου Πράσινου) + καρτέλα πελάτη ([[2026-11-23-xenia-timologia-exoflisis]], [[2026-11-25-antemisaris-timologio-1338]], [[2026-11-24-antemisaris-kartela-pelati]]).
 - Κόστος κατασκευής [[expopiece]] κλείδωσε στα 9.170 € + ΦΠΑ (υπόλοιπο 6.785,80 €) — ο Δήμος ενέκρινε 2026-11-25 ([[2026-11-25-expopiece-xenia-ypoloipo]]).
@@ -25,6 +26,7 @@ updated: 2026-12-02
 - Xmas posts: λαμπάκια ✓ 2026-11-24, δέντρο ✓ 2026-11-25· καρυοθραύστες ξαναγίνονται ως collage «έως -30%» ([[2026-11-04-antemisaris-xmas-hiring-tryptyxa-update-2026-11-25]], [[2026-11-04-antemisaris-xmas-hiring-tryptyxa-update-2026-11-26]]).
 
 ## Ανοιχτά & επόμενα βήματα
+- [ ] Υπογραφή/σφραγίδα εντολής δημοσίευσης Γαστρονόμου → Καθημερινή — Ιωάννα/Antemisaris — από 2026-12-03 ([[2026-10-20-antemisaris-kathimerini-entoli-update-2026-12-04]])
 - [ ] Συνάντηση projects updates 2026-12-03 11:00 (HQ) — Ιωάννα/Δήμος ([[2026-11-30-antemisaris-projects-updates-3-12]])
 **Τρέχοντα (στις 2026-11-27)**
 - [ ] Έγκριση θέματος advertorial Γαστρονόμου — Ζάχος → Ιωάννα — υλικό έως **2026-11-30**, δημοσίευση ~10/12 ([[2026-11-27-antemisaris-advertorial-gastronomos-protaseis]])
@@ -85,6 +87,7 @@ updated: 2026-12-02
 - 2026-09-18: εγκρίθηκε το carousel post για τους φθινοπωρινούς βολβούς ([[2026-09-18-greenmart-posts-volvoi-stihl]]).
 
 ## Χρονολόγιο
+- 2026-12-03 — HQ meeting → Harmony Showroom.pptx· εντολή δημοσίευσης Γαστρονόμου ([[2026-12-03-antemisaris-harmony-showroom]], [[2026-10-20-antemisaris-kathimerini-entoli-update-2026-12-04]]).
 - 2026-12-01 — Τιμολόγιο, υπόλοιπο 14.266,20 €· Γαστρονόμος: αναμονή live link ([[2026-12-01-antemisaris-timologio-gastronomos]]).
 - **2026-11-30** — Ιωάννα: ✓ υλικό advertorial Γαστρονόμου + άρθρο «Από το μπαλκόνι στο πιάτο» (Χριστούγεννα) για έλεγχο ([[2026-10-20-antemisaris-kathimerini-entoli-update-2026-12-01]], [[2026-11-27-antemisaris-advertorial-gastronomos-protaseis-update-2026-12-01]]). Πρόσκληση Antemisaris: **3/12 11:00 HQ** — Showroom Koropi, Product Catalogue, HQ–Store Signage ([[2026-11-30-antemisaris-projects-updates-3-12]]).
 - **2026-11-27** — Ιωάννα: προτάσεις θεμάτων για το advertorial του Γαστρονόμου (παράδοση 30/11, δημοσίευση ~10/12) ([[2026-11-27-antemisaris-advertorial-gastronomos-protaseis]]). 12:00 «Antemisaris follow-up» (Ιωάννα + Ζάχος, Meet) — αποτέλεσμα ασαφές ([[2026-11-27_2026-12-04]]).

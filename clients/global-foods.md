@@ -5,7 +5,7 @@ aliases: [Global Foods, globalfoods.gr, app.globalfoods.gr, Globalapp]
 status: ενεργός
 health: 🟡
 health_updated: 2026-12-01
-updated: 2026-12-03
+updated: 2026-12-04
 ---
 # Global Foods
 > Εταιρεία τροφίμων/πρώτων υλών (άλευρα, μαγιά κ.ά.) με B2B εφαρμογή παραγγελιών app.globalfoods.gr («Globalapp, Built by GROW Agency»)· η GROW κάνει app, Google Ads, event content και γραφιστικά.
@@ -21,6 +21,7 @@ updated: 2026-12-03
 - **Ομάδα GROW:** ο Δήμος (app, Ads report, προτάσεις)· [[marina-papanastasiou]] (συντονισμός event)· [[despina-velissariou]] (event, φυλλάδιο, βιντεογράφος) ([[2026-10-02-globalfoods-live-projector-videographer]], [[2026-10-05-globalfoods-fylladio-seminario-detroit]]).
 
 ## Τρέχουσα κατάσταση
+- **Στις 2026-12-04:** **QR code του app «δεν λειτουργεί… δεν είναι δυνατή η πρόσβαση»** (Εύη 3/12 17:08) — αναπάντητο ([[2026-12-03-globalfoods-qrcode-app]]). Christmas Selection: φωτό σε upload (Μαρίνα)· κωδικοί βγήκαν από την κατηγορία στο Softone 2/12 — Δήμος: οι κατηγορίες συγχρονίζουν κάθε 24 ώρες, όχι 10′ ([[2026-11-30-globalfoods-christmas-selection-apps-update-2026-12-04]]). Ανανεωμένη καρτέλα Unique Goods από λογιστήριο ([[2026-12-03-mikra-threads]]).
 - **Στις 2026-12-03:** **Κλιμάκωση Unique:** Εύη «Παρακαλώ να ανέβει ποστ στην Unique. Υπάρχουν ποστ που έχουμε εγκρίνει!!!!» (2/12 10:54) → Ελπίδα «Έχει γίνει κάτι και δεν έχουμε ανεβάσει? Πρέπει να έχουμε ροή...» (20:00) — χωρίς απάντηση GROW ([[2026-12-02-globalfoods-unique-post-roi]]). Νέο αίτημα: **κάλυψη φωτο/βίντεο στο Bazaar Ιταλικής Πρεσβείας, Γκάζι 5–6/12 10:00–20:00** (Global δίνει πρώτες ύλες πίτσας) — η Δέσποινα λείπει 3–7/12 ([[2026-12-02-globalfoods-bazaar-italikis-presveias]]). Συμφωνητικό χορηγίας Γεωργιάδη στάλθηκε προς υπογραφή ([[2026-12-02-georgiadis-symfonitiko-xorigias-globalfoods]]).
 - **Στις 2026-12-02:** στάλθηκαν προτεινόμενες xmas φωτογραφίες προφίλ Global/Unique και τιμολόγια Νοεμβρίου + τιμολόγιο χορηγίας podcast· η Εύη έστειλε φωτογραφίες Rummo για social ([[2026-12-01-globalfoods-rummo-profile-timologia]]).
 - Στις 2026-11-27: ✓ το τελικό 4σέλιδο Ατζέντας 2027 (17×24, με Meatmarkt) στάλθηκε 2026-11-26 από τη Μαρίνα στην Εύη για εκτύπωση, μετά από 4 εκδοχές και τηλέφωνο με την Ελπίδα ([[2026-11-18-globalfoods-4selido-atzenta-2027-update-2026-11-27]]).
@@ -30,6 +31,8 @@ updated: 2026-12-03
 - Security: FASTPATH βρήκε backdoor στο wordpress-backups/ του globalfoods.gr (2026-11-23) — καθαρισμός «άμεσα», ολοκλήρωση δεν φαίνεται ([[2026-11-23-fastpath-malware-hosting]]).
 
 ## Ανοιχτά & επόμενα βήματα
+- [ ] **QR code app δεν ανοίγει** → έλεγχος + απάντηση στην Εύη — Δήμος/Μαρίνα — από 2026-12-03 ([[2026-12-03-globalfoods-qrcode-app]])
+- [ ] Upload νέων/αντικατάστασης φωτό Christmas Selection — Μαρίνα — από 2026-12-03 ([[2026-11-30-globalfoods-christmas-selection-apps-update-2026-12-04]])
 - [ ] **Ανέβασμα εγκεκριμένων posts Unique + απάντηση στην Ελπίδα** — Μαρίνα (Δέσποινα off) — άμεσα ([[2026-12-02-globalfoods-unique-post-roi]])
 - [ ] Ποιος καλύπτει φωτο/βίντεο Bazaar Γκάζι 5–6/12 — Μαρίνα/Δήμος — έως 4/12 ([[2026-12-02-globalfoods-bazaar-italikis-presveias]])
 - [ ] Christmas Selection στα apps Global + Unique (νέα προϊόντα + εικονίδιο) — Δήμος/Βάσια Κ. ([[2026-11-30-globalfoods-christmas-selection-apps]])
@@ -93,6 +96,7 @@ updated: 2026-12-03
 - Φυλλάδιο χωρίς φωτογραφίες συνταγών, με φωτογραφίες αλεύρων, μαγιάς και Lemady ([[2026-10-05-globalfoods-fylladio-seminario-detroit]]).
 
 ## Χρονολόγιο
+- 2026-12-03 — Christmas Selection: αφαίρεση κωδικών, sync 24ω· QR app χαλασμένο· καρτέλα Unique ([[2026-11-30-globalfoods-christmas-selection-apps-update-2026-12-04]], [[2026-12-03-globalfoods-qrcode-app]]).
 - 2026-12-02 — Κλιμάκωση για posts Unique ([[2026-12-02-globalfoods-unique-post-roi]]) · αίτημα κάλυψης Bazaar 5–6/12 ([[2026-12-02-globalfoods-bazaar-italikis-presveias]]) · συμφωνητικό χορηγίας → Γεωργιάδης ([[2026-12-02-georgiadis-symfonitiko-xorigias-globalfoods]]).
 - 2026-12-01 — Φωτογραφίες προφίλ, τιμολόγια + καρτέλες, υλικό Rummo ([[2026-12-01-globalfoods-rummo-profile-timologia]]).
 - **2026-11-30** — Εύη: άνοιγμα **Christmas Selection** σε Global + Unique app (νέα προϊόντα· φωτό WeTransfer)· Asana εικονίδιο κατηγορίας (Βάσια Κ., 1/12) ([[2026-11-30-globalfoods-christmas-selection-apps]]). Δήμος ✓ λογαριασμοί υποκαταστημάτων ΧΑΜΠ (εκκρεμούσε από 17/09) + CRUST + 2 διορθώσεις email ([[2026-11-30-globalfoods-app-logariasmoi-pelaton]]). Tips site: βίντεο Bella atmosfera + φωτό στη Μαρίνα ([[2026-10-09-globalfoods-tips-site-update-2026-12-01]]).

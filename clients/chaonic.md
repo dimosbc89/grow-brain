@@ -5,7 +5,7 @@ aliases: [CHAONIC, Gatita Maldita, gatitamaldita2026@gmail.com]
 status: ενεργός
 health: 🟡
 health_updated: 2026-12-01
-updated: 2026-11-28
+updated: 2026-12-04
 ---
 # Chaonic
 > Νέο fashion/street brand· η GROW σχεδίασε το λογότυπο και το visual identity με concept «CHAOS, BUT ICONIC.».
@@ -38,6 +38,7 @@ updated: 2026-11-28
 - 2026-08-13 (brief): δυνατό wordmark χωρίς icon· minimal, bold, fashion/street, premium, «ελεγχόμενο χάος»· όχι graffiti/gaming/heavy metal/generic streetwear· references Daily Paper, Dua Lipa, Kendrick Lamar (για στάση, όχι αντιγραφή)· «Don't over-design it.»· πρώτη παρουσίαση με 3 πραγματικά διαφορετικά routes, το καθένα με primary wordmark, secondary version, typography, color direction, rationale και mockups (signage, bag/packaging, clothing/tag, Instagram) ([[2026-08-13-chaonic-logo-brief]]).
 
 ## Χρονολόγιο
+- 2026-12-03 — «Chaonic εδώ» (Μαρίνα)· κλείστηκε **φωτογράφιση 2026-12-10 13:00** (Ιωάννα)· Asana αρχισυνταξία storytelling campaign (λήξη 7/12) ([[2026-12-04_2026-12-11]]).
 - 2026-11-24 — 17:28 νέα κοστολόγια (WooCommerce_Product_Input (2).xlsm, χωρίς το τελευταίο σετ) · 17:36 forward «ΕΝΑΡΞΗ ΣΥΝΕΡΓΑΣΙΑΣ ΜΕ ΤΗΝ ACS» (16:01: η ACS έλαβε το υπογεγραμμένο συμβόλαιο, δημιούργησε κωδικό πελάτη· στοιχεία πρόσβασης [στοιχείο παραλείφθηκε]) ([[2026-11-24-gatita-maldita-kostologia-acs]]).
 - 2026-11-13 — BOX NOW: υπενθύμιση για δοκιμαστικό voucher Stage API· η πελάτισσα το προώθησε στον Δήμο ([[2026-11-13-chaonic-boxnow-dokimastiko-voucher]]).
 - 2026-11-12 — Η Ιωάννα προωθεί το email εγγραφής BOX NOW· έχει ήδη πληρώσει/ενεργοποιήσει τον λογαριασμό ([[2026-11-12-chaonic-boxnow-eggrafi]]).
