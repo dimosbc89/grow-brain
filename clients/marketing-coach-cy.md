@@ -5,7 +5,7 @@ aliases: [Marketing Coach, PG Group of Companies, PG Group, marketingcoach.com.c
 status: ενεργός
 health: 🟢
 health_updated: 2026-12-01
-updated: 2026-11-30
+updated: 2026-12-05
 ---
 # Marketing Coach (Κύπρος)
 > Κυπριακό marketing γραφείο του Petros Goulas (PG Group of Companies). Λειτουργεί ως μεσάζων: φέρνει στη GROW πελάτες στην Κύπρο ([[karmiotissa]], [[poullaides-foundation]]) και έχει δικές του Google Ads καμπάνιες.
@@ -25,14 +25,14 @@ updated: 2026-11-30
 - **Freelancer Google Ads:** [[nikos-moulinos]] ([[2026-10-05-google-ads-freelancer-moulinos]]).
 
 ## Τρέχουσα κατάσταση
-Στις 2026-11-26:
-- **Πληρωμές:** η Μαρίνα έστειλε 2026-11-26 ανανεωμένη καρτέλα πελάτη στον [[petros-goulas]] (ποσό δεν φαίνεται)· αν έγινε η 2η κατάθεση που υποσχέθηκε «Μέχρι Παρ.» (2026-11-13): ασαφές ([[2026-11-26-team-misc-timologia-logo-kartela]], [[2026-11-11-marketing-coach-kartela]]).
-- **Buildia Constructions:** admin πρόσβαση δεν φαίνεται να ήρθε (τελευταίο reminder Petros 2026-11-18) ([[2026-11-13-buildia-website-admin-prosvasi-update-2026-11-19]]).
-- **PG Graphics:** στο Asana εκπρόθεσμα «PG Graphics posts» της [[vassia-kataki]] από 2026-11-04 ([[2026-11-24]]).
-- Google Ads: μόνο η Odysseia (κατεύθυνση εκκρεμεί από 2026-07-27)· Hercules/Sakura/CTL σταματημένες με εντολή 2026-10-01 ([[2026-09-01-marketing-coach-pause-google]], [[2026-10-05-google-ads-freelancer-moulinos]]).
+Στις 2026-11-28:
+- **Νέα προσφορά:** ο Δήμος έστειλε στον [[petros-goulas]] (cc Μαρίνα) PDF «GROW — Προσφορά website κρατήσεων (Κύπρος)» / «Airbnb Wholesale package», χωρίς κείμενο· ποσά μόνο στο PDF, απάντηση δεν φαίνεται ως 2026-12-04 ([[2026-11-28-marketing-coach-airbnb-wholesale-offer]]).
+- **Πληρωμές:** ανανεωμένη καρτέλα στάλθηκε 2026-11-26· αν έγινε η 2η κατάθεση («Μέχρι Παρ.» 2026-11-13): ασαφές ([[2026-11-26-team-misc-timologia-logo-kartela]], [[2026-11-11-marketing-coach-kartela]]).
+- **Buildia Constructions:** admin πρόσβαση δεν φαίνεται να ήρθε (τελευταίο reminder 2026-11-18) ([[2026-11-13-buildia-website-admin-prosvasi-update-2026-11-19]]).
+- PG Graphics: εκπρόθεσμα posts της [[vassia-kataki]] από 2026-11-04· Google Ads: μόνο Odysseia, κατεύθυνση εκκρεμεί από 2026-07-27 ([[2026-11-24]], [[2026-09-01-marketing-coach-pause-google]]).
 
 ## Ανοιχτά & επόμενα βήματα
-- [ ] Απάντηση στην προσφορά «website κρατήσεων (Κύπρος)» / «Airbnb Wholesale package» (PDF) — [[petros-goulas]] — στάλθηκε 2026-11-28 ([[2026-11-28-marketing-coach-airbnb-wholesale-offer]])
+- [ ] Απάντηση στην προσφορά «website κρατήσεων (Κύπρος)» / «Airbnb Wholesale package» (PDF) — [[petros-goulas]] — από 2026-11-28, αναπάντητο ως 2026-12-04 ([[2026-11-28-marketing-coach-airbnb-wholesale-offer]])
 - [ ] Πρόσβαση admin site Buildia — Παναγιώτης (panos_ar@) → Δήμος — από 2026-11-13· reminder Petros 2026-11-18 ([[2026-11-13-buildia-website-admin-prosvasi-update-2026-11-19]]) ([[2026-11-13-buildia-website-admin-prosvasi]])
 - [ ] Δομικές αλλαγές site Buildia Constructions — Δήμος — μετά την πρόσβαση, χωρίς ημερομηνία ([[2026-11-13-buildia-website-admin-prosvasi]])
 - [ ] 2η κατάθεση (καρτέλα PETROS GOULAS LTD) — [[petros-goulas]] — **έως 2026-11-13** — ⚠️ επιβεβαίωση είσπραξης δεν φαίνεται· νέα καρτέλα στάλθηκε 2026-11-26 ([[2026-11-11-marketing-coach-kartela]], [[2026-11-26-team-misc-timologia-logo-kartela]])
@@ -52,7 +52,7 @@ updated: 2026-11-30
 - 2026-08-21: ο Petros ζητά ο Δήμος να είναι πάντα σε cc στα θέματα του site της Poullaides ([[2026-08-21-poullaides-website-not-working]]).
 
 ## Χρονολόγιο
-- **2026-11-28** — Δήμος → Petros (cc Μαρίνα): «Offer Airbnb Wholesale package» — PDF «GROW — Προσφορά website κρατήσεων (Κύπρος)», χωρίς κείμενο ([[2026-11-28-marketing-coach-airbnb-wholesale-offer]]).
+- **2026-11-28** — 13:56 Δήμος → Petros (cc Μαρίνα): «Offer Airbnb Wholesale package» — PDF «GROW — Προσφορά website κρατήσεων (Κύπρος)», χωρίς κείμενο ([[2026-11-28-marketing-coach-airbnb-wholesale-offer]]).
 - **2026-11-26** — Μαρίνα → Petros Goulas: ανανεωμένη καρτέλα πελάτη ([[2026-11-26-team-misc-timologia-logo-kartela]]).
 - 2026-11-18 — Reminder Petros προς Παναγιώτη για πρόσβαση Buildia ([[2026-11-13-buildia-website-admin-prosvasi-update-2026-11-19]]).
 - 2026-11-13 — Ο Petros ζητά admin πρόσβαση στο site Buildia για δομικές αλλαγές από τον Δήμο ([[2026-11-13-buildia-website-admin-prosvasi]]).
@@ -71,6 +71,7 @@ updated: 2026-11-30
 - 2026-07-22 — Ο Petros προωθεί το αίτημα της ΠΗΓΑΣΟΣ για A record στο tickets.karmiotissa.com ([[2026-07-25-karmiotissa-tickets-a-record]]).
 
 ## Οικονομικά
+- 2026-11-28: προσφορά GROW «website κρατήσεων (Κύπρος)» / Airbnb Wholesale package — ποσά μόνο στο PDF, έκβαση εκκρεμεί ([[2026-11-28-marketing-coach-airbnb-wholesale-offer]]).
 - Ασαφές: τιμές και τιμολόγια δεν υπάρχουν στις πηγές. Καρτέλα πελάτη PETROS GOULAS LTD στάλθηκε 2026-11-11 (ποσό μόνο στο PDF)· 1η πληρωμή έγινε ~2026-11-09, 2η έως 2026-11-13 ([[2026-11-11-marketing-coach-kartela]], [[2026-11-10-admin-omada-mikra]]).
 - 💭 Υπόθεση: η digest του pause αναφέρει πιθανή σύνδεση με τον «Πέτρο» του πιλότου για γραφιστικές ώρες, όπου ζητείται να μηδενιστεί πρώτα ανοιχτό υπόλοιπο ([[2026-09-01-marketing-coach-pause-google]], [[2026-09-10-petros-graphic-hours-pilot]]). Η εταιρεία του «Πέτρου» στο thread εκείνο δεν είναι σαφής και δεν έχει επιβεβαιωθεί ότι είναι ο Petros Goulas.
 

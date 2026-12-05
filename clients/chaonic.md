@@ -5,7 +5,7 @@ aliases: [CHAONIC, Gatita Maldita, gatitamaldita2026@gmail.com]
 status: ενεργός
 health: 🟡
 health_updated: 2026-12-01
-updated: 2026-12-04
+updated: 2026-12-05
 ---
 # Chaonic
 > Νέο fashion/street brand· η GROW σχεδίασε το λογότυπο και το visual identity με concept «CHAOS, BUT ICONIC.».
@@ -16,14 +16,15 @@ updated: 2026-12-04
 - **Ομάδα GROW:** ο Δήμος (brief, παρουσίαση)· [[vassia-kataki]] (παραλήπτρια του brief) ([[2026-08-13-chaonic-logo-brief]])· [[marianna-vourna]] (αναθεωρήσεις, τελικά PDF) ([[2026-08-24-chaonic-logo-presentation]], [[2026-09-21-chaonic-logo-pdf]]).
 
 ## Τρέχουσα κατάσταση
-Στις 2026-11-27:
-- Η πελάτισσα (Gatita Maldita) έστειλε 2026-11-24 **νέα κοστολόγια** (WooCommerce_Product_Input.xlsm· το τελευταίο σετ λείπει, δεν έχει έρθει) και forward της **έναρξης συνεργασίας με ACS** (υπογεγραμμένο συμβόλαιο, κωδικός πελάτη) — περιμένει τον Δήμο, απάντηση δεν φαίνεται ως 2026-11-27 ([[2026-11-24-gatita-maldita-kostologia-acs]], [[2026-11-27]]).
-- **BOX NOW:** ο λογαριασμός είναι ενεργός (2026-11-12)· εκκρεμεί από τον Δήμο δοκιμαστικό voucher με Stage API keys προς ict@boxnow.gr (από 2026-11-13) ([[2026-11-12-chaonic-boxnow-eggrafi]], [[2026-11-13-chaonic-boxnow-dokimastiko-voucher]]).
-- **E-shop (WooCommerce, wearechaonic.com):** ανέβασμα προϊόντων σε [[laurine-erasmus]] / [[despina-velissariou]] (από 2026-11-02)· feedback Δήμου στη σελ. 15 του launch campaign εκκρεμεί από 2026-11-03 ([[2026-11-02-chaonic-eshop-data]], [[2026-11-03-chaonic-launch-campaign]]).
-- Λογότυπο: εγκρίθηκε 2026-08-24, τελικά PDF 2026-09-21 ([[2026-08-24-chaonic-logo-presentation]], [[2026-09-21-chaonic-logo-pdf]]).
+Στις 2026-12-04:
+- Συνάντηση «Chaonic εδώ» 2026-12-03 13:00 (Μαρίνα) — αποτέλεσμα ασαφές· κλείστηκε **φωτογράφιση 2026-12-10 13:00** (Ιωάννα) ([[2026-12-03_2026-12-10]], [[2026-12-04_2026-12-11]]).
+- Κοστολόγια e-shop + σύνδεση ACS (από 2026-11-24) χωρίς γραπτή απάντηση Δήμου ως 2026-12-04 ([[2026-11-24-gatita-maldita-kostologia-acs]]).
+- BOX NOW: εκκρεμεί δοκιμαστικό voucher Stage API (από 2026-11-13)· e-shop (wearechaonic.com) σε [[laurine-erasmus]] / [[despina-velissariou]] από 2026-11-02 ([[2026-11-13-chaonic-boxnow-dokimastiko-voucher]], [[2026-11-02-chaonic-eshop-data]]).
+- Το @chaonic.design είναι tagged στο reel του The Rooftop Edit ([[dimitris-georgiadis]], 2026-12-03) ([[2026-12-03-mikra-threads]]).
 
 ## Ανοιχτά & επόμενα βήματα
-- [ ] Ανέβασμα νέων κοστολογίων στο e-shop + σύνδεση ACS — Δήμος (💭) — από 2026-11-24, αναπάντητο ως 2026-11-27 ([[2026-11-24-gatita-maldita-kostologia-acs]], [[2026-11-27]])
+- [ ] Φωτογράφιση — Ιωάννα — 2026-12-10 13:00 ([[2026-12-04_2026-12-11]])
+- [ ] Ανέβασμα νέων κοστολογίων στο e-shop + σύνδεση ACS — Δήμος (💭) — από 2026-11-24, χωρίς γραπτή απάντηση ως 2026-12-04 (συναντήθηκαν 2026-12-03 — αν λύθηκε εκεί: ασαφές) ([[2026-11-24-gatita-maldita-kostologia-acs]], [[2026-12-04]])
 - [ ] 💭 Πρόταση στην πελάτισσα να αλλάξει τα στοιχεία πρόσβασης ACS Connect, που προωθήθηκαν σε απλό email ([[2026-11-25]])
 - [ ] Σύνδεση/ρύθμιση BOX NOW στο e-shop με τα στοιχεία εγγραφής που προώθησε η Ιωάννα — Δήμος — από 2026-11-12 ([[2026-11-12-chaonic-boxnow-eggrafi]]) — επόμενο βήμα: **δοκιμαστικό voucher (Stage API) → ict@boxnow.gr**, υπενθύμιση BOX NOW 2026-11-13 ([[2026-11-13-chaonic-boxnow-dokimastiko-voucher]])
 - [ ] Feedback σελ. 15 launch campaign — Δήμος → Laurine — από 2026-11-03 ([[2026-11-03-chaonic-launch-campaign]])
@@ -38,7 +39,8 @@ updated: 2026-12-04
 - 2026-08-13 (brief): δυνατό wordmark χωρίς icon· minimal, bold, fashion/street, premium, «ελεγχόμενο χάος»· όχι graffiti/gaming/heavy metal/generic streetwear· references Daily Paper, Dua Lipa, Kendrick Lamar (για στάση, όχι αντιγραφή)· «Don't over-design it.»· πρώτη παρουσίαση με 3 πραγματικά διαφορετικά routes, το καθένα με primary wordmark, secondary version, typography, color direction, rationale και mockups (signage, bag/packaging, clothing/tag, Instagram) ([[2026-08-13-chaonic-logo-brief]]).
 
 ## Χρονολόγιο
-- 2026-12-03 — «Chaonic εδώ» (Μαρίνα)· κλείστηκε **φωτογράφιση 2026-12-10 13:00** (Ιωάννα)· Asana αρχισυνταξία storytelling campaign (λήξη 7/12) ([[2026-12-04_2026-12-11]]).
+- 2026-12-03 — Reel The Rooftop Edit (Ιωάννα → Καρλατήρας) κάνει tag @chaonic.design ([[2026-12-03-mikra-threads]]).
+- 2026-12-03 — 13:00 «Chaonic εδώ» (Μαρίνα)· κλείστηκε **φωτογράφιση 2026-12-10 13:00** (Ιωάννα)· Asana αρχισυνταξία storytelling campaign (λήξη 7/12) ([[2026-12-04_2026-12-11]]).
 - 2026-11-24 — 17:28 νέα κοστολόγια (WooCommerce_Product_Input (2).xlsm, χωρίς το τελευταίο σετ) · 17:36 forward «ΕΝΑΡΞΗ ΣΥΝΕΡΓΑΣΙΑΣ ΜΕ ΤΗΝ ACS» (16:01: η ACS έλαβε το υπογεγραμμένο συμβόλαιο, δημιούργησε κωδικό πελάτη· στοιχεία πρόσβασης [στοιχείο παραλείφθηκε]) ([[2026-11-24-gatita-maldita-kostologia-acs]]).
 - 2026-11-13 — BOX NOW: υπενθύμιση για δοκιμαστικό voucher Stage API· η πελάτισσα το προώθησε στον Δήμο ([[2026-11-13-chaonic-boxnow-dokimastiko-voucher]]).
 - 2026-11-12 — Η Ιωάννα προωθεί το email εγγραφής BOX NOW· έχει ήδη πληρώσει/ενεργοποιήσει τον λογαριασμό ([[2026-11-12-chaonic-boxnow-eggrafi]]).
@@ -60,4 +62,5 @@ updated: 2026-12-04
 - Η πελάτισσα προωθεί στον Δήμο emails τρίτων (BOX NOW) με ελάχιστο ή κανένα σχόλιο και περιμένει να αναλάβει εκείνος το τεχνικό κομμάτι (2026-11-12 «έχω βάλει και τα λεφτά και τα πάντα», 2026-11-13 χωρίς σχόλιο, 2026-11-24 ACS) ([[2026-11-12-chaonic-boxnow-eggrafi]], [[2026-11-13-chaonic-boxnow-dokimastiko-voucher]], [[2026-11-24-gatita-maldita-kostologia-acs]]).
 - Στα forwards μπαίνουν και στοιχεία πρόσβασης τρίτων (ACS Connect, 2026-11-24) — **ποτέ** δεν καταγράφονται εδώ ([[2026-11-24-gatita-maldita-kostologia-acs]], [[2026-11-25]]).
 - Γράφει με κεφαλαία και σύντομα, χωρίς χαιρετισμούς («ΤΟ ΤΕΛΕΥΤΑΙΟ ΣΕΤ ΔΕΝ ΤΟ ΣΥΜΠΛΗΡΩΣΑ…») ([[2026-11-24-gatita-maldita-kostologia-acs]]).
+- 💭 Υπόθεση: η «Ιωάννα» της φωτογράφισης 2026-12-10 είναι η [[ioanna-chalkiadaki]] της GROW (ημερολόγιο GROW), όχι η πελάτισσα Ιωάννα — ασαφές ([[2026-12-04_2026-12-11]]).
 - ⚠️ Αντίφαση: στο «Σε μια ματιά» το gatitamaldita2026@gmail.com είναι η πελάτισσα (Ιωάννα), ενώ στο χρονολόγιο 2026-11-06 σημειώνεται «ποιος είναι: ασαφές» ([[2026-08-24-chaonic-logo-presentation]], [[2026-11-09-omada-mikra]]).

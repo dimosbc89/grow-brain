@@ -5,7 +5,7 @@ aliases: [Overoll, Overoll Croissanterie A.E., overoll.gr, overoll.us, overoll.s
 status: ενεργός
 health: 🟡
 health_updated: 2026-12-01
-updated: 2026-12-03
+updated: 2026-12-05
 ---
 # Overoll Croissanterie
 > Αλυσίδα croissanterie με franchise· η GROW φτιάχνει τρία νέα websites (B2C, Global, B2B χονδρικής), κάνει γυρίσματα και Google Ads.
@@ -21,15 +21,16 @@ updated: 2026-12-03
 - **Ομάδα GROW:** ο Δήμος (sites, domains)· [[vassiliki-giannopoulou]] και [[marina-papanastasiou]] σε cc ([[2026-10-14-overoll-websites-domains]]).
 
 ## Τρέχουσα κατάσταση
-Στις 2026-11-27:
-- **Xmas shooting 2026-11-27 09:00, Γλυφάδα** (Panettone + croissant κάστανο, και φωτογραφίες για πλατφόρμες)· η Overoll ρώτησε 2026-11-24 για **πρόταση μοντέλων (προφίλ + κόστος)** — απάντηση GROW δεν φαίνεται· αν έγινε το shooting: ασαφές (κανένα email) ([[2026-11-17-overoll-christmas-teasers-plan-update-2026-11-25]], [[2026-11-27_2026-12-04]]).
-- Χριστουγεννιάτικη κατεύθυνση εγκρίθηκε 2026-11-19· call για moodboard προτάθηκε 2026-11-20 10:00 — αποτέλεσμα ασαφές· τα posts Panettone (21–22/11) και teaser (23–25/11) δεν φαίνονται σε email ([[2026-11-17-overoll-christmas-teasers-plan-update-2026-11-20]], [[2026-11-17-overoll-christmas-teasers-plan-update-2026-11-23]]).
-- Κριτικές 16–22/11: καμία αρνητική ([[2026-11-26-team-misc-timologia-logo-kartela]]). Asana: «labels Overoll» της Βασιλικής εκπρόθεσμα από 2026-11-23 ([[2026-11-25]], [[2026-11-27]])· ✓ ταμπελάκια αεροδρομίου 2026-11-24 (Asana· raw πηγή δεν υπάρχει).
-- **Καρτέλα:** υπόλοιπο **2.312,80 €** (2026-11-19) ([[2026-11-19-overoll-kartela-pelati]]).
+Στις 2026-12-02:
+- Η [[vasia-s]] έστειλε 2026-12-02 την εβδομαδιαία αναφορά κριτικών 23–29/11 (αρνητικές κριτικές, sheet, προτεινόμενες απαντήσεις) — απάντηση Overoll δεν φαίνεται ([[2026-12-02-omada-routines]]).
+- Xmas shooting 2026-11-27 09:00 Γλυφάδα (στο ημερολόγιο)· αν έγινε, η πρόταση μοντέλων και η παράδοση υλικού: δεν φαίνονται σε email ([[2026-11-27_2026-12-04]], [[2026-11-17-overoll-christmas-teasers-plan-update-2026-11-25]]).
+- Meta ads Overoll τρέχουν: απόδειξη 59,35 € για 28–29/11 ([[2026-11-30-admin-eidopoiiseis]], [[2026-12-01-admin-eidopoiiseis]]).
+- **Καρτέλα:** υπόλοιπο 2.312,80 € (2026-11-19)· νεότερη κατάθεση δεν φαίνεται ([[2026-11-19-overoll-kartela-pelati]]).
 - **Αναπάντητα:** DNS Overoll Club (Overoll, από 2026-11-12)· US usernames/domains (GROW, από 2026-11-11)· λίστα .com (Δήμος, από 2026-10-14) ([[2026-11-09-overoll-dns-loyalty-club-update-2026-11-13]], [[2026-11-11-overoll-us-social-domains]], [[2026-10-14-overoll-websites-domains]]).
 
 ## Ανοιχτά & επόμενα βήματα
-**Τρέχοντα (στις 2026-11-27)**
+**Τρέχοντα (στις 2026-12-02)**
+- [ ] Έγκριση απαντήσεων στις κριτικές 23–29/11 — Overoll (Βάσω) — από 2026-12-02 ([[2026-12-02-omada-routines]])
 - [ ] **Πρόταση μοντέλων (προφίλ + κόστος)** για το xmas shooting — [[vassiliki-giannopoulou]] — «άμεσα» από 2026-11-19, ξαναρωτήθηκε 2026-11-24, πριν 2026-11-27 → ⚠️ δεν φαίνεται ([[2026-11-17-overoll-christmas-teasers-plan-update-2026-11-25]], [[2026-11-17-overoll-christmas-teasers-plan-update-2026-11-20]])
 - [ ] Παράδοση υλικού από το xmas shooting 2026-11-27 (posts Δεκ. + φωτογραφίες για πλατφόρμες) — GROW — χωρίς ημερομηνία ([[2026-11-17-overoll-christmas-teasers-plan-update-2026-11-25]])
 - [ ] Πρόταση post Panettone Chocolate (21–22/11) και πρώτο festive teaser (23–25/11) — Βασιλική/Ιωάννα — αν δημοσιεύτηκαν: ασαφές (Asana «xmas teaser Overoll» έληγε 2026-11-23) ([[2026-11-17-overoll-christmas-teasers-plan-update-2026-11-20]], [[2026-11-23]])
@@ -88,7 +89,8 @@ updated: 2026-12-03
 - Η πρόταση ακινήτου στην Ξάνθη προωθήθηκε στην Overoll χωρίς σύσταση από τον Δήμο (2026-07-23) ([[2026-07-23-overoll-akinito-xanthi]]).
 
 ## Χρονολόγιο
-- 2026-12-02 — Αναφορά κριτικών καταστημάτων 23–29/11 (Βάσια Σ.) ([[2026-12-02-omada-routines]]).
+- **2026-12-02** — 11:59 Βάσια Σ. → marketing@overoll.gr: εβδομαδιαία αναφορά κριτικών 23–29/11 (αρνητικές, sheet, προτεινόμενες απαντήσεις)· η Δέσποινα αναφέρει το Overoll ως reference σε παρουσίαση GROW προς Coffee Island ([[2026-12-02-omada-routines]], [[2026-12-02-heritage-escape-coffee-island-arnisi]]).
+- **2026-11-30** — Meta: απόδειξη ads Overoll 59,35 € (28–29/11) ([[2026-11-30-admin-eidopoiiseis]], [[2026-12-01-admin-eidopoiiseis]]).
 - **2026-11-27** — 09:00 xmas shooting Γλυφάδα (GROW Agency Calendar, Βασιλική) ([[2026-11-27_2026-12-04]]).
 - **2026-11-26** — Κριτικές 16–22/11: καμία αρνητική ([[2026-11-26-team-misc-timologia-logo-kartela]]).
 - 2026-11-25 — Ο Δήμος έστειλε στη Σοφία link iCloud «kikiras» χωρίς κείμενο — περιεχόμενο ασαφές ([[2026-11-25-sofia-icloud-link-kikiras]]).
@@ -123,10 +125,8 @@ updated: 2026-12-03
 - 2026-10-20 — Overoll Turns 6 (2026-11-01): εγκρίθηκε η κάρτα, στάλθηκαν εκτυπωτικά· promoters 27/29/30-10, giveaway iPhone 18· εβδομαδιαίες κριτικές 12–19/10 από τη Vasia S. Επίσης: η Global Foods επισήμανε ότι το δικό της Google Ads report (2026-09-11) είχε σταλεί και στο marketing@overoll.gr ([[2026-10-20-overoll-turns-6-event]], [[2026-10-20-overoll-kritikes-12-19-10]], [[2026-10-20-globalfoods-google-ads-report-update-2026-10-21]]).
 - 2026-10-14 — Ο Δήμος εξηγεί την κατάσταση των domains· η Overoll ενθουσιάστηκε με το Global site, θα στείλει feedback για τα τρία sites, ζητά call και φθηνότερες .com εναλλακτικές· ο Δήμος ζητά διαθεσιμότητες ([[2026-10-14-overoll-websites-domains]]).
 - 2026-10-06 — Ο Δήμος παρουσιάζει την κατεύθυνση για τα τρία νέα websites ([[2026-10-14-overoll-websites-domains]]).
-- 2026-10-01 — Το λογιστήριο της GROW στέλνει τιμολόγιο συνεργασίας και καρτέλα πελάτη στο accounting@overoll.gr ([[2026-10-01-overoll-timologio-kartela]]).
-- 2026-10-01 → 2026-10-05 — Ο Δήμος δίνει το Overoll μαζί με άλλους λογαριασμούς Google Ads στον Nikos Moulinos ([[2026-10-05-google-ads-freelancer-moulinos]]).
-- 2026-09-29 — «Shooting Overoll» 08:30 ([[2026-07-20_2026-11-03]]).
-- 2026-09 — 09-22 «Overoll shooting» 10:00· 09-11 το Google Ads report της Global Foods στέλνεται και στο marketing@overoll.gr ([[2026-09-11-globalfoods-google-ads-report]])· 09-07 «Overoll Chalandri» 15:00 ([[2026-07-20_2026-11-03]]).
+- 2026-10 (01–05) — 01/10: τιμολόγιο συνεργασίας + καρτέλα στο accounting@overoll.gr ([[2026-10-01-overoll-timologio-kartela]]) · 01–05/10: το Overoll δίνεται με άλλους λογαριασμούς Google Ads στον Nikos Moulinos ([[2026-10-05-google-ads-freelancer-moulinos]]).
+- 2026-09 — 09-29 «Shooting Overoll» 08:30· 09-22 «Overoll shooting» 10:00· 09-11 το Google Ads report της Global Foods στέλνεται και στο marketing@overoll.gr ([[2026-09-11-globalfoods-google-ads-report]])· 09-07 «Overoll Chalandri» 15:00 ([[2026-07-20_2026-11-03]]).
 - 2026-08 — 08-27 «shooting overoll» 10:00 ([[2026-07-20_2026-11-03]]).
 - 2026-07 — 07-30 «shooting Overoll» 08:00· 07-24 «Κίκιρας εδώ» 16:00 (💭 Υπόθεση: ο ίδιος με το Kikiras_john@yahoo.gr) ([[2026-07-20_2026-11-03]])· 07-23 ο Κώστας Μαραμής προτείνει κατάστημα 150 τ.μ. στο Cosmos Center της Ξάνθης για franchise· ο Δήμος το προωθεί στο Kikiras_john@yahoo.gr («μου έστειλε ένας άκυρος... απλά στο προωθώ») ([[2026-07-23-overoll-akinito-xanthi]]).
 
@@ -135,6 +135,7 @@ updated: 2026-12-03
 - 2026-11-02: υπόλοιπο καρτέλας **5.312,80 €** μετά το τιμολόγιο Νοεμβρίου ([[2026-11-03-admin-eidopoiiseis]]). Stickers: κόστος Epilogi 280 € + ΦΠΑ κατά προσφορά, τιμολογήθηκαν 320 € + ΦΠΑ (υπό έλεγχο)· προς Overoll 310 € + ΦΠΑ ([[2026-11-02-epilogi-timologio-yiayia-overoll]]). DJ και μπαλόνια Αττικής: ποσά μόνο στα PDF.
 - overoll.com: 4.500 € (premium domain) ([[2026-10-14-overoll-websites-domains]]).
 - overoll.us και overoll.shop: αγορά από τη GROW, κόστος ασαφές ([[2026-10-14-overoll-websites-domains]]).
+- Meta ads Overoll: 59,35 € (28–29/11) ([[2026-11-30-admin-eidopoiiseis]]).
 - Αμοιβές GROW για sites/γυρίσματα/Ads: ασαφές.
 - Stickers Turns 6 (τυπογράφος GROW): 250 € + ΦΠΑ / 2.000 τμχ ή 310 € + ΦΠΑ / 3.000 τμχ — επιλέχθηκαν 3.000 (2026-10-27). Αν τιμολογεί η GROW ή απευθείας ο τυπογράφος: ασαφές ([[2026-10-20-overoll-turns-6-event-update-2026-10-28]]).
 - Τιμολόγιο 2026-10-01 (αριθμός/ποσό ασαφή): απλήρωτο στις 2026-10-26 (υπενθύμιση) ([[2026-10-01-overoll-timologio-kartela]]).

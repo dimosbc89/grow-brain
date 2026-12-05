@@ -5,19 +5,21 @@ aliases: [Exodikastikos, exodikastikos.info, Εξωδικαστικός]
 status: σε αναμονή
 health: 🟢
 health_updated: 2026-12-01
-updated: 2026-12-03
+updated: 2026-12-05
 ---
 # Exodikastikos.info
 > Πελάτης της GROW για SEO: η GROW έκανε SEO audit, 90ήμερο πλάνο και μετάβαση του site από WordPress σε Astro.
 
 ## Σε μια ματιά
 - **Υπηρεσίες:** SEO audit, 90ήμερο πλάνο, μετάβαση WordPress→Astro ([[2026-10-20-prohgoumenes-synomilies-claude]]).
-- **Επαφές:** ασαφές· τα leads της φόρμας πάνε και στη Σοφία Κωνσταντοπούλου (ρόλος ασαφής) ([[2026-10-30-admin-eidopoiiseis]]).
+- **Επαφές:** ασαφές· τα leads της φόρμας πάνε και στη [[sofia-konstantopoulou]] ([[sk-advisors]] — 💭 Υπόθεση: ως συνεργάτιδα για εξωδικαστικό) ([[2026-10-30-admin-eidopoiiseis]]).
 - **Ομάδα GROW:** ασαφές.
 
-## Τρέχουσα κατάσταση (στις 2026-11-16)
-- Search Console (2026-11-16): σελίδες του exodikastikos.info δεν ευρετηριάζονται — «Duplicate, Google chose different canonical than user» ([[2026-11-16-admin-eidopoiiseis]]).
-- Τα leads της φόρμας φτάνουν στον Δήμο (τελευταίο 2026-10-29)· άλλη επικοινωνία με τον πελάτη στις πηγές: καμία ([[2026-10-30-admin-eidopoiiseis]], [[2026-10-20-prohgoumenes-synomilies-claude]]).
+## Τρέχουσα κατάσταση
+Στις 2026-12-04:
+- Η φόρμα του exodikastikos.info συνεχίζει να φέρνει leads (ρύθμιση οφειλών ΑΑΔΕ/ΕΦΚΑ-ΚΕΑΟ) σε Δήμο + [[sofia-konstantopoulou]]: 2026-12-02 12:18 και 2026-12-04 15:43 — είναι leads του πελάτη, όχι της GROW ([[2026-12-02-omada-routines]], [[2026-12-04-mikra-apogevma]]).
+- Search Console (2026-11-16): σελίδες δεν ευρετηριάζονται — «Duplicate, Google chose different canonical than user»· ενέργεια δεν φαίνεται ([[2026-11-16-admin-eidopoiiseis]]).
+- Άλλη επικοινωνία με τον πελάτη στις πηγές: καμία ([[2026-10-20-prohgoumenes-synomilies-claude]]).
 
 ## Ανοιχτά & επόμενα βήματα
 - [ ] Έλεγχος canonical / μη ευρετηριασμένων σελίδων στο Search Console — ποιος: ασαφές — από 2026-11-16 ([[2026-11-16-admin-eidopoiiseis]])
@@ -27,7 +29,8 @@ updated: 2026-12-03
 - Μετάβαση από WordPress σε Astro ([[2026-10-20-prohgoumenes-synomilies-claude]]).
 
 ## Χρονολόγιο
-- 2026-12-02 — Νέο lead από τη φόρμα του site (ρύθμιση οφειλών ΑΑΔΕ/ΕΦΚΑ) ([[2026-12-02-omada-routines]]).
+- 2026-12-04 — 15:43 νέο «Exodikastikos Lead» από τη φόρμα ([[2026-12-04-mikra-apogevma]]).
+- 2026-12-02 — 12:18 νέο lead από τη φόρμα (ιδιώτης/ελεύθερος επαγγελματίας, ρύθμιση οφειλών ΑΑΔΕ/ΕΦΚΑ-ΚΕΑΟ) προς Δήμο + Σοφία Κωνσταντοπούλου ([[2026-12-02-omada-routines]]).
 - 2026-11-16 — Search Console: σελίδες του exodikastikos.info δεν ευρετηριάζονται — «Duplicate, Google chose different canonical than user» ([[2026-11-16-admin-eidopoiiseis]]).
 - 2026-10-29 — Νέο lead από τη φόρμα «Exodikastikos Lead» (ρύθμιση οφειλών, φυσικό πρόσωπο) προς Δήμο και Σοφία Κωνσταντοπούλου ([[2026-10-30-admin-eidopoiiseis]]).
 - Ασαφής ημερομηνία — SEO audit, 90ήμερο πλάνο, migration ([[2026-10-20-prohgoumenes-synomilies-claude]]).

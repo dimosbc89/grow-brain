@@ -5,7 +5,7 @@ aliases: [Υιάγια, Yiayia, Yiayia Meatballs, Υιάγια Home of Meatballs
 status: ενεργός
 health: 🟢
 health_updated: 2026-12-01
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 # Υιάγια (Yiayia Meatballs)
 > Εστιατόριο με κεφτεδάκια («Home of Meatballs») της [[maria-drouza]]· πελάτης full-service της GROW: site, web game, εταιρικά email, social/TikTok & influencers, μενού, packaging και γυρίσματα.
@@ -18,21 +18,25 @@ updated: 2026-12-02
 - **Domains:** yiayiameatballs.gr· foodhugs.gr = άλλο project της Μαρίας ([[2026-10-20-yiayia-website-new-version]]).
 
 ## Τρέχουσα κατάσταση
-- **Στις 2026-12-02:** ✓ η παρουσίαση Loyalty App στάλθηκε 1/12 08:33 (Βασιλική)· η Μαρία: «Είναι φανταστικό!» — ερωτήσεις για κωδικούς ταμιών, Wolt/efood, σύνδεση Comnet· ο Δήμος απάντησε και **υποσχέθηκε τιμές + μοντέλα display οθονών**. Stickers Umami: «όλα ΤΕΛΕΙΑ» + μία διόρθωση (μπιλάκι κολιέ) ([[2026-12-01-yiayia-loyalty-app-drouza-erotiseis]], [[2026-12-01-umami-stickers-xmas-profile]]).
-Στις 2026-11-25:
-- **Take away menu:** ✓ εγκρίθηκε 2026-11-25· τυπώνει ο ίδιος ο πελάτης (παραλαβή 2026-11-26)· το «Υιάγια Umami» μπαίνει με αυτοκόλλητο — η Βασιλική έστειλε τα ανανεωμένα εκτυπωτικά για έλεγχο ([[2026-11-13-yiayia-take-away-menu-allages-timon-update-2026-11-26]]).
-- **Christmas campaign 2026:** η πρόταση στάλθηκε 2026-11-23 14:21 (υπόσχεση ήταν «έως τέλος 2026-11-20») και συζητήθηκε στη συνάντηση 2026-11-24 14:30 στο γραφείο· απόφαση πελάτη: ασαφές ([[2026-11-20-yiayia-synantisi-christmas-campaign-update-2026-11-24]], [[2026-11-20-yiayia-synantisi-christmas-campaign]]).
-- Monthly report Οκτ–Νοε στάλθηκε 2026-11-25 (δεν προλάβαν να το δουν στη συνάντηση) — χωρίς απάντηση ([[2026-11-25-yiayia-monthly-report-oct-nov]]).
-- **NAK:** σακουλάκια + χαρτοπετσέτες παραγγέλθηκαν 2026-11-18, ημερομηνία παράδοσης ασαφής· εκκρεμούν βεζετάλ, τσάντα, μπωλ ([[2026-11-18-yiayia-nak-xartopetseta-paraggelia]], [[2026-11-17-yiayia-ektypomena-mpol-nak]]).
-- **Ανοιχτά από Δήμο:** online menu (Asana έως 2026-11-27)· Meta ad account Yiayia Food Hugs disabled από 2026-11-10· login εταιρικών email (από 2026-10-31)· «ΔΤ αποστολή» (από 2026-10-23) ([[2026-11-10-meta-yiayia-ad-account-plirwmi]], [[2026-10-09-yiayiameatballs-etairika-emails-update-2026-11-02]], [[2026-11-02-asana-yiayia-dt-apostoli]]).
+- Στις 2026-12-04: **Loyalty App** — η παρουσίαση οθονών στάλθηκε 2026-12-01 08:33 (Βασιλική)· η Μαρία: «Είναι φανταστικό!»· ανοιχτά: **τιμές + μοντέλα display οθονών από τον Δήμο** (υπόσχεση 2026-12-01), σύνδεση με Comnet (POS), πόντοι ανά πιάτο (Κώστας) ([[2026-12-01-yiayia-loyalty-app-drouza-erotiseis]], [[2026-12-04-weekly-report-data]]).
+- Sticker «Υιάγια Umami»: η Μαρία «όλα ΤΕΛΕΙΑ» + διόρθωση (μπιλάκι κολιέ) 2026-12-01 → εκτυπωτικό αρχείο στάλθηκε 2026-12-03 ([[2026-12-01-umami-stickers-xmas-profile]], [[2026-12-03-mikra-threads]]).
+- Σε αναμονή απόφασης πελάτη: Christmas campaign 2026 (από τη συνάντηση 2026-11-24), monthly report Οκτ–Νοε (2026-11-25), μοντάζ Τέλος Πάγγων (2026-11-17) ([[2026-11-20-yiayia-synantisi-christmas-campaign-update-2026-11-24]], [[2026-11-25-yiayia-monthly-report-oct-nov]]).
+- Packaging NAK: σακουλάκια + χαρτοπετσέτες σε παραγγελία από 2026-11-18 (παράδοση ασαφής)· εκκρεμούν βεζετάλ, τσάντα, μπωλ ([[2026-11-18-yiayia-nak-xartopetseta-paraggelia]], [[2026-11-17-yiayia-ektypomena-mpol-nak]]).
+- Τεχνικά/Δήμος: Meta ad account Yiayia Food Hugs disabled από 2026-11-10· login εταιρικών email (από 2026-10-31)· online menu (Asana έως 2026-11-27)· Cloudflare: bot traffic στο yiayiameatballs.gr 83% στις 2026-11-30 (συνήθως 61%) ([[2026-11-10-meta-yiayia-ad-account-plirwmi]], [[2026-10-09-yiayiameatballs-etairika-emails-update-2026-11-02]], [[2026-12-03-admin-eidopoiiseis]]).
 
 ## Ανοιχτά & επόμενα βήματα
-- [ ] Τιμές + μοντέλα display οθονών (μέσω εταιρείας audiovisual) → Μαρία Δρούζα — Δήμος — υπόσχεση 2026-12-01 ([[2026-12-01-yiayia-loyalty-app-drouza-erotiseis]])
-- [ ] Σύνδεση loyalty app με Comnet (POS) — έλεγχος ([[2026-12-01-yiayia-loyalty-app-drouza-erotiseis]])
-- [ ] Διόρθωση sticker Umami (μπιλάκι κολιέ γιαγιάς) + επιλογή — Μαριάννα/Βασιλική ([[2026-12-01-umami-stickers-xmas-profile]])
-- [ ] Αποστολή παρουσίασης loyalty app (οθόνες) στη Yiayia — Βασιλική — **1/12 πρωί** ([[2026-12-01-yiayia-loyalty-app-presentation]])
+**Τρέχοντα (στις 2026-12-04)**
+- [ ] Τιμές + μοντέλα display οθονών (μέσω εταιρείας audiovisual) → Μαρία Δρούζα — Δήμος — υπόσχεση 2026-12-01, δεν φαίνεται ως 2026-12-04 ([[2026-12-01-yiayia-loyalty-app-drouza-erotiseis]], [[2026-12-04-weekly-report-data]])
+- [ ] Σύνδεση loyalty app με Comnet (POS) — έλεγχος — GROW ([[2026-12-01-yiayia-loyalty-app-drouza-erotiseis]])
+- [ ] Πόντοι ανά πιάτο για το loyalty — Κώστας Τζεβελέκος ([[2026-12-01-yiayia-loyalty-app-drouza-erotiseis]])
+- [ ] Native builds loyalty app (repo grow-loyalty, «eas/yiayia») απέτυχαν 2026-11-30/12-01 — έλεγχος — Δήμος ([[2026-12-01-yiayia-loyalty-app-presentation]])
+- [ ] Cloudflare: αύξηση bot traffic στο yiayiameatballs.gr (83% 2026-11-30) — απόφαση για Bot Report / Super Bot Fight Mode (Pro plan) — Δήμος ([[2026-12-03-admin-eidopoiiseis]])
+- [x] ✓ 2026-12-03 10:50 Διόρθωση sticker Umami (μπιλάκι κολιέ γιαγιάς) + εκτυπωτικό αρχείο → Μαρία (cc Τζεβελέκος) — Βασιλική/Μαριάννα (επιλογή σχεδίου από τη Μαρία: ασαφής) ([[2026-12-01-umami-stickers-xmas-profile]], [[2026-12-03-mikra-threads]])
+- [x] ✓ 2026-12-01 08:33 Αποστολή παρουσίασης loyalty app (οθόνες) στη Yiayia — Βασιλική ([[2026-12-01-yiayia-loyalty-app-presentation]], [[2026-12-01-yiayia-loyalty-app-drouza-erotiseis]])
+- [x] ✓ 2026-12-01 10:27 Απαντήσεις Δήμου στα ερωτήματα loyalty (ξεχωριστοί κωδικοί ταμιών, Wolt/efood ναι αν ο πελάτης έχει το app) ([[2026-12-01-yiayia-loyalty-app-drouza-erotiseis]])
+
 **Τρέχοντα (στις 2026-11-27)**
-- [ ] Έλεγχος αυτοκόλλητου «Υιάγια Umami» + ανανεωμένων εκτυπωτικών πριν σταλούν — Μαρία/Τζεβελέκος — από 2026-11-25 12:23 ([[2026-11-13-yiayia-take-away-menu-allages-timon-update-2026-11-26]])
+- [ ] Έλεγχος αυτοκόλλητου «Υιάγια Umami» + ανανεωμένων εκτυπωτικών πριν σταλούν — Μαρία/Τζεβελέκος — από 2026-11-25 12:23 (2026-12-01 «όλα ΤΕΛΕΙΑ» στις προτάσεις sticker· εκτυπωτικό 2026-12-03· τελική έγκριση: ασαφής) ([[2026-11-13-yiayia-take-away-menu-allages-timon-update-2026-11-26]], [[2026-12-01-umami-stickers-xmas-profile]])
 - [ ] Ενημέρωση online menu — Δήμος (Asana) — έως 2026-11-27 (αν έγινε: ασαφές) ([[2026-11-27]])
 - [ ] Απόφαση/feedback για την πρόταση Christmas campaign 2026 — Μαρία Δρούζα — μετά τη συνάντηση 2026-11-24 ([[2026-11-20-yiayia-synantisi-christmas-campaign-update-2026-11-24]])
 - [ ] Σχόλια στο monthly report Οκτ–Νοε — πελάτης — από 2026-11-25 ([[2026-11-25-yiayia-monthly-report-oct-nov]])
@@ -121,7 +125,8 @@ updated: 2026-12-02
 - 2026-10-20: κατηγορία μενού «Meatballs on Pasta»· το μενού διανομής δεν τυπώνεται· μουσική game «videogames music 8bit sick robot» (2η επιλογή «8-bit arcade»)· τα βίντεο των creators μένουν ως repost/UGC στο TikTok ([[2026-10-20-yiayia-website-new-version]]).
 
 ## Χρονολόγιο
-- 2026-12-01 — Παρουσίαση Loyalty App στάλθηκε· Μαρία ενθουσιασμένη, ερωτήσεις· Δήμος: «Μόλις έχω τιμές και μοντέλα [οθονών] σας τα προωθώ» ([[2026-12-01-yiayia-loyalty-app-drouza-erotiseis]]).
+- 2026-12-03 — Εκτυπωτικό αρχείο sticker «Υιάγια Umami» → Μαρία (Βασιλική 10:50) ([[2026-12-03-mikra-threads]]). Cloudflare (2026-12-02): bot traffic 83% στις 2026-11-30 ([[2026-12-03-admin-eidopoiiseis]]).
+- 2026-12-01 — Παρουσίαση Loyalty App στάλθηκε· Μαρία ενθουσιασμένη, ερωτήσεις (κωδικοί ταμιών, Wolt/efood, Comnet, display οθόνες· το επόμενο κατάστημα θα έχει καθιστό + take out)· Δήμος: «Μόλις έχω τιμές και μοντέλα [οθονών] σας τα προωθώ» ([[2026-12-01-yiayia-loyalty-app-drouza-erotiseis]]).
 - 2026-12-01 — Stickers Umami: «όλα ΤΕΛΕΙΑ», μικρή διόρθωση ([[2026-12-01-umami-stickers-xmas-profile]]).
 - **2026-12-01** — Δήμος → Βασιλική: «στείλ' το το πρωί (✓ στάλθηκε 1/12 08:33)» — PDF οθόνες loyalty app ([[2026-12-01-yiayia-loyalty-app-presentation]]).
 - **2026-11-26** — KNACK Studio: τιμολόγιο Yiayia ([[2026-11-26-knack-timologia-yiayia-antemisaris]]). Asana (Δήμος): «ενημέρωση online menu» λήγει 27/11.
@@ -183,4 +188,7 @@ updated: 2026-12-02
 - Η Μαρία ζητά επανειλημμένα πιο απλά/σύντομα video (απόρριψη «κριντζ» 2026-11-02, κοπές εισαγωγής/ατάκες 2026-11-16) ([[2026-11-02-yiayia-creators-telospaggon-lagoudis]], [[2026-11-02-yiayia-creators-telospaggon-lagoudis-update-2026-11-17]]).
 - Ο [[kostas-tzevelekos]] κλείνει γρήγορα και πρακτικά: απάντησε σε 2 λεπτά («τα έχουμε δει, είναι ΟΚ») και αποφάσισε μόνος την εκτύπωση στο δικό τους τυπογραφείο, χωρίς προσφορές GROW (2026-11-25)· η [[maria-drouza]] προσέχει τη διατύπωση πιάτων («Unagi» = χέλι → «Υιάγια Umami») ([[2026-11-13-yiayia-take-away-menu-allages-timon-update-2026-11-26]]).
 - NAK: η συνεννόηση γίνεται τηλεφωνικά και επιβεβαιώνεται γραπτώς («όπως είπαμε και τηλεφωνικά»)· η Βασιλική ζήτησε στο εξής όλες τις μακέτες σε ανοιχτό PDF ([[2026-11-09-yiayia-meta-nak-timologio-update-2026-11-19]], [[2026-11-17-yiayia-ektypomena-mpol-nak]]).
+- **Loyalty app — ποιος κοιτά τι (2026-12-01):** η Μαρία ρωτά λειτουργικά (κωδικοί ταμιών, Wolt/efood, οθόνες) και αναθέτει στον Κώστα τα νούμερα (πόντοι ανά πιάτο) και τον έλεγχο με την Comnet· απάντησε 1,5 ώρα μετά την αποστολή ([[2026-12-01-yiayia-loyalty-app-drouza-erotiseis]]).
+- **Ενθουσιώδης, γρήγορη έγκριση στα δημιουργικά** («Είναι φανταστικό!», «όλα ΤΕΛΕΙΑ!!!! Γελάω πολύ με το καράτε κιντ») αλλά πάντα με μία λεπτομέρεια προς διόρθωση (μπιλάκι κολιέ) ([[2026-12-01-umami-stickers-xmas-profile]], [[2026-12-01-yiayia-loyalty-app-drouza-erotiseis]]).
+- **Επέκταση:** το επόμενο κατάστημα θα έχει καθιστό + take out (Μαρία, 2026-12-01) ([[2026-12-01-yiayia-loyalty-app-drouza-erotiseis]]).
 - Ο Δήμος είχε υποσχεθεί το site «πριν φύγει ο μήνας» (Αύγουστος 2026) ([[2026-08-12-yiayia-updated-website-pdf]])· η «νέα έκδοση» ανέβηκε 2026-10-17 ([[2026-10-20-yiayia-website-new-version]]). Αν υπήρξε ενδιάμεση live έκδοση: ασαφές.

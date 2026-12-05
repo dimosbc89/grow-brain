@@ -1,7 +1,7 @@
 ---
 type: knowledge
 title: "Μνήμη τιμών"
-updated: 2026-12-03
+updated: 2026-12-05
 ---
 # Μνήμη τιμών
 > Τι προσφέραμε, τι έγινε δεκτό, τι χρεώνουν οι vendors. Μόνο αριθμοί από πηγές. Γράφεται από την εβδομαδιαία σύνθεση.
@@ -22,18 +22,25 @@ _Min–max από τις γραμμές του [[prices]] ως 2026-11-30 (μη�
 ## Προσφορές GROW
 | Ημ/νία | Πελάτης | Υπηρεσία | Τιμή | Αποτέλεσμα | Πηγή |
 |---|---|---|---|---|---|
-| 2026-11-24/27 | [[booking-app]] | 6 προσφορές studios (Breathe 24/11 · AM Pilates/Μαύρου basic χωρίς online πληρωμή 25/11 · [[roppas-studio]] 25/11 · Αθανασία basic + Bosoultherapy 26/11 · Εμμανουέλα MUA με/χωρίς online πληρωμή 27/11) | ασαφές (μόνο PDF/pptx) | αναμονή — 0 απαντήσεις έως 27/11 | [[2026-11-24-booking-app-breathe-studio-prosfora]], [[2026-11-25-booking-app-am-pilates-prosfora]], [[2026-11-26-booking-app-prosfores-marina]], [[2026-11-27-booking-app-emmanouela-prosfora-melikidis]] |
-| 2026-11-25 | [[kyknos]] | 14 reels & photos «Content Kyknos» + 8 «George & Kyknos» (χώρος, crew, σκηνοθεσία, post, food styling· χωρίς υλικά) | ασαφές (PDF) | αναμονή | [[2026-11-23-kyknos-new-content-prosfora-update-2026-11-26]] |
+| 2026-12-04 | [[hotelbrain]] Academy | Τιμολόγιο προκαταβολής 50% #1368 (επανασχεδιασμός website) | 50% του 1.150 € = 575 € + ΦΠΑ (κατά την εντολή Δήμου· ποσό τιμολογίου μόνο στο PDF) | στάλθηκε 2026-12-04 | [[2026-12-04-hotelbrain-academy-prokatavoli]] |
+| 2026-12-01 | [[greenmart-antemisaris]] | Τιμολόγιο + καρτέλα πελάτη (αντικείμενο τιμολογίου ασαφές) | υπόλοιπο **14.266,20 €** | ανοιχτό | [[2026-12-01-antemisaris-timologio-gastronomos]] |
+| 2026-12-01 | [[global-foods]] (+ Unique) | Τιμολόγια + καρτέλες Νοεμβρίου · τιμολόγιο χορηγίας podcast (Global) | ασαφές (PDF) | στάλθηκαν· ανανεωμένη καρτέλα Unique 3/12 | [[2026-12-01-globalfoods-rummo-profile-timologia]], [[2026-12-03-mikra-threads]] |
+| 2026-12-01 | [[tsu-pies]] / [[grandpas]] | Τιμολόγια 3 μηνών συνεργασίας («δεν έχουμε λάβει κάποια πληρωμή») | ασαφές | 1η πληρωμή ~2026-12-02 («ένα τιμολόγιο από κάθε εταιρεία», ποσά ασαφή)· νέα «μέσα στις επόμενες μέρες» | [[2026-12-01-tsupies-plano-apopliromis]], [[2026-12-01-tsupies-plano-apopliromis-update-2026-12-03]] |
+| 2026-11-28 | [[marketing-coach-cy]] (Petros) | Website κρατήσεων (Κύπρος) / Airbnb Wholesale package | ασαφές (PDF) | αναμονή | [[2026-11-28-marketing-coach-airbnb-wholesale-offer]] |
+| 2026-10-01 | πελάτης ασαφής ([[grow-360-ltd]], Revolut) | Τιμολόγιο GRGL-2 | 750 € | ✓ εξοφλήθηκε 2026-12-02 (πληρωτής ασαφής) | [[2026-12-03-admin-eidopoiiseis]] |
+| ασαφές | [[krema-gelato]] | Τιμολόγιο 1309 | ασαφές | ✓ εξοφλήθηκε 2026-11-30· ζητούν ενδοκοινοτικά 11/2026 | [[2026-12-02-omada-routines]] |
+| 2026-11-24/27 | [[booking-app]] | 6 προσφορές studios (Breathe 24/11 · AM Pilates/Μαύρου basic χωρίς online πληρωμή 25/11 · [[roppas-studio]] 25/11 · Αθανασία basic + Bosoultherapy 26/11 · Εμμανουέλα MUA με/χωρίς online πληρωμή 27/11) | ασαφές (μόνο PDF/pptx) | αναμονή — 0/6 υπογραφές έως 2026-12-04· [[roppas-studio]]: θέλει demo προγράμματος ημέρας, κόστος από 7/12 | [[2026-11-24-booking-app-breathe-studio-prosfora]], [[2026-11-20-booking-app-roppas-studio-pilates-update-2026-12-04]], [[2026-12-04-weekly-report-data]], [[2026-11-25-booking-app-am-pilates-prosfora]], [[2026-11-26-booking-app-prosfores-marina]], [[2026-11-27-booking-app-emmanouela-prosfora-melikidis]] |
+| 2026-11-25 | [[kyknos]] | 14 reels & photos «Content Kyknos» + 8 «George & Kyknos» (χώρος, crew, σκηνοθεσία, post, food styling· χωρίς υλικά) | ασαφές (PDF) | ✓ 2026-11-30 («Είμαστε σύμφωνοι με την προσφορά σου»)· brief με attp | [[2026-11-23-kyknos-new-content-prosfora-update-2026-11-26]], [[2026-11-23-kyknos-new-content-prosfora-update-2026-12-01]] |
 | 2026-11-26 | [[tandem-concept]] opening | Catering [[barbaggio]] πακέτα C/D με έκπτωση | 420 € (από 455) · 500 € (από 535) + ΦΠΑ — περιθώριο GROW ασαφές | αναμονή Tandem | [[2026-11-26-tandem-opening-quotations]] |
 | 2026-11-25 | [[dominos]] | Hospitality Jam (8+1 είχαν πάρει άλλοι· εναλλακτικά The Chef's Choice / Signature Episode) | ασαφές | ❌ 2026-11-25 | [[2026-10-19-hospitality-jam-dominos-update-2026-11-26]] |
 | 2026-08-08 | [[localift]] | Mobile app iOS/Android | ασαφές (PDF) | ❌ 2026-11-24 (άλλος πάροχος, ~3,5 μήνες μετά) | [[2026-09-11-localift-app-misendou-proposal-update-2026-11-25]] |
 | 2026-09-11 | [[interoptics]] | Εταιρικό video | 250 € | ✓ 2026-09-14 · τιμολογήθηκε 2026-11-09 | [[2026-10-19-interoptics-etairiko-video-synedria]], [[2026-10-19-interoptics-etairiko-video-synedria-update-2026-11-10]] |
-| 2026-11-18 | [[hotelbrain]] | HotelBrain Academy website (νέο site) | **1.150 € + ΦΠΑ** (αναθεώρηση μετά από τηλέφωνο· αρχική 2026-11-11 μόνο σε PDF) | ✓ αποδοχή 2026-11-20 ([[2026-11-11-hotelbrain-academy-prosfora-update-2026-11-20]]) | [[2026-11-11-hotelbrain-academy-prosfora-update-2026-11-19]] |
+| 2026-11-18 | [[hotelbrain]] | HotelBrain Academy website (νέο site) | **1.150 € + ΦΠΑ** (αναθεώρηση μετά από τηλέφωνο· αρχική 2026-11-11 μόνο σε PDF) | ✓ αποδοχή 2026-11-20 ([[2026-11-11-hotelbrain-academy-prosfora-update-2026-11-20]])· 6 προτάσεις αρχικής 2026-12-03· προκαταβολή 50% #1368 2026-12-04 | [[2026-11-11-hotelbrain-academy-prosfora-update-2026-11-19]] |
 | 2026-11-20 | [[divino]] | Rejection fee για πλήρη σχεδιαστική πρόταση περιπτέρου HORECA 2027 πριν την ανάθεση (αφαιρείται από το agency fee αν προχωρήσει) | **1.000 € + ΦΠΑ** | αναμονή | [[2026-11-11-divino-horeca-2027-prosfora-periptero-update-2026-11-20]] |
-| 2026-11-18 | [[hotelbrain]] | Social media HotelBrain Collection | ασαφές (μόνο PDF) | αναμονή | [[2026-11-18-hotelbrain-social-media-prosfora]] |
+| 2026-11-18 | [[hotelbrain]] | Social media HotelBrain Collection (GHH, ANAYIA, Mr & Mrs White, September) | ασαφές (μόνο PDF) | ✓ 2026-12-01 (Νίκη «Είμαστε σύμφωνοι»· Πάνος: «παρουσίαση πρώτα, μετά υπογραφή»)· συμφωνητικό στάλθηκε 2026-12-03, υπογραφή εκκρεμεί | [[2026-11-18-hotelbrain-social-media-prosfora]], [[2026-11-24-hotelbrain-updates-niki-update-2026-12-02]], [[2026-12-03-hotelbrain-protaseis-symvasi]] |
 | 2026-11-19 | [[enoteca]] | Εκτυπώσεις — Α' (Epilogi): 30 EN μενού / 50 GR μενού / 50 φάκελοι / 30 κατάλογοι κρασιών | 70 / 115 / 140 / 100 € + ΦΠΑ (425 €) — κόστος 353 € (~+20%) | ⚠️ διορθώθηκε 16:20 σε 58/95/115/85 € (= κόστος) | [[2026-11-13-enoteca-prosfora-entypon-epilogi-printkong-update-2026-11-20]], [[2026-11-19-enoteca-orthi-epanalipsi-prosfora-ektypotikon]] |
 | 2026-11-19 | [[enoteca]] | Εκτυπώσεις — Β' (💭 Print Kong): 80 μενού / 30 κατάλογοι / 50 φάκελοι, 250–300 gr velvet | 280 / 200 / 170 € + ΦΠΑ (650 €) — κόστος 560 € (~+16%) | ⚠️ ξαναστάλθηκε 17:21 σε 240/170/150 € (= κόστος) | [[2026-11-13-enoteca-prosfora-entypon-epilogi-printkong-update-2026-11-20]], [[2026-11-19-enoteca-prosfora-ektypotika-neou-menu]] |
-| 2026-11-19 | [[global-foods]] | The Hospitality Jam — χορηγία 8+1 επεισοδίων (πρόταση 2026-11-11) | 8.000 € (ΦΠΑ ασαφές) | συμφωνητικό για υπογραφή («όπως το συνεννοηθήκαμε») | [[2026-11-10-globalfoods-podcast-georgiadis-protasi-update-2026-11-20]] |
+| 2026-11-19 | [[global-foods]] | The Hospitality Jam — χορηγία 8+1 επεισοδίων (πρόταση 2026-11-11) | 8.000 € (ΦΠΑ ασαφές) | συμφωνητικό για υπογραφή («όπως το συνεννοηθήκαμε»)· τιμολόγιο χορηγίας podcast στάλθηκε 2026-12-01 (ποσό ασαφές — [[2026-12-01-globalfoods-rummo-profile-timologia]]) | [[2026-11-10-globalfoods-podcast-georgiadis-protasi-update-2026-11-20]] |
 | 2026-10-30 | [[greenmart-antemisaris]] | Εκθεσιακό περίπτερο XENIA 2026 (με Video Wall) | **19.000 €** (πέρυσι 10.400 € χωρίς Video Wall, μικρότερο) | ⚠️ ρητή γραπτή έγκριση δεν φαίνεται (από 2026-11-02) | [[2026-10-23-antemisaris-xenia-periptero-protaseis-update-2026-11-03]] |
 | 2026-11-06 | [[greenmart-antemisaris]] | Εταιρική παρουσίαση 1.000 / 2.000 / 5.000 τμχ · τρίπτυχο 2.500 / 5.000 τμχ | 2.900 / 4.200 / 7.900 € · 400 / 490 € + ΦΠΑ | ✓ προχώρησε (εκτύπωση Print Kong) | [[2026-11-06-antemisaris-parousiasi-tryptyxo-egkrisi]] |
 | 2026-11-12 | [[hotelbrain]] | Daily offsite backup στον νέο server | +250 €/έτος | ασαφές | [[2026-11-03-hotelbrain-new-server-update-2026-11-13]] |
@@ -48,10 +55,17 @@ _Min–max από τις γραμμές του [[prices]] ως 2026-11-30 (μη�
 ## Κόστη vendors
 | Ημ/νία | Vendor | Τι | Τιμή | Για | Πηγή |
 |---|---|---|---|---|---|
-| 2026-12-03 | FASTPATH | Special Managed Services cloud.growagency.online (μήνας) + Plesk License VPS | 387,50 € + 22,00 € = 409,50 € + ΦΠΑ (507,78 €)/μήνα | GROW hosting | [[2026-12-03-admin-eidopoiiseis]] |
-| 2026-12-02 | Your Company Formations | Director's Service Address £28 · Mail Forwarding £98 · Premium Company Filing £128 (12 μήνες) | £254 + VAT (£304,80)/έτος | [[grow-360-ltd]] | [[2026-12-03-admin-eidopoiiseis]] |
+| 2026-12-02/04 | [[dimitris-georgiadis]] (ΤΠΥ από Ask Office 4/12) | Συμφωνητικό χορηγίας Global Foods (Grow ↔ Γεωργιάδης) + τιμολόγιο | ασαφές (PDF) | [[global-foods]] | [[2026-12-02-georgiadis-symfonitiko-xorigias-globalfoods]], [[2026-12-04-mikra-apogevma]] |
+| 2026-12-02 | Meta (ads πελάτη) | Απόδειξη λογαριασμού «Ermou 18», 2/11–1/12 | 204,72 € | πελάτης ασαφής | [[2026-12-02-admin-eidopoiiseis]] |
+| 2026-12-01 | [[metalease]] | Μίσθωμα Σ1495 — τιμολόγιο 9069 (πληρωμή 2026-12-02) | 71,85 € | GROW | [[2026-12-02-admin-eidopoiiseis]] |
+| 2026-12-01 | Apify | Υπέρβαση prepaid πλάνου $199 — επιπλέον χρέωση | ασαφές | GROW | [[2026-12-02-admin-eidopoiiseis]] |
+| 2026-11-30 | Fratelli | Τελικές τιμές δοκιμαστικής: κωδικός 1 · κωδικός 2 · ψηφιακή εκτύπωση (30 τμχ· παράδοση 10–15 εργάσιμες, προκαταβολή 30%, ελάχιστο 500 € καθαρά) | 7,50 €/τμχ + ΦΠΑ · 8,77→9,50 € · 4,00 €/τμχ | [[oggi-gelato]] | [[2026-11-17-tshirts-prosfores-fratelli-printkong-update-2026-12-02]] |
+| 2026-11-28/29 | Meta (ads πελάτη) | Απόδειξη ads [[overoll]] 28–29/11 | 59,35 € | [[overoll]] | [[2026-11-30-admin-eidopoiiseis]] |
+| 2025-10 (ξανά 2026-11-27) | GoodWork | Πρόταση περιπτέρου Αντεμισάρη XENIA 2025 | 15.500 € / 16.700 € + ΦΠΑ — ❌ 2025-10-22 Δέσποινα «εκτός budget» | [[greenmart-antemisaris]] | [[2026-11-27-goodwork-parousiasi-despina]] |
+| 2026-12-03 | FASTPATH | Special Managed Services cloud.growagency.online (μήνας) + Plesk License VPS | 387,50 € + 22,00 € = 409,50 € + ΦΠΑ (507,78 €)/μήνα — #62689 ληξιπρόθεσμο (λήξη 1/12, διακοπή αν δεν πληρωθεί εντός 5 ημερών) | GROW hosting | [[2026-12-03-admin-eidopoiiseis]] |
+| 2026-12-02 | Your Company Formations | Director's Service Address £28 · Mail Forwarding £98 · Premium Company Filing £128 (12 μήνες) | £254 + VAT (£304,80)/έτος — η χρέωση κάρτας 10/11 απέτυχε, υπηρεσίες σε αναστολή | [[grow-360-ltd]] | [[2026-12-03-admin-eidopoiiseis]], [[2026-12-04-grow360-statutory-letter]] |
 | 2026-12-01 | MyVenue | Ετήσια καταχώρηση χώρου (με έκπτωση, ίδια στις ανανεώσεις)· προνομιακές θέσεις 5–8: 700 €/έτος ή 400 €/εξάμηνο, 9–12: 600 €, 13–16: 500 € (1–4: 900 €, μη διαθέσιμες) | 210 € + ΦΠΑ/έτος | [[knack-and-snack]] | [[2026-11-17-knack-follow-up-next-steps-update-2026-12-02]] |
-| 2026-12-01 | Fratelli | T-shirt option 1 + ψηφιακή εκτύπωση, 20 τμχ (δοκιμαστική, κάτω από ελάχιστο 500 €) — ⚠️ Fratelli 30/11: 7,50 €/τμχ + 4,00 € εκτύπωση | 6,50 + 4,00 = 10,50 €/τμχ (κατά Δέσποινα) | [[oggi-gelato]] | [[2026-11-17-tshirts-prosfores-fratelli-printkong-update-2026-12-02]] |
+| 2026-12-01 | Fratelli | T-shirt option 1 + ψηφιακή εκτύπωση, 20 τμχ (δοκιμαστική, κάτω από ελάχιστο 500 €) — ⚠️ Fratelli 30/11: 7,50 €/τμχ + 4,00 € εκτύπωση | 6,50 + 4,00 = 10,50 €/τμχ (κατά Δέσποινα· εντολή «OC-Grow x Oggi» δεκτή κατ' εξαίρεση κάτω από 500 €· τιμολόγηση απευθείας Oggi· κατάθεση 2026-12-03, ποσό ασαφές) | [[oggi-gelato]] | [[2026-11-17-tshirts-prosfores-fratelli-printkong-update-2026-12-02]], [[2026-12-03-mikra-threads]] |
 | 2026-11-24 | Rodopou & Beyond | «The Rooftop Edit» pop-up (Σάββατα Δεκ.) | 0 € (δωρεάν συμμετοχή) | [[tandem-concept]] | [[2026-11-24-tandem-rooftop-edit-popup-hilton]] |
 | 2026-11-24 | [[wrapp]] | Ενεργοποίηση λογαριασμού ανά studio (πληρώνει το studio με κάρτα)· όρια παραστατικών Lite 6.000 / Core 18.000 / Plus 200.000 | 0 € | [[booking-app]] | [[2026-11-24-wrapp-mydata-partners-api-studios]] |
 | 2026-10-16 (ξανά 25/11) | Print Kong | Stand κοπτικό / απλό · 25–30 αυτοκόλλητα | 30 € / 25 € + ΦΠΑ/τμχ · 45 € + ΦΠΑ — ⚠️ η παραγγελία 25/11 γράφει 50 € και κοπτικά | [[barbaggio]] | [[2026-11-25-barbaggio-plexi-stickers-print-kong]] |
@@ -99,10 +113,13 @@ _Min–max από τις γραμμές του [[prices]] ως 2026-11-30 (μη�
 ## Ad spend GROW (Meta)
 | Εβδομάδα | Καμπάνια | Δαπάνη | Leads | €/lead | Πηγή |
 |---|---|---|---|---|---|
+| 30/11–4/12 | Expo Stands GR | 86,21 € | 7 | 12,32 | [[2026-12-04-weekly-report-data]] |
+| 30/11–4/12 | Booking Reels GR (PAUSED 4/12) | 115,69 € | 5 | 23,14 | [[2026-12-04-weekly-report-data]] |
+| 30/11–4/12 | **Σύνολο** | 201,90 € | 12 | 16,83 | [[2026-12-04-weekly-report-data]] |
+| 23–27/11 | Booking Reels GR | 95,85 € | 5 | 19,17 | [[2026-11-27-weekly-report-data]] |
+| 23–27/11 | Booking Reels UK (paused 27/11) | 91,38 € | 6 | 15,23 | [[2026-11-27-weekly-report-data]] |
+| 23–27/11 | Expo Stands GR | 88,90 € | 6 | 14,82 | [[2026-11-27-weekly-report-data]] |
 | 16–20/11 | Booking Reels GR | 89,50 € | 12 | 7,46 | [[2026-11-20-weekly-report-data]] |
 | 16–20/11 | Booking Reels UK | 92,24 € | 8 | 11,53 | [[2026-11-20-weekly-report-data]] |
 | 16–20/11 | Expo Stands GR | 84,02 € | 4 | 21,01 | [[2026-11-20-weekly-report-data]] |
 | 16–20/11 | Booking Apps GR (paused) | 45,49 € | 5 | 9,10 | [[2026-11-20-weekly-report-data]] |
-| 23–27/11 | Booking Reels GR | 95,85 € | 5 | 19,17 | [[2026-11-27-weekly-report-data]] |
-| 23–27/11 | Booking Reels UK (paused 27/11) | 91,38 € | 6 | 15,23 | [[2026-11-27-weekly-report-data]] |
-| 23–27/11 | Expo Stands GR | 88,90 € | 6 | 14,82 | [[2026-11-27-weekly-report-data]] |

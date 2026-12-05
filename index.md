@@ -7,7 +7,7 @@ updated: 2026-12-01
 
 > Όλες οι σελίδες του εγκεφάλου. Ξεκίνα από [[attention]] και [[rules]]. Ενημερώνεται σε κάθε ingest.
 
-## Πελάτες (61)
+## Πελάτες (62)
 - [[academicals-foxacademy|Academicals / Fox Academy]] · _ενεργός_ — Δύο brands, Academicals και Fox Academy, με κοινή πλευρά πελάτη (Όμηρος, Αλεξ). Η GROW τρέχει Google Ads και για τα δύο και φιλοξενεί τα websites και…
 - [[agape|Agape]] · _ενεργός_ — Πελάτης της GROW με project στο Asana από 2026-03-13: branding (εφαρμογές, ταμπέλα, business card), airbnb brochure, wine video, ad campaigns και ιδέε…
 - [[alerta|Alerta (alerta-app.net)]] · _σε αναμονή_ — Mobile app για την οποία η GROW σχεδίασε onboarding 5 οθονών και paywall redesign.
@@ -71,7 +71,7 @@ updated: 2026-12-01
 - [[yourclima|Yourclima]] · _ενεργός_ — Πελάτης της GROW για εταιρικά email/hosting στο yourclima.com· επαφές ο christos-tsamis και ο manolis-kalomoiris.
 - [[brewhub|Brewhub]] · _ενεργός_ — Coffee shop (Brewhub Athens, Βασίλης Ζιούπας)· η GROW έφτιαξε Christmas creatives (cup, stickers) τον Νοέμβριο 2026.
 
-## Leads (32)
+## Leads (36)
 - [[gossip-nails|Gossip Nail Cosmetics]] · _prospect_ — περίπτερο ~20 τ.μ. για Beauty @ MEC Παιανίας (φθινόπωρο 2027)· ζητά ενδεικτικό κόστος (2026-12-01).
 - [[nikolaou-periptero|κ. Νικολάου — περίπτερο]] · _prospect_ — εκθεσιακό περίπτερο, στοιχεία έκθεσης ασαφή· η Μαρίνα έστειλε υλικό 2026-12-02.
 - [[greenfence|GreenFence]] · _prospect_ — εκθεσιακό περίπτερο· Expo Booth call 2026-12-08 11:00 (Μαρίνα).
@@ -109,7 +109,7 @@ updated: 2026-12-01
 - [[salesforce|Salesforce (events Ελλάδα)]] · _prospect_ — Παλιός πελάτης events (2023)· στις 2026-10-21 η Sourcing επανήλθε με νέα ανάγκη για local event agency.
 - [[roppas-studio|Ρόππας — studio personal training & pilates]] · _prospect_ — Studio PT & pilates reformer (7 άτομα, 2 χώροι), απάντησε στο outreach του booking-app 2026-11-20.
 
-## Projects & υπηρεσίες (8)
+## Projects & υπηρεσίες (9)
 - [[ai-workshops|Εσωτερικά workshops ομάδας (AI & Social)]] — Εκπαιδευτικά workshops που κάνει ο Δήμος στην ομάδα της grow-agency (Social Media 2026, AI). Τα παρουσιαστικά μοιράζονται στο προσωπικό.
 - [[content-system|content-system (Claude Skill για visual content)]] — Claude Skill του Δήμου που οργανώνει την παραγωγή visual content ανά πελάτη της GROW μέσα από τα AI εργαλεία του.
 - [[ekthesiaka-periptera|Εκθεσιακά περίπτερα (booth design & build)]] — Γραμμή υπηρεσιών της GROW για σχεδιασμό και κατασκευή custom εκθεσιακών περιπτέρων, μαζί με περιφερειακές υπηρεσίες. Εδώ συγκεντρώνονται όλοι οι πελάτ…
@@ -120,7 +120,7 @@ updated: 2026-12-01
 - [[tagora|Tagora (Google CSS)]] — Υπηρεσία σύγκρισης τιμών της GROW στο πρόγραμμα CSS της Google· σε φάση onboarding καταστημάτων (από 2026-11-03).
 - [[pricespot|PriceSpot.gr (Google CSS)]] — Ιδέα δικού project του Δήμου: δίγλωσσο Google CSS partner site με white-label μεταπώληση σε agencies.
 
-## Ομάδα GROW (11)
+## Ομάδα GROW (12)
 - [[despina-velissariou|Δέσποινα Βελισσαρίου]] — Senior Account Manager της GROW. Τρέχει events, χορηγίες (hellenic-heritage-evolution, rejuv-collective-solace), influencers και το e-shop της tandem-…
 - [[dimos-founder|Δήμος (Δημοσθένης Χρυσανθόπουλος)]] — Ιδρυτής της grow-agency· dimos@growagency.online. Αυτός ο εγκέφαλος είναι δικός του.
 - [[fotini|Φωτεινή (fotini@)]] — Μέλος της ομάδας GROW με email fotini@growagency.online. Ο ρόλος της είναι ασαφής· έχει πάρει RAW φωτογραφίες και brief περιπτέρου.
@@ -200,7 +200,7 @@ updated: 2026-12-01
 - [[xenia-katsioula|Ξένια Κατσιούλα]] · _ενεργός_ — Καθημερινή, καταχωρίσεις Greenmart/Antemisaris.
 - [[panagiotis-kizeridis|Παναγιώτης Κυζερίδης]] · _ενεργός_ — Greenmart/Antemisaris, εγκρίνει social posts.
 
-## Συνεργάτες & πάροχοι (23)
+## Συνεργάτες & πάροχοι (24)
 - [[neon-arrow|Neon Arrow]] — Εκτυπώσεις/plexi/αυτοκόλλητα· plexi + αυτοκόλλητα τοίχου για το περίπτερο XENIA της greenmart-antemisaris (430 € + ΦΠΑ, τοποθέτηση 2026-11-19).
 - [[biz-courier|BIZ Courier & Logistics]] — Courier και 3PL (αποθήκη/WMS) που έχει επιλέξει η tandem-concept. Η GROW συνδέει το WooCommerce e-shop της Tandem με τη BIZ μέσω API / BIZ LiNK και ετ…
 - [[cretaforce|CretaForce]] — Registrar και πάροχος domains/hosting. Εκεί η GROW κρατά domains πελατών, όπως το pharmacypan.gr και το argyroplastics.gr.
@@ -272,8 +272,9 @@ updated: 2026-12-01
 - [[reminders]] — υπενθυμίσεις του Δήμου (R-ids)· τις κυνηγά ο Remember agent κάθε μέρα 08:43 & 14:43 · οδηγίες: [[remember]]
 
 ## Πηγές
-- `raw/email/` — 580 digests από Gmail (απεσταλμένα από 2026-07-20)
+- `raw/email/` — 1117 digests από Gmail (απεσταλμένα από 2026-07-20)
 - `raw/calendar/` — Google Calendar
+- `raw/asana/` — snapshots του Asana
 - `raw/notes/` — σημειώσεις και ό,τι μπαίνει από το `inbox/`
 
 ## Γνώση & ανασκοπήσεις

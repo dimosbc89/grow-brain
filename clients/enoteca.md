@@ -5,7 +5,7 @@ aliases: [Enoteca, ENOTECA, Website Enoteca]
 status: ενεργός
 health: 🟢
 health_updated: 2026-12-01
-updated: 2026-12-01
+updated: 2026-12-05
 ---
 # Enoteca
 > Πελάτης εστίασης/κρασιού (💭 Υπόθεση από το όνομα και τα tasks μενού) με Asana project από 2025-09-26: social content, reels, νέο μενού και site map για website.
@@ -15,21 +15,21 @@ updated: 2026-12-01
 - **Επαφές:** [[salvatore-andolina]] (salvatore.andolina@icloud.com) — παραλήπτης εκτυπωτικών και προσφορών εκτύπωσης 2026-11-18/19· ρόλος ασαφής ([[2026-11-18-enoteca-new-print-menu]], [[2026-11-13-enoteca-prosfora-entypon-epilogi-printkong-update-2026-11-20]]).
 - **Ομάδα GROW:** [[vasia-s]] (Vasia Striga στο Asana — account, εγκρίσεις, report)· [[fotini]] (μενού)· [[marianna-vourna]] (QR)· ο Δήμος (χορηγούμενο) ([[2026-10-21-asana-snapshot]]).
 
-## Τρέχουσα κατάσταση (στις 2026-11-19)
-- **Προσφορές εκτύπωσης νέου μενού προς [[salvatore-andolina]] (2026-11-19):** 15:57 Α' 425 € / Β' 650 € + ΦΠΑ → 16:20 «ΟΡΘΗ ΕΠΑΝΑΛΗΨΗ» 58/95/115/85 € + ΦΠΑ και 17:21 240/170/150 € + ΦΠΑ — ⚠️ οι διορθωμένες τιμές = **ακριβώς το κόστος** Epilogi/Print Kong, χωρίς περιθώριο GROW ([[2026-11-13-enoteca-prosfora-entypon-epilogi-printkong-update-2026-11-20]], [[2026-11-19-enoteca-orthi-epanalipsi-prosfora-ektypotikon]], [[2026-11-19-enoteca-prosfora-ektypotika-neou-menu]]).
-- Αναμένονται χρόνοι παράδοσης από τους τυπογράφους και η επιλογή του πελάτη· η Print Kong πρότεινε 250–300 gr velvet και folder 11×8 (αντί 170 gr / 21×15)· η DK Agialis δεν απάντησε ([[2026-11-13-enoteca-prosfora-entypon-epilogi-printkong-update-2026-11-19]], [[2026-11-16-enoteca-prosfora-entypon-dkagialis-update-2026-11-18]]).
-- 2026-11-18 η [[vasia-s]] έστειλε τα εκτυπωτικά με τις νέες αλλαγές (GR/EN menu, receipt folders, wine list) — αναμονή έγκρισης ([[2026-11-18-enoteca-new-print-menu]]).
+## Τρέχουσα κατάσταση
+Στις 2026-11-30:
+- Ο πελάτης ζήτησε **δείγμα μενού** πριν την παραγωγή· η [[marianna-vourna]] ρώτησε Epilogi και Print Kong (2026-11-27, αρχείο δείγματος στην Epilogi) και 2026-11-30 στάλθηκε αίτημα δείγματος στην Print Kong χωρίς κόψιμο, για πλαστικοποίηση («δεν το βιαζόμαστε») ([[2026-11-13-enoteca-prosfora-entypon-epilogi-printkong-update-2026-11-30]], [[2026-11-13-enoteca-prosfora-entypon-epilogi-printkong-update-2026-12-01]]).
+- Ποια προσφορά εκτύπωσης επέλεξε ο πελάτης: ασαφές· ⚠️ οι διορθωμένες τιμές της 2026-11-19 (58/95/115/85 € και 240/170/150 € + ΦΠΑ) = κόστος τυπογράφων χωρίς περιθώριο GROW ([[2026-11-19-enoteca-orthi-epanalipsi-prosfora-ektypotikon]], [[2026-11-19-enoteca-prosfora-ektypotika-neou-menu]]).
+- Έγκριση νέων εκτυπωτικών (GR/EN menu, receipt folders, wine list — 2026-11-18): ρητή έγκριση δεν φαίνεται· 💭 Υπόθεση: το αίτημα δείγματος δείχνει ότι προχωρούν ([[2026-11-18-enoteca-new-print-menu]]).
 - Asana: «χορηγούμενο Sara - creatos / enoteca» (Δήμος) εκπρόθεσμο από 2026-10-20 ([[2026-10-21-asana-snapshot]]).
 
 ## Ανοιχτά & επόμενα βήματα
-- [ ] Δείγμα μενού + χρόνοι παράδοσης — Epilogi / Print Kong — ζητήθηκε 2026-11-27 (το αρχείο δείγματος στάλθηκε στην Epilogi) — [[marianna-vourna]] ([[2026-11-13-enoteca-prosfora-entypon-epilogi-printkong-update-2026-11-30]])
+- [ ] Δείγμα μενού (πλαστικοποίηση) + χρόνοι παράδοσης — Epilogi / Print Kong — ζητήθηκε 2026-11-27, αίτημα εκτύπωσης δείγματος στην Print Kong 2026-11-30 — [[marianna-vourna]] ([[2026-11-13-enoteca-prosfora-entypon-epilogi-printkong-update-2026-11-30]], [[2026-11-13-enoteca-prosfora-entypon-epilogi-printkong-update-2026-12-01]])
 - [ ] ⚠️ Επιβεβαίωση τιμών προς πελάτη: «ορθή επανάληψη» 58/95/115/85 € και 240/170/150 € = κόστος τυπογράφων χωρίς περιθώριο — Δήμος / [[vasia-s]] — από 2026-11-19 ([[2026-11-19-enoteca-orthi-epanalipsi-prosfora-ektypotikon]], [[2026-11-19-enoteca-prosfora-ektypotika-neou-menu]])
 - [ ] Επιλογή προσφοράς εκτύπωσης — [[salvatore-andolina]] (Enoteca) — από 2026-11-19 ([[2026-11-13-enoteca-prosfora-entypon-epilogi-printkong-update-2026-11-20]])
-- [ ] Χρόνοι παράδοσης από Epilogi και Print Kong → πελάτη — [[vasia-s]] — από 2026-11-19 ([[2026-11-13-enoteca-prosfora-entypon-epilogi-printkong-update-2026-11-20]])
 - [ ] Έγκριση νέων εκτυπωτικών (GR/EN menu, receipt folders, wine list) — Salvatore Andolina (πελάτης) — από 2026-11-18 ([[2026-11-18-enoteca-new-print-menu]])
 - [ ] Επιλογή τυπογράφου + απόφαση για χαρτί 250–300 gr velvet και folder 11×8 (αντί 170 gr / 21×15) — Μαριάννα / Δήμος — εκκρεμεί ([[2026-11-13-enoteca-prosfora-entypon-epilogi-printkong-update-2026-11-19]])
 - [x] ✓ Epilogi 2026-11-19, Print Kong 2026-11-18 (DK Agialis: καμία) ([[2026-11-13-enoteca-prosfora-entypon-epilogi-printkong-update-2026-11-20]]) — Προσφορές τυπογράφων για μενού/φακέλους/καταλόγους (ζητήθηκαν «μέσα στη μέρα» 2026-11-17) — DK Agialis / Epilogi / Print Kong → Μαριάννα ([[2026-11-16-enoteca-prosfora-entypon-dkagialis-update-2026-11-18]])
-- [ ] Προσφορά εντύπων (80 μενού 50×30, 50 φάκελοι αποδείξεων, 30 κατάλογοι κρασιών 8σέλ., 170γρ ματ) — dkagialis — από 2026-11-16 ([[2026-11-16-enoteca-prosfora-entypon-dkagialis]])
+- [x] Ξεπεράστηκε: προσφορά dkagialis (από 2026-11-16) — δεν ήρθε· η δουλειά προχωρά με Epilogi/Print Kong (δείγματα 2026-11-27/30) ([[2026-11-16-enoteca-prosfora-entypon-dkagialis]], [[2026-11-13-enoteca-prosfora-entypon-epilogi-printkong-update-2026-11-30]])
 - [x] ✓ Epilogi 2026-11-19 12:10 ([[2026-11-13-enoteca-prosfora-entypon-epilogi-printkong-update-2026-11-20]]) — Προσφορές εκτύπωσης μενού/φακέλων/καταλόγων κρασιών — Epilogi + Print Kong (✓ ήρθε 2026-11-18, [[2026-11-13-enoteca-prosfora-entypon-epilogi-printkong-update-2026-11-19]]) — ζητήθηκαν 2026-11-13 ([[2026-11-13-enoteca-prosfora-entypon-epilogi-printkong]])
 - [ ] «χορηγουμενο Sara - creatos / enoteca» — Δήμος (ανάθεση από Vasia Striga 2026-10-16) — due 2026-10-20 ⚠️ εκπρόθεσμο ([[2026-10-21-asana-snapshot]])
 - [ ] «Site Map (Website Enoteca)» — [[vasia-s]] — χωρίς due (από 2026-03-13, κίνηση 2026-10-15) ([[2026-10-21-asana-snapshot]])
@@ -38,8 +38,8 @@ updated: 2026-12-01
 - —
 
 ## Χρονολόγιο
-- **2026-11-30** — Ζητήθηκε από Print Kong ένα δείγμα (μενού) πριν την παραγωγή, για πλαστικοποίηση ([[2026-11-13-enoteca-prosfora-entypon-epilogi-printkong-update-2026-12-01]]).
-- **2026-11-27** — Ο πελάτης θέλει δείγμα μενού· η Μαριάννα ρώτησε Epilogi + Print Kong και έστειλε αρχείο στην Epilogi ([[2026-11-13-enoteca-prosfora-entypon-epilogi-printkong-update-2026-11-30]]).
+- **2026-11-30** — 16:07 ζητήθηκε από Print Kong ένα δείγμα (μενού) πριν την παραγωγή, για πλαστικοποίηση ([[2026-11-13-enoteca-prosfora-entypon-epilogi-printkong-update-2026-12-01]]).
+- **2026-11-27** — 17:15 ο πελάτης θέλει δείγμα μενού· η Μαριάννα ρώτησε Epilogi + Print Kong (δείγμα εφικτό; χρόνοι παράδοσης;) και 17:29 έστειλε αρχείο στην Epilogi ([[2026-11-13-enoteca-prosfora-entypon-epilogi-printkong-update-2026-11-30]]).
 - 2026-11-19 — 12:10 κόστος Epilogi 58/95/115/85 € · 15:57 Vasia S. → Salvatore: Α' 425 € / Β' 650 € + ΦΠΑ · 16:20 «ΟΡΘΗ ΕΠΑΝΑΛΗΨΗ» 353 € + ΦΠΑ · 17:21 «προσφορά» 560 € + ΦΠΑ ([[2026-11-13-enoteca-prosfora-entypon-epilogi-printkong-update-2026-11-20]], [[2026-11-19-enoteca-orthi-epanalipsi-prosfora-ektypotikon]], [[2026-11-19-enoteca-prosfora-ektypotika-neou-menu]]).
 - 2026-11-18 — Print Kong: προσφορά 240 € + ΦΠΑ (μενού) · 150 € (folder) · 170 € + ΦΠΑ (κατάλογοι)· η Vasia S. στέλνει στον Salvatore Andolina τα νέα εκτυπωτικά ([[2026-11-13-enoteca-prosfora-entypon-epilogi-printkong-update-2026-11-19]], [[2026-11-18-enoteca-new-print-menu]]).
 - 2026-11-17 — Η Μαριάννα πιέζει 3 τυπογράφους για προσφορά εντός ημέρας ([[2026-11-16-enoteca-prosfora-entypon-dkagialis-update-2026-11-18]]).
@@ -59,4 +59,5 @@ updated: 2026-12-01
 ## Σημειώσεις
 - ⚠️ Αντίφαση: ο πελάτης πήρε **τρεις εκδοχές τιμών** μέσα σε 1,5 ώρα (2026-11-19 15:57 / 16:20 / 17:21)· η «ορθή επανάληψη» και η 3η «προσφορά» είναι ίσες με το κόστος των τυπογράφων, ενώ η Α'/Β' είχαν ~+16–20% — σκόπιμο pass-through ή λάθος; Ρώτα Δήμο/[[vasia-s]] ([[2026-11-19-enoteca-orthi-epanalipsi-prosfora-ektypotikon]], [[2026-11-19-enoteca-prosfora-ektypotika-neou-menu]], [[2026-11-13-enoteca-prosfora-entypon-epilogi-printkong-update-2026-11-20]]).
 - Επαφή για έντυπα/προσφορές: [[salvatore-andolina]] (email στο icloud) — ρόλος στο Enoteca ασαφής ([[2026-11-18-enoteca-new-print-menu]]).
+- Ο πελάτης θέλει να δει **φυσικό δείγμα** πριν εγκρίνει παραγωγή εντύπων (2026-11-27) ([[2026-11-13-enoteca-prosfora-entypon-epilogi-printkong-update-2026-11-30]]).
 - 💭 Υπόθεση: «Sara - creatos» είναι creator/influencer για χορηγούμενη ανάρτηση· η πηγή δεν το εξηγεί.
