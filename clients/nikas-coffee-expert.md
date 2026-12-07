@@ -5,7 +5,7 @@ aliases: [Panagiotis Nikas, Νίκας, P. Nikas, Coffee Expert, CoffeeXpert, Κ
 status: ενεργός
 health: 🟡
 health_updated: 2026-12-01
-updated: 2026-12-05
+updated: 2026-12-07
 ---
 # Panagiotis Nikas / CoffeeXpert / Barista Academy
 > Ο [[panagiotis-nikas]] και οι επιχειρήσεις του (CoffeeXpert, Barista Academy, προσωπικό brand): η GROW τρέχει Meta Ads, κρατά τα sites/domains και λειτουργεί στην πράξη ως το IT/security help desk του — πολλά «copyright» phishing.
@@ -25,6 +25,7 @@ updated: 2026-12-05
 - Ανοιχτά από πριν: διορθωμένη καρτέλα (ο Νίκας περιμένει από 2026-11-02, 961,00 € vs 1.829,00 €)· κενά ασφαλείας baristacademy.gr (από 2026-10-09)· αν ανέβηκαν τα YT videos freddo / Java Jives: ασαφές ([[2026-11-02-nikas-kartela-pliromi-15-10]], [[2026-10-09-baristacademy-spam-forma-hacking]], [[2026-11-13-nikas-review-yt-video-freddo]]).
 
 ## Ανοιχτά & επόμενα βήματα
+- [ ] Ερωτήσεις podcast στη Βασιλική — Δήμος — **2026-12-07 πρωί** (υπόσχεση 5/12, 3η αναβολή από 3/12) ([[2026-10-31-nikas-podcast-update-2026-12-07]])
 **Τρέχοντα (στις 2026-12-04)**
 - [ ] **Feedback Δήμου στις νέες ερωτήσεις podcast** (Google Doc Βασιλικής, 2026-12-02· υπενθύμιση 2026-12-03) — Δήμος — υπόσχεση «αύριο πρωί» = 2026-12-04, πριν το γύρισμα 2026-12-07 (αν δόθηκε: ασαφές) ([[2026-10-31-nikas-podcast-update-2026-12-03]], [[2026-10-31-nikas-podcast-update-2026-12-04]])
 - [ ] **Asana «follow up mail» [NIKAS]** — Δήμος (ανάθεση Βασιλικής 2026-11-23) — ⚠️ εκπρόθεσμο από 2026-11-24 ([[2026-11-24]], [[2026-11-27]])
@@ -63,6 +64,7 @@ updated: 2026-12-05
 - Όλα τα «copyright/DMCA» και «Microsoft 365» emails χαρακτηρίστηκαν spam/phishing — καμία ενέργεια ([[2026-08-21-ninja-tune-copyright-spam-nikas]], [[2026-08-31-nikas-copyright-phishing-scam]], [[2026-09-01-coffeexpert-m365-phishing-check]], [[2026-09-15-barista-academy-copyright-spam]], [[2026-10-19-panagiotisnikas-copyright-spam]]).
 
 ## Χρονολόγιο
+- 2026-12-05 — Βασιλική «Πρέπει να σταλούν στον Νίκα» (νέο doc ερωτήσεων 4/12) → Δήμος: «θα τις πάρεις **Δευτέρα πρωί**» ([[2026-10-31-nikas-podcast-update-2026-12-07]]).
 - 2026-12-03 — 16:05 Βασιλική: «Μήπως τα είδατε;» → 16:51 Δήμος: «Αύριο πρωί όπως και δήποτε να τα δούμε!» (= 2026-12-04) ([[2026-10-31-nikas-podcast-update-2026-12-04]]).
 - 2026-12-01 — GROW Agency Calendar: «The Hospitality Jam γύρισμα» 2026-12-07 17:00–18:00 (Ιωάννα)· καμία καταχώριση για 2026-12-05 ([[2026-12-01_2026-12-08]], [[2026-12-04_2026-12-11]]).
 - 2026-12-02 — Βασιλική ξανάγραψε τις ερωτήσεις podcast, ζητά άποψη Δήμου ([[2026-10-31-nikas-podcast-update-2026-12-03]]).

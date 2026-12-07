@@ -5,7 +5,7 @@ aliases: [Global Foods, globalfoods.gr, app.globalfoods.gr, Globalapp]
 status: ενεργός
 health: 🟡
 health_updated: 2026-12-01
-updated: 2026-12-05
+updated: 2026-12-07
 ---
 # Global Foods
 > Εταιρεία τροφίμων/πρώτων υλών (άλευρα, μαγιά κ.ά.) με B2B εφαρμογή παραγγελιών app.globalfoods.gr («Globalapp, Built by GROW Agency»)· η GROW κάνει app, Google Ads, event content και γραφιστικά.
@@ -28,6 +28,7 @@ updated: 2026-12-05
 - Παλαιότερα αναπάντητα: Ιταλοελληνικό Επιμελητήριο (από 2026-11-23), «[UniqueApp] τεχνικό ζήτημα» (από 2026-11-26), καθαρισμός backdoor globalfoods.gr (από 2026-11-23) ([[2026-11-23-globalfoods-italoelliniko-epimelitirio]], [[2026-11-26-globalfoods-uniqueapp-techniko-zitima]], [[2026-11-23-fastpath-malware-hosting]]).
 
 ## Ανοιχτά & επόμενα βήματα
+- [ ] Christmas Selection: αφαίρεση κωδικών που έβγαλε η Global (από 2/12) — Δήμος — άμεσα ([[2026-11-30-globalfoods-christmas-selection-apps-update-2026-12-07]])
 **Τρέχοντα (στις 2026-12-04)**
 - [ ] **QR code app δεν ανοίγει** → έλεγχος + απάντηση στην Εύη — Δήμος/Μαρίνα — από 2026-12-03, αναπάντητο ως 2026-12-04 08:00 ([[2026-12-03-globalfoods-qrcode-app]])
 - [ ] Upload νέων/αντικατάστασης φωτό Christmas Selection — Μαρίνα — από 2026-12-03 ([[2026-11-30-globalfoods-christmas-selection-apps-update-2026-12-04]])
@@ -98,6 +99,7 @@ updated: 2026-12-05
 - Φυλλάδιο χωρίς φωτογραφίες συνταγών, με φωτογραφίες αλεύρων, μαγιάς και Lemady ([[2026-10-05-globalfoods-fylladio-seminario-detroit]]).
 
 ## Χρονολόγιο
+- 2026-12-04 — Marketing: στο Christmas Selection «ακόμα φαίνονται οι κωδικοί που βγάλαμε από την Τετάρτη» — αναπάντητο ([[2026-11-30-globalfoods-christmas-selection-apps-update-2026-12-07]]).
 - 2026-12-04 — Μαρίνα → πελάτη: «4σέλιδο Ατζέντα 2027 Meatwise» (στο ίδιο digest και «Fisan video & caption προς έγκριση» — 💭 Υπόθεση: για Global/FISAN)· Ask Office (λογιστές Γεωργιάδη): ΤΠΥ για το συμφωνητικό GROW × Γεωργιάδης ([[2026-12-04-mikra-apogevma]]).
 - 2026-12-03 — Christmas Selection: η Εύη ζητά αφαίρεση κωδικών («Μπορεί να γίνει αυτόματα?»)· Δήμος: sync κατηγοριών κάθε 24 ώρες· QR app χαλασμένο (17:08)· ανανεωμένη καρτέλα Unique Goods από λογιστήριο ([[2026-11-30-globalfoods-christmas-selection-apps-update-2026-12-04]], [[2026-12-03-globalfoods-qrcode-app]]).
 - 2026-12-02 — Κλιμάκωση για posts Unique: Εύη 10:54 → Ελπίδα 20:00 «Πρέπει να έχουμε ροή...» (Asana «Unique» Φωτεινή εκπρόθεσμο από 2026-11-30) ([[2026-12-02-globalfoods-unique-post-roi]]) · αίτημα κάλυψης Bazaar 5–6/12 ([[2026-12-02-globalfoods-bazaar-italikis-presveias]]) · συμφωνητικό χορηγίας → Γεωργιάδης ([[2026-12-02-georgiadis-symfonitiko-xorigias-globalfoods]]).

@@ -5,7 +5,7 @@ aliases: [TANDEM, Tandem, TANDEM CONCEPT Ι.Κ.Ε., Tandem Boutique, tandemconce
 status: ενεργός
 health: 🟢
 health_updated: 2026-12-01
-updated: 2026-12-05
+updated: 2026-12-07
 ---
 # Tandem Concept
 > Μπουτίκ στο Κολωνάκι (Vanessa Wu, Christian Villa, SU κ.ά.) των [[caroline-hafouri]] και [[george-chalhoub]]. Η GROW στήνει το WooCommerce e-shop tandemconcept.gr με όλες τις διασυνδέσεις (Viva, Epsilon, BIZ Courier, BOX NOW) και ετοιμάζει video content με τους ιδρυτές.
@@ -29,6 +29,8 @@ updated: 2026-12-05
 - Site: ανοιχτά 3 σχόλια Caroline (2026-11-27) + 4 τελευταίες διορθώσεις (2026-11-19)· BOX NOW / BIZ LiNK auto-sync ακόμα ανοιχτά ([[2026-11-20-tandem-vanessa-wu-winter-2026-update-2026-11-30]], [[2026-11-19-tandem-last-corrections-website]]).
 
 ## Ανοιχτά & επόμενα βήματα
+- [ ] Brief για opening 8/12 (attendees, catering, φωτογράφος) — Δήμος/Δέσποινα — **2026-12-07** ([[2026-12-05-tandem-campaign-feedback]])
+- [ ] Απάντηση George: έναρξη καμπάνιας, personas, Κύπριοι, Influencer Mom, apparel σε AI model — Δήμος — ASAP ([[2026-12-05-tandem-campaign-feedback]])
 **Τρέχοντα (στις 2026-12-04)**
 - [ ] Screenshots/βίντεο προβλημάτων plugin BIZ → BIZ support — Δήμος — από 2026-12-03 ([[2026-12-02-tandem-biz-booking-810028142-update-2026-12-04]])
 - [ ] Νέα ροή παραλαβών (κατάστημα → έλεγχος → BIZ) συγχρονισμένη με WooCommerce/Epsilon/3PL — Δήμος + George — συζήτηση στα calls 2026-12-03/04, αποτέλεσμα ασαφές ([[2026-12-02-tandem-biz-booking-810028142]], [[2026-12-04-tandem-plan]])
@@ -130,6 +132,7 @@ updated: 2026-12-05
 - Ο Δήμος διαφώνησε με την προσθήκη «KLK» σε διπλά SKU (διαφορετικοί κωδικοί για το ίδιο προϊόν μπορεί να φέρουν προβλήματα)· η Caroline το είχε ήδη κάνει ([[2026-10-16-tandem-eshop-bags-epsilon]]).
 
 ## Χρονολόγιο
+- 2026-12-05 — George: feedback + **επιλογή December creatives** (zip)· θέλει apparel των brands πάνω στο AI model για Χριστούγεννα· ζητά έναρξη καμπάνιας, personas, κοινότητα Κυπρίων, Influencer Mom «ASAP» και **brief Δευτέρα 7/12 για το opening Τρ 8/12** (attendees, catering, φωτογράφος) ([[2026-12-05-tandem-campaign-feedback]]).
 - 2026-12-04 — Call 15:30 + αποστολή Tandem 90 Day Strategy 2027 (PDF) σε George/Caroline ([[2026-12-04-tandem-plan]]).
 - 2026-12-04 — GROW Agency Calendar: «Tandem opening» **2026-12-08 19:00** (ίδιο σε όλα τα snapshots 2026-12-01 → 12-04) ([[2026-12-04_2026-12-11]]).
 - 2026-12-03 — BIZ: οδηγίες packing list + αίτημα screenshots· Δέσποινα: 90 Day Strategy 2027 ([[2026-12-02-tandem-biz-booking-810028142-update-2026-12-04]], [[2026-12-03-tandem-90-day-strategy]]).

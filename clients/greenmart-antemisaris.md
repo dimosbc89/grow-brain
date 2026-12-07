@@ -5,7 +5,7 @@ aliases: [Antemisaris, Αντεμισάρης, Greenmart, greenmart.gr, antemisa
 status: ενεργός
 health: 🟡
 health_updated: 2026-12-01
-updated: 2026-12-05
+updated: 2026-12-07
 ---
 # Greenmart / Antemisaris
 > Η εταιρεία Antemisaris με το e-shop Greenmart (κήπος/φυτά/εργαλεία, π.χ. βολβοί, Stihl)· η GROW κάνει social posts, γυρίσματα, υποστήριξη σε εκθέσεις (XENIA 2026, Olympic Yacht Show) και τοποθέτηση προϊόντων στο Κορωπί.
@@ -24,6 +24,7 @@ updated: 2026-12-05
 - Social: xmas posts (λαμπάκια, δέντρο) ✓· καρυοθραύστες ως collage «έως -30%» και πρόταση xmas γυρίσματος χωρίς απάντηση ([[2026-11-04-antemisaris-xmas-hiring-tryptyxa-update-2026-11-26]]).
 
 ## Ανοιχτά & επόμενα βήματα
+- [ ] Έγκριση recap Ιωάννας (3/12) πριν σταλεί στον πελάτη — Δήμος — πριν το «Antemisaris εδώ» 10/12 ([[2026-12-04-antemisaris-recap-synantisis]])
 **Τρέχοντα (στις 2026-12-04)**
 - [ ] Υπογραφή/σφραγίδα εντολής δημοσίευσης Γαστρονόμου (Δεκ.) → Καθημερινή — Ιωάννα/Antemisaris — από 2026-12-03 ([[2026-10-20-antemisaris-kathimerini-entoli-update-2026-12-04]])
 - [ ] Live link advertorial 1 — Καθημερινή → Ιωάννα — από 2026-12-01 ([[2026-12-01-antemisaris-timologio-gastronomos]])
@@ -90,6 +91,7 @@ updated: 2026-12-05
 - 2026-09-18: εγκρίθηκε το carousel post για τους φθινοπωρινούς βολβούς ([[2026-09-18-greenmart-posts-volvoi-stihl]]).
 
 ## Χρονολόγιο
+- 2026-12-04 — Ιωάννα → Δήμος: draft recap συνάντησης 3/12 «προς έγκριση» (video Απρ. 2027, νηπιαγωγείο, logo podcast, meetups αρχιτεκτόνων/workshops φυτωρίου, B2B αρχισυνταξία Μαραθώνας/Κορωπί, SEO report) ([[2026-12-04-antemisaris-recap-synantisis]]).
 - 2026-12-03 — 11:00 HQ meeting (Showroom Koropi · Product Catalogue · HQ–Store Signage) → 12:05 Ζάχος: Harmony Showroom.pptx στον Δήμο· νέο ραντεβού «Antemisaris εδώ» 2026-12-10 11:00· 17:01 Καθημερινή (Τάτση): εντολή δημοσίευσης Δεκ. για υπογραφή/σφραγίδα, χωρίς τιμολόγιο ([[2026-12-03-antemisaris-harmony-showroom]], [[2026-12-03_2026-12-10]], [[2026-10-20-antemisaris-kathimerini-entoli-update-2026-12-04]]).
 - 2026-12-01 — 09:38 λογιστήριο GROW → Ζάχο: τιμολόγιο + καρτέλα, υπόλοιπο 14.266,20 €· 17:58 Ιωάννα → Γαστρονόμο: social accounts, αναμονή live link ([[2026-12-01-antemisaris-timologio-gastronomos]]).
 - **2026-11-30** — Ιωάννα: ✓ υλικό advertorial Γαστρονόμου + άρθρο «Από το μπαλκόνι στο πιάτο» (Χριστούγεννα) για έλεγχο ([[2026-10-20-antemisaris-kathimerini-entoli-update-2026-12-01]], [[2026-11-27-antemisaris-advertorial-gastronomos-protaseis-update-2026-12-01]]). Πρόσκληση Antemisaris: **3/12 11:00 HQ** — Showroom Koropi, Product Catalogue, HQ–Store Signage ([[2026-11-30-antemisaris-projects-updates-3-12]]).
