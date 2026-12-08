@@ -3,57 +3,55 @@ type: team
 title: "Asana — πίνακας ομάδας"
 aliases: [asana board, εργασίες ομάδας]
 status: ενεργός
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 # Asana — πίνακας ομάδας
-> Τι τρέχει ο καθένας στη GROW: εκπρόθεσμα, τι λήγει, τι έκλεισε. Ξαναγράφεται ολόκληρη από την πρωινή ενημέρωση (βλ. `briefs/README.md` βήμα 5). Πηγή: Asana (connector Asana-05ac16d3· ο «Asana» απέτυχε 410), 2026-12-07 ~08:15 (ώρα Αθήνας).
+> Τι τρέχει ο καθένας στη GROW: εκπρόθεσμα, τι λήγει, τι έκλεισε. Ξαναγράφεται ολόκληρη από την πρωινή ενημέρωση (βλ. `briefs/README.md` βήμα 5). Πηγή: Asana (connector Asana-05ac16d3· ο «Asana» απέτυχε 410), 2026-12-08 ~08:30 (ώρα Αθήνας).
 
-## Σε μια ματιά (στις 2026-12-07)
-| Άτομο | Εκπρόθεσμα (λήξη 7/11–6/12) | Λήγουν σήμερα 7/12 (–9/12) | ✓ Έκλεισαν 4/12 (μετά το brief) |
+## Σε μια ματιά (στις 2026-12-08)
+| Άτομο | Εκπρόθεσμα (λήξη 8/11–7/12) | Λήγουν 8–10/12 | ✓ Έκλεισαν 7/12 |
 |---|---|---|---|
-| [[fotini]] | **19** | 3 | 7 |
-| [[marianna-vourna]] | **13** | 8 (+1 έως 9/12) | 6 |
-| [[ioanna-chalkiadaki]] | **11** | 3 (+1 έως 9/12) | 2 |
-| [[vassia-kataki]] | **10** | 2 (+2 έως 9/12) | 3 |
-| [[despina-velissariou]] | 5 | 0 (off ως 7/12· «ΟΟΟ» 8/12) | 0 |
-| [[vassiliki-giannopoulou]] | 4 | 1 (+2 έως 9/12) | 0 |
-| [[marina-papanastasiou]] | 1 | 1 | 0 |
-| [[vasia-s]] (Βάσια Στρίγκα) | 0 | 1 | 1 |
+| [[fotini]] | **22** | 0 | 1 |
+| [[marianna-vourna]] | **18** | 7 | 0 |
+| [[ioanna-chalkiadaki]] | **12** | 5 | 3 |
+| [[vassia-kataki]] | **11** | 6 | 1 |
+| [[despina-velissariou]] | 5 | 2 («ΟΟΟ» 8/12, Deppie 10/12) | 0 |
+| [[vassiliki-giannopoulou]] | 4 | 4 | 3 |
+| [[marina-papanastasiou]] | 1 | 0 | 1 |
+| [[vasia-s]] (Βάσια Στρίγκα) | 1 | 2 | 0 |
 | [[laurine-erasmus]] | 0 | 0 | 0 |
-| **Δήμος** | 16 (από 1/11) + ~28 παλαιότερα | 0 | 3 |
+| **Δήμος** | 17 (από 1/11) + ~28 παλαιότερα | 1 (σήμερα) | 1 |
 
-Το παράθυρο εκπρόθεσμων ξεκινά 2026-11-07 (−30 ημ.), οπότε μερικά παλαιότερα (π.χ. QR reviews Φωτεινής 4/11, google ads nov Ιωάννας 6/11) δεν μετρούν πια. Λίστες ημέρας («tasks 03.12», «Krema», «Tandem», «Unique», «Global», «Enoteca», «Tsu», «Meatwise») μετρούν ως εργασίες.
+Παράθυρο εκπρόθεσμων από 2026-11-08 (−30 ημ.). Λίστες ημέρας («tasks 07.12», «Krema», «Tandem», «Unique», «Global», «Enoteca», «Ioanna», «Vassia», «Bill», «Deppie») μετρούν ως εργασίες.
 
-## Δήμος — εκπρόθεσμα (από 1/11)
-- Προσθήκες Site [[krapsites]] (1/11) · Recommendations Partner Google (3/11) · Italfoods Banner Ελπίδα [[global-foods]] (9/11) · Mail Karampatsos generic (10/11) · εκκρεμότητες Dimos-Bill (13/11) · Αλλαγή site Gazoo events (16/11) · Λινκ παρουσίασης Global (17/11) · δίκτυο συνεργατών (17/11) · check divino (18/11) · website [[circle-of-dining]] (20/11) · Πρόταση Nikol tools (24/11) · **ενημέρωση online menu** [[yiayia-meatballs]] (27/11) · **New contacts Heritage** (27/11) · **Photos change** [[tandem-concept]] (27/11) · Κραψίτες Νέα υποενότητα (1/12).
-- ✓ 4/12: follow up mail [[nikas-coffee-expert]] · νέες επαφές Νίκας · new mails overoll growdigital.
+## Δήμος
+- **Εκπρόθεσμα (από 1/11):** Προσθήκες Site [[krapsites]] (1/11) · Recommendations Partner Google (3/11) · Italfoods Banner Ελπίδα [[global-foods]] (9/11) · Mail Karampatsos generic (10/11) · εκκρεμότητες Dimos-Bill (13/11) · Αλλαγή site Gazoo events (16/11) · Λινκ παρουσίασης Global (17/11) · **δίκτυο συνεργατών** (17/11 — Βασιλική 7/12: «κάνε μου κι αυτό να φεύγει») · **check divino** (18/11 — Βασιλική: «να προχωρήσουμε;») [[divino]] · website [[circle-of-dining]] (20/11) · Πρόταση Nikol tools (24/11) · ενημέρωση online menu [[yiayia-meatballs]] (27/11) · New contacts Heritage (27/11) · Photos change [[tandem-concept]] (27/11) · Κραψίτες Νέα υποενότητα (1/12) · **New mail για Πέτρο** [[marketing-coach-cy]] (7/12, ανάθεση Μαρίνας).
+- **Σήμερα 8/12:** Reset Κωδικών growdigital.
+- ✓ 7/12: χορηγούμενο Sara - creatos / [[enoteca]].
 
 ## Ανά άτομο
-### Φωτεινή (19)
-- Εκπρόθεσμα: Κατάστημα Ιθώμης [[barbaggio]] (10/11) · Newsletter Enoteca, εταιρική παρουσίαση (17/11) · George video Tandem (20/11) · Label Granola 1 (23/11) · chef's off duty ep01 (24/11) · Wedding Catalogue PG Graphics, podcast4 firstcut (26/11) · presentation αλλαγές (27/11) · **Unique (30/11)** · Meatwise, podcast4 cover/recap/intro (2/12) · Q&A video, menu updates Α4, Κατάστημα Τμώλου, subscribe card (3/12) · Unique (4/12).
-- Σήμερα: Jardin Allday Stories · flyer eng 27 · Unique.
-- ✓ 4/12: podcast4 promo3 · Grandpas · Jardin · caudalie EVENT 9.12 [[pharmacypan]] · φαρμακείο πανόπουλος · Nomud.
-### Μαριάννα (13)
-- Εκπρόθεσμα: reel δρομέας [[grandpas]] (10/11) · Σχεδιαστικά [[enoteca]] (17/11) · OATS label 3 (25/11) · Gelato commercial, apple cinnamon jam 2, Tiramisu sticker [[oggi-gelato]] (26/11) · Σακούλα (27/11) · Global (1/12) · Grand Gelato (2/12) · ετικέτα σακούλα καφέ, Tsu, FISAN [[global-foods]], Χρ. Μενού Enoteca (4/12).
-- Σήμερα: Grinch x Grand Gelato · Enoteca ×2 · christmas edition game · Global ×2 · σημάνσεις φυτώριο/γραφεία [[greenmart-antemisaris]]. 9/12: PG Staff-Car.
-- ✓ 4/12: dear santa post · Xmas Video Grandpa's · Custom μονοσέλιδο Celestino · str. activ. vid.2 · koala xmas cup · efood panettone offer.
-### Ιωάννα (11)
-- Εκπρόθεσμα: λίστα επαφών (11/11) · panettone teaser [[overoll]] (19/11) · chefs off duty ep01 (25/11) · pop-up poster (26/11) · ερωτήσεις συνέντευξης, presentation αλλαγές [[circle-of-dining]] (27/11) · Q&A video2, dear santa post [[greenmart-antemisaris]] (3/12) · xenia reel, koala xmas cup (4/12) · youtube upload (6/12).
-- Σήμερα: event Hops x Rodopou Chania · αρχισυνταξία storytelling [[chaonic]] · κείμενο. 9/12: studio shooting Chaonic.
-- ✓ 4/12: efood panettone offer [[overoll]] · νηπιαγωγείο reminder.
-### Βάσια Κ. (10)
-- Εκπρόθεσμα: **Hotel Brain Rebranding (27/11)** · Κάτοψη περιπτέρου (27/11) · xmas profile pics (2/12) · tasks 03.12 (λίστα ημέρας) · Krema, Krema story, Tandem, Tandem story, Προσχέδιο Περιπτέρου, Προσχέδιο Περιπτέρου HoReCa (4/12).
-- Σήμερα: promo post hops x rodopou · Masdue Tartlets x Global. 8/12 check catalogue redesign · 9/12 Grand gelato reel Άννα.
-- ✓ 4/12: yiayia's saying · μπωλ · κυπελλάκι.
-### Δέσποινα (5) — off ως 7/12
-- Barbaggio follow up (12/11) · Heritage Escape to do (13/11) · Tandem PR Event (27/11) · Opening Hours Barbaggio (30/11) · Follow Up phones Heritage (2/12).
+### Φωτεινή (22)
+- Εκπρόθεσμα: Κατάστημα Ιθώμης [[barbaggio]] (10/11) · Newsletter Enoteca, εταιρική παρουσίαση (17/11) · George video Tandem (20/11) · Label Granola 1 (23/11) · chef's off duty ep01 (24/11) · podcast4 firstcut, Wedding Catalogue PG (26/11) · presentation αλλαγές (27/11) · **Unique (30/11)** · podcast4 cover/recap/intro (2/12) · Q&A video, menu updates Α4, Κατάστημα Τμώλου, subscribe card (3/12) · Unique (4/12) · **Masdue Tartlets x Global** (7/12 — πελάτης ζήτησε αλλαγές), flyer eng 27, Jardin Allday Stories, Unique (7/12).
+- ✓ 7/12: Meatwise.
+### Μαριάννα (18)
+- Εκπρόθεσμα: reel δρομέας [[grandpas]] (10/11) · Σχεδιαστικά [[enoteca]] (17/11) · OATS label 3 (25/11) · Gelato commercial, apple cinnamon jam 2, Tiramisu sticker (26/11) · Σακούλα (27/11) · Global (1/12) · Grand Gelato (2/12) · ετικέτα σακούλα καφέ, Tsu (4/12) · **FISAN** [[global-foods]] (7/12 — πελάτης ζήτησε αλλαγές), Grinch x Grand Gelato, Χρ. Μενού Enoteca, promo post hops x rodopou, pop-up video 5.12, σημάνσεις φυτώριο/γραφεία (7/12).
+- Λήγουν: 8/12 τύποι κολλαγόνου · σωστή συντήρηση εξοπλισμού · Enoteca ×2 · Global ×2 · 9/12 PG - Staff-Car.
+### Ιωάννα (12)
+- Εκπρόθεσμα: λίστα επαφών (11/11) · panettone teaser [[overoll]] (19/11) · chefs off duty ep01 (25/11) · presentation αλλαγές [[circle-of-dining]] (27/11) · Q&A video2 (3/12) · xenia reel, koala xmas cup (4/12) · birthday Rodopou Chania, pop-up video 5.12, event Hops x Rodopou Chania, αρχισυνταξία storytelling [[chaonic]], κείμενο (7/12).
+- Λήγουν: 9/12 studio shooting Chaonic · 10/12 youtube upload, podcast4, advertorial 2, «Ioanna» (λίστα ημέρας).
+- ✓ 7/12: ερωτήσεις συνέντευξης (Georgiadis chef) · pop-up poster (Rodopou) · dear santa post [[greenmart-antemisaris]].
+### Βάσια Κ. (11)
+- Εκπρόθεσμα: **Hotel Brain Rebranding (27/11)** · Κάτοψη περιπτέρου (27/11) · xmas profile pics (2/12) · Προσχέδιο Περιπτέρου HoReCa (4/12) · christmas edition game, tasks 07.12, Προσχέδιο Περιπτέρου, Tandem, Tandem story, Krema, Krema story (7/12).
+- Λήγουν: 8/12 birthday Rodopou Chania, check catalogue redesign · 9/12 Grand gelato reel Άννα · 10/12 Φιλανθρωπικό μπαζάρ Global, Vicky event 22–23/12 [[pharmacypan]], Funny Reels Nuevo.
+- ✓ 7/12: Τρόφιμα & κατοικίδια τις γιορτές (PG Graphics).
+### Δέσποινα (5)
+- Barbaggio follow up (12/11) · Heritage Escape to do (13/11) · Tandem PR Event (27/11) · Opening Hours Barbaggio (30/11) · Follow Up phones Heritage (2/12). 8/12 «Δεσποινάκι ΟΟΟ 🎄» · 10/12 Deppie.
 ### Βασιλική (4)
-- Label Granola 1, OATS label 3 (23/11) · ελληνική γραμματοσειρά (26/11) · yiayia's saying (27/11). Σήμερα: christmas edition game [[yiayia-meatballs]]. 8/12 menu updates [[knack-and-snack]] · 9/12 flyer eng [[twenty-seven-27]].
+- Label Granola 1, OATS label 3 [[overoll]] (23/11) · ελληνική γραμματοσειρά (26/11) · christmas edition game [[yiayia-meatballs]] (7/12).
+- Λήγουν: 8/12 menu updates [[knack-and-snack]] · 9/12 συντήρηση εξοπλισμού NOMUD, flyer eng [[twenty-seven-27]] · 10/12 Bill.
+- ✓ 7/12: yiayia's saying · κείμενα site · events.
 ### Μαρίνα (1)
-- youtube εβδομάδας (27/11). Σήμερα: χρέωση μηνιαίου LinkedIn Σέρρες.
-### Βάσια Σ. (0)
-- Σήμερα: «10/12 τελευταίο ποστ unique». ✓ 4/12: Christmas Video Grandpa's.
+- χρέωση μηνιαίου LinkedIn Σέρρες (7/12). ✓ 7/12: youtube εβδομάδας.
+### Βάσια Σ. (1)
+- 10/12 τελευταίο ποστ unique (λήξη 7/12). Λήγουν: 9/12 τύποι κολλαγόνου [[pharmacypan]] · 10/12 Vassia.
 ### Laurine (0)
-
-## Αναθέσεις χωρίς υπεύθυνο
-- ✓ 4/12 (ΛΟΓΙΣΤΗΡΙΟ): πληρωμή Print Kong (τρίπτυχο Αντεμισάρη) · Παυλάκης εξόφληση · expopiece εξόφληση · Σήλια Antemisaris Xenia · coffee expert.

@@ -3,7 +3,7 @@ type: admin
 title: "GROW 360 LTD (UK εταιρεία)"
 aliases: [GROW 360, GROW 360 LTD, UK εταιρεία, UK company, βρετανική εταιρεία]
 status: ενεργός
-updated: 2026-12-04
+updated: 2026-12-08
 ---
 # GROW 360 LTD
 > Η βρετανική εταιρεία του Δήμου (μοναδικός director/shareholder, κάτοικος Ελλάδας). Τον Οκτώβριο 2026 πέρασε σε νέο λογιστή, την [[the-accountancy-partnership]], και τον Νοέμβριο 2026 έχει τις πρώτες προθεσμίες της στην Companies House.
@@ -112,6 +112,7 @@ updated: 2026-12-04
 - 2026-10-02 — Η Μαρίνα αναλαμβάνει να επιλέξει λογιστή και να ρωτήσει αν ακυρώνονται οι υπηρεσίες YCF ([[2026-10-02-grow360-ycf-renewal-accounting]]).
 
 ## Χρονολόγιο
+- **2026-12-07** — YCF: κανένα ενεργό service· δίνουν το Statutory Letter (scan/πρωτότυπο) για **£10 + VAT** μόνο αφού **αφαιρεθεί η διεύθυνσή τους από το Companies House**· Μαρίνα ρώτησε τον Jamie αν να προχωρήσουμε ([[2026-12-04-grow360-statutory-letter-update-2026-12-08]]).
 - 2026-12-04 — YCF: Statutory Letter σε αναμονή 14 ημερών λόγω προβλήματος λογαριασμού· Μαρίνα → Jamie ([[2026-12-04-grow360-statutory-letter]]).
 - 2026-12-03 — Μαρίνα ↔ Jamie: επιβεβαίωση φορολόγησης στο UK· Pandle «outside the UK» ([[2026-12-02-grow360-pandle-forologia-update-2026-12-04]]).
 - 2026-12-02 — Jamie: φόρος πιθανώς στην Ελλάδα· Pandle ✓ ([[2026-12-02-grow360-pandle-forologia]]) · YCF renewal απέτυχε £304,80 · GRGL-2 750 € εξοφλήθηκε ([[2026-12-03-admin-eidopoiiseis]]).

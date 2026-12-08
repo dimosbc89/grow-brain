@@ -3,7 +3,7 @@ type: admin
 title: "Hosting, servers & domains"
 aliases: [hosting, servers, domains, cloud.growagency.online, Plesk, Fastpath, Cretaforce, Papaki, Enartia]
 status: ενεργός
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 # Hosting, servers & domains
 > Οι servers της GROW (Plesk στη [[fastpath]]) και οι registrars ([[papaki]]/[[enartia]], [[cretaforce]]) όπου η GROW κρατά τα domains των πελατών. Κάθε ανανέωση domain ξανατιμολογείται στον πελάτη.
@@ -87,6 +87,7 @@ updated: 2026-12-07
 - Κάθε ανανέωση domain πελάτη ξανατιμολογείται στον πελάτη (π.χ. «Τιμολόγιο Πανόπουλος», «25 + fpa to kathena») ([[2026-09-07-cretaforce-pharmacypan-domain-renewal]], [[2026-09-10-invoice-nikas-barista-domains]]).
 
 ## Χρονολόγιο
+- **2026-12-08** — FASTPATH: τελική ειδοποίηση διακοπής #62689 (507,78 €) — εξόφληση εντός 24 ωρών· Workspace storage 94%· Wordfence σε 11 sites ([[2026-12-08-admin-eidopoiiseis]]).
 - 2026-12-05 — Papaki: **jerryvasiliki.online έληξε 2026-12-01** — ανανέωση ακόμα δυνατή ([[2026-12-07-admin-eidopoiiseis]]).
 - 2026-12-03 — coolfix.gr μεταφορά από SmartStart· 4/12 backup sk-office ✗, Tagora ✗ ([[2026-12-03-coolfix-domain-metafora]], [[2026-12-04-admin-eidopoiiseis]]).
 - 2026-12-03 — FASTPATH υπενθύμιση ληξιπρόθεσμου #62689 507,78 € · Wordfence ×8 · Cloudflare bot traffic yiayiameatballs.gr · spam σχόλιο chefmanousakis.gr ([[2026-12-03-admin-eidopoiiseis]]).

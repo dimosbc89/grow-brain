@@ -5,7 +5,7 @@ aliases: [PharmacyPan, pharmacypan.gr, Φαρμακείο Πανόπουλος, 
 status: ενεργός
 health: 🟡
 health_updated: 2026-12-01
-updated: 2026-11-21
+updated: 2026-12-08
 ---
 # Φαρμακείο Πανόπουλος Αχαρνές (pharmacypan.gr)
 > Φαρμακείο στις Αχαρνές του [[paris-panopoulos]]· η GROW κρατά domain/email του pharmacypan.gr, γράφει άρθρα για το site και κάνει γυρίσματα.
@@ -44,6 +44,7 @@ updated: 2026-11-21
 - 2026-08-07 — Το email «Webmail Revalidation» για το axarnes@pharmacypan.gr είναι phishing/spam· καμία ενέργεια ([[2026-08-07-pharmacypan-phishing-spam]]).
 
 ## Χρονολόγιο
+- **2026-12-07** — Γιώργος Γ. ρωτά Βασιλική αν υπάρχει εκκρεμότητα με PharmacyPan ([[2026-12-07-mikra-deftera]]).
 - 2026-11-19 — Η Βασιλική στέλνει στον Πάρη τα ιδιωτικά συμφωνητικά (performance + landing page) Ακουστικών για υπογραφή ([[2026-11-19-pharmacypan-idiotika-symfonitika-akoustika]]).
 - 2026-11-18 — Η Βασιλική ξαναστέλνει στον Δήμο την ερώτηση του Πάρη για την παρακολούθηση των leads ([[2026-11-03-pharmacypan-prosfora-landing-ads-update-2026-11-19]]).
 - 2026-11-09 — Η Βασιλική ρωτά τον Δήμο «τι εννοεί» ο Πάρης στην απάντηση της 4/11 ([[2026-11-03-pharmacypan-prosfora-landing-ads-update-2026-11-10]]).

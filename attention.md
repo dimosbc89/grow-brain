@@ -1,34 +1,35 @@
 ---
 type: attention
 title: "Τι απασχολεί τον Δήμο τώρα"
-updated: 2026-12-07
+updated: 2026-12-08
 ---
-# Attention — 2026-12-07
+# Attention — 2026-12-08
 
 > Τα 5 projects που απασχολούν πραγματικά τον Δήμο, από τα email που έστειλε, τα εισερχόμενα και το ημερολόγιο. Το ξαναγράφει η πρωινή ενημέρωση κάθε μέρα.
 
-## 1. [[tandem-concept]] — opening αύριο Τρ 8/12 19:00
-- **Κατάσταση:** 4/12 call + Tandem 90 Day Strategy 2027 στάλθηκε ([[2026-12-04-tandem-plan]]). 5/12 ο George διάλεξε December creatives, θέλει apparel στο AI model, ρωτά έναρξη καμπάνιας/personas/Κύπριους/Influencer Mom «ASAP» και ζητά **brief σήμερα** για το opening (attendees, catering, φωτογράφος) ([[2026-12-05-tandem-campaign-feedback]]). Δέσποινα επιστρέφει σήμερα.
-- **Επόμενο βήμα:** brief opening σήμερα · απάντηση για έναρξη καμπάνιας · BIZ screenshots · Asana «Photos change» (από 27/11).
+## 1. [[tandem-concept]] — opening σήμερα 19:00, ads live
+- **Κατάσταση:** 7/12 Meta καμπάνιες live (visits/add-to-cart)· Google Shopping περιμένει verification Google (Merchant Center μέσω CSS). **Budget Δεκεμβρίου 500 €** (Caroline). Apparel μόνο ως «exclusively at the boutique in Kolonaki»· ήρθαν lookbook Whyci + boutique video. Caroline πρότεινε pop-up −10% — Δήμος «not for now» ([[2026-12-07-tandem-ads-budget-apparel]]). Brief opening (ζητήθηκε για 7/12) και απάντηση για personas/Κύπριους/Influencer Mom δεν φαίνονται.
+- **Επόμενο βήμα:** opening 19:00 · personas/Influencer Mom · Google launch + split 500 € · BIZ screenshots.
 
-## 2. [[hotelbrain]] — meeting σήμερα 14:30
-- **Κατάσταση:** σύμβαση social 4 brands + 2 σχέδια hotelbrain.com (3/12) και προκαταβολή Academy #1368 (4/12) στη Νίκη. 5/12 ο Πάνος πρότεινε το **Isrotel Magazine ως πιλότο**· Δήμος: «πολύ υποδεέστερο αυτού που φτιάξαμε — Δευτέρα» ([[2026-12-05-hotelbrain-isrotel-magazine]]).
-- **Επόμενο βήμα:** meeting 14:30 — υπογραφή σύμβασης, επιλογή πρότασης Academy, θέση για Isrotel.
+## 2. Οικονομικά & admin GROW — FASTPATH σήμερα
+- **Κατάσταση:** **FASTPATH 507,78 €** — τελική ειδοποίηση 8/12 07:01: εξόφληση εντός 24 ωρών αλλιώς διακοπή cloud.growagency.online ([[2026-12-08-admin-eidopoiiseis]]). [[grow-360-ltd]]: η YCF δίνει το Statutory Letter για £10+VAT μόνο αν αφαιρεθεί η διεύθυνσή της από το Companies House· Μαρίνα ρώτησε τον Jamie (7/12)· το γράμμα κρατιέται ως ~18/12 ([[2026-12-04-grow360-statutory-letter-update-2026-12-08]]). Meta Yiayia Food Hugs/Dining Society disabled. Workspace storage 94%.
+- **Επόμενο βήμα:** πληρωμή FASTPATH σήμερα · απάντηση Jamie → Companies House · κάρτες Meta.
 
-## 3. [[knack-and-snack]] — γύρισμα σήμερα 13:00
-- **Κατάσταση:** moodboard στάλθηκε 3/12· 4/12 η Βίκυ: newsletter «μας αρέσει πολύ» + προσαρμογές → αναθεωρημένο ([[2026-11-17-knack-follow-up-next-steps-update-2026-12-07]]). Shop link σπασμένο (3/12)· mail Δήμου για social/deadlines (από 30/11) δεν φαίνεται. Xmas dinner 15/12.
-- **Επόμενο βήμα:** γύρισμα 13:00 (νέα πιάτα + κατόψεις πίτσας) · αναθεωρημένο newsletter · shop link.
+## 3. [[global-foods]] — revisions videos + apps
+- **Κατάσταση:** ✓ Meatwise 4σέλιδο στο τυπογραφείο (7/12). Ελπίδα ζήτησε αλλαγές σε **Fisan** (export manager, πιο σύντομο) και **Masdeu** (χωρίς τούρτες — conflict με ΖΕΩ, ήχος, ορθογραφικά) ([[2026-12-07-globalfoods-masdeu-fisan-meatwise]]). QR app (3/12) και Christmas Selection (4/12) ακόμα αναπάντητα.
+- **Επόμενο βήμα:** revisions Φωτεινής/Μαριάννας · διόρθωση Christmas Selection + QR · Unique τελευταίο post 10/12.
 
-## 4. [[global-foods]] — εκκρεμότητες apps μετά την άδεια της Δέσποινας
-- **Κατάσταση:** QR code app «δεν ανοίγει» (3/12, αναπάντητο)· **Christmas Selection δείχνει ακόμα κωδικούς που βγήκαν 2/12** (4/12, αναπάντητο) ([[2026-11-30-globalfoods-christmas-selection-apps-update-2026-12-07]])· 4/12 η Μαρίνα έστειλε Fisan video + 4σέλιδο Meatwise για έγκριση ([[2026-12-04-mikra-apogevma]]).
-- **Επόμενο βήμα:** διόρθωση Christmas Selection + QR · ποιος ανεβάζει Unique (τελευταίο post 10/12).
+## 4. [[nikas-coffee-expert]] — ερωτήσεις podcast (4η αναβολή)
+- **Κατάσταση:** υπόσχεση «Δευτέρα πρωί» (5/12)· 7/12 Βασιλική: «Είναι Δευτέρα πρωί 💅» — δεν φαίνεται αποστολή ([[2026-12-08-updates-palion-threads]]).
+- **Επόμενο βήμα:** ερωτήσεις στη Βασιλική σήμερα.
 
-## 5. Οικονομικά & admin GROW
-- **Κατάσταση:** Meta: **Yiayia Food Hugs** και **The Dining Society** disabled (6/12) μετά το PIU VERDE (4/12) ([[2026-12-07-admin-eidopoiiseis]]). **FASTPATH 507,78 €** (διακοπή ~8/12) και **YCF £304,80** — πληρωμή δεν φαίνεται· [[grow-360-ltd]] Statutory Letter μόνο ως ~18/12, η Μαρίνα ζήτησε οδηγίες από τον Jamie (4/12). jerryvasiliki.online έληξε 1/12. Backup sk-office αποτυγχάνει (από 3/12).
-- **Επόμενο βήμα:** πληρωμή FASTPATH σήμερα · κάρτες Meta · YCF.
+## 5. Εκθεσιακά περίπτερα — HORECA 2027 & GreenFence
+- **Κατάσταση:** [[krimatoglou]] Arte Libre: Booth_presentation 2 στον πελάτη + αίτημα προσφοράς σε [[expopiece]] για 2 options (7/12). [[greenfence]] Expo Booth σήμερα 11:00. [[gossip-nails]] (Beauty MEC 2027) περιμένει τηλέφωνο.
+- **Επόμενο βήμα:** GreenFence 11:00 · επιλογή option Krimatoglou · προσφορά Expopiece.
 
 ## Στο ραντάρ
-- [[nikas-coffee-expert]]: **ερωτήσεις podcast «Δευτέρα πρωί»** στη Βασιλική (υπόσχεση 5/12)· γύρισμα podcast.
-- [[greenmart-antemisaris]]: recap Ιωάννας προς έγκριση (4/12) · «Antemisaris εδώ» 10/12 11:00.
-- Τρ 8/12: [[greenfence]] Expo Booth 11:00 · ΗΗΕ follow up 12:00 · [[booking-app]] Μανολακάκη 14:00 / Πισκοπάκη 16:00 (χωρίς απάντηση). [[chaonic]] φωτογράφιση 10/12. Πτήσεις 11/12 Ηράκλειο → 12/12 Αθήνα.
-- [[yiayia-meatballs]]: «Προς ενημέρωση» — Δήμος: πιθανόν scam· τσάντα NAK OK.
+- [[hotelbrain]]: meeting 7/12 14:30 (Isrotel πιλότος, σύμβαση) — αποτέλεσμα ασαφές.
+- [[knack-and-snack]]: ανανεωμένο newsletter στάλθηκε · **OPEN MATTER** banner 300×250 + IG story — θέλουν χρονοδιάγραμμα · Xmas dinner 15/12.
+- [[overoll]]: «sos» 11 ταμπελάκια αεροδρομίου — περιμένουν «για πότε».
+- [[yiayia-meatballs]]: ✓ παραγγελία 50.000 χάρτινες τσάντες NAK.
+- Πε 10/12: Antemisaris 11:00 · Chaonic 13:00 · Κωνσταντίνα Ζάκκα 17:30. Πτήσεις 11/12 Ηράκλειο → 12/12 Αθήνα. 15/12 METLEN 13:00.

@@ -1,7 +1,7 @@
 ---
 type: knowledge
 title: "Μνήμη τιμών"
-updated: 2026-12-05
+updated: 2026-12-08
 ---
 # Μνήμη τιμών
 > Τι προσφέραμε, τι έγινε δεκτό, τι χρεώνουν οι vendors. Μόνο αριθμοί από πηγές. Γράφεται από την εβδομαδιαία σύνθεση.
@@ -22,6 +22,7 @@ _Min–max από τις γραμμές του [[prices]] ως 2026-11-30 (μη�
 ## Προσφορές GROW
 | Ημ/νία | Πελάτης | Υπηρεσία | Τιμή | Αποτέλεσμα | Πηγή |
 |---|---|---|---|---|---|
+| 2026-12-07 | [[tandem-concept]] | Media budget Δεκεμβρίου (Meta + Google μαζί) — πρόταση 500–700 € | **500 €** | αποδεκτό (Caroline) | [[2026-12-07-tandem-ads-budget-apparel]] |
 | 2026-12-04 | [[hotelbrain]] Academy | Τιμολόγιο προκαταβολής 50% #1368 (επανασχεδιασμός website) | 50% του 1.150 € = 575 € + ΦΠΑ (κατά την εντολή Δήμου· ποσό τιμολογίου μόνο στο PDF) | στάλθηκε 2026-12-04 | [[2026-12-04-hotelbrain-academy-prokatavoli]] |
 | 2026-12-01 | [[greenmart-antemisaris]] | Τιμολόγιο + καρτέλα πελάτη (αντικείμενο τιμολογίου ασαφές) | υπόλοιπο **14.266,20 €** | ανοιχτό | [[2026-12-01-antemisaris-timologio-gastronomos]] |
 | 2026-12-01 | [[global-foods]] (+ Unique) | Τιμολόγια + καρτέλες Νοεμβρίου · τιμολόγιο χορηγίας podcast (Global) | ασαφές (PDF) | στάλθηκαν· ανανεωμένη καρτέλα Unique 3/12 | [[2026-12-01-globalfoods-rummo-profile-timologia]], [[2026-12-03-mikra-threads]] |
@@ -55,6 +56,7 @@ _Min–max από τις γραμμές του [[prices]] ως 2026-11-30 (μη�
 ## Κόστη vendors
 | Ημ/νία | Vendor | Τι | Τιμή | Για | Πηγή |
 |---|---|---|---|---|---|
+| 2026-12-07 | Your Company Formations | Scan ή αποστολή πρωτοτύπου Statutory Letter (χωρίς ενεργό service) | £10 + VAT ανά γράμμα | [[grow-360-ltd]] | [[2026-12-04-grow360-statutory-letter-update-2026-12-08]] |
 | 2026-12-02/04 | [[dimitris-georgiadis]] (ΤΠΥ από Ask Office 4/12) | Συμφωνητικό χορηγίας Global Foods (Grow ↔ Γεωργιάδης) + τιμολόγιο | ασαφές (PDF) | [[global-foods]] | [[2026-12-02-georgiadis-symfonitiko-xorigias-globalfoods]], [[2026-12-04-mikra-apogevma]] |
 | 2026-12-02 | Meta (ads πελάτη) | Απόδειξη λογαριασμού «Ermou 18», 2/11–1/12 | 204,72 € | πελάτης ασαφής | [[2026-12-02-admin-eidopoiiseis]] |
 | 2026-12-01 | [[metalease]] | Μίσθωμα Σ1495 — τιμολόγιο 9069 (πληρωμή 2026-12-02) | 71,85 € | GROW | [[2026-12-02-admin-eidopoiiseis]] |

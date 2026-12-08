@@ -3,7 +3,7 @@ type: lead
 title: "Gossip Nail Cosmetics"
 aliases: [Gossip Nails, Gossip Nail Cosmetics, gossipnails.gr, Αναστασία Καμζελή]
 status: prospect
-updated: 2026-12-05
+updated: 2026-12-08
 ---
 # Gossip Nail Cosmetics
 > Εταιρεία επαγγελματικών προϊόντων νυχιών που ζητά εκθεσιακό περίπτερο ~20 τ.μ. για την έκθεση Beauty στο MEC Παιανίας (φθινόπωρο 2027) — lead της γραμμής [[ekthesiaka-periptera]].
@@ -24,6 +24,7 @@ updated: 2026-12-05
 - [x] ✓ 2026-12-02 Τηλέφωνο Καμζελή → Δήμος (Μαρίνα ζήτησε 10:42· κλήση στο ημερολόγιο 14:11) ([[2026-12-01-gossip-nails-periptero-beauty-mec-update-2026-12-03]])
 
 ## Χρονολόγιο
+- **2026-12-07** — Μαρίνα ξαναπροώθησε το αίτημα στον Δήμο· τηλέφωνο πελάτισσας δεν φαίνεται ([[2026-12-08-updates-palion-threads]]).
 - 2026-12-02 — 10:42 Μαρίνα ζητά τηλέφωνο· 14:11 κλήση 2026-12-07 12:00 στο ημερολόγιο ([[2026-12-01-gossip-nails-periptero-beauty-mec-update-2026-12-03]]).
 - 2026-12-02 — 00:03 Δήμος → Μαρίνα: «θέλω το τηλέφωνο της» ([[2026-12-01-gossip-nails-periptero-beauty-mec]]).
 - 2026-12-01 — 18:00 αυτόματο email ActiveCampaign· 19:27 αίτημα ενδεικτικού κόστους για Beauty @ MEC Παιανίας 2027, ~20 τ.μ. (με φωτογραφία αναφοράς)· 19:47 forward Μαρίνας στον Δήμο ([[2026-12-01-gossip-nails-periptero-beauty-mec]]).

@@ -5,7 +5,7 @@ aliases: [Marketing Coach, PG Group of Companies, PG Group, marketingcoach.com.c
 status: ενεργός
 health: 🟢
 health_updated: 2026-12-01
-updated: 2026-12-05
+updated: 2026-12-08
 ---
 # Marketing Coach (Κύπρος)
 > Κυπριακό marketing γραφείο του Petros Goulas (PG Group of Companies). Λειτουργεί ως μεσάζων: φέρνει στη GROW πελάτες στην Κύπρο ([[karmiotissa]], [[poullaides-foundation]]) και έχει δικές του Google Ads καμπάνιες.
@@ -52,6 +52,7 @@ updated: 2026-12-05
 - 2026-08-21: ο Petros ζητά ο Δήμος να είναι πάντα σε cc στα θέματα του site της Poullaides ([[2026-08-21-poullaides-website-not-working]]).
 
 ## Χρονολόγιο
+- **2026-12-07** — Πέτρος Γκούλας: νέο email cd@marketingcoach.com.cy + έλεγχος pg@thepg.group· Asana «New mail για Πέτρο» στον Δήμο (λήξη 7/12) ([[2026-12-07-mikra-deftera]]).
 - **2026-11-28** — 13:56 Δήμος → Petros (cc Μαρίνα): «Offer Airbnb Wholesale package» — PDF «GROW — Προσφορά website κρατήσεων (Κύπρος)», χωρίς κείμενο ([[2026-11-28-marketing-coach-airbnb-wholesale-offer]]).
 - **2026-11-26** — Μαρίνα → Petros Goulas: ανανεωμένη καρτέλα πελάτη ([[2026-11-26-team-misc-timologia-logo-kartela]]).
 - 2026-11-18 — Reminder Petros προς Παναγιώτη για πρόσβαση Buildia ([[2026-11-13-buildia-website-admin-prosvasi-update-2026-11-19]]).

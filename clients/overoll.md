@@ -5,7 +5,7 @@ aliases: [Overoll, Overoll Croissanterie A.E., overoll.gr, overoll.us, overoll.s
 status: ενεργός
 health: 🟡
 health_updated: 2026-12-01
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 # Overoll Croissanterie
 > Αλυσίδα croissanterie με franchise· η GROW φτιάχνει τρία νέα websites (B2C, Global, B2B χονδρικής), κάνει γυρίσματα και Google Ads.
@@ -89,6 +89,7 @@ updated: 2026-12-07
 - Η πρόταση ακινήτου στην Ξάνθη προωθήθηκε στην Overoll χωρίς σύσταση από τον Δήμο (2026-07-23) ([[2026-07-23-overoll-akinito-xanthi]]).
 
 ## Χρονολόγιο
+- **2026-12-07** — «sos»: 11 ταμπελάκια για το Αεροδρόμιο «άμεσα» (excel 3.12.26)· Βασιλική ρωτά Δήμο/Μαρίνα πότε· Δήμος δεν απάντησε ([[2026-12-07-mikra-deftera]]).
 - 2026-12-04 — τιμολόγιο μοντέλου x-mas shooting 27/11 στο λογιστήριο· OK για απαντήσεις κριτικών 23–29/11 ([[2026-12-07-mikra-savvatokyriako]]).
 - **2026-12-02** — 11:59 Βάσια Σ. → marketing@overoll.gr: εβδομαδιαία αναφορά κριτικών 23–29/11 (αρνητικές, sheet, προτεινόμενες απαντήσεις)· η Δέσποινα αναφέρει το Overoll ως reference σε παρουσίαση GROW προς Coffee Island ([[2026-12-02-omada-routines]], [[2026-12-02-heritage-escape-coffee-island-arnisi]]).
 - **2026-11-30** — Meta: απόδειξη ads Overoll 59,35 € (28–29/11) ([[2026-11-30-admin-eidopoiiseis]], [[2026-12-01-admin-eidopoiiseis]]).
