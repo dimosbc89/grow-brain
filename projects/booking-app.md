@@ -12,7 +12,7 @@ updated: 2026-12-05
 - Landing: growagency.online/services/booking-app/ · Service Guide PDF με τιμές σε £ ([[2026-11-16-booking-app-uk-landing-leads]]).
 - Ομάδα GROW: Δήμος (landing, PDF, calls, demo), [[marina-papanastasiou]] (follow-up leads, κλείσιμο calls, προσφορές, αυτοματοποιημένα email μέσω ActiveCampaign)· calls κλείνουν επίσης [[despina-velissariou]] και [[vasia-s]] ([[2026-11-24_2026-12-01]], [[2026-11-27_2026-12-04]]).
 - Κράτηση calls μέσω Calendly («New call SOS», τύπος meta-ads-embed) ([[syndromes-ergaleia]]).
-- Demo: «Pilates by Anastasia» σε Cloudflare worker, με Stripe ή Viva για online αγορά πακέτων (από 2026-11-27) ([[log]]). myDATA παραστατικά: υποψήφιος vendor [[wrapp]] ([[2026-11-24-wrapp-mydata-partners-api-studios]]).
+- Demo: «Pilates by Anastasia» σε Cloudflare worker, με Stripe ή Viva για online αγορά πακέτων (από 2026-11-27) ([[log]]). Στις 2026-12-08 ο Δήμος ζήτησε το demo να μοιάζει με της Vanessa: πράσινη παλέτα/γραμματοσειρές της Vanessa, νέο λογότυπο «Anastasia Pilates» στο ίδιο ύφος (μονόγραμμα Am, όχι το σχέδιο της Vanessa)· ο κώδικας της εφαρμογής του demo φυλάσσεται πλέον στο Downloads/pilates-by-anastasia-demo/app-source. myDATA παραστατικά: υποψήφιος vendor [[wrapp]] ([[2026-11-24-wrapp-mydata-partners-api-studios]]).
 
 ## Τρέχουσα κατάσταση
 Στις 2026-12-04:
