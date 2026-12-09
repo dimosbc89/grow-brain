@@ -5,7 +5,7 @@ aliases: [HOTELBRAIN S.A., Hotelbrain, Hotel Brain, hotelbrain.com, hotelbraingr
 status: ενεργός
 health: 🟢
 health_updated: 2026-12-01
-updated: 2026-12-07
+updated: 2026-12-09
 ---
 # HotelBrain
 > Η HOTELBRAIN S.A. είναι η πλευρά πελάτη για τα hotel websites που φτιάχνει και υποστηρίζει τεχνικά η GROW ([[mr-mrs-white]], [[anayia]], September City Living, GHH) και τώρα για το νέο corporate site της ίδιας της HotelBrain.
@@ -70,6 +70,7 @@ updated: 2026-12-07
 - 2026-10-27: το go-live του hotelbraingroup.com γίνεται με αλλαγή μόνο των DNS records του site (όχι name servers), από τον διαχειριστή domains της HotelBrain ([[2026-10-12-hotelbrain-corporate-website-update-2026-10-28]]).
 
 ## Χρονολόγιο
+- **2026-12-08** — Δήμος: ολοκληρώνει το Academy site, έλεγχοι και μεταφορά στο κύριο domain· στάλθηκε ιδιωτικό συμφωνητικό Academy στη Νίκη· Ρίζος έστειλε φωτογραφίες· Νίκη αγόρασε urbancitycollection.com/.gr + urbancitylivinghotels.com ([[2026-12-08-mikra-triti]]).
 - 2026-12-05 — Πάνος: «Isrotel Magazine… να πάρουμε σαν πιλότο»· Δήμος: «καμία σχέση με το δικό σας, πολύ υποδεέστερο — να το συζητήσουμε Δευτέρα»· meeting «Hotel brain» 7/12 14:30 ([[2026-12-05-hotelbrain-isrotel-magazine]]).
 - 2026-12-04 — Τιμολόγιο προκαταβολής 50% Academy #1368 στάλθηκε στη Νίκη ([[2026-12-04-hotelbrain-academy-prokatavoli]]).
 - 2026-12-03 — Δήμος → Νίκη: 6 προτάσεις αρχικής Academy (14:09)· 2 σχέδια hotelbrain.com (με συγγνώμη για την καθυστέρηση — «οι υποχρεώσεις μας στην Xenia») + συμφωνητικό social 4 brands + λίστα έναρξης (22:24) ([[2026-12-03-hotelbrain-protaseis-symvasi]]).

@@ -5,7 +5,7 @@ aliases: [Υιάγια, Yiayia, Yiayia Meatballs, Υιάγια Home of Meatballs
 status: ενεργός
 health: 🟢
 health_updated: 2026-12-01
-updated: 2026-12-08
+updated: 2026-12-09
 ---
 # Υιάγια (Yiayia Meatballs)
 > Εστιατόριο με κεφτεδάκια («Home of Meatballs») της [[maria-drouza]]· πελάτης full-service της GROW: site, web game, εταιρικά email, social/TikTok & influencers, μενού, packaging και γυρίσματα.
@@ -126,6 +126,7 @@ updated: 2026-12-08
 - 2026-10-20: κατηγορία μενού «Meatballs on Pasta»· το μενού διανομής δεν τυπώνεται· μουσική game «videogames music 8bit sick robot» (2η επιλογή «8-bit arcade»)· τα βίντεο των creators μένουν ως repost/UGC στο TikTok ([[2026-10-20-yiayia-website-new-version]]).
 
 ## Χρονολόγιο
+- **2026-12-08** — Βασιλική στον πελάτη: οι διαφημίσεις **έχουν διακοπεί** λόγω ανεπαρκούς υπολοίπου στην κάρτα (+ ενδοκοινοτικά Νοεμβρίου) ([[2026-12-08-mikra-triti]]).
 - **2026-12-07** — Βασιλική: ✓ έγκριση μακέτας χάρτινης τσάντας NAK + παραγγελία **50.000 τμχ**· ζήτησε PDF μπωλ + χρόνους παραλαβής χαρτοπετσετών/σακουλακιών ([[2026-12-08-updates-palion-threads]]). Meta Yiayia Food Hugs παραμένει disabled ([[2026-12-08-admin-eidopoiiseis]]).
 - 2026-12-06 — Meta: ad account **Yiayia Food Hugs** disabled (απορρίφθηκε πληρωμή) ([[2026-12-07-admin-eidopoiiseis]])· Μαρία Δρούζα «Προς ενημέρωση» (2 screenshots) → Δήμος: «ai outsourcing… πιθανόν scam» ([[2026-12-06-yiayia-pros-enimerosi]]).
 - 2026-12-04 — NAK: διορθωμένη μακέτα χάρτινης τσάντας — Βασιλική OK, QR μακριά από το δίπλωμα ([[2026-12-07-mikra-savvatokyriako]]).

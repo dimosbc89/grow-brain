@@ -3,7 +3,7 @@ type: admin
 title: "GROW 360 LTD (UK εταιρεία)"
 aliases: [GROW 360, GROW 360 LTD, UK εταιρεία, UK company, βρετανική εταιρεία]
 status: ενεργός
-updated: 2026-12-08
+updated: 2026-12-09
 ---
 # GROW 360 LTD
 > Η βρετανική εταιρεία του Δήμου (μοναδικός director/shareholder, κάτοικος Ελλάδας). Τον Οκτώβριο 2026 πέρασε σε νέο λογιστή, την [[the-accountancy-partnership]], και τον Νοέμβριο 2026 έχει τις πρώτες προθεσμίες της στην Companies House.
@@ -64,6 +64,7 @@ updated: 2026-12-08
 - Η YCF θα ανανεώσει αυτόματα τις υπηρεσίες της στις 2026-11-10, αν δεν ακυρωθούν ([[2026-10-13-yourcompanyformations-renewal]]).
 
 ## Ανοιχτά & επόμενα βήματα
+- [ ] Απόφαση: χρειάζεται το Statutory Letter; + αλλαγή διεύθυνσης secretary/director πριν το YCF ζητήσει αφαίρεση από Companies House — Δήμος ([[2026-12-04-grow360-statutory-letter-update-2026-12-09]])
 - [ ] **Statutory Letter στη YCF — παραλαβή πριν καταστραφεί (~2026-12-18)**· πιθανώς απαιτεί πληρωμή ανανέωσης £304,80 — Δήμος/Μαρίνα/Jamie ([[2026-12-04-grow360-statutory-letter]])
 - [ ] **Πληρωμή ανανέωσης Your Company Formations £304,80 (υπηρεσίες σε αναστολή)** — Δήμος ([[2026-12-03-admin-eidopoiiseis]])
 - [ ] Απόφαση φορολόγησης UK vs Ελλάδα με Έλληνα λογιστή (SK Advisors) — Δήμος ([[2026-12-02-grow360-pandle-forologia]])
@@ -112,6 +113,7 @@ updated: 2026-12-08
 - 2026-10-02 — Η Μαρίνα αναλαμβάνει να επιλέξει λογιστή και να ρωτήσει αν ακυρώνονται οι υπηρεσίες YCF ([[2026-10-02-grow360-ycf-renewal-accounting]]).
 
 ## Χρονολόγιο
+- **2026-12-08** — YCF: έληξαν Director's Service Address, Mail Forwarding, Filing Service· αν η διεύθυνση μείνει σε χρήση θα ζητήσουν αφαίρεση από Companies House (ρίσκο strike off). Freyja (The Accountancy): η διεύθυνση secretary του Δήμου δεν είχε αλλάξει στο γραφείο τους· για το Statutory Letter «I am not able to advise» — απόφαση Δήμου ([[2026-12-04-grow360-statutory-letter-update-2026-12-09]]).
 - **2026-12-07** — YCF: κανένα ενεργό service· δίνουν το Statutory Letter (scan/πρωτότυπο) για **£10 + VAT** μόνο αφού **αφαιρεθεί η διεύθυνσή τους από το Companies House**· Μαρίνα ρώτησε τον Jamie αν να προχωρήσουμε ([[2026-12-04-grow360-statutory-letter-update-2026-12-08]]).
 - 2026-12-04 — YCF: Statutory Letter σε αναμονή 14 ημερών λόγω προβλήματος λογαριασμού· Μαρίνα → Jamie ([[2026-12-04-grow360-statutory-letter]]).
 - 2026-12-03 — Μαρίνα ↔ Jamie: επιβεβαίωση φορολόγησης στο UK· Pandle «outside the UK» ([[2026-12-02-grow360-pandle-forologia-update-2026-12-04]]).

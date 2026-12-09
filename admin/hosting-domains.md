@@ -3,7 +3,7 @@ type: admin
 title: "Hosting, servers & domains"
 aliases: [hosting, servers, domains, cloud.growagency.online, Plesk, Fastpath, Cretaforce, Papaki, Enartia]
 status: ενεργός
-updated: 2026-12-08
+updated: 2026-12-09
 ---
 # Hosting, servers & domains
 > Οι servers της GROW (Plesk στη [[fastpath]]) και οι registrars ([[papaki]]/[[enartia]], [[cretaforce]]) όπου η GROW κρατά τα domains των πελατών. Κάθε ανανέωση domain ξανατιμολογείται στον πελάτη.
@@ -50,6 +50,7 @@ updated: 2026-12-08
 - Το ticket 004632 για SSH στα mailboxes του academicals.gr περιμένει ακόμη απάντηση ([[2026-09-28-fastpath-ticket-ssh-academicals]]).
 
 ## Ανοιχτά & επόμενα βήματα
+- [ ] FASTPATH 507,78 € — εξόφληση έως 11/12 (υπόσχεση Δήμου) · ανανέωση eventsgreece.online πριν 13/12 ([[2026-12-09-admin-eidopoiiseis]])
 - [ ] Ολοκλήρωση μεταφοράς coolfix.gr στο Papaki GROW + ποιος πελάτης/τιμολόγηση — Δήμος — ασαφές ([[2026-12-03-coolfix-domain-metafora]])
 - [ ] Backup sk-office αποτυγχάνει (3/12, 4/12) — έλεγχος GitHub workflow — Δήμος ([[2026-12-04-admin-eidopoiiseis]])
 - [ ] **FASTPATH #62689 — 507,78 € (λήξη 1/12), διακοπή σε 5 ημέρες** — Δήμος/Βασιλική — έως ~8/12 ([[2026-12-03-admin-eidopoiiseis]])
@@ -87,6 +88,7 @@ updated: 2026-12-08
 - Κάθε ανανέωση domain πελάτη ξανατιμολογείται στον πελάτη (π.χ. «Τιμολόγιο Πανόπουλος», «25 + fpa to kathena») ([[2026-09-07-cretaforce-pharmacypan-domain-renewal]], [[2026-09-10-invoice-nikas-barista-domains]]).
 
 ## Χρονολόγιο
+- **2026-12-09** — Δήμος → FASTPATH: εξόφληση 507,78 € «μέχρι την Παρασκευή» (11/12)· Papaki: eventsgreece.online λήγει 13/12· Tagora: Danaos/LeatherBrands ✗ ξανά ([[2026-12-09-admin-eidopoiiseis]]).
 - **2026-12-08** — FASTPATH: τελική ειδοποίηση διακοπής #62689 (507,78 €) — εξόφληση εντός 24 ωρών· Workspace storage 94%· Wordfence σε 11 sites ([[2026-12-08-admin-eidopoiiseis]]).
 - 2026-12-05 — Papaki: **jerryvasiliki.online έληξε 2026-12-01** — ανανέωση ακόμα δυνατή ([[2026-12-07-admin-eidopoiiseis]]).
 - 2026-12-03 — coolfix.gr μεταφορά από SmartStart· 4/12 backup sk-office ✗, Tagora ✗ ([[2026-12-03-coolfix-domain-metafora]], [[2026-12-04-admin-eidopoiiseis]]).

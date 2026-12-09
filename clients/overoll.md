@@ -5,7 +5,7 @@ aliases: [Overoll, Overoll Croissanterie A.E., overoll.gr, overoll.us, overoll.s
 status: ενεργός
 health: 🟡
 health_updated: 2026-12-01
-updated: 2026-12-08
+updated: 2026-12-09
 ---
 # Overoll Croissanterie
 > Αλυσίδα croissanterie με franchise· η GROW φτιάχνει τρία νέα websites (B2C, Global, B2B χονδρικής), κάνει γυρίσματα και Google Ads.
@@ -29,6 +29,7 @@ updated: 2026-12-08
 - **Αναπάντητα:** DNS Overoll Club (Overoll, από 2026-11-12)· US usernames/domains (GROW, από 2026-11-11)· λίστα .com (Δήμος, από 2026-10-14) ([[2026-11-09-overoll-dns-loyalty-club-update-2026-11-13]], [[2026-11-11-overoll-us-social-domains]], [[2026-10-14-overoll-websites-domains]]).
 
 ## Ανοιχτά & επόμενα βήματα
+- [ ] Απάντηση στη Βάσω για την πτώση απόδοσης + μηνιαίος έλεγχος reports — Βασιλική/Δήμος ([[2026-12-08-overoll-reports-ptosi-apodosis]])
 **Τρέχοντα (στις 2026-12-02)**
 - [ ] Έγκριση απαντήσεων στις κριτικές 23–29/11 — Overoll (Βάσω) — από 2026-12-02 ([[2026-12-02-omada-routines]])
 - [ ] **Πρόταση μοντέλων (προφίλ + κόστος)** για το xmas shooting — [[vassiliki-giannopoulou]] — «άμεσα» από 2026-11-19, ξαναρωτήθηκε 2026-11-24, πριν 2026-11-27 → ⚠️ δεν φαίνεται ([[2026-11-17-overoll-christmas-teasers-plan-update-2026-11-25]], [[2026-11-17-overoll-christmas-teasers-plan-update-2026-11-20]])
@@ -89,6 +90,7 @@ updated: 2026-12-08
 - Η πρόταση ακινήτου στην Ξάνθη προωθήθηκε στην Overoll χωρίς σύσταση από τον Δήμο (2026-07-23) ([[2026-07-23-overoll-akinito-xanthi]]).
 
 ## Χρονολόγιο
+- **2026-12-08** — Βάσω Θεοχάρη: reports «από την Αμερική» δείχνουν **πτώση απόδοσης**· «μας έπιασαν εξαπίνης», ζητούν μηνιαίο έλεγχο reports (Social Media Audit PDF). Αναπάντητο ([[2026-12-08-overoll-reports-ptosi-apodosis]]). Google Ads Νοεμβρίου: 198,02 €, 2.262 clicks ([[2026-12-09-admin-eidopoiiseis]]).
 - **2026-12-07** — «sos»: 11 ταμπελάκια για το Αεροδρόμιο «άμεσα» (excel 3.12.26)· Βασιλική ρωτά Δήμο/Μαρίνα πότε· Δήμος δεν απάντησε ([[2026-12-07-mikra-deftera]]).
 - 2026-12-04 — τιμολόγιο μοντέλου x-mas shooting 27/11 στο λογιστήριο· OK για απαντήσεις κριτικών 23–29/11 ([[2026-12-07-mikra-savvatokyriako]]).
 - **2026-12-02** — 11:59 Βάσια Σ. → marketing@overoll.gr: εβδομαδιαία αναφορά κριτικών 23–29/11 (αρνητικές, sheet, προτεινόμενες απαντήσεις)· η Δέσποινα αναφέρει το Overoll ως reference σε παρουσίαση GROW προς Coffee Island ([[2026-12-02-omada-routines]], [[2026-12-02-heritage-escape-coffee-island-arnisi]]).

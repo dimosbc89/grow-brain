@@ -1,35 +1,35 @@
 ---
 type: attention
 title: "Τι απασχολεί τον Δήμο τώρα"
-updated: 2026-12-08
+updated: 2026-12-09
 ---
-# Attention — 2026-12-08
+# Attention — 2026-12-09
 
 > Τα 5 projects που απασχολούν πραγματικά τον Δήμο, από τα email που έστειλε, τα εισερχόμενα και το ημερολόγιο. Το ξαναγράφει η πρωινή ενημέρωση κάθε μέρα.
 
-## 1. [[tandem-concept]] — opening σήμερα 19:00, ads live
-- **Κατάσταση:** 7/12 Meta καμπάνιες live (visits/add-to-cart)· Google Shopping περιμένει verification Google (Merchant Center μέσω CSS). **Budget Δεκεμβρίου 500 €** (Caroline). Apparel μόνο ως «exclusively at the boutique in Kolonaki»· ήρθαν lookbook Whyci + boutique video. Caroline πρότεινε pop-up −10% — Δήμος «not for now» ([[2026-12-07-tandem-ads-budget-apparel]]). Brief opening (ζητήθηκε για 7/12) και απάντηση για personas/Κύπριους/Influencer Mom δεν φαίνονται.
-- **Επόμενο βήμα:** opening 19:00 · personas/Influencer Mom · Google launch + split 500 € · BIZ screenshots.
+## 1. Οικονομικά & admin GROW — FASTPATH ως Παρασκευή, GROW 360
+- **Κατάσταση:** Δήμος → FASTPATH (9/12 07:50): εξόφληση **507,78 €** «μέχρι την Παρασκευή» (11/12). [[grow-360-ltd]]: YCF έληξαν Director's Service Address/Mail Forwarding/Filing — αν μείνει η διεύθυνση θα ζητήσουν αφαίρεση από Companies House (ρίσκο strike off)· η The Accountancy (Freyja) δεν συμβουλεύει για το Statutory Letter — απόφαση Δήμου, κράτηση ως ~18/12 ([[2026-12-04-grow360-statutory-letter-update-2026-12-09]]). METALEASE 71,85 € ληξιπρόθεσμο· eventsgreece.online λήγει 13/12· Yiayia ads σταματημένα (κάρτα).
+- **Επόμενο βήμα:** απόφαση Letter + νέα διεύθυνση · FASTPATH 11/12 · ανανέωση eventsgreece.online.
 
-## 2. Οικονομικά & admin GROW — FASTPATH σήμερα
-- **Κατάσταση:** **FASTPATH 507,78 €** — τελική ειδοποίηση 8/12 07:01: εξόφληση εντός 24 ωρών αλλιώς διακοπή cloud.growagency.online ([[2026-12-08-admin-eidopoiiseis]]). [[grow-360-ltd]]: η YCF δίνει το Statutory Letter για £10+VAT μόνο αν αφαιρεθεί η διεύθυνσή της από το Companies House· Μαρίνα ρώτησε τον Jamie (7/12)· το γράμμα κρατιέται ως ~18/12 ([[2026-12-04-grow360-statutory-letter-update-2026-12-08]]). Meta Yiayia Food Hugs/Dining Society disabled. Workspace storage 94%.
-- **Επόμενο βήμα:** πληρωμή FASTPATH σήμερα · απάντηση Jamie → Companies House · κάρτες Meta.
+## 2. [[tandem-concept]] — μετά το opening
+- **Κατάσταση:** opening 8/12 19:00 (αποτέλεσμα ασαφές)· Meta ads live, budget Δεκ. 500 €. George 8/12: 48 κουτιά Vanessa Wu «missing» στο WooCommerce ενώ υπάρχουν στη BIZ — «please check» ([[2026-12-08-mikra-triti]]). Personas/Influencer Mom/brief ακόμα ανοιχτά.
+- **Επόμενο βήμα:** έλεγχος sync BIZ ↔ WooCommerce · Google Shopping launch.
 
-## 3. [[global-foods]] — revisions videos + apps
-- **Κατάσταση:** ✓ Meatwise 4σέλιδο στο τυπογραφείο (7/12). Ελπίδα ζήτησε αλλαγές σε **Fisan** (export manager, πιο σύντομο) και **Masdeu** (χωρίς τούρτες — conflict με ΖΕΩ, ήχος, ορθογραφικά) ([[2026-12-07-globalfoods-masdeu-fisan-meatwise]]). QR app (3/12) και Christmas Selection (4/12) ακόμα αναπάντητα.
-- **Επόμενο βήμα:** revisions Φωτεινής/Μαριάννας · διόρθωση Christmas Selection + QR · Unique τελευταίο post 10/12.
+## 3. [[hotelbrain]] — Academy site & νέο brand urbancity
+- **Κατάσταση:** Δήμος ολοκληρώνει το Academy site → έλεγχοι → μεταφορά στο κύριο domain· ιδιωτικό συμφωνητικό στάλθηκε στη Νίκη, φωτογραφίες από Ρίζο (8/12). Νίκη αγόρασε urbancitycollection.com/.gr + urbancitylivinghotels.com. Hotel Brain Rebranding (Βάσια) εκπρόθεσμο από 27/11.
+- **Επόμενο βήμα:** παράδοση Academy + υπογραφή συμφωνητικού.
 
-## 4. [[nikas-coffee-expert]] — ερωτήσεις podcast (4η αναβολή)
-- **Κατάσταση:** υπόσχεση «Δευτέρα πρωί» (5/12)· 7/12 Βασιλική: «Είναι Δευτέρα πρωί 💅» — δεν φαίνεται αποστολή ([[2026-12-08-updates-palion-threads]]).
-- **Επόμενο βήμα:** ερωτήσεις στη Βασιλική σήμερα.
+## 4. [[overoll]] — πτώση απόδοσης + ταμπελάκια
+- **Κατάσταση:** Βάσω Θεοχάρη (8/12): US reports δείχνουν πτώση· «μας έπιασαν εξαπίνης», ζητούν μηνιαίο έλεγχο reports ([[2026-12-08-overoll-reports-ptosi-apodosis]]). «sos» 11 ταμπελάκια αεροδρομίου περιμένουν προθεσμία (Asana 10/12).
+- **Επόμενο βήμα:** απάντηση με ανάλυση + πρόταση μηνιαίου report · προθεσμία ταμπελάκια.
 
-## 5. Εκθεσιακά περίπτερα — HORECA 2027 & GreenFence
-- **Κατάσταση:** [[krimatoglou]] Arte Libre: Booth_presentation 2 στον πελάτη + αίτημα προσφοράς σε [[expopiece]] για 2 options (7/12). [[greenfence]] Expo Booth σήμερα 11:00. [[gossip-nails]] (Beauty MEC 2027) περιμένει τηλέφωνο.
-- **Επόμενο βήμα:** GreenFence 11:00 · επιλογή option Krimatoglou · προσφορά Expopiece.
+## 5. [[global-foods]] / [[greenmart-antemisaris]] — revisions & επόμενα βήματα
+- **Κατάσταση:** Global: Fisan v4 ξανά στην Ελπίδα, φωτό προφίλ (απέρριψε 2), QR + Christmas Selection αναπάντητα. Antemisaris: recap Ιωάννας στάλθηκε 8/12 — συναντήσεις 10/12 10:15 & 14/12 14:00 ([[2026-12-08-antemisaris-recap-epomena-vimata]]).
+- **Επόμενο βήμα:** Masdeu/Fisan έγκριση · Unique τελευταίο post 10/12 · Antemisaris 10/12.
 
 ## Στο ραντάρ
-- [[hotelbrain]]: meeting 7/12 14:30 (Isrotel πιλότος, σύμβαση) — αποτέλεσμα ασαφές.
-- [[knack-and-snack]]: ανανεωμένο newsletter στάλθηκε · **OPEN MATTER** banner 300×250 + IG story — θέλουν χρονοδιάγραμμα · Xmas dinner 15/12.
-- [[overoll]]: «sos» 11 ταμπελάκια αεροδρομίου — περιμένουν «για πότε».
-- [[yiayia-meatballs]]: ✓ παραγγελία 50.000 χάρτινες τσάντες NAK.
-- Πε 10/12: Antemisaris 11:00 · Chaonic 13:00 · Κωνσταντίνα Ζάκκα 17:30. Πτήσεις 11/12 Ηράκλειο → 12/12 Αθήνα. 15/12 METLEN 13:00.
+- [[booking-app]]: προσφορά Τόνια στάλθηκε · Πισκοπάκη σήμερα 16:00.
+- Leads: Kalos Luxury Home (9/12 11:00), candles-maker.gr, Thomais Mousidou, NEW CULT 11/12 12:00, [[greenfence]], Mastercard pitch 16/12 (Heritage Escape).
+- [[nikas-coffee-expert]]: ερωτήσεις podcast — 4η αναβολή.
+- [[krimatoglou]]: προσφορά Audio-Tech ήρθε. [[knack-and-snack]]: OPEN MATTER υλικό ήρθε · Xmas dinner 15/12.
+- 11/12 πτήση Ηράκλειο → 12/12 Αθήνα.

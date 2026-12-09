@@ -3,7 +3,7 @@ type: project
 title: "GROW outreach & marketing (δικό μας)"
 aliases: [GROW marketing, cold outreach, ActiveCampaign, ΙΕΚ καμπάνια, @grow.agency.online, GROW social]
 status: ενεργός
-updated: 2026-12-08
+updated: 2026-12-09
 ---
 # GROW outreach & marketing
 > Το marketing της ίδιας της [[grow-agency]]: cold email καμπάνιες μέσω ActiveCampaign (ΙΕΚ/εκπαίδευση, εκθεσιακά περίπτερα), υλικό για τα social και τα flyers της GROW, events και press.
@@ -53,6 +53,7 @@ updated: 2026-12-08
 - 2026-10-27 — Θέση του Δήμου για εξωτερικούς lead-gen providers: πληρωμή μόνο με σαφές κόστος/διαδικασία και αφού φέρουν ≥ 2 πελάτες· «We have payed more than 10 times similar services and never received back something worth mentioning.» ([[2026-10-27-outbound-jkd-lead-gen-pitch]])
 
 ## Χρονολόγιο
+- 2026-12-08 — NEW CULT/Hospitality Jam: call Παρασκευή 11/12 12:00 (πρόταση Κανατά)· παρουσίαση GROW σε candles-maker.gr· νέα ραντεβού Kalos Luxury Home & Thomais Mousidou 9/12 ([[2026-12-08-mikra-triti]]).
 - **2026-12-07** — The Hospitality Jam: NEW CULT (Αναστασία Κανατά) θέλει call· Ιωάννα πρότεινε Τετ 9/12 ή Παρ 11/12 12:00–16:00 ([[2026-12-07-mikra-deftera]]).
 - 2026-11-19 — Global Foods: η Μαρίνα στέλνει το συμφωνητικό «8_plus_1_Sponsored_Episodes» για υπογραφή ([[2026-11-10-globalfoods-podcast-georgiadis-protasi-update-2026-11-20]]).
 - 2026-11-17 — Ελληνικό outreach Booking App μέσω ActiveCampaign («από €49/μήνα + ΦΠΑ, εγκατάσταση από €180»)· DaFit ζητά αφαίρεση + re-indexing → «SOS SOS» προς Δήμο ([[2026-11-17-booking-app-outreach-dafit-unsubscribe]]).

@@ -5,7 +5,7 @@ aliases: [TANDEM, Tandem, TANDEM CONCEPT Ι.Κ.Ε., Tandem Boutique, tandemconce
 status: ενεργός
 health: 🟢
 health_updated: 2026-12-01
-updated: 2026-12-08
+updated: 2026-12-09
 ---
 # Tandem Concept
 > Μπουτίκ στο Κολωνάκι (Vanessa Wu, Christian Villa, SU κ.ά.) των [[caroline-hafouri]] και [[george-chalhoub]]. Η GROW στήνει το WooCommerce e-shop tandemconcept.gr με όλες τις διασυνδέσεις (Viva, Epsilon, BIZ Courier, BOX NOW) και ετοιμάζει video content με τους ιδρυτές.
@@ -29,6 +29,7 @@ updated: 2026-12-08
 - Site: ανοιχτά 3 σχόλια Caroline (2026-11-27) + 4 τελευταίες διορθώσεις (2026-11-19)· BOX NOW / BIZ LiNK auto-sync ακόμα ανοιχτά ([[2026-11-20-tandem-vanessa-wu-winter-2026-update-2026-11-30]], [[2026-11-19-tandem-last-corrections-website]]).
 
 ## Ανοιχτά & επόμενα βήματα
+- [ ] Έλεγχος sync BIZ ↔ WooCommerce για τα 48 κουτιά Vanessa Wu — Δήμος ([[2026-12-08-mikra-triti]])
 - [ ] Brief για opening 8/12 (attendees, catering, φωτογράφος) — Δήμος/Δέσποινα — **2026-12-07** ([[2026-12-05-tandem-campaign-feedback]])
 - [ ] Απάντηση George: (✓ 7/12 έναρξη Meta + apparel μόνο για κατάστημα) — μένουν personas, Κύπριοι, Influencer Mom, apparel σε AI model — Δήμος — ASAP ([[2026-12-05-tandem-campaign-feedback]])
 - [ ] Apparel υλικό για ads (links/κωδικοί προϊόντων, όχι screenshots) — Tandem· στάλθηκαν lookbook Whyci + boutique video 7/12 → GROW να τα αξιολογήσει ([[2026-12-07-tandem-ads-budget-apparel]])
@@ -134,6 +135,7 @@ updated: 2026-12-08
 - Ο Δήμος διαφώνησε με την προσθήκη «KLK» σε διπλά SKU (διαφορετικοί κωδικοί για το ίδιο προϊόν μπορεί να φέρουν προβλήματα)· η Caroline το είχε ήδη κάνει ([[2026-10-16-tandem-eshop-bags-epsilon]]).
 
 ## Χρονολόγιο
+- **2026-12-08** — George: τα τελευταία 48 κουτιά Vanessa Wu στη BIZ φαίνονται missing στο WooCommerce ενώ υπάρχουν στο stock BIZ — «Please check and update us» (αναπάντητο) ([[2026-12-08-mikra-triti]]).
 - **2026-12-07** — Δήμος: **Meta καμπάνιες live** (visits/add-to-cart), Merchant Center μέσω CSS (Google Ads περιμένουν verification)· πρόταση budget Δεκ. 500–700 € → **Caroline: 500 €** + ιδέα pop-up −10% πρώτης αγοράς (Δήμος: «not for now»). Apparel: μόνο «exclusively at the Tandem boutique in Kolonaki»· ζήτησε υλικό· Caroline έστειλε lookbook Whyci, George «tandem-reel 2.MP4» ([[2026-12-07-tandem-ads-budget-apparel]], [[2026-12-05-tandem-campaign-feedback-update-2026-12-08]]).
 - 2026-12-05 — George: feedback + **επιλογή December creatives** (zip)· θέλει apparel των brands πάνω στο AI model για Χριστούγεννα· ζητά έναρξη καμπάνιας, personas, κοινότητα Κυπρίων, Influencer Mom «ASAP» και **brief Δευτέρα 7/12 για το opening Τρ 8/12** (attendees, catering, φωτογράφος) ([[2026-12-05-tandem-campaign-feedback]]).
 - 2026-12-04 — Call 15:30 + αποστολή Tandem 90 Day Strategy 2027 (PDF) σε George/Caroline ([[2026-12-04-tandem-plan]]).

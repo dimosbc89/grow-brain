@@ -3,7 +3,7 @@ type: team
 title: "Νίκος Μουλινός"
 aliases: [Nikos Moulinos, Μουλινός, Google Ads Specialist, GrowAgency Team, moulinosape1r0n@gmail.com, mrmoulinos@gmail.com]
 status: ενεργός
-updated: 2026-11-16
+updated: 2026-12-09
 ---
 # Νίκος Μουλινός
 > Εξωτερικός συνεργάτης (freelancer) Google Ads της GROW. Τρέχει τους λογαριασμούς Google Ads πελατών και στέλνει μηνιαία reports με υπογραφή «GrowAgency Team».
@@ -41,6 +41,7 @@ updated: 2026-11-16
 - 2026-09-01: τα ads του «Global» μένουν σταματημένα· ο Νίκος εστιάζει στους ενεργούς λογαριασμούς ([[2026-09-01-global-ads-payment-issue]]).
 
 ## Χρονολόγιο
+- 2026-12-09 — Google Ads reports Νοεμβρίου: Fox Academy, Danaos, Υδραυλικές, Overoll, NOMUD, Academicals ([[2026-12-09-admin-eidopoiiseis]]).
 - 2026-11-13 — 3η υπενθύμιση για brief Nomud + Danaos ([[2026-10-30-nikos-moulinos-timologio-a1014-update-2026-11-16]]).
 - 2026-11-03 — 2ο reminder για brief Nomud + Danaos ([[2026-10-30-nikos-moulinos-timologio-a1014-update-2026-11-04]]).
 - 2026-10-30 — Έστειλε τιμολόγιο A1014 και ξαναζητά το **brief για Nomud και Danaos**· ο Δήμος το προώθησε στη Μαρίνα χωρίς κείμενο ([[2026-10-30-nikos-moulinos-timologio-a1014]]).

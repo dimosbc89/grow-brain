@@ -5,7 +5,7 @@ aliases: [DANAOS, Danaos, ΔΑΝΑΟΣ, Danaos Stores, danaos-stores.gr, ΔΑΝ�
 status: ενεργός
 health: 🟡
 health_updated: 2026-12-01
-updated: 2026-11-28
+updated: 2026-12-09
 ---
 # Πολυκατάστημα ΔΑΝΑΟΣ
 > Πολυκατάστημα με eshop (danaos-stores.gr), εταιρεία ΔΑΝΑΟΣ ΑΦΟΙ ΓΕΩΡΓΙΟΠΟΥΛΟΙ ΑΕΒΕ. Η GROW τρέχει Google Ads (PMax) και Meta. Ο πελάτης ζητά περισσότερη επικοινωνία και καθυστερημένα τιμολόγια.
@@ -58,6 +58,7 @@ updated: 2026-11-28
 - 2026-09-09: η πελάτισσα αλλάζει τους κωδικούς μπαίνοντας η ίδια στο προφίλ της, όχι από το κουμπί του email ([[2026-09-09-danaos-google-password-alert]]).
 
 ## Χρονολόγιο
+- 2026-12-09 — Google Ads Νοεμβρίου 1.825,31 €· Tagora sync ✗ ξανά 8/12 ([[2026-12-09-admin-eidopoiiseis]]).
 - 2026-11-20 → 2026-11-26 — Tagora: το sync Danaos Stores & LeatherBrands αποτυγχάνει κάθε βράδυ (22/11 21:10 · 23/11 21:20 · 24/11 21:30 · 26/11 21:40) ([[2026-11-23-tagora-danaos-sync-apotyxia]], [[2026-11-24-tagora-danaos-sync-apotyxia]], [[2026-11-26-admin-eidopoiiseis]]). Κανένα email του πελάτη 21–27/11.
 - 2026-11-19 — Tagora: sync Danaos Stores απέτυχε ξανά (20:50), ενώ τρέχει το Pre Black Friday ([[2026-11-19-tagora-danaos-leatherbrands-sync]]).
 - 2026-11-18 — Η Φιόλα στέλνει excel Pre Black Friday (ποσοστά/εταιρείες από 2026-11-19) ([[2026-11-16-danaos-pre-black-friday-update-2026-11-19]]).

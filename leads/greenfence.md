@@ -3,7 +3,7 @@ type: lead
 title: "GreenFence"
 aliases: [GreenFence, greenfence.gr]
 status: prospect
-updated: 2026-12-05
+updated: 2026-12-09
 ---
 # GreenFence
 > Prospect για εκθεσιακό περίπτερο (Expo Booth) — lead της γραμμής [[ekthesiaka-periptera]]· έκθεση, μέγεθος και budget ασαφή.
@@ -22,6 +22,7 @@ updated: 2026-12-05
 - [ ] Call 2026-12-08 11:00 — μάθε έκθεση, ημερομηνίες, τ.μ., budget — Δήμος/Μαρίνα ([[2026-12-04-mikra-apogevma]])
 
 ## Χρονολόγιο
+- 2026-12-08 — Expo Booth call 11:00· Μαρίνα έστειλε εταιρική παρουσίαση· Valentina: «Θα είμαστε σε επικοινωνία» ([[2026-12-08-mikra-triti]]).
 - 2026-12-04 — 10:41 η Μαρίνα κλείνει «Expo Booth | Grow x GreenFence» 2026-12-08 11:00 (Meet) με vgiannakou@· ο Δήμος accepted ([[2026-12-04-mikra-apogevma]]).
 
 ## Οικονομικά
