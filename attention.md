@@ -1,35 +1,35 @@
 ---
 type: attention
 title: "Τι απασχολεί τον Δήμο τώρα"
-updated: 2026-12-09
+updated: 2026-12-10
 ---
-# Attention — 2026-12-09
+# Attention — 2026-12-10
 
 > Τα 5 projects που απασχολούν πραγματικά τον Δήμο, από τα email που έστειλε, τα εισερχόμενα και το ημερολόγιο. Το ξαναγράφει η πρωινή ενημέρωση κάθε μέρα.
 
-## 1. Οικονομικά & admin GROW — FASTPATH ως Παρασκευή, GROW 360
-- **Κατάσταση:** Δήμος → FASTPATH (9/12 07:50): εξόφληση **507,78 €** «μέχρι την Παρασκευή» (11/12). [[grow-360-ltd]]: YCF έληξαν Director's Service Address/Mail Forwarding/Filing — αν μείνει η διεύθυνση θα ζητήσουν αφαίρεση από Companies House (ρίσκο strike off)· η The Accountancy (Freyja) δεν συμβουλεύει για το Statutory Letter — απόφαση Δήμου, κράτηση ως ~18/12 ([[2026-12-04-grow360-statutory-letter-update-2026-12-09]]). METALEASE 71,85 € ληξιπρόθεσμο· eventsgreece.online λήγει 13/12· Yiayia ads σταματημένα (κάρτα).
-- **Επόμενο βήμα:** απόφαση Letter + νέα διεύθυνση · FASTPATH 11/12 · ανανέωση eventsgreece.online.
+## 1. [[hotelbrain]] — Academy στάλθηκε · urbancity «μέχρι αύριο»
+- **Κατάσταση:** 9/12 ο Δήμος έστειλε το Academy site για έλεγχο + 10 στοιχεία για live ([[2026-12-09-hotelbrain-academy-site-elegxos]]). Νίκη: city hotels στο septembercityliving.com → domain urbancitylivinghotels.com + redirects + νέο λογότυπο· Δήμος: «λογότυπο και site έτοιμα μέχρι αύριο» (= **σήμερα 10/12**), ζήτησε links ξενοδοχείων ([[2026-12-08-mikra-triti-update-2026-12-10]]). Hotel Brain Rebranding (Βάσια Κ.) εκπρόθεσμο από 27/11.
+- **Επόμενο βήμα:** παράδοση λογότυπου/site urbancity σήμερα · απαντήσεις Νίκης για Academy · υπογραφή συμφωνητικού social.
 
-## 2. [[tandem-concept]] — μετά το opening
-- **Κατάσταση:** opening 8/12 19:00 (αποτέλεσμα ασαφές)· Meta ads live, budget Δεκ. 500 €. George 8/12: 48 κουτιά Vanessa Wu «missing» στο WooCommerce ενώ υπάρχουν στη BIZ — «please check» ([[2026-12-08-mikra-triti]]). Personas/Influencer Mom/brief ακόμα ανοιχτά.
-- **Επόμενο βήμα:** έλεγχος sync BIZ ↔ WooCommerce · Google Shopping launch.
+## 2. [[overoll]] — μετά την απάντηση στο audit
+- **Κατάσταση:** 9/12 ο Δήμος απάντησε αναλυτικά (audit outdated/AI, εξήγηση πτώσης) και πρότεινε κοινά KPIs, μηνιαίο report και **μηνιαία συνάντηση** + reporting πωλήσεων ανά σημείο ([[2026-12-08-overoll-reports-ptosi-apodosis-update-2026-12-10]]). Απάντηση Overoll: όχι ακόμα. Ταμπελάκια αεροδρομίου (Βασιλική/Βάσια Κ.) λήγουν σήμερα· street activation 16/12 11:00.
+- **Επόμενο βήμα:** κλείσιμο 1ης συνάντησης · παράδοση ταμπελακιών.
 
-## 3. [[hotelbrain]] — Academy site & νέο brand urbancity
-- **Κατάσταση:** Δήμος ολοκληρώνει το Academy site → έλεγχοι → μεταφορά στο κύριο domain· ιδιωτικό συμφωνητικό στάλθηκε στη Νίκη, φωτογραφίες από Ρίζο (8/12). Νίκη αγόρασε urbancitycollection.com/.gr + urbancitylivinghotels.com. Hotel Brain Rebranding (Βάσια) εκπρόθεσμο από 27/11.
-- **Επόμενο βήμα:** παράδοση Academy + υπογραφή συμφωνητικού.
+## 3. Οικονομικά & admin GROW — FASTPATH αύριο, GROW 360
+- **Κατάσταση:** FASTPATH δέχτηκε εξόφληση **507,78 € έως Παρασκευή 11/12** ([[2026-12-10-admin-eidopoiiseis]]). METALEASE: πληρωμή μισθώματος σήμερα 10/12 (+71,85 € ληξιπρόθεσμο από 2/12). eventsgreece.online λήγει 13/12. [[grow-360-ltd]]: απόφαση για Statutory Letter / νέα διεύθυνση (κράτηση ~18/12).
+- **Επόμενο βήμα:** FASTPATH 11/12 · ανανέωση eventsgreece.online · απόφαση Letter.
 
-## 4. [[overoll]] — πτώση απόδοσης + ταμπελάκια
-- **Κατάσταση:** Βάσω Θεοχάρη (8/12): US reports δείχνουν πτώση· «μας έπιασαν εξαπίνης», ζητούν μηνιαίο έλεγχο reports ([[2026-12-08-overoll-reports-ptosi-apodosis]]). «sos» 11 ταμπελάκια αεροδρομίου περιμένουν προθεσμία (Asana 10/12).
-- **Επόμενο βήμα:** απάντηση με ανάλυση + πρόταση μηνιαίου report · προθεσμία ταμπελάκια.
+## 4. [[global-foods]] / [[greenmart-antemisaris]] — revisions & συναντήσεις
+- **Κατάσταση:** Global: Meatwise 4σέλιδο σε εκτύπωση, νέες εκδοχές φωτό προφίλ στην Ελπίδα, Fisan ✓ (Asana), Masdeu εκκρεμεί. Antemisaris: **σήμερα 10:15 εδώ** · Harmony 14/12 14:00 επιβεβαιώθηκε στο ημερολόγιο ([[2026-12-10_2026-12-17]]).
+- **Επόμενο βήμα:** Antemisaris σήμερα · έγκριση φωτό προφίλ · Masdeu.
 
-## 5. [[global-foods]] / [[greenmart-antemisaris]] — revisions & επόμενα βήματα
-- **Κατάσταση:** Global: Fisan v4 ξανά στην Ελπίδα, φωτό προφίλ (απέρριψε 2), QR + Christmas Selection αναπάντητα. Antemisaris: recap Ιωάννας στάλθηκε 8/12 — συναντήσεις 10/12 10:15 & 14/12 14:00 ([[2026-12-08-antemisaris-recap-epomena-vimata]]).
-- **Επόμενο βήμα:** Masdeu/Fisan έγκριση · Unique τελευταίο post 10/12 · Antemisaris 10/12.
+## 5. [[tandem-concept]] — μετά το opening
+- **Κατάσταση:** Meta ads live (Δεκ. 500 €)· BIZ ↔ WooCommerce απόκλιση 48 κουτιών Vanessa Wu (George «please check» 8/12) αναπάντητη· Asana ✓ Tandem PR Event (Δέσποινα 9/12).
+- **Επόμενο βήμα:** έλεγχος sync BIZ ↔ WooCommerce · Google Shopping.
 
 ## Στο ραντάρ
-- [[booking-app]]: προσφορά Τόνια στάλθηκε · Πισκοπάκη σήμερα 16:00.
-- Leads: Kalos Luxury Home (9/12 11:00), candles-maker.gr, Thomais Mousidou, NEW CULT 11/12 12:00, [[greenfence]], Mastercard pitch 16/12 (Heritage Escape).
-- [[nikas-coffee-expert]]: ερωτήσεις podcast — 4η αναβολή.
-- [[krimatoglou]]: προσφορά Audio-Tech ήρθε. [[knack-and-snack]]: OPEN MATTER υλικό ήρθε · Xmas dinner 15/12.
-- 11/12 πτήση Ηράκλειο → 12/12 Αθήνα.
+- Leads: **Susurrous e-shop διαγωνισμός** ([[kolokytha-eshop]], 9/12 αναπάντητο) · Venture Travel φωτογραφίες ([[venture-travel-quick-park]]) · Physiohub προσφορά (Asana) · Μάκης Κόκκαλης call σήμερα 11:30 · NEW CULT/Hospitality Jam 11/12 12:00 · Θωμαΐς Μουσίδου + Vando (Heritage Escape) · Mastercard pitch 16/12.
+- [[knack-and-snack]]: επιλέχθηκαν OPEN MATTER banner/story — αποστολή «έως Πέμπτη» (σήμερα).
+- [[divino]]: πρόταση divinocoffee.com· site έτοιμο για δημοσίευση.
+- [[nikas-coffee-expert]]: ερωτήσεις podcast — εκκρεμεί από 5/12.
+- 11/12 πτήση 15:30 από Αθήνα → 12/12 επιστροφή.

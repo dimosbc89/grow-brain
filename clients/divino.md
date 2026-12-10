@@ -5,7 +5,7 @@ aliases: [Divino]
 status: ενεργός
 health: 🟢
 health_updated: 2026-12-01
-updated: 2026-12-08
+updated: 2026-12-10
 ---
 # Divino
 > Πελάτης web της GROW· ο freelancer [[george-andritsos]] κάνει τις διορθώσεις στο site.
@@ -22,6 +22,7 @@ updated: 2026-12-08
 - Πρόταση Divino & Caffè del Doge (2026-11-13): αν έγινε το call follow-up: ασαφές ([[2026-11-13-divino-caffe-del-doge-protasi-synergasias]]).
 
 ## Ανοιχτά & επόμενα βήματα
+- [ ] ΟΚ για divinocoffee.com (15 € + ΦΠΑ/έτος) — Λετκας/Divino — από 2026-12-09 ([[2026-12-09-mikra-tetarti]])
 - [ ] Απόφαση/ενημέρωση Γιώργου **πότε πάει live** (ελληνική εκδοχή έτοιμη, transfer στο domain) — Δήμος / Βασιλική — από 2026-11-17 ([[2026-10-13-divino-feedback-site-update-2026-11-18]])
 - [ ] **Check divino.growagency.online και ΟΚ για live** — Δήμος — **έως 2026-11-18** ⚠️ εκπρόθεσμο (Asana, ακόμα 2026-11-25) ([[2026-10-13-divino-feedback-site-update-2026-11-17]], [[2026-11-25]])
 - [ ] Απάντηση στον Γιώργο: language switcher όπως στο Figma (ναι/όχι) + ποια social links κρατάμε — [[vassiliki-giannopoulou]] — από 2026-11-20 14:15 ([[2026-10-13-divino-feedback-site-update-2026-11-23]])
@@ -45,6 +46,7 @@ updated: 2026-12-08
 - [x] Χάρτης αντιπροσώπων — George Andritsos — ✓ έτοιμος για έλεγχο 2026-11-02 ([[2026-10-13-divino-feedback-site-update-2026-10-28]])
 
 ## Χρονολόγιο
+- **2026-12-09** — Βασιλική → Λετκας: site έτοιμο, μένει δημοσίευση· divino.gr/divinocoffee.gr μη διαθέσιμα → πρόταση **divinocoffee.com 15 € + ΦΠΑ/έτος** (αναμένει ΟΚ)· ⚠️ στοιχεία σύνδεσης Instagram στάλθηκαν σε απλό email ([[2026-12-09-mikra-tetarti]]).
 - **2026-12-07** — Γιώργος Γ.: μεταφράσεις Divino έτοιμες, ρωτά εκκρεμότητες (μεταφορά domain)· Βασιλική στο Asana «check divino»: «να προχωρήσουμε;» ([[2026-12-07-mikra-deftera]]).
 - 2026-11-21 → 2026-11-27 — Κανένα νέο email από Divino ή Ανδρίτσο· Asana «check divino» παραμένει εκπρόθεσμο ([[2026-11-23]], [[2026-11-25]]).
 - **2026-11-20** — 14:15 ο [[george-andritsos]]: έτοιμο το αγγλικό site (divino.growagency.online/en/)· μένουν language switcher, social links, legal pages, μετά τη μεταφορά SMTP & φόρμες· 18:04 αποσύρει το θέμα μεταφράσεων αντιπροσώπων (💭 το «12:15» της προηγούμενης εγγραφής από το inbox ήταν μάλλον ώρα UTC) ([[2026-10-13-divino-feedback-site-update-2026-11-23]]) · 15:30 Βασιλική: rejection fee 1.000 € + ΦΠΑ για πλήρη σχεδιαστική πρόταση HORECA 2027 ([[2026-11-11-divino-horeca-2027-prosfora-periptero-update-2026-11-20]]).

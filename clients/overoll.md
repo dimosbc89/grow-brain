@@ -5,7 +5,7 @@ aliases: [Overoll, Overoll Croissanterie A.E., overoll.gr, overoll.us, overoll.s
 status: ενεργός
 health: 🟡
 health_updated: 2026-12-01
-updated: 2026-12-09
+updated: 2026-12-10
 ---
 # Overoll Croissanterie
 > Αλυσίδα croissanterie με franchise· η GROW φτιάχνει τρία νέα websites (B2C, Global, B2B χονδρικής), κάνει γυρίσματα και Google Ads.
@@ -29,7 +29,10 @@ updated: 2026-12-09
 - **Αναπάντητα:** DNS Overoll Club (Overoll, από 2026-11-12)· US usernames/domains (GROW, από 2026-11-11)· λίστα .com (Δήμος, από 2026-10-14) ([[2026-11-09-overoll-dns-loyalty-club-update-2026-11-13]], [[2026-11-11-overoll-us-social-domains]], [[2026-10-14-overoll-websites-domains]]).
 
 ## Ανοιχτά & επόμενα βήματα
-- [ ] Απάντηση στη Βάσω για την πτώση απόδοσης + μηνιαίος έλεγχος reports — Βασιλική/Δήμος ([[2026-12-08-overoll-reports-ptosi-apodosis]])
+- [x] ✓ 2026-12-09 Απάντηση Δήμου στη Βάσω για το audit (outdated, AI) + πρόταση KPIs/μηνιαίο report/μηνιαία συνάντηση ([[2026-12-08-overoll-reports-ptosi-apodosis-update-2026-12-10]])
+- [ ] Ορισμός 1ης μηνιαίας συνάντησης + πρώτο report 2024–2026 — GROW/Overoll — «μέσα στις επόμενες ημέρες» ([[2026-12-08-overoll-reports-ptosi-apodosis-update-2026-12-10]])
+- [ ] Reporting πωλήσεων ανά μήνα ανά σημείο (NDA αν χρειαστεί) — Overoll ([[2026-12-08-overoll-reports-ptosi-apodosis-update-2026-12-10]])
+- [ ] Street activation Overoll — 2026-12-16 11:00 ([[2026-12-10_2026-12-17]])
 **Τρέχοντα (στις 2026-12-02)**
 - [ ] Έγκριση απαντήσεων στις κριτικές 23–29/11 — Overoll (Βάσω) — από 2026-12-02 ([[2026-12-02-omada-routines]])
 - [ ] **Πρόταση μοντέλων (προφίλ + κόστος)** για το xmas shooting — [[vassiliki-giannopoulou]] — «άμεσα» από 2026-11-19, ξαναρωτήθηκε 2026-11-24, πριν 2026-11-27 → ⚠️ δεν φαίνεται ([[2026-11-17-overoll-christmas-teasers-plan-update-2026-11-25]], [[2026-11-17-overoll-christmas-teasers-plan-update-2026-11-20]])
@@ -90,6 +93,7 @@ updated: 2026-12-09
 - Η πρόταση ακινήτου στην Ξάνθη προωθήθηκε στην Overoll χωρίς σύσταση από τον Δήμο (2026-07-23) ([[2026-07-23-overoll-akinito-xanthi]]).
 
 ## Χρονολόγιο
+- **2026-12-09** — Δήμος απαντά στο audit: «outdated, τουλάχιστον δύο χρόνια πίσω», πρόχειρο/AI· εξηγεί την πτώση 2024–26 (αλγόριθμος, πτώση οργανικής εμβέλειας, αγορά εστίασης, 2→11 σημεία, λιγότερο media spend)· σημειώνει πρωινές ώρες «ρητή εντολή» και μικρό ρόλο GROW στην επιλογή υλικού· προτείνει κοινά KPIs, μηνιαίο report + **μηνιαία συνάντηση**, reporting πωλήσεων ανά σημείο ([[2026-12-08-overoll-reports-ptosi-apodosis-update-2026-12-10]]). Street activation μπήκε 16/12 11:00 ([[2026-12-10_2026-12-17]]).
 - **2026-12-08** — Βάσω Θεοχάρη: reports «από την Αμερική» δείχνουν **πτώση απόδοσης**· «μας έπιασαν εξαπίνης», ζητούν μηνιαίο έλεγχο reports (Social Media Audit PDF). Αναπάντητο ([[2026-12-08-overoll-reports-ptosi-apodosis]]). Google Ads Νοεμβρίου: 198,02 €, 2.262 clicks ([[2026-12-09-admin-eidopoiiseis]]).
 - **2026-12-07** — «sos»: 11 ταμπελάκια για το Αεροδρόμιο «άμεσα» (excel 3.12.26)· Βασιλική ρωτά Δήμο/Μαρίνα πότε· Δήμος δεν απάντησε ([[2026-12-07-mikra-deftera]]).
 - 2026-12-04 — τιμολόγιο μοντέλου x-mas shooting 27/11 στο λογιστήριο· OK για απαντήσεις κριτικών 23–29/11 ([[2026-12-07-mikra-savvatokyriako]]).

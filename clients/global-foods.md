@@ -5,7 +5,7 @@ aliases: [Global Foods, globalfoods.gr, app.globalfoods.gr, Globalapp]
 status: ενεργός
 health: 🟡
 health_updated: 2026-12-01
-updated: 2026-12-09
+updated: 2026-12-10
 ---
 # Global Foods
 > Εταιρεία τροφίμων/πρώτων υλών (άλευρα, μαγιά κ.ά.) με B2B εφαρμογή παραγγελιών app.globalfoods.gr («Globalapp, Built by GROW Agency»)· η GROW κάνει app, Google Ads, event content και γραφιστικά.
@@ -99,6 +99,7 @@ updated: 2026-12-09
 - Φυλλάδιο χωρίς φωτογραφίες συνταγών, με φωτογραφίες αλεύρων, μαγιάς και Lemady ([[2026-10-05-globalfoods-fylladio-seminario-detroit]]).
 
 ## Χρονολόγιο
+- **2026-12-09** — Δέσποινα: νέες εκδοχές φωτό προφίλ στην Ελπίδα· print αρχείο 4σέλιδου Meatwise στάλθηκε ([[2026-12-08-mikra-triti-update-2026-12-10]], [[2026-12-09-mikra-tetarti]]). Asana ✓ FISAN (Μαριάννα), ✓ Meatwise (Φωτεινή).
 - **2026-12-08** — Ελπίδα για φωτό προφίλ: «Όχι το μαύρο… το δεύτερο έχει σπασμένες μπάλες»· Μαρίνα ξανάστειλε Fisan Reel (4)· τιμολόγιο χορηγίας Global στον Δ. Γεωργιάδη ([[2026-12-08-mikra-triti]]).
 - **2026-12-07** — ✓ Meatwise 4σέλιδο εγκρίθηκε (Εύη) και στάλθηκε το print PDF· Ελπίδα: διορθώσεις στο **Fisan** (export manager, όχι master jamonero, πιο σύντομο) και στο **Masdeu** (χωρίς ημερομηνία, ορθογραφικά, ήχος, **χωρίς τούρτες — conflict με ΖΕΩ**) ([[2026-12-07-globalfoods-masdeu-fisan-meatwise]]).
 - 2026-12-04 — Marketing: στο Christmas Selection «ακόμα φαίνονται οι κωδικοί που βγάλαμε από την Τετάρτη» — αναπάντητο ([[2026-11-30-globalfoods-christmas-selection-apps-update-2026-12-07]]).

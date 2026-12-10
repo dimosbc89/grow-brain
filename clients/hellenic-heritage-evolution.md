@@ -5,7 +5,7 @@ aliases: [HHE, ΗΗΕ, Hellenic Heritage Evolution, Heritage Escape, Τσικλ�
 status: ενεργός
 health: 🟢
 health_updated: 2026-12-01
-updated: 2026-12-09
+updated: 2026-12-10
 ---
 # Hellenic Heritage Evolution (HHE): Heritage Escape / Τσικλητήρεια
 > Πελάτης της ομάδας της Δέσποινας με events. Το Heritage Escape ήταν τριήμερο στο Costa Navarino, 18–20/9/2026, και τα Τσικλητήρεια είναι αγώνας με εγγραφές. Η GROW κάνει Meta Ads, αναζήτηση sponsors και συναντήσεις follow-up κάθε 1–2 εβδομάδες. Βασική επαφή είναι ο Δημήτρης Καραμπάτσος.
@@ -84,6 +84,7 @@ updated: 2026-12-09
 - Ο πελάτης δεν δέχτηκε την custom πλατφόρμα εγγραφών της GROW και χρησιμοποιεί Reventy ([[2026-08-09-tsikliteria-meta-campaigns-report]]).
 
 ## Χρονολόγιο
+- 2026-12-09 — Δέσποινα: Heritage Escape σε Vando (Γκολώνη/Καπράλου) και Θωμαΐς Μουσίδου (θετική, «θα επανέλθω»)· ξαναζητά αποδεικτικό πληρωμής Print Kong Τσικλητήρεια (από 11/11) ([[2026-12-09-mikra-tetarti]]).
 - 2026-12-08 — ΗΗΕ ζήτησε αλλαγή ώρας 11:00 + λίστες· Δέσποινα πρότεινε 11:30, λίστες «μέσα στην ημέρα ή αύριο» ([[2026-12-08-mikra-triti]]).
 - 2026-12-04 — Βασιλική: outreach Costa Navarino σε Mastercard (νέο contact), Alpha Bank CSR, ΕΤΕ CSR (Μαρίνα «Στείλε») ([[2026-12-07-mikra-savvatokyriako]]).
 - 2026-12-04 — Νέα sponsorship pitches Heritage Escape από τη Βασιλική (αναφέρονται στα δεδομένα της αναφοράς εβδομάδας· παραλήπτες: ασαφείς) ([[2026-12-04-weekly-report-data]]).

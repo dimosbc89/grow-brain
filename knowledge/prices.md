@@ -56,6 +56,7 @@ _Min–max από τις γραμμές του [[prices]] ως 2026-11-30 (μη�
 ## Κόστη vendors
 | Ημ/νία | Vendor | Τι | Τιμή | Για | Πηγή |
 |---|---|---|---|---|---|
+| 2026-12-09 | (registrar) | Domain divinocoffee.com — τιμή προς πελάτη | 15 € + ΦΠΑ/έτος | [[divino]] | [[2026-12-09-mikra-tetarti]] |
 | 2026-12-07 | Your Company Formations | Scan ή αποστολή πρωτοτύπου Statutory Letter (χωρίς ενεργό service) | £10 + VAT ανά γράμμα | [[grow-360-ltd]] | [[2026-12-04-grow360-statutory-letter-update-2026-12-08]] |
 | 2026-12-02/04 | [[dimitris-georgiadis]] (ΤΠΥ από Ask Office 4/12) | Συμφωνητικό χορηγίας Global Foods (Grow ↔ Γεωργιάδης) + τιμολόγιο | ασαφές (PDF) | [[global-foods]] | [[2026-12-02-georgiadis-symfonitiko-xorigias-globalfoods]], [[2026-12-04-mikra-apogevma]] |
 | 2026-12-02 | Meta (ads πελάτη) | Απόδειξη λογαριασμού «Ermou 18», 2/11–1/12 | 204,72 € | πελάτης ασαφής | [[2026-12-02-admin-eidopoiiseis]] |

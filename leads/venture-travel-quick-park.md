@@ -3,7 +3,7 @@ type: lead
 title: "Venture Travel / Quick Park"
 aliases: [Venture Travel, Quick Park, Χρήστος Μπακογιάννης]
 status: prospect
-updated: 2026-11-06
+updated: 2026-12-10
 ---
 # Venture Travel / Quick Park
 > Prospect του Χρήστου (Μπακογιάννη) στον οποίο ο Δήμος έστειλε προσφορά GROW στις 2026-11-05.
@@ -21,6 +21,7 @@ updated: 2026-11-06
 ## Αποφάσεις
 
 ## Χρονολόγιο
+- 2026-12-09 — Χρήστος Μπακογιάννης έστειλε στον Δήμο φωτογραφίες Venture Travel + στοιχεία επιχείρησης, χωρίς κείμενο (💭 Υπόθεση: υλικό για site/social — η προσφορά προχωρά;) ([[2026-12-09-mikra-tetarti]]).
 - 2026-11-05 — Αποστολή προσφοράς ([[2026-11-05-venture-travel-quick-park-prosfora]]).
 
 ## Οικονομικά
