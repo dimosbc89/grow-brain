@@ -5,7 +5,7 @@ aliases: [Marketing Coach, PG Group of Companies, PG Group, marketingcoach.com.c
 status: ενεργός
 health: 🟢
 health_updated: 2026-12-01
-updated: 2026-12-08
+updated: 2026-12-11
 ---
 # Marketing Coach (Κύπρος)
 > Κυπριακό marketing γραφείο του Petros Goulas (PG Group of Companies). Λειτουργεί ως μεσάζων: φέρνει στη GROW πελάτες στην Κύπρο ([[karmiotissa]], [[poullaides-foundation]]) και έχει δικές του Google Ads καμπάνιες.
@@ -32,6 +32,7 @@ updated: 2026-12-08
 - PG Graphics: εκπρόθεσμα posts της [[vassia-kataki]] από 2026-11-04· Google Ads: μόνο Odysseia, κατεύθυνση εκκρεμεί από 2026-07-27 ([[2026-11-24]], [[2026-09-01-marketing-coach-pause-google]]).
 
 ## Ανοιχτά & επόμενα βήματα
+- [x] ✓ Νέο mailbox cd@marketingcoach.com.cy + χώρος pg@thepg.group (+1 GB) — Δήμος — 2026-12-10 ([[2026-12-11-mikra-paraskevi]])
 - [ ] Απάντηση στην προσφορά «website κρατήσεων (Κύπρος)» / «Airbnb Wholesale package» (PDF) — [[petros-goulas]] — από 2026-11-28, αναπάντητο ως 2026-12-04 ([[2026-11-28-marketing-coach-airbnb-wholesale-offer]])
 - [ ] Πρόσβαση admin site Buildia — Παναγιώτης (panos_ar@) → Δήμος — από 2026-11-13· reminder Petros 2026-11-18 ([[2026-11-13-buildia-website-admin-prosvasi-update-2026-11-19]]) ([[2026-11-13-buildia-website-admin-prosvasi]])
 - [ ] Δομικές αλλαγές site Buildia Constructions — Δήμος — μετά την πρόσβαση, χωρίς ημερομηνία ([[2026-11-13-buildia-website-admin-prosvasi]])
@@ -52,6 +53,7 @@ updated: 2026-12-08
 - 2026-08-21: ο Petros ζητά ο Δήμος να είναι πάντα σε cc στα θέματα του site της Poullaides ([[2026-08-21-poullaides-website-not-working]]).
 
 ## Χρονολόγιο
+- **2026-12-10** — Δήμος → Petros: νέο mailbox cd@ έτοιμο (στοιχεία με email)· thepg.group είχε γεμίσει → +1 GB ([[2026-12-11-mikra-paraskevi]]). Κλείνει το αίτημα της 7/12.
 - **2026-12-07** — Πέτρος Γκούλας: νέο email cd@marketingcoach.com.cy + έλεγχος pg@thepg.group· Asana «New mail για Πέτρο» στον Δήμο (λήξη 7/12) ([[2026-12-07-mikra-deftera]]).
 - **2026-11-28** — 13:56 Δήμος → Petros (cc Μαρίνα): «Offer Airbnb Wholesale package» — PDF «GROW — Προσφορά website κρατήσεων (Κύπρος)», χωρίς κείμενο ([[2026-11-28-marketing-coach-airbnb-wholesale-offer]]).
 - **2026-11-26** — Μαρίνα → Petros Goulas: ανανεωμένη καρτέλα πελάτη ([[2026-11-26-team-misc-timologia-logo-kartela]]).

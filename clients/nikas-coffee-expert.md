@@ -5,7 +5,7 @@ aliases: [Panagiotis Nikas, Νίκας, P. Nikas, Coffee Expert, CoffeeXpert, Κ
 status: ενεργός
 health: 🟡
 health_updated: 2026-12-01
-updated: 2026-12-08
+updated: 2026-12-11
 ---
 # Panagiotis Nikas / CoffeeXpert / Barista Academy
 > Ο [[panagiotis-nikas]] και οι επιχειρήσεις του (CoffeeXpert, Barista Academy, προσωπικό brand): η GROW τρέχει Meta Ads, κρατά τα sites/domains και λειτουργεί στην πράξη ως το IT/security help desk του — πολλά «copyright» phishing.
@@ -64,6 +64,7 @@ updated: 2026-12-08
 - Όλα τα «copyright/DMCA» και «Microsoft 365» emails χαρακτηρίστηκαν spam/phishing — καμία ενέργεια ([[2026-08-21-ninja-tune-copyright-spam-nikas]], [[2026-08-31-nikas-copyright-phishing-scam]], [[2026-09-01-coffeexpert-m365-phishing-check]], [[2026-09-15-barista-academy-copyright-spam]], [[2026-10-19-panagiotisnikas-copyright-spam]]).
 
 ## Χρονολόγιο
+- **2026-12-10** — coffeexpert προώθησε ενημερωτικό για τη HORECA 2027 (Α. Κυριαζόπουλος) ([[2026-12-11-mikra-paraskevi]]).
 - **2026-12-07** — Βασιλική: «Είναι Δευτέρα πρωί 💅» — οι ερωτήσεις podcast δεν φαίνεται να στάλθηκαν (υπόσχεση Δήμου 5/12) ([[2026-12-08-updates-palion-threads]]).
 - 2026-12-05 — Βασιλική «Πρέπει να σταλούν στον Νίκα» (νέο doc ερωτήσεων 4/12) → Δήμος: «θα τις πάρεις **Δευτέρα πρωί**» ([[2026-10-31-nikas-podcast-update-2026-12-07]]).
 - 2026-12-03 — 16:05 Βασιλική: «Μήπως τα είδατε;» → 16:51 Δήμος: «Αύριο πρωί όπως και δήποτε να τα δούμε!» (= 2026-12-04) ([[2026-10-31-nikas-podcast-update-2026-12-04]]).

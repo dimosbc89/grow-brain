@@ -3,7 +3,7 @@ type: project
 title: "Booking App (UK)"
 aliases: [Booking App, APP UK, growagency.online/services/booking-app]
 status: ενεργός
-updated: 2026-12-09
+updated: 2026-12-11
 ---
 # Booking App (UK)
 > Γραμμή υπηρεσίας της GROW: εφαρμογή online κρατήσεων για studios (κυρίως pilates/wellness), με landing στο growagency.online/services/booking-app/ και leads από φόρμα και Meta Ads (Calendly «meta-ads-embed»), κυρίως από UK.
@@ -49,6 +49,7 @@ updated: 2026-12-09
 - 2026-11-27 — Online πληρωμές στο app: **Stripe ή Viva, όπως αποφασίσει κάθε studio**, με δικό του λογαριασμό ανά studio (απόφαση Δήμου) ([[log]]).
 
 ## Χρονολόγιο
+- **2026-12-10** — Call «Booking App | κ. Κόκκαλης» 11:30 (Μαρίνα, GROW Agency Calendar) — αποτέλεσμα ασαφές ([[2026-12-11-mikra-paraskevi]]).
 - **2026-12-08** — Μαρίνα έστειλε προσφορά «Pilates by Tonia» (PDF) + demo στην Τόνια Μανολακάκη μετά το call· κα Πισκοπάκη μεταφέρθηκε 9/12 16:00 ([[2026-12-08-booking-app-tonia-prosfora]], [[2026-12-09_2026-12-16]]).
 - **2026-12-04** — 14:48–14:51 η Μαρίνα κλείνει calls κα Μανολακάκη (8/12 14:00) & κα Πισκοπάκη (8/12 16:00)· Booking Reels GR σε παύση (εβδομάδα: 115,69 € / 5 leads) ([[2026-12-04-mikra-apogevma]], [[2026-12-04-weekly-report-data]]).
 - **2026-12-03** — Ρόππας: θέλει demo προγράμματος ημέρας, κόστος με τον συνεργάτη του από 7/12 ([[2026-11-20-booking-app-roppas-studio-pilates-update-2026-12-04]]).

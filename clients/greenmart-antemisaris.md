@@ -5,7 +5,7 @@ aliases: [Antemisaris, Αντεμισάρης, Greenmart, greenmart.gr, antemisa
 status: ενεργός
 health: 🟡
 health_updated: 2026-12-01
-updated: 2026-12-09
+updated: 2026-12-11
 ---
 # Greenmart / Antemisaris
 > Η εταιρεία Antemisaris με το e-shop Greenmart (κήπος/φυτά/εργαλεία, π.χ. βολβοί, Stihl)· η GROW κάνει social posts, γυρίσματα, υποστήριξη σε εκθέσεις (XENIA 2026, Olympic Yacht Show) και τοποθέτηση προϊόντων στο Κορωπί.
@@ -91,6 +91,7 @@ updated: 2026-12-09
 - 2026-09-18: εγκρίθηκε το carousel post για τους φθινοπωρινούς βολβούς ([[2026-09-18-greenmart-posts-volvoi-stihl]]).
 
 ## Χρονολόγιο
+- **2026-12-10** — Ιωάννα: advertorial για τον Γαστρονόμο (όμιλος + πράσινο σε εστίαση/φιλοξενία) στον Β. Ζάχο για σχόλια ([[2026-12-11-mikra-paraskevi]]).
 - **2026-12-08** — Ιωάννα έστειλε recap: γύρισμα Αγ. Δημητρίου τον Απρίλιο, νηπιαγωγείο (φωτό+AI), podcast περιμένει λογότυπο, meetups/workshops «θα τα προχωρήσουμε;», B2B αρχισυνταξία Μαραθώνας/Κορωπί, SEO report· συναντήσεις 10/12 10:15 (σημάνσεις, κατάλογος χονδρικής), 14/12 14:00 Harmony ([[2026-12-08-antemisaris-recap-epomena-vimata]]).
 - 2026-12-04 — Ιωάννα → Δήμος: draft recap συνάντησης 3/12 «προς έγκριση» (video Απρ. 2027, νηπιαγωγείο, logo podcast, meetups αρχιτεκτόνων/workshops φυτωρίου, B2B αρχισυνταξία Μαραθώνας/Κορωπί, SEO report) ([[2026-12-04-antemisaris-recap-synantisis]]).
 - 2026-12-03 — 11:00 HQ meeting (Showroom Koropi · Product Catalogue · HQ–Store Signage) → 12:05 Ζάχος: Harmony Showroom.pptx στον Δήμο· νέο ραντεβού «Antemisaris εδώ» 2026-12-10 11:00· 17:01 Καθημερινή (Τάτση): εντολή δημοσίευσης Δεκ. για υπογραφή/σφραγίδα, χωρίς τιμολόγιο ([[2026-12-03-antemisaris-harmony-showroom]], [[2026-12-03_2026-12-10]], [[2026-10-20-antemisaris-kathimerini-entoli-update-2026-12-04]]).

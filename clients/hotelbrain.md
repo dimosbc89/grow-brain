@@ -5,7 +5,7 @@ aliases: [HOTELBRAIN S.A., Hotelbrain, Hotel Brain, hotelbrain.com, hotelbraingr
 status: ενεργός
 health: 🟢
 health_updated: 2026-12-01
-updated: 2026-12-10
+updated: 2026-12-11
 ---
 # HotelBrain
 > Η HOTELBRAIN S.A. είναι η πλευρά πελάτη για τα hotel websites που φτιάχνει και υποστηρίζει τεχνικά η GROW ([[mr-mrs-white]], [[anayia]], September City Living, GHH) και τώρα για το νέο corporate site της ίδιας της HotelBrain.
@@ -26,10 +26,12 @@ updated: 2026-12-10
 - ⚠️ COPYTRACK Case 668D3B: οι προθεσμίες 2026-11-28/29 πέρασαν — καμία εξέλιξη στις πηγές ([[2026-11-19-hotelbrain-copytrack-tinos-eikona]]).
 
 ## Ανοιχτά & επόμενα βήματα
-- [ ] **Λογότυπο + site urbancity έτοιμα «μέχρι αύριο» (2026-12-10)** για μεταφορά σε urbancitylivinghotels.com — Δήμος· links ξενοδοχείων — Νίκη ([[2026-12-08-mikra-triti-update-2026-12-10]])
+- [ ] **Λογότυπο + site urbancity έτοιμα «μέχρι αύριο» (2026-12-10) — πέρασε, δεν φαίνεται παράδοση· links ήρθαν 10/12, Πάνος: όχι αλλαγή ονομάτων ξενοδοχείων** για μεταφορά σε urbancitylivinghotels.com — Δήμος· links ξενοδοχείων — Νίκη ([[2026-12-08-mikra-triti-update-2026-12-10]])
+- [ ] **Συμφωνητικό Academy με τις 5 προσθήκες της Νίκης (+ τυχόν κόστος) για υπογραφή** — Δήμος — από 2026-12-10 ([[2026-12-08-mikra-triti-update-2026-12-11]])
+- [ ] Call social HotelBrain 2026-12-11 12:00 (Teams) — Δήμος, Μαρίνα ([[2026-12-03-hotelbrain-protaseis-symvasi-update-2026-12-11]])
 - [ ] 10 στοιχεία για live του Academy site (διευθύνσεις, δίδακτρα, όροι, PDF, απόρρητο, φόρμες, WhatsApp, GTM, ΕΚΕ, άρθρο 2024) — Νίκη — από 2026-12-09 ([[2026-12-09-hotelbrain-academy-site-elegxos]])
 **Τρέχοντα (στις 2026-12-04)**
-- [ ] Εξόφληση προκαταβολής 50% Academy (τιμολόγιο #1368, 2026-12-04) — HotelBrain ([[2026-12-04-hotelbrain-academy-prokatavoli]])
+- [x] ✓ Εξόφληση προκαταβολής 50% Academy (τιμολόγιο #1368) — αποδεικτικό 2026-12-10 ([[2026-12-08-mikra-triti-update-2026-12-11]]) — HotelBrain ([[2026-12-04-hotelbrain-academy-prokatavoli]])
 - [ ] Υπογραφή συμφωνητικού social + επιλογή σχεδίου hotelbrain.com + 2–3 ώρες για παρουσίαση/workshop — Νίκη/Πάνος — από 2026-12-03 ([[2026-12-03-hotelbrain-protaseis-symvasi]])
 - [ ] Προσβάσεις Meta Business Portfolio + TikTok, links λογαριασμών, υπεύθυνος εγκρίσεων, φάκελος υλικού ανά brand, δεδομένα WebHotelier — HotelBrain ([[2026-12-03-hotelbrain-protaseis-symvasi]])
 - [ ] Επιλογή πρότασης HotelBrain Academy (1–6 ή συνδυασμός) + στοιχεία (δίδακτρα, ημερομηνίες, όροι) — Νίκη ([[2026-12-03-hotelbrain-protaseis-symvasi]])
@@ -72,6 +74,7 @@ updated: 2026-12-10
 - 2026-10-27: το go-live του hotelbraingroup.com γίνεται με αλλαγή μόνο των DNS records του site (όχι name servers), από τον διαχειριστή domains της HotelBrain ([[2026-10-12-hotelbrain-corporate-website-update-2026-10-28]]).
 
 ## Χρονολόγιο
+- **2026-12-10** — Νίκη: links ξενοδοχείων για urbancity· Πάνος: «να μην αλλάξουμε το όνομα των ξενοδοχείων»· **προκαταβολή Academy πληρώθηκε** (αποδεικτικό) + ζητά 5 προσθήκες στο συμφωνητικό (μελλοντικές αλλαγές, ποιος κάνει τι + κόστος, διορθώσεις πριν την παράδοση, υποστήριξη, πλήρης πρόσβαση/εκπαίδευση) ([[2026-12-08-mikra-triti-update-2026-12-11]]). Call social **11/12 12:00** (Teams) ([[2026-12-03-hotelbrain-protaseis-symvasi-update-2026-12-11]]). Δήμος προώθησε στον Πάνο την πρόταση Cube Challenge ([[escape-game-over]]) ([[2026-12-11-mikra-paraskevi]]). Παράδοση λογότυπου/site urbancity (υπόσχεση 10/12): δεν φαίνεται.
 - **2026-12-09** — Δήμος → Νίκη: **Academy site έτοιμο για έλεγχο** (ΕΛ/EN, Πρόταση 4, προσωρινό link) + 10 στοιχεία για live (διευθύνσεις, δίδακτρα/ημερομηνίες, όροι προσφοράς εργασίας, οδηγός σπουδών, πολιτική απορρήτου, φόρμες, WhatsApp, GTM, ΕΚΕ, άρθρο 2024) ([[2026-12-09-hotelbrain-academy-site-elegxos]]). Νίκη: city hotels (Antigon, Port Tower, Gallery 2, Azur Volos) στο septembercityliving.com → domain **urbancitylivinghotels.com** + redirects urbancitycollection.com/.gr + νέο λογότυπο· Δήμος: «στείλε μου links… λογότυπο και site έτοιμα μέχρι αύριο» ([[2026-12-08-mikra-triti-update-2026-12-10]]).
 - **2026-12-08** — Δήμος: ολοκληρώνει το Academy site, έλεγχοι και μεταφορά στο κύριο domain· στάλθηκε ιδιωτικό συμφωνητικό Academy στη Νίκη· Ρίζος έστειλε φωτογραφίες· Νίκη αγόρασε urbancitycollection.com/.gr + urbancitylivinghotels.com ([[2026-12-08-mikra-triti]]).
 - 2026-12-05 — Πάνος: «Isrotel Magazine… να πάρουμε σαν πιλότο»· Δήμος: «καμία σχέση με το δικό σας, πολύ υποδεέστερο — να το συζητήσουμε Δευτέρα»· meeting «Hotel brain» 7/12 14:30 ([[2026-12-05-hotelbrain-isrotel-magazine]]).

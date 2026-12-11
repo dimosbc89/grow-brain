@@ -5,7 +5,7 @@ aliases: [Global Foods, globalfoods.gr, app.globalfoods.gr, Globalapp]
 status: ενεργός
 health: 🟡
 health_updated: 2026-12-01
-updated: 2026-12-10
+updated: 2026-12-11
 ---
 # Global Foods
 > Εταιρεία τροφίμων/πρώτων υλών (άλευρα, μαγιά κ.ά.) με B2B εφαρμογή παραγγελιών app.globalfoods.gr («Globalapp, Built by GROW Agency»)· η GROW κάνει app, Google Ads, event content και γραφιστικά.
@@ -28,6 +28,8 @@ updated: 2026-12-10
 - Παλαιότερα αναπάντητα: Ιταλοελληνικό Επιμελητήριο (από 2026-11-23), «[UniqueApp] τεχνικό ζήτημα» (από 2026-11-26), καθαρισμός backdoor globalfoods.gr (από 2026-11-23) ([[2026-11-23-globalfoods-italoelliniko-epimelitirio]], [[2026-11-26-globalfoods-uniqueapp-techniko-zitima]], [[2026-11-23-fastpath-malware-hosting]]).
 
 ## Ανοιχτά & επόμενα βήματα
+- [ ] **QR app Global ΚΑΙ Unique δεν λειτουργούν** — Εύη ξαναγράφει 2026-12-10 «δεν έχει διορθωθεί» — Δήμος/Μαρίνα — από 2026-12-03 (8 ημ.) ([[2026-12-03-globalfoods-qrcode-app-update-2026-12-11]])
+- [ ] Απάντηση στην Εύη: χρειάζεται επιπλέον προβολή στη χορηγία ΙΕΚ ΑΚΜΗ; — Δέσποινα/Δήμος — από 2026-12-10 ([[2026-12-11-mikra-paraskevi]])
 - [ ] Christmas Selection: αφαίρεση κωδικών που έβγαλε η Global (από 2/12) — Δήμος — άμεσα ([[2026-11-30-globalfoods-christmas-selection-apps-update-2026-12-07]])
 **Τρέχοντα (στις 2026-12-04)**
 - [ ] **QR code app δεν ανοίγει** → έλεγχος + απάντηση στην Εύη — Δήμος/Μαρίνα — από 2026-12-03, αναπάντητο ως 2026-12-04 08:00 ([[2026-12-03-globalfoods-qrcode-app]])
@@ -99,6 +101,7 @@ updated: 2026-12-10
 - Φυλλάδιο χωρίς φωτογραφίες συνταγών, με φωτογραφίες αλεύρων, μαγιάς και Lemady ([[2026-10-05-globalfoods-fylladio-seminario-detroit]]).
 
 ## Χρονολόγιο
+- **2026-12-10** — Εύη: **ούτε το QR της Unique λειτουργεί, ούτε της Global διορθώθηκε** (αναμονή από 3/12) ([[2026-12-03-globalfoods-qrcode-app-update-2026-12-11]]). Εύη: παροχές προβολής χορηγίας ΙΕΚ ΑΚΜΗ — «χρειαζόμαστε επιπλέον προβολή;»· Δέσποινα: +2 posts Detroit Pizza στο πλάνο Unique, αλλαγές 11/12 ([[2026-12-11-mikra-paraskevi]]).
 - **2026-12-09** — Δέσποινα: νέες εκδοχές φωτό προφίλ στην Ελπίδα· print αρχείο 4σέλιδου Meatwise στάλθηκε ([[2026-12-08-mikra-triti-update-2026-12-10]], [[2026-12-09-mikra-tetarti]]). Asana ✓ FISAN (Μαριάννα), ✓ Meatwise (Φωτεινή).
 - **2026-12-08** — Ελπίδα για φωτό προφίλ: «Όχι το μαύρο… το δεύτερο έχει σπασμένες μπάλες»· Μαρίνα ξανάστειλε Fisan Reel (4)· τιμολόγιο χορηγίας Global στον Δ. Γεωργιάδη ([[2026-12-08-mikra-triti]]).
 - **2026-12-07** — ✓ Meatwise 4σέλιδο εγκρίθηκε (Εύη) και στάλθηκε το print PDF· Ελπίδα: διορθώσεις στο **Fisan** (export manager, όχι master jamonero, πιο σύντομο) και στο **Masdeu** (χωρίς ημερομηνία, ορθογραφικά, ήχος, **χωρίς τούρτες — conflict με ΖΕΩ**) ([[2026-12-07-globalfoods-masdeu-fisan-meatwise]]).

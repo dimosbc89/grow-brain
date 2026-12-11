@@ -5,7 +5,7 @@ aliases: [ΚΡΕΜΑ GELATO Ε.Ε., Krema, KREMA, gelatokrema@gmail.com]
 status: ενεργός
 health: 🔵
 health_updated: 2026-12-01
-updated: 2026-12-05
+updated: 2026-12-11
 ---
 # Krema Gelato
 > Παγωτατζίδικο/εστίαση στην Ηλιούπολη· η GROW του έφτιαξε menuboards (μέσω [[epilogin]]) που χρειάστηκε να αντικατασταθούν, με πρόβλημα στη σχέση με τον πελάτη.
@@ -37,6 +37,7 @@ updated: 2026-12-05
 - [[2026-09-11-krema-menuboards-antikatastasi]] — ο πελάτης δεν πληρώνει την αντικατάσταση· πρόταση επιμερισμού GROW–Epilogin.
 
 ## Χρονολόγιο
+- **2026-12-10** — Δέσποινα: τιμολόγια στην Κρέμα ([[2026-12-11-mikra-paraskevi]]).
 - **2026-12-02** — 10:13 gelatokrema@ → accounting: «Το τιμολόγιο 1309 έχει εξοφληθεί 30/11/2026» + αίτημα για ενδοκοινοτικά τιμολόγια 11/2026 ([[2026-12-02-omada-routines]]).
 - 2026-10-23 — Ο Μαυρίκος παρέδωσε spaliaras.mp4· η Δέσποινα ζητά το 0:12 ως hook στην αρχή ([[2026-10-23-krema-edit-spaliaras-update-2026-10-26]]).
 - 2026-10-23 — Η Δέσποινα έστειλε brief σε εξωτερικό editor (Δημήτρης) για το video «Spaliaras» (έως ~1') ([[2026-10-23-krema-edit-spaliaras]]).

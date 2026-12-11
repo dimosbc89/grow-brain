@@ -3,7 +3,7 @@ type: admin
 title: "Hosting, servers & domains"
 aliases: [hosting, servers, domains, cloud.growagency.online, Plesk, Fastpath, Cretaforce, Papaki, Enartia]
 status: ενεργός
-updated: 2026-12-10
+updated: 2026-12-11
 ---
 # Hosting, servers & domains
 > Οι servers της GROW (Plesk στη [[fastpath]]) και οι registrars ([[papaki]]/[[enartia]], [[cretaforce]]) όπου η GROW κρατά τα domains των πελατών. Κάθε ανανέωση domain ξανατιμολογείται στον πελάτη.
@@ -88,6 +88,7 @@ updated: 2026-12-10
 - Κάθε ανανέωση domain πελάτη ξανατιμολογείται στον πελάτη (π.χ. «Τιμολόγιο Πανόπουλος», «25 + fpa to kathena») ([[2026-09-07-cretaforce-pharmacypan-domain-renewal]], [[2026-09-10-invoice-nikas-barista-domains]]).
 
 ## Χρονολόγιο
+- **2026-12-10** — Pointer: υπενθύμιση finders.com.cy λήγει **16/12**· Meta: απορρίφθηκε πληρωμή ad account Rodop and Beyond ([[2026-12-11-admin-eidopoiiseis]]).
 - 2026-12-09 — FASTPATH: «Κανένα πρόβλημα», αναμένει εξόφληση έως Παρασκευή 11/12· Papaki: eventsgreece.online 4 ημέρες· Tagora Danaos/LeatherBrands ακόμα χαλασμένο· sk-office nightly backup απέτυχε· Wordfence alerts σε 10 sites ([[2026-12-10-admin-eidopoiiseis]]).
 - **2026-12-09** — Δήμος → FASTPATH: εξόφληση 507,78 € «μέχρι την Παρασκευή» (11/12)· Papaki: eventsgreece.online λήγει 13/12· Tagora: Danaos/LeatherBrands ✗ ξανά ([[2026-12-09-admin-eidopoiiseis]]).
 - **2026-12-08** — FASTPATH: τελική ειδοποίηση διακοπής #62689 (507,78 €) — εξόφληση εντός 24 ωρών· Workspace storage 94%· Wordfence σε 11 sites ([[2026-12-08-admin-eidopoiiseis]]).

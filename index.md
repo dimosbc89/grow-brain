@@ -272,7 +272,7 @@ updated: 2026-12-01
 - [[reminders]] — υπενθυμίσεις του Δήμου (R-ids)· τις κυνηγά ο Remember agent κάθε μέρα 08:43 & 14:43 · οδηγίες: [[remember]]
 
 ## Πηγές
-- `raw/email/` — 1117 digests από Gmail (απεσταλμένα από 2026-07-20)
+- `raw/email/` — 1149 digests από Gmail (απεσταλμένα από 2026-07-20)
 - `raw/calendar/` — Google Calendar
 - `raw/asana/` — snapshots του Asana
 - `raw/notes/` — σημειώσεις και ό,τι μπαίνει από το `inbox/`
