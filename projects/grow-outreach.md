@@ -3,7 +3,7 @@ type: project
 title: "GROW outreach & marketing (δικό μας)"
 aliases: [GROW marketing, cold outreach, ActiveCampaign, ΙΕΚ καμπάνια, @grow.agency.online, GROW social]
 status: ενεργός
-updated: 2026-12-09
+updated: 2026-12-11
 ---
 # GROW outreach & marketing
 > Το marketing της ίδιας της [[grow-agency]]: cold email καμπάνιες μέσω ActiveCampaign (ΙΕΚ/εκπαίδευση, εκθεσιακά περίπτερα), υλικό για τα social και τα flyers της GROW, events και press.
@@ -53,6 +53,7 @@ updated: 2026-12-09
 - 2026-10-27 — Θέση του Δήμου για εξωτερικούς lead-gen providers: πληρωμή μόνο με σαφές κόστος/διαδικασία και αφού φέρουν ≥ 2 πελάτες· «We have payed more than 10 times similar services and never received back something worth mentioning.» ([[2026-10-27-outbound-jkd-lead-gen-pitch]])
 
 ## Χρονολόγιο
+- **2026-12-11** — Meta λογαριασμός GROW AGENCY: όλες οι καμπάνιες off με `account_needs_credit` από 7/12 (εβδομάδα 7–11/12: 2,61 €, 0 leads)· νέες επαφές εβδομάδας: Kalos Luxury Home, candles-maker.gr, Pilates by Tonia, Κόκκαλης, Physiohub, ΚΑΛΛΙΟΠΗ ΚΟΥΡΟΥ, eco-waste, Rospy, «Harris» ([[2026-12-11-weekly-report-data]]).
 - 2026-12-08 — NEW CULT/Hospitality Jam: call Παρασκευή 11/12 12:00 (πρόταση Κανατά)· παρουσίαση GROW σε candles-maker.gr· νέα ραντεβού Kalos Luxury Home & Thomais Mousidou 9/12 ([[2026-12-08-mikra-triti]]).
 - **2026-12-07** — The Hospitality Jam: NEW CULT (Αναστασία Κανατά) θέλει call· Ιωάννα πρότεινε Τετ 9/12 ή Παρ 11/12 12:00–16:00 ([[2026-12-07-mikra-deftera]]).
 - 2026-11-19 — Global Foods: η Μαρίνα στέλνει το συμφωνητικό «8_plus_1_Sponsored_Episodes» για υπογραφή ([[2026-11-10-globalfoods-podcast-georgiadis-protasi-update-2026-11-20]]).

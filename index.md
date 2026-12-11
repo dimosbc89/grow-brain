@@ -7,7 +7,7 @@ updated: 2026-12-01
 
 > Όλες οι σελίδες του εγκεφάλου. Ξεκίνα από [[attention]] και [[rules]]. Ενημερώνεται σε κάθε ingest.
 
-## Πελάτες (62)
+## Πελάτες (63)
 - [[academicals-foxacademy|Academicals / Fox Academy]] · _ενεργός_ — Δύο brands, Academicals και Fox Academy, με κοινή πλευρά πελάτη (Όμηρος, Αλεξ). Η GROW τρέχει Google Ads και για τα δύο και φιλοξενεί τα websites και…
 - [[agape|Agape]] · _ενεργός_ — Πελάτης της GROW με project στο Asana από 2026-03-13: branding (εφαρμογές, ταμπέλα, business card), airbnb brochure, wine video, ad campaigns και ιδέε…
 - [[alerta|Alerta (alerta-app.net)]] · _σε αναμονή_ — Mobile app για την οποία η GROW σχεδίασε onboarding 5 οθονών και paywall redesign.
@@ -59,6 +59,7 @@ updated: 2026-12-01
 - [[rejuv-collective-solace|Rejuv Collective — SOLACE Winter 2026]] · _ενεργός_ — Η Rejuv Collective της chrysanthi-podara διοργανώνει το event SOLACE Winter 2026 στο Ωδείο Αθηνών· η GROW βρίσκει και διαχειρίζεται χορηγούς με 10% co…
 - [[rgm-constructions|RGM Constructions]] · _ενεργός_ — Κατασκευαστική εταιρεία του marios-rattou· η GROW της παρέχει εταιρικά email στο rgmconstructions.gr.
 - [[ribas-riviera|Ribas Riviera / Gazoo Events]] · _ενεργός_ — Prospect στο οποίο ο Δήμος έστειλε στις 2026-09-29 πρόταση marketing (v16) για τη Ribas Riviera μέσω της Gazoo Events.
+- [[serres-racing-circuit|Αυτοκινητόδρομος Σερρών (SRC)]] · _ενεργός_ — Πίστα στις Σέρρες· website/ημερολόγιο + LinkedIn από τη GROW (μέσω Ιωάννας Λαμπριανίδου)· 11/12 ζήτησαν AI Christmas video και γνωριμία με τον Γ.Δ.
 - [[sk-advisors|SK Advisors]] · _ενεργός_ — Λογιστικό γραφείο της Σοφίας Κωνσταντοπούλου. Για τη GROW είναι δύο πράγματα: πελάτης (SEO content, Meta Ads, video για TikTok/Reels) και λογιστής της…
 - [[standard-burgers|Standard Burgers]] · _σε αναμονή_ — Πελάτης εστίασης (burgers, από το όνομα) με Asana project από 2026-02-06 (social: posting plan, carousel, ads teaser)· καμία κίνηση από 2026-08-12.
 - [[stirixis|Stirixis Group (ΣΤΗΡΙΞΙΣ)]] · _prospect_ — Εταιρεία με την οποία η GROW είχε συνάντηση 2026-08-07 και ετοίμασε πρόταση PR/positioning· ασαφές αν είναι ήδη πελάτης ή ακόμη prospect.

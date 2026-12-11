@@ -3,7 +3,7 @@ type: project
 title: "Εκθεσιακά περίπτερα (booth design & build)"
 aliases: [εκθεσιακά περίπτερα, περίπτερα, booths, expo design & build, expo booths]
 status: ενεργός
-updated: 2026-12-05
+updated: 2026-12-11
 ---
 # Εκθεσιακά περίπτερα
 > Γραμμή υπηρεσιών της GROW για σχεδιασμό και κατασκευή custom εκθεσιακών περιπτέρων, μαζί με περιφερειακές υπηρεσίες. Εδώ συγκεντρώνονται όλοι οι πελάτες και τα leads περιπτέρων.
@@ -46,6 +46,7 @@ updated: 2026-12-05
 
 ## Τρέχουσα κατάσταση
 Στις 2026-12-04:
+- **Εβδομάδα 7–11/12:** Meta «Expo Stands GR» **σταμάτησε από 7/12** — ο λογαριασμός GROW AGENCY έχει όλες τις καμπάνιες off με `account_needs_credit` (1,69 € / 0 leads)· νέο ραντεβού Expo Booth eco-waste (Ραφτόπουλος) 15/12 11:00 ([[2026-12-11-weekly-report-data]]).
 - **Εβδομάδα 30/11–4/12:** 3 νέα inbound leads — [[gossip-nails]] (1/12, κλήση 7/12), [[nikolaou-periptero]] (2/12, υλικό στάλθηκε), [[greenfence]] (meeting 8/12)· Meta «Expo Stands GR» 86,21 € / 7 leads (12,32 €/lead, από 14,82) ([[2026-12-04-weekly-report-data]]).
 - Calls: Tsimentodomi 2026-11-30 14:00 και [[krimatoglou]] 2026-12-01 15:00 — αποτελέσματα δεν φαίνονται σε email· νέες προσφορές περιπτέρου: καμία ([[2026-11-30_2026-12-07]], [[2026-12-02-admin-eidopoiiseis]], [[2026-12-04-weekly-report-data]]).
 - Κριματόγλου: η Βάσια Κ. πιέζει την [[audio-tech]] (2026-12-04) για προσφορά ντυσίματος κολόνας ([[2026-12-04-mikra-apogevma]]).
