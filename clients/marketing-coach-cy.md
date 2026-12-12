@@ -5,7 +5,7 @@ aliases: [Marketing Coach, PG Group of Companies, PG Group, marketingcoach.com.c
 status: ενεργός
 health: 🟢
 health_updated: 2026-12-01
-updated: 2026-12-11
+updated: 2026-12-12
 ---
 # Marketing Coach (Κύπρος)
 > Κυπριακό marketing γραφείο του Petros Goulas (PG Group of Companies). Λειτουργεί ως μεσάζων: φέρνει στη GROW πελάτες στην Κύπρο ([[karmiotissa]], [[poullaides-foundation]]) και έχει δικές του Google Ads καμπάνιες.
@@ -25,36 +25,36 @@ updated: 2026-12-11
 - **Freelancer Google Ads:** [[nikos-moulinos]] ([[2026-10-05-google-ads-freelancer-moulinos]]).
 
 ## Τρέχουσα κατάσταση
-Στις 2026-11-28:
-- **Νέα προσφορά:** ο Δήμος έστειλε στον [[petros-goulas]] (cc Μαρίνα) PDF «GROW — Προσφορά website κρατήσεων (Κύπρος)» / «Airbnb Wholesale package», χωρίς κείμενο· ποσά μόνο στο PDF, απάντηση δεν φαίνεται ως 2026-12-04 ([[2026-11-28-marketing-coach-airbnb-wholesale-offer]]).
-- **Πληρωμές:** ανανεωμένη καρτέλα στάλθηκε 2026-11-26· αν έγινε η 2η κατάθεση («Μέχρι Παρ.» 2026-11-13): ασαφές ([[2026-11-26-team-misc-timologia-logo-kartela]], [[2026-11-11-marketing-coach-kartela]]).
-- **Buildia Constructions:** admin πρόσβαση δεν φαίνεται να ήρθε (τελευταίο reminder 2026-11-18) ([[2026-11-13-buildia-website-admin-prosvasi-update-2026-11-19]]).
-- PG Graphics: εκπρόθεσμα posts της [[vassia-kataki]] από 2026-11-04· Google Ads: μόνο Odysseia, κατεύθυνση εκκρεμεί από 2026-07-27 ([[2026-11-24]], [[2026-09-01-marketing-coach-pause-google]]).
+- Στις 2026-12-10: ✓ έγινε το **νέο mailbox cd@marketingcoach.com.cy** για νέα συνεργάτιδα, μαζί με τον έλεγχο του pg@thepg.group, που είχε γεμίσει και πήρε +1 GB. Το αίτημα ήρθε 2026-12-07 και ο Δήμος έστειλε τα στοιχεία 2026-12-10 22:06 σε απλό email. Το Asana task μένει ανοιχτό ([[2026-12-07-mikra-deftera]], [[2026-12-11-mikra-paraskevi]], [[asana-board]]).
+- **Προσφορά website κρατήσεων / Airbnb Wholesale** (PDF, 2026-11-28): απάντηση του [[petros-goulas]] δεν φαίνεται ως 2026-12-11 ([[2026-11-28-marketing-coach-airbnb-wholesale-offer]]).
+- **Πληρωμές:** η ανανεωμένη καρτέλα στάλθηκε 2026-11-26. Αν έγινε η 2η κατάθεση («Μέχρι Παρ.» 2026-11-13): ασαφές ([[2026-11-26-team-misc-timologia-logo-kartela]], [[2026-11-11-marketing-coach-kartela]]).
+- **Buildia Constructions:** η admin πρόσβαση δεν φαίνεται να ήρθε (τελευταίο reminder 2026-11-18) ([[2026-11-13-buildia-website-admin-prosvasi-update-2026-11-19]]).
+- PG Graphics (Asana· 💭 Υπόθεση: τα tasks «… PG» ανήκουν εδώ): ✓ «Στρες σκύλου PG» (Βάσια Κ., 2026-12-10). Εκπρόθεσμα: «Wedding Catalogue PG» (Φωτεινή, από 2026-11-26), «PG Staff-Car» (Μαριάννα, από 2026-12-09) ([[asana-board]]).
 
 ## Ανοιχτά & επόμενα βήματα
-- [x] ✓ Νέο mailbox cd@marketingcoach.com.cy + χώρος pg@thepg.group (+1 GB) — Δήμος — 2026-12-10 ([[2026-12-11-mikra-paraskevi]])
-- [ ] Απάντηση στην προσφορά «website κρατήσεων (Κύπρος)» / «Airbnb Wholesale package» (PDF) — [[petros-goulas]] — από 2026-11-28, αναπάντητο ως 2026-12-04 ([[2026-11-28-marketing-coach-airbnb-wholesale-offer]])
-- [ ] Πρόσβαση admin site Buildia — Παναγιώτης (panos_ar@) → Δήμος — από 2026-11-13· reminder Petros 2026-11-18 ([[2026-11-13-buildia-website-admin-prosvasi-update-2026-11-19]]) ([[2026-11-13-buildia-website-admin-prosvasi]])
-- [ ] Δομικές αλλαγές site Buildia Constructions — Δήμος — μετά την πρόσβαση, χωρίς ημερομηνία ([[2026-11-13-buildia-website-admin-prosvasi]])
+**Ανοιχτά**
+- [ ] Κλείσιμο του Asana task «New mail για Πέτρο» (η δουλειά έγινε 2026-12-10) — Δήμος ([[asana-board]], [[2026-12-11]])
+- [ ] Απάντηση στην προσφορά «website κρατήσεων (Κύπρος)» / «Airbnb Wholesale package» (PDF) — [[petros-goulas]] — από 2026-11-28, αναπάντητο ως 2026-12-11 ([[2026-11-28-marketing-coach-airbnb-wholesale-offer]])
 - [ ] 2η κατάθεση (καρτέλα PETROS GOULAS LTD) — [[petros-goulas]] — **έως 2026-11-13** — ⚠️ επιβεβαίωση είσπραξης δεν φαίνεται· νέα καρτέλα στάλθηκε 2026-11-26 ([[2026-11-11-marketing-coach-kartela]], [[2026-11-26-team-misc-timologia-logo-kartela]])
-- [ ] «PG Graphics posts» — [[vassia-kataki]] — ⚠️ εκπρόθεσμο από 2026-11-04 (Asana, στις 2026-11-24) ([[2026-11-24]])
-- [ ] Κατεύθυνση για την καμπάνια Odysseia — Petros Goulas — από 2026-07-27 ([[2026-09-01-marketing-coach-pause-google]])
-- [ ] Επιβεβαίωση ότι οι Hercules, Sakura και CTL είναι σταματημένες και ότι το «campaign a» έκλεισε — [[nikos-moulinos]] — μετά την εντολή της 2026-10-01 ([[2026-10-05-google-ads-freelancer-moulinos]])
-**PG Graphics (Asana, όλα εκπρόθεσμα στις 2026-10-21)**
-- [ ] «(URGENT) REQUEST FOR SEATING ARRAGNEMENT - WEDDING 31.10.26» — [[vassia-kataki]] — due 2026-10-20 ([[2026-10-21-asana-snapshot]])
-- [ ] «Sales Department-Hiring»: αλλαγή φωτό (πλασιέ: άντρας, πουκάμισο, χειραψία/tablet) και έλεγχος στοίχισης «we are hiring», κατά το «σχόλιο του Πέτρου» — [[marianna-vourna]] — due 2026-10-20 ([[2026-10-21-asana-snapshot]])
-- [ ] «Alarm- brew POST/STORY» — [[vassia-kataki]] — due 2026-10-20 ([[2026-10-21-asana-snapshot]])
-- [ ] «STAGES & DANCE FLOORS- recital» — [[marianna-vourna]] — due 2026-10-20 ([[2026-10-21-asana-snapshot]])
-- [ ] «KissMorningPost» — [[marianna-vourna]] — due 2026-10-15 ([[2026-10-21-asana-snapshot]])
+- [ ] Πρόσβαση admin site Buildia — Παναγιώτης (panos_ar@) → Δήμος — από 2026-11-13· reminder Petros 2026-11-18 ([[2026-11-13-buildia-website-admin-prosvasi]], [[2026-11-13-buildia-website-admin-prosvasi-update-2026-11-19]])
+- [ ] Δομικές αλλαγές site Buildia Constructions — Δήμος — μετά την πρόσβαση, χωρίς ημερομηνία ([[2026-11-13-buildia-website-admin-prosvasi]])
+- [ ] PG Graphics: «PG Graphics posts» — [[vassia-kataki]] — ⚠️ εκπρόθεσμο από 2026-11-04 (Asana, στις 2026-11-24) ([[2026-11-24]]) · «Wedding Catalogue PG» — [[fotini]] — ⚠️ από 2026-11-26 · «PG Staff-Car» — [[marianna-vourna]] — ⚠️ από 2026-12-09 ([[asana-board]])
+- [ ] Κατεύθυνση για την καμπάνια Odysseia — Petros Goulas (παλιό, από 2026-07-27) ([[2026-09-01-marketing-coach-pause-google]])
+- [ ] Επιβεβαίωση ότι οι Hercules, Sakura και CTL είναι σταματημένες και ότι το «campaign a» έκλεισε — [[nikos-moulinos]] — μετά την εντολή της 2026-10-01 (παλιό) ([[2026-10-05-google-ads-freelancer-moulinos]])
+- [ ] PG Graphics (Asana snapshot 2026-10-21, όλα εκπρόθεσμα, παλιό): «(URGENT) REQUEST FOR SEATING ARRAGNEMENT - WEDDING 31.10.26» — [[vassia-kataki]] — due 2026-10-20 · «Sales Department-Hiring»: αλλαγή φωτό (πλασιέ: άντρας, πουκάμισο, χειραψία/tablet) και έλεγχος στοίχισης «we are hiring», κατά το «σχόλιο του Πέτρου» — [[marianna-vourna]] — due 2026-10-20 · «Alarm- brew POST/STORY» — [[vassia-kataki]] — due 2026-10-20 · «STAGES & DANCE FLOORS- recital» — [[marianna-vourna]] — due 2026-10-20 · «KissMorningPost» — [[marianna-vourna]] — due 2026-10-15 ([[2026-10-21-asana-snapshot]])
 - [ ] Εκκρεμότητες των πελατών του: βλ. [[karmiotissa]] και [[poullaides-foundation]]
+
+**Κλεισμένα**
+- [x] ✓ 2026-12-10 22:06 Νέο mailbox cd@marketingcoach.com.cy + χώρος pg@thepg.group (+1 GB) — Δήμος. Το αίτημα ήρθε 2026-12-07 ([[2026-12-07-mikra-deftera]], [[2026-12-11-mikra-paraskevi]])
+- [x] ✓ 2026-12-10 Asana «Στρες σκύλου PG» — [[vassia-kataki]] ([[asana-board]])
 
 ## Αποφάσεις
 - 2026-07-27: pause στις Google Ads καμπάνιες Hercules, Sakura και CTL· μένει μόνο η Odysseia. Βλ. [[2026-07-27-marketing-coach-pause-google]] ([[2026-09-01-marketing-coach-pause-google]]).
 - 2026-08-21: ο Petros ζητά ο Δήμος να είναι πάντα σε cc στα θέματα του site της Poullaides ([[2026-08-21-poullaides-website-not-working]]).
 
 ## Χρονολόγιο
-- **2026-12-10** — Δήμος → Petros: νέο mailbox cd@ έτοιμο (στοιχεία με email)· thepg.group είχε γεμίσει → +1 GB ([[2026-12-11-mikra-paraskevi]]). Κλείνει το αίτημα της 7/12.
-- **2026-12-07** — Πέτρος Γκούλας: νέο email cd@marketingcoach.com.cy + έλεγχος pg@thepg.group· Asana «New mail για Πέτρο» στον Δήμο (λήξη 7/12) ([[2026-12-07-mikra-deftera]]).
+- **2026-12-10** — Δήμος → Petros: νέο mailbox cd@ έτοιμο (στοιχεία με email)· thepg.group είχε γεμίσει → +1 GB ([[2026-12-11-mikra-paraskevi]]). Κλείνει το αίτημα της 7/12. Asana: ✓ «Στρες σκύλου PG» (Βάσια Κ.) ([[asana-board]]).
+- **2026-12-07** — 10:17 Πέτρος Γκούλας: νέο email cd@marketingcoach.com.cy για νέα συνεργάτιδα + έλεγχος pg@thepg.group («νομίζω δεν λειτουργεί»)· 10:19 η Μαρίνα άνοιξε το Asana «New mail για Πέτρο» στον Δήμο (λήξη 7/12) ([[2026-12-07-mikra-deftera]]).
 - **2026-11-28** — 13:56 Δήμος → Petros (cc Μαρίνα): «Offer Airbnb Wholesale package» — PDF «GROW — Προσφορά website κρατήσεων (Κύπρος)», χωρίς κείμενο ([[2026-11-28-marketing-coach-airbnb-wholesale-offer]]).
 - **2026-11-26** — Μαρίνα → Petros Goulas: ανανεωμένη καρτέλα πελάτη ([[2026-11-26-team-misc-timologia-logo-kartela]]).
 - 2026-11-18 — Reminder Petros προς Παναγιώτη για πρόσβαση Buildia ([[2026-11-13-buildia-website-admin-prosvasi-update-2026-11-19]]).
@@ -86,3 +86,5 @@ updated: 2026-12-11
 - Ο Petros κυνηγά μόνος του τους δικούς του πελάτες για ό,τι χρειάζεται η GROW (reminder Buildia 2026-11-18) και βάζει τον Δήμο σε cc ως «web developer μας» ([[2026-11-13-buildia-website-admin-prosvasi]], [[2026-11-13-buildia-website-admin-prosvasi-update-2026-11-19]]).
 - Πληρώνει σε δόσεις με υποσχέσεις σύντομης προθεσμίας («Μέχρι Παρ.») ([[2026-11-11-marketing-coach-kartela]]).
 - ⚠️ Αντίφαση: ο πελάτης ζήτησε pause στις 2026-07-27, αλλά ο Δήμος το προώθησε στη Μαρίνα μόλις στις 2026-09-01 ([[2026-09-01-marketing-coach-pause-google]])· στις 2026-10-01 ο Nikos ρωτούσε ακόμα για τις sakura και hercules ([[2026-10-05-google-ads-freelancer-moulinos]]). Αν είναι οι ίδιες καμπάνιες, μπορεί να έτρεχαν έως 2026-10-01 — να ελεγχθεί δαπάνη μετά το αίτημα pause.
+- **Ο Petros στέλνει τα αιτήματα email/IT κατευθείαν στον Δήμο** (νέο mailbox, «δεν λειτουργεί» 2026-12-07) και η Μαρίνα τα περνά στο Asana. Ο Δήμος του απαντά άμεσα και φιλικά-πρακτικά («πρέπει να διώχνεις σαβούρα… σου έβαλα 1 GB έξτρα»). Το pg@thepg.group γεμίζει: 💭 Υπόθεση: θα ξαναγεμίσει αν δεν γίνει καθάρισμα ([[2026-12-07-mikra-deftera]], [[2026-12-11-mikra-paraskevi]]).
+- ⚠️ Ασφάλεια: τα στοιχεία του νέου mailbox cd@ στάλθηκαν σε απλό email (2026-12-10). Κατά το brief είναι η 3η φορά σε 8 ημέρες που η ομάδα στέλνει στοιχεία πρόσβασης σε απλό κείμενο. Δεν γράφτηκαν στο repo ([[2026-12-11-mikra-paraskevi]], [[2026-12-11]]).

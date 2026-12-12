@@ -3,7 +3,7 @@ type: project
 title: "Booking App (UK)"
 aliases: [Booking App, APP UK, growagency.online/services/booking-app]
 status: ενεργός
-updated: 2026-12-11
+updated: 2026-12-12
 ---
 # Booking App (UK)
 > Γραμμή υπηρεσίας της GROW: εφαρμογή online κρατήσεων για studios (κυρίως pilates/wellness), με landing στο growagency.online/services/booking-app/ και leads από φόρμα και Meta Ads (Calendly «meta-ads-embed»), κυρίως από UK.
@@ -15,42 +15,50 @@ updated: 2026-12-11
 - Demo: «Pilates by Anastasia» σε Cloudflare worker, με Stripe ή Viva για online αγορά πακέτων (από 2026-11-27) ([[log]]). Στις 2026-12-08 ο Δήμος ζήτησε το demo να μοιάζει με της Vanessa: πράσινη παλέτα/γραμματοσειρές της Vanessa, νέο λογότυπο «Anastasia Pilates» στο ίδιο ύφος (μονόγραμμα Am, όχι το σχέδιο της Vanessa)· ο κώδικας της εφαρμογής του demo φυλάσσεται πλέον στο Downloads/pilates-by-anastasia-demo/app-source. Live στις 2026-12-08· το δείγμα δεδομένων ανανεώνεται πλέον μόνο του κάθε εβδομάδα. myDATA παραστατικά: υποψήφιος vendor [[wrapp]] ([[2026-11-24-wrapp-mydata-partners-api-studios]]).
 
 ## Τρέχουσα κατάσταση
-Στις 2026-12-04:
-- **Εβδομάδα 30/11–4/12:** 3 booking calls (Καϊάφα & Κοντομάρη 30/11, Λαζόπουλος/Misi Beaute 2/12)· **0 νέες προσφορές**· 2 νέα calls κλείστηκαν για 2026-12-08 (κα Μανολακάκη 14:00, κα Πισκοπάκη 16:00) ([[2026-12-04-weekly-report-data]], [[2026-12-04-mikra-apogevma]]).
-- Από τις 6 προσφορές 24–27/11: **2 απαντήσεις, 0 υπογραφές** — Breathe Studio (τηλέφωνο → demo 2026-11-30) και [[roppas-studio]] (μίλησαν 1/12· θέλει demo «προγράμματος ημέρας», κόστος από 2026-12-07) ([[2026-11-24-booking-app-breathe-studio-prosfora-update-2026-12-01]], [[2026-11-20-booking-app-roppas-studio-pilates-update-2026-12-04]]).
-- Meta «Booking Reels GR» 30/11–4/12: 115,69 € / 5 leads (23,14 €/lead, από 19,17) — τώρα **PAUSED**· UK σε παύση από 27/11 ([[2026-12-04-weekly-report-data]]).
-- Ανοιχτά από πριν: δοκιμαστική πληρωμή + απόδειξη myDATA στο demo· [[wrapp]] χωρίς νέο ραντεβού (από 2026-11-24) ([[log]], [[2026-11-24-wrapp-mydata-partners-api-studios]]).
+Στις 2026-12-11:
+- **Εβδομάδα 7–11/12:** 3 booking calls (Μανολακάκη 8/12, Πισκοπάκη 9/12, Κόκκαλης 10/12) → **1 προσφορά** (Pilates by Tonia, 8/12, ~55΄ μετά το call· ποσό μόνο στο PDF) → **0 υπογραφές** ([[2026-12-08-booking-app-tonia-prosfora]], [[2026-12-11-weekly-report-data]], [[2026-12-11-mikra-paraskevi]]).
+- Meta: ο λογαριασμός GROW AGENCY έχει **όλες τις καμπάνιες off** (`account_needs_credit`) από 7/12 → 0 leads· Booking Reels GR ήδη σε παύση από 4/12, UK από 27/11 ([[2026-12-11-weekly-report-data]], [[2026-12-04-weekly-report-data]]).
+- Από τις 6 προσφορές 24–27/11: 2 απαντήσεις (Breathe, [[roppas-studio]]), **0 υπογραφές**· το demo «προγράμματος ημέρας» για τον Ρόππα δεν φαίνεται ακόμα (από 3/12) ([[2026-11-20-booking-app-roppas-studio-pilates-update-2026-12-04]], [[2026-12-11]]).
+- Demo «Pilates by Anastasia» σε στιλ Vanessa live 2026-12-08· ανοιχτά: δοκιμαστική πληρωμή/myDATA, [[wrapp]] (από 24/11), DaFit/GDPR (από 17/11, 24 ημέρες) ([[log]], [[2026-12-11]]).
 
 ## Ανοιχτά & επόμενα βήματα
-- [ ] Calls **2026-12-08**: κα Μανολακάκη 14:00 · κα Πισκοπάκη 16:00 (Δήμος καλεσμένος στη 2η) — Μαρίνα ([[2026-12-04-mikra-apogevma]])
-- [ ] Demo «πρόγραμμα ημέρας» για [[roppas-studio]] → συζήτηση κόστους από εβδομάδα 2026-12-07 — Δήμος/Μαρίνα ([[2026-11-20-booking-app-roppas-studio-pilates-update-2026-12-04]])
+- [ ] Απάντηση Τόνιας Μανολακάκη (Pilates by Tonia) στην προσφορά + δοκιμή demo → ραντεβού για τροποποιήσεις — Τόνια / Μαρίνα — από 2026-12-08 ([[2026-12-08-booking-app-tonia-prosfora]])
+- [ ] Αποτέλεσμα/επόμενο βήμα calls κας Πισκοπάκη (2026-12-09 16:00) και κ. Κόκκαλη (2026-12-10 11:30) — προσφορά δεν φαίνεται — Μαρίνα/Δήμος ([[2026-12-09_2026-12-16]], [[2026-12-11-mikra-paraskevi]])
+- [ ] ΚΑΛΛΙΟΠΗ ΚΟΥΡΟΥ — «App» Calendly 2026-12-14 11:00 (Μαρίνα· 💭 Υπόθεση: booking app lead) ([[2026-12-10_2026-12-17]], [[2026-12-11-weekly-report-data]])
+- [ ] Ενεργοποίηση/πίστωση Meta λογαριασμού GROW AGENCY (`account_needs_credit` από 2026-12-07) αν θέλουμε ξανά leads — Δήμος — ασαφές ([[2026-12-11-weekly-report-data]])
+- [ ] Demo «πρόγραμμα ημέρας» για [[roppas-studio]] → συζήτηση κόστους από εβδομάδα 2026-12-07 — Μαρίνα/Δήμος — εκκρεμεί ακόμα 2026-12-11 ([[2026-11-20-booking-app-roppas-studio-pilates-update-2026-12-04]], [[2026-12-11]])
 - [ ] Breathe Studio: απόφαση μετά το demo της 2026-11-30 — Σοφία (Breathe) — από 2026-11-30 ([[2026-11-24-booking-app-breathe-studio-prosfora-update-2026-12-01]])
 - [ ] Επόμενο βήμα μετά τα calls Καϊάφα, Κοντομάρη (30/11) και Λαζόπουλου/Misi Beaute (2/12) — προσφορά δεν φαίνεται — Μαρίνα/Δήμος ([[2026-12-04-weekly-report-data]])
-- [ ] Follow-up των υπόλοιπων 4 προσφορών χωρίς απάντηση (A. Mavrou 25/11 · Αθανασία & Bosoultherapy 26/11 · Εμμανουέλα 27/11) — Μαρίνα — χωρίς ημερομηνία· Breathe και Ρόππας απάντησαν ([[2026-11-24-booking-app-breathe-studio-prosfora]], [[2026-11-25-booking-app-am-pilates-prosfora]], [[2026-11-20-booking-app-roppas-studio-pilates-update-2026-11-26]], [[2026-11-26-booking-app-prosfores-marina]], [[2026-11-27-booking-app-emmanouela-prosfora-melikidis]])
+- [ ] Follow-up των υπόλοιπων 4 προσφορών χωρίς απάντηση (A. Mavrou 25/11 · Αθανασία & Bosoultherapy 26/11 · Εμμανουέλα 27/11) — Μαρίνα — χωρίς ημερομηνία ([[2026-11-25-booking-app-am-pilates-prosfora]], [[2026-11-26-booking-app-prosfores-marina]], [[2026-11-27-booking-app-emmanouela-prosfora-melikidis]])
 - [ ] Επόμενο βήμα μετά τα calls Κουντούρη (26/11), Maria Pavlova, Γκότση, Μίχου (27/11) — προσφορά δεν φαίνεται — Μαρίνα/Δήμος ([[2026-11-27-weekly-report-data]])
 - [ ] Επαναπρογραμματισμός Μελικίδη (το call 27/11 10:00 δεν έγινε· η Μαρίνα περιμένει να καλέσει) — Μελικίδης ([[2026-11-27-booking-app-emmanouela-prosfora-melikidis]])
-- [x] ✓ Calls Καϊάφα 2026-11-30 13:00 · Κοντομάρη 2026-11-30 14:00 · Λαζόπουλος (Misi Beaute) 2026-12-02 17:00 — στο ημερολόγιο, μετρήθηκαν στην αναφορά εβδομάδας (💭 έγιναν· αποτέλεσμα ασαφές)· η σύγκρουση 30/11 14:00 Κοντομάρη/Tsimentodomi έμεινε στο ημερολόγιο — πώς λύθηκε: ασαφές ([[2026-11-30_2026-12-07]], [[2026-12-04-weekly-report-data]])
 - [ ] Demo κας Κασμερίδου (revive.mindful) — call μετά τις 2026-11-25 — Δέσποινα — αναμονή απάντησης ([[2026-11-23-booking-app-kasmeridou-demo]])
 - [ ] Νέο ραντεβού με nousensomati@ (call 20/11 που έχασε η Μαρίνα· 💭 Υπόθεση: Christina Vassiliadou) — αναμονή τηλεφώνου lead — Μαρίνα ([[2026-11-23-booking-app-marina-epanaprogrammatismos]])
-- [ ] [[wrapp]]: και τα 3 προτεινόμενα slots (25/11 15:30 · 26/11 12:00 · 27/11 15:30) πέρασαν χωρίς ορατή απάντηση → νέο ραντεβού — Δήμος ([[2026-11-24-wrapp-mydata-partners-api-studios]])
+- [ ] [[wrapp]]: και τα 3 προτεινόμενα slots (25–27/11) πέρασαν χωρίς ορατή απάντηση → νέο ραντεβού — Δήμος — ακόμα ανοιχτό 2026-12-11 ([[2026-11-24-wrapp-mydata-partners-api-studios]], [[2026-12-11]])
 - [ ] Demo: μία ολοκληρωμένη δοκιμαστική πληρωμή με test κάρτα · απόδειξη myDATA για κάθε online πληρωμή (π.χ. Wrapp Stripe flow) · μεταφορά του κώδικα στην εφαρμογή της Vanessa — Δήμος ([[log]])
 - [ ] Share request Μαρίνας για «GROW BOOKING APPS LEADS» (2026-11-24 09:19) — Δήμος — δεν φαίνεται ενέργεια ([[2026-11-25]])
 - [ ] Στοιχεία επιχείρησης από [[abi-browne]] → ακριβής πρόταση + setup fee — Abi, μετά Δήμος — από 2026-11-18 ([[2026-11-18-booking-app-abi-browne-call]])
-- [ ] **Αφαίρεση DaFit από ActiveCampaign + απάντηση για «re-indexing»** — Δήμος/Μαρίνα — ⚠️ από 2026-11-17, ενέργεια δεν φαίνεται ([[2026-11-17-booking-app-outreach-dafit-unsubscribe]])
+- [ ] **Αφαίρεση DaFit από ActiveCampaign + απάντηση για «re-indexing»** — Δήμος/Μαρίνα — ⚠️ από 2026-11-17, ενέργεια δεν φαίνεται ως 2026-12-11 (24 ημέρες) ([[2026-11-17-booking-app-outreach-dafit-unsubscribe]], [[2026-12-11]])
 - [ ] Calls Bayse 17/11 12:00 · Ore 18/11 16:00 — ποιος τα έκανε και αποτέλεσμα: ασαφές ([[2026-11-16-booking-app-uk-landing-leads]])
 - [ ] luisxert (Bayse): διαθεσιμότητα για call — luis — Μαρίνα ρώτησε 2026-11-17 ([[2026-11-16-booking-app-uk-landing-leads-update-2026-11-18]])
 - [ ] Ραντεβού με Margarita Kontaxi — Μαρίνα — αναμονή απάντησης ([[2026-11-16-booking-app-uk-landing-leads]])
+- [x] ✓ 2026-12-10 Call κ. Κόκκαλη 11:30 (Μαρίνα, GROW Agency Calendar· αποτέλεσμα ασαφές) ([[2026-12-11-mikra-paraskevi]], [[2026-12-11-weekly-report-data]])
+- [x] ✓ 2026-12-09 Call κας Πισκοπάκη 16:00 (μεταφέρθηκε από 8/12· κατά ημερολόγιο, αποτέλεσμα ασαφές) ([[2026-12-09_2026-12-16]], [[2026-12-11-weekly-report-data]])
+- [x] ✓ 2026-12-08 Call κας Μανολακάκη 14:00 → προσφορά «Pilates by Tonia» + demo 14:55 — Μαρίνα ([[2026-12-08-booking-app-tonia-prosfora]])
+- [x] ✓ Calls Καϊάφα 2026-11-30 13:00 · Κοντομάρη 2026-11-30 14:00 · Λαζόπουλος (Misi Beaute) 2026-12-02 17:00 — στο ημερολόγιο, μετρήθηκαν στην αναφορά εβδομάδας (💭 έγιναν· αποτέλεσμα ασαφές)· η σύγκρουση 30/11 14:00 Κοντομάρη/Tsimentodomi — πώς λύθηκε: ασαφές ([[2026-11-30_2026-12-07]], [[2026-12-04-weekly-report-data]])
 - [x] ✓ 2026-11-27 Calls εβδομάδας 24–27/11: Εμμανουέλα 24/11 (+ 26/11 14:30) · Bo soul therapy 24/11 · Ρόππας & A. Mavrou 25/11 · Καραγιάννη & Κουντούρης 26/11 · Pavlova, Γκότσης, Μίχου 27/11 — κατά ημερολόγιο· Μελικίδης δεν έγινε, Καϊάφα → 30/11 ([[2026-11-27-weekly-report-data]])
 - [x] ✓ 2026-11-24 Πρόταση στο Breathe Studio (v2 FINAL) μετά το meeting 23/11 ([[2026-11-24-booking-app-breathe-studio-prosfora]])
 - [x] ✗ Call 2026-11-20 18:30 (💭 Vassiliadou) — η Μαρίνα δεν παρευρέθηκε, ζήτησε συγγνώμη 2026-11-23 ([[2026-11-23-booking-app-marina-epanaprogrammatismos]])
-- [x] Call Abi Browne 18/11 18:00 — Δήμος — ✓ έγινε ([[2026-11-18-booking-app-abi-browne-call]])
+- [x] ✓ 2026-11-18 Call Abi Browne 18:00 — Δήμος ([[2026-11-18-booking-app-abi-browne-call]])
 
 ## Αποφάσεις
 - 2026-11-27 — Online πληρωμές στο app: **Stripe ή Viva, όπως αποφασίσει κάθε studio**, με δικό του λογαριασμό ανά studio (απόφαση Δήμου) ([[log]]).
 
 ## Χρονολόγιο
+- 2026-12-11 — Meta GROW AGENCY: όλες οι καμπάνιες off (`account_needs_credit`) από 7/12· εβδομάδα 7–11/12: 0 Meta leads. Νέα επαφή ΚΑΛΛΙΟΠΗ ΚΟΥΡΟΥ — App (Calendly 14/12 11:00) ([[2026-12-11-weekly-report-data]], [[2026-12-10_2026-12-17]]).
 - **2026-12-10** — Call «Booking App | κ. Κόκκαλης» 11:30 (Μαρίνα, GROW Agency Calendar) — αποτέλεσμα ασαφές ([[2026-12-11-mikra-paraskevi]]).
-- **2026-12-08** — Μαρίνα έστειλε προσφορά «Pilates by Tonia» (PDF) + demo στην Τόνια Μανολακάκη μετά το call· κα Πισκοπάκη μεταφέρθηκε 9/12 16:00 ([[2026-12-08-booking-app-tonia-prosfora]], [[2026-12-09_2026-12-16]]).
+- **2026-12-09** — Call κας Πισκοπάκη 16:00 (Meet· Δήμος needsAction) — αποτέλεσμα ασαφές ([[2026-12-09_2026-12-16]]).
+- **2026-12-08** — Call κας Μανολακάκη 14:00 → 14:55 η Μαρίνα έστειλε προσφορά «Pilates by Tonia» (PDF) + demo στην Τόνια Μανολακάκη μετά το call· κα Πισκοπάκη μεταφέρθηκε 9/12 16:00 ([[2026-12-08-booking-app-tonia-prosfora]], [[2026-12-09_2026-12-16]]).
 - **2026-12-04** — 14:48–14:51 η Μαρίνα κλείνει calls κα Μανολακάκη (8/12 14:00) & κα Πισκοπάκη (8/12 16:00)· Booking Reels GR σε παύση (εβδομάδα: 115,69 € / 5 leads) ([[2026-12-04-mikra-apogevma]], [[2026-12-04-weekly-report-data]]).
 - **2026-12-03** — Ρόππας: θέλει demo προγράμματος ημέρας, κόστος με τον συνεργάτη του από 7/12 ([[2026-11-20-booking-app-roppas-studio-pilates-update-2026-12-04]]).
 - **2026-12-02** — 11:28 Μαρίνα → Ρόππας: πρόγραμμα ημέρας όπως συζητήθηκε 1/12· 17:00 call Λαζόπουλος (Misi Beaute, Πειραιάς· Βάσια Σ., Δήμος invited) ([[2026-11-20-booking-app-roppas-studio-pilates-update-2026-12-03]], [[2026-12-02_2026-12-09]]).
@@ -75,6 +83,8 @@ updated: 2026-12-11
 - Ελληνική αγορά (outreach 2026-11-17): **από 49 €/μήνα + ΦΠΑ, εγκατάσταση από 180 €**, χωρίς προμήθεια ανά κράτηση ([[2026-11-17-booking-app-outreach-dafit-unsubscribe]]).
 - Προσφορές 24–27/11 (6): ποσά μόνο στα συνημμένα (pdf/pptx) — ασαφή ([[2026-11-27-weekly-report-data]]).
 - [[wrapp]] (myDATA, ανά studio/έτος + ΦΠΑ, χωρίς προμήθεια και χωρίς κόστος ενεργοποίησης, πληρώνει το studio): Lite 109 € (6.000 παραστατικά) · Core 169 € (18.000, απαραίτητο για POS) · Plus 239 € (200.000) · Max 549 € · Ultra 1.999 € ([[2026-11-24-wrapp-mydata-partners-api-studios]]).
+- Meta Ads 2026-12-07→12-11: λογαριασμός GROW AGENCY 2,61 € συνολικά, 0 leads (καμπάνιες off, `account_needs_credit`) ([[2026-12-11-weekly-report-data]]).
+- Προσφορά Pilates by Tonia 2026-12-08: ποσό μόνο στο PDF — ασαφές ([[2026-12-08-booking-app-tonia-prosfora]]).
 - Meta Ads 2026-11-30→12-04: Booking Reels GR 115,69 € / 5 leads (23,14 €/lead), μετά PAUSED ([[2026-12-04-weekly-report-data]]).
 - Meta Ads 2026-11-16→20: σύνολο ~227 € για 25 leads (GR 7,46–9,10 €/lead, UK 11,53 €/lead) ([[2026-11-20-weekly-report-data]]). 2026-11-23→27: Booking Reels GR 95,85 € / 5 (19,17 €) · UK 91,38 € / 6 (15,23 €) ([[2026-11-27-weekly-report-data]]).
 
@@ -85,8 +95,9 @@ updated: 2026-12-11
 - Το ψυχρό ελληνικό outreach έχει ρίσκο GDPR (DaFit, 2026-11-17) ([[2026-11-17-booking-app-outreach-dafit-unsubscribe]]).
 - **Funnel 23–27/11:** 10 booking συναντήσεις σε 9 studios (Εμμανουέλα δύο φορές) + 1 meeting Breathe 23/11 → **6 προσφορές** → **0 απαντήσεις, 0 υπογραφές**· 1 call δεν έγινε (Μελικίδης), 1 μετατέθηκε (Καϊάφα)· 11 νέες booking επαφές· Meta: 11 leads Booking Reels (5 GR + 6 UK) ([[2026-11-27-weekly-report-data]], [[2026-11-27-booking-app-emmanouela-prosfora-melikidis]], [[2026-11-24-booking-app-breathe-studio-prosfora]]).
 - **Funnel 30/11–4/12:** 5 Meta leads Booking Reels GR + 2 νέες επαφές (Μανολακάκη, Πισκοπάκη) → 3 calls έγιναν (Καϊάφα, Κοντομάρη, Λαζόπουλος) + 2 κλείστηκαν για 8/12 → **0 νέες προσφορές** → από τις 6 προσφορές της 23–27/11: 2 απαντήσεις (Breathe → demo, Ρόππας → θέλει demo προγράμματος ημέρας πριν το κόστος), **0 υπογραφές** ([[2026-12-04-weekly-report-data]], [[2026-12-04-mikra-apogevma]], [[2026-11-24-booking-app-breathe-studio-prosfora-update-2026-12-01]], [[2026-11-20-booking-app-roppas-studio-pilates-update-2026-12-04]]).
+- **Funnel 7–11/12:** 0 Meta leads (λογαριασμός off) → 3 calls (Μανολακάκη, Πισκοπάκη, Κόκκαλης) → **1 προσφορά** (Τόνια, αυθημερόν) → **0 υπογραφές**. Τρίτη συνεχόμενη εβδομάδα χωρίς υπογραφή (σύνολο από 23/11: 7 προσφορές, 0 υπογραφές) ([[2026-12-11-weekly-report-data]], [[2026-12-08-booking-app-tonia-prosfora]]).
 - Τα studios που απαντούν δεν απαντούν γραπτώς στην τιμή: ζητούν πρώτα τηλέφωνο/demo στο δικό τους σενάριο και μεταθέτουν το «κόστος» (Breathe τηλέφωνο → demo 30/11· Ρόππας «θα ξαναμιλήσουμε για το κόστος» με τον συνεργάτη) ([[2026-11-24-booking-app-breathe-studio-prosfora-update-2026-12-01]], [[2026-11-20-booking-app-roppas-studio-pilates-update-2026-12-04]]).
-- Μοτίβο προσφορών (6/6 την εβδομάδα 23–27/11): τις στέλνει η Μαρίνα, cc Δήμος, **αυθημερόν ή την επόμενη μέρα** μετά το call (Αθανασία σε ~1,5 ώρα, A. Mavrou ~2,5 ώρες, Ρόππας ~4,5 ώρες), με link στο demo και πρόταση ραντεβού για τροποποιήσεις· το ποσό είναι μόνο στο συνημμένο· συχνά «basic έκδοση, χωρίς online πληρωμή» ή και τις δύο εκδοχές ([[2026-11-25-booking-app-am-pilates-prosfora]], [[2026-11-20-booking-app-roppas-studio-pilates-update-2026-11-26]], [[2026-11-26-booking-app-prosfores-marina]], [[2026-11-27-booking-app-emmanouela-prosfora-melikidis]]).
+- Μοτίβο προσφορών (6/6 την εβδομάδα 23–27/11, ξανά 2026-12-08 με την Τόνια σε ~55΄): τις στέλνει η Μαρίνα, cc Δήμος, **αυθημερόν ή την επόμενη μέρα** μετά το call (Αθανασία σε ~1,5 ώρα, A. Mavrou ~2,5 ώρες, Ρόππας ~4,5 ώρες), με link στο demo και πρόταση ραντεβού για τροποποιήσεις· το ποσό είναι μόνο στο συνημμένο· συχνά «basic έκδοση, χωρίς online πληρωμή» ή και τις δύο εκδοχές ([[2026-11-25-booking-app-am-pilates-prosfora]], [[2026-11-20-booking-app-roppas-studio-pilates-update-2026-11-26]], [[2026-11-26-booking-app-prosfores-marina]], [[2026-11-27-booking-app-emmanouela-prosfora-melikidis]]).
 - Το ίδιο demo «Pilates by Anastasia» στάλθηκε και σε άλλο studio (Ρόππας, 25/11) ([[2026-11-20-booking-app-roppas-studio-pilates-update-2026-11-26]]). 💭 Υπόθεση: χρειάζεται demo με ουδέτερο όνομα για τρίτους (το σημειώνει και το job posts της 2026-11-27, jobs/posts/2026-11-27.md).
 - Τα leads απλώνονται πέρα από pilates: MUA (Εμμανουέλα), hair extensions (Maria Pavlova), καλλωπισμός (Misi Beaute), therapy (Bosoultherapy) ([[2026-11-27_2026-12-04]], [[2026-11-26-booking-app-prosfores-marina]]).
 - Πληρωμές/παραστατικά: κάθε studio με δικό του λογαριασμό (Stripe ή Viva· στη [[wrapp]] με το δικό του ΑΦΜ — το app της GROW εκδίδει για λογαριασμό του μέσω Partners API· στο Stripe success webhook POST /invoices με external_id = Stripe id για αποφυγή διπλών) ([[2026-11-24-wrapp-mydata-partners-api-studios]], [[log]]).

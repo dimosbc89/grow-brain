@@ -5,7 +5,7 @@ aliases: [Barolo Santorini, Barolo restaurant, barolosantorini@gmail.com]
 status: ενεργός
 health: 🟢
 health_updated: 2026-12-01
-updated: 2026-12-08
+updated: 2026-12-12
 ---
 # Barolo (Σαντορίνη)
 > Εστιατόριο στη Σαντορίνη· πελάτης της GROW με τιμολόγια από το 2025 και ενδοκοινοτικά παραστατικά (χρεώσεις πλατφορμών), για τα οποία ρωτά η λογίστριά του.
@@ -16,24 +16,27 @@ updated: 2026-12-08
 - **Ομάδα GROW:** [[marina-papanastasiou]] (τιμολόγια/επικοινωνία)· [[vassiliki-giannopoulou]], [[despina-velissariou]] ([[2026-07-24-barolo-timologia-endokoinotika]]).
 
 ## Τρέχουσα κατάσταση
-Στις 2026-11-23:
-- Το λογιστήριο GROW ([[sofia-konstantopoulou]]) έστειλε τιμολόγιο **#1337** για τον μισό Νοέμβριο για το Mama's (cc barolorestaurant@, λογίστρια Περσίδου)· ποσό μόνο στο PDF, πληρωμή εκκρεμεί ([[2026-11-23-mamas-timologio-1337]]).
-- Εκκρεμούν: έγκριση δημιουργικών booklet «santorini best life» (από 2026-10-27) και διευκρίνιση του «Nai» του Μανουσάκη για WiAct (από 2026-11-18) ([[2026-10-27-barolo-booklet-santorini-best-life]], [[2026-11-18-barolo-manousakis-wiact-prosopiko]]).
-- barolobeach.gr: το Instagram feed δεν συνδέεται με το API από 2026-11-02 ([[2026-11-03-admin-eidopoiiseis]]).
+Στις 2026-12-07:
+- Η λογίστρια Περσίδου πήρε από το accounting@ καρτέλες 2026 (Βοϊβόντας ΟΕ/ΕΕ) + ενδοκοινοτικά Νοεμβρίου ✓ ([[2026-12-07-mikra-deftera]]). Πληρωμή τιμολογίου **#1337** (μισός Νοέμβριος, Mama's, 2026-11-23): δεν φαίνεται ([[2026-11-23-mamas-timologio-1337]]).
+- Εκκρεμούν από πελάτη/Δήμο: έγκριση booklet «santorini best life» (από 2026-10-27) και διευκρίνιση του «Nai» του Μανουσάκη για WiAct (από 2026-11-18) ([[2026-10-27-barolo-booklet-santorini-best-life]], [[2026-11-18-barolo-manousakis-wiact-prosopiko]]).
+- Sites: barolobeach.gr — Instagram feed ακόμα αποσυνδεδεμένο (7/12) και Wordfence «Problems found» 8, 10, 11/12· barolosantorini.gr login blocked 7/12 ([[2026-12-07-admin-eidopoiiseis]], [[2026-12-08-admin-eidopoiiseis]], [[2026-12-10-admin-eidopoiiseis]], [[2026-12-11-admin-eidopoiiseis]]).
 
 ## Ανοιχτά & επόμενα βήματα
 - [ ] Πληρωμή τιμολογίου #1337 (μισός Νοέμβριος, Mama's) — πελάτης — από 2026-11-23 ([[2026-11-23-mamas-timologio-1337]])
-- [ ] Επανασύνδεση Instagram feed (Smash Balloon) στο barolobeach.gr — GROW (ποιος: ασαφές) — από 2026-11-02 ([[2026-11-03-admin-eidopoiiseis]])
+- [ ] Επανασύνδεση Instagram feed (Smash Balloon) στο barolobeach.gr + έλεγχος Wordfence alerts — GROW (ποιος: ασαφές) — από 2026-11-02· ακόμη ανοιχτό 2026-12-07 ([[2026-11-03-admin-eidopoiiseis]], [[2026-12-07-admin-eidopoiiseis]], [[2026-12-08-admin-eidopoiiseis]])
 - [ ] Διευκρίνιση με τον Μανουσάκη για το «Nai» (WiAct, προσωπικό 2027) — Δήμος — από 2026-11-18 ([[2026-11-18-barolo-manousakis-wiact-prosopiko]])
-- [ ] Έγκριση δημιουργικών booklet «santorini best life» — πελάτης (aggelos.manousakiss@) — από 2026-10-27 ([[2026-10-27-barolo-booklet-santorini-best-life]])
-- [ ] «ενημέρωση bio» — Δήμος — due 2026-03-12 ⚠️ εκπρόθεσμο, χωρίς κίνηση από 2026-07-01 ([[2026-10-21-asana-snapshot]])
-- [ ] Εξήγηση στη λογίστρια Περσίδου για τις ενδοκοινοτικές του Ιουνίου — [[marina-papanastasiou]] — από 2026-07-24, ασαφές αν έγινε ([[2026-07-24-barolo-timologia-endokoinotika]])
+- [ ] Έγκριση δημιουργικών booklet «santorini best life» — πελάτης (aggelos.manousakiss@) — (παλιό, από 2026-10-27) ([[2026-10-27-barolo-booklet-santorini-best-life]])
+- [ ] «ενημέρωση bio» — Δήμος — due 2026-03-12 ⚠️ εκπρόθεσμο (παλιό, από 2026-07-01 χωρίς κίνηση) ([[2026-10-21-asana-snapshot]])
+- [ ] Εξήγηση στη λογίστρια Περσίδου για τις ενδοκοινοτικές του Ιουνίου — [[marina-papanastasiou]] — (παλιό, από 2026-07-24), ασαφές αν έγινε ([[2026-07-24-barolo-timologia-endokoinotika]])
+- [x] ✓ 2026-12-07 Καρτέλες 2026 Βοϊβόντας ΟΕ/ΕΕ + ενδοκοινοτικά Νοεμβρίου στη λογίστρια — accounting@ ([[sofia-konstantopoulou]]) ([[2026-12-07-mikra-deftera]])
 
 ## Αποφάσεις
 - 2026-07-24: η Μαρίνα απαντά στη λογίστρια με βάση την οδηγία του Δήμου («Εξήγησε της ότι ένα βίντεο το πόσο που χρεώνει» — διατύπωση ασαφής) ([[2026-07-24-barolo-timologia-endokoinotika]]).
 
 ## Χρονολόγιο
-- **2026-12-07** — Λογίστρια Περσίδου ζήτησε καρτέλες 2026 (Βοϊβόντας ΟΕ/ΕΕ) + ενδοκοινοτικά Νοεμβρίου → ✓ στάλθηκαν από accounting@ ([[2026-12-07-mikra-deftera]]).
+- 2026-12-08 → 12-11 — Wordfence «Problems found» στο barolobeach.gr (8, 10, 11/12) ([[2026-12-08-admin-eidopoiiseis]], [[2026-12-10-admin-eidopoiiseis]], [[2026-12-11-admin-eidopoiiseis]]).
+- **2026-12-07** — barolobeach.gr: Instagram feed ακόμα δεν συνδέεται (08:04)· barolosantorini.gr: login blocked (Wordfence) ([[2026-12-07-admin-eidopoiiseis]]).
+- **2026-12-07** — 08:47 λογίστρια Περσίδου ζήτησε καρτέλες 2026 (Βοϊβόντας ΟΕ/ΕΕ) + ενδοκοινοτικά Νοεμβρίου → ✓ 09:30 στάλθηκαν από accounting@ ([[2026-12-07-mikra-deftera]]).
 - 2026-11-23 11:29 — Τιμολόγιο #1337 για μισό Νοέμβριο Mama's από το λογιστήριο GROW ([[sofia-konstantopoulou]]) σε barolorestaurant@ και Περσίδου (💭 το Mama's ανήκει στον ίδιο πελάτη/ομάδα Barolo — ασαφές) ([[2026-11-23-mamas-timologio-1337]], [[2026-11-24]]).
 - 2026-11-18 — 12:34 Μανουσάκης: forward WiAct Solutions (Χανιά, μετάκληση εργαζομένων από Νεπάλ για σεζόν 2027) χωρίς σχόλιο· 16:08 «Nai» στον Δήμο ([[2026-11-18-barolo-manousakis-wiact-prosopiko]]).
 - 2026-11-14 — barolosantorini.gr: spam trackback σε αναμονή έγκρισης (6 σχόλια σε moderation) ([[2026-11-16-admin-eidopoiiseis]]).
@@ -55,3 +58,4 @@ updated: 2026-12-08
 - Ο Μανουσάκης στέλνει στον Δήμο forwards χωρίς σχόλιο και σύντομες απαντήσεις («Nai») — χρειάζεται διευκρίνιση πριν από κάθε ενέργεια ([[2026-11-18-barolo-manousakis-wiact-prosopiko]]).
 - Το τιμολόγιο Mama's #1337 πήγε ταυτόχρονα σε πελάτη και λογίστρια (Περσίδου) — η λογίστρια είναι σταθερός παραλήπτης των τιμολογίων ([[2026-11-23-mamas-timologio-1337]], [[2026-07-24-barolo-timologia-endokoinotika]]).
 - 💭 Υπόθεση: το chefmanousakis.gr (στον server της GROW· malware web shell 2026-11-23) ίσως σχετίζεται με τον Άγγελο Μανουσάκη — ασαφές, δεν υπάρχει σελίδα ([[2026-11-23-fastpath-malware-hosting]], [[2026-11-23]]).
+- Η λογίστρια Περσίδου ζητά απευθείας από το accounting@ καρτέλες για «συμφωνία υπολοίπου» των νομικών προσώπων «Α Σ ΒΟΙΒΟΝΤΑΣ ΟΕ» και «ΒΟΙΒΟΝΤΑΣ ΕΕ» μαζί με τα ενδοκοινοτικά· το λογιστήριο απάντησε σε ~45΄ (💭 Υπόθεση: τα δύο νομικά πρόσωπα είναι του πελάτη Barolo/Mama's) ([[2026-12-07-mikra-deftera]]).

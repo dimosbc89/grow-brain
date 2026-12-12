@@ -5,7 +5,7 @@ aliases: [Antemisaris, Αντεμισάρης, Greenmart, greenmart.gr, antemisa
 status: ενεργός
 health: 🟡
 health_updated: 2026-12-01
-updated: 2026-12-11
+updated: 2026-12-12
 ---
 # Greenmart / Antemisaris
 > Η εταιρεία Antemisaris με το e-shop Greenmart (κήπος/φυτά/εργαλεία, π.χ. βολβοί, Stihl)· η GROW κάνει social posts, γυρίσματα, υποστήριξη σε εκθέσεις (XENIA 2026, Olympic Yacht Show) και τοποθέτηση προϊόντων στο Κορωπί.
@@ -17,51 +17,54 @@ updated: 2026-12-11
 - **Τρίτοι:** [[expopiece]] (κατασκευή XENIA)· [[neon-arrow]] (plexi + αυτοκόλλητα τοίχου XENIA)· Audio-tech (LED wall XENIA, [[2026-10-16-audiotech-led-xenia]])· [[expowork]] (αρχική πρόταση περιπτέρου XENIA)· tsougrana.gr (συνάντηση συνεργασίας 2026-10-02)· Kathimerini (συνάντηση 2026-09-23) ([[2026-07-20_2026-11-03]]).
 
 ## Τρέχουσα κατάσταση
-- Στις 2026-12-04: μετά τη XENIA η δουλειά περνά στα **Showroom Κορωπί (Harmony), Product Catalogue, HQ–Store Signage** — συνάντηση στα HQ 2026-12-03 11:00, μετά ο Ζάχος έστειλε Harmony Showroom.pptx· επόμενη «Antemisaris εδώ» 2026-12-10 11:00 ([[2026-11-30-antemisaris-projects-updates-3-12]], [[2026-12-03-antemisaris-harmony-showroom]], [[2026-12-04_2026-12-11]]).
-- **Γαστρονόμος (Καθημερινή):** ✓ υλικό advertorial 1 στάλθηκε 2026-11-30 («Από το μπαλκόνι στο πιάτο»)· αναμονή live link· εντολή δημοσίευσης Δεκ. για υπογραφή/σφραγίδα (δωρεάν, χωρίς τιμολόγιο)· advertorial 2 έως 2026-12-10, ολοσέλιδη Πρωτοχρονιάτικου υλικό έως 2026-12-11 ([[2026-10-20-antemisaris-kathimerini-entoli-update-2026-12-01]], [[2026-12-01-antemisaris-timologio-gastronomos]], [[2026-10-20-antemisaris-kathimerini-entoli-update-2026-12-04]]).
-- **Οικονομικά:** τιμολόγιο + καρτέλα 2026-12-01 με **υπόλοιπο 14.266,20 €** — πληρωμή δεν φαίνεται· προς προμηθευτές: υπόλοιπο [[expopiece]] 6.785,80 €, [[neon-arrow]], dp Audiovisual ([[2026-12-01-antemisaris-timologio-gastronomos]], [[2026-11-25-expopiece-xenia-ypoloipo]]).
-- Η XENIA (2026-11-21 → 23) έκλεισε· εκκρεμούν follow-up leads XENIA και επιστροφές εξοπλισμού (tablets, κλαρκ) χωρίς επιβεβαίωση ([[2026-11-26-antemisaris-koropi-harmony]], [[2026-11-13-xenia-tablets-enoikiasi-update-2026-11-18]]).
-- Social: xmas posts (λαμπάκια, δέντρο) ✓· καρυοθραύστες ως collage «έως -30%» και πρόταση xmas γυρίσματος χωρίς απάντηση ([[2026-11-04-antemisaris-xmas-hiring-tryptyxa-update-2026-11-26]]).
+Στις 2026-12-10: «Antemisaris εδώ» 10:15 (σημάνσεις + κατάλογος χονδρικής)· η Ιωάννα έστειλε στον Ζάχο το advertorial 2 του Γαστρονόμου (όμιλος + πράσινο σε εστίαση/φιλοξενία) για σχόλια· επόμενη συνάντηση **Harmony showroom 2026-12-14 14:00** ([[2026-12-10_2026-12-17]], [[2026-12-11-mikra-paraskevi]]).
+- **Recap 2026-12-08** (Ιωάννα, μετά τη συνάντηση 2026-12-03): εταιρικό video — τελευταίο γύρισμα Αγ. Δημήτριος τον Απρίλιο· νηπιαγωγείο (φωτό + AI)· logo podcast από πελάτη· meetups/workshops «θα τα προχωρήσουμε;»· B2B αρχισυνταξία Μαραθώνας/Κορωπί· νέο γύρισμα greenmart· SEO report ([[2026-12-08-antemisaris-recap-epomena-vimata]]).
+- **Γαστρονόμος:** ✓ advertorial 1 live (links + screenshots 2026-12-08)· advertorial 2 σε σχόλια πελάτη· ολοσέλιδη Πρωτοχρονιάτικου (τεύχος 2026-12-27) — υλικό ήταν έως 2026-12-11, αποστολή δεν φαίνεται ([[2026-12-08-antemisaris-recap-epomena-vimata]], [[2026-10-20-antemisaris-kathimerini-entoli-update-2026-11-24]]).
+- **Οικονομικά:** υπόλοιπο καρτέλας **14.266,20 €** (2026-12-01) — πληρωμή δεν φαίνεται ως 2026-12-11· προς προμηθευτές: υπόλοιπο [[expopiece]] 6.785,80 €, [[neon-arrow]], dp Audiovisual ([[2026-12-01-antemisaris-timologio-gastronomos]], [[2026-11-25-expopiece-xenia-ypoloipo]]).
+- Η XENIA (2026-11-21 → 23) έκλεισε· εκκρεμούν follow-up leads και επιβεβαίωση επιστροφών εξοπλισμού ([[2026-11-26-antemisaris-koropi-harmony]], [[2026-11-13-xenia-tablets-enoikiasi-update-2026-11-18]]).
 
 ## Ανοιχτά & επόμενα βήματα
-- [ ] Έγκριση recap Ιωάννας (3/12) πριν σταλεί στον πελάτη — Δήμος — πριν το «Antemisaris εδώ» 10/12 ([[2026-12-04-antemisaris-recap-synantisis]])
-**Τρέχοντα (στις 2026-12-04)**
-- [ ] Υπογραφή/σφραγίδα εντολής δημοσίευσης Γαστρονόμου (Δεκ.) → Καθημερινή — Ιωάννα/Antemisaris — από 2026-12-03 ([[2026-10-20-antemisaris-kathimerini-entoli-update-2026-12-04]])
-- [ ] Live link advertorial 1 — Καθημερινή → Ιωάννα — από 2026-12-01 ([[2026-12-01-antemisaris-timologio-gastronomos]])
-- [ ] Advertorial 2 — Ιωάννα — **2026-12-10** · ολοσέλιδη Πρωτοχρονιάτικου (20,5×27,5 +0,5 bleed, CMYK 300 dpi) — **2026-12-11** · υπογραφή δωρεάν εντολών 0,01 € (Χριστίνα Τάτση) ([[2026-10-20-antemisaris-kathimerini-entoli-update-2026-11-23]], [[2026-10-20-antemisaris-kathimerini-entoli-update-2026-11-24]])
-- [ ] Επεξεργασία Harmony Showroom.pptx (Ζάχος 2026-12-03) + προετοιμασία «Antemisaris εδώ» 2026-12-10 11:00 (Showroom Κορωπί, κατάλογος, σήμανση HQ/καταστημάτων) — Ιωάννα/Δήμος ([[2026-12-03-antemisaris-harmony-showroom]], [[2026-12-04_2026-12-11]])· σχετικά παλιά: task τοποθέτησης Κορωπί («2026 Selection - FINAL Range Grow.xlsx» + logo Harmony, ερώτηση Δήμου 2026-08-13 χωρίς απάντηση) ([[2026-08-13-antemisaris-koropi-range-harmony]])
-- [ ] Follow-up leads XENIA — Ιωάννα — από 2026-11-26 ([[2026-11-26-antemisaris-koropi-harmony]])
-- [x] ✓ 2026-12-03 11:00 Συνάντηση projects updates στα HQ (Showroom Koropi · Product Catalogue · HQ–Store Signage) — Ιωάννα/Δήμος· ακολούθησε Harmony Showroom.pptx (καλύπτει και το follow-up του call 2026-11-27) ([[2026-11-30-antemisaris-projects-updates-3-12]], [[2026-12-03-antemisaris-harmony-showroom]], [[2026-11-26-antemisaris-koropi-harmony]])
-- [x] ✓ 2026-11-30 Advertorial 1 — υλικό + άρθρο «Από το μπαλκόνι στο πιάτο» στάλθηκαν (Asana ✓ 17:57)· ρητή έγκριση θέματος από Ζάχο: ασαφής ([[2026-10-20-antemisaris-kathimerini-entoli-update-2026-12-01]], [[2026-11-27-antemisaris-advertorial-gastronomos-protaseis-update-2026-12-01]], [[2026-11-27-antemisaris-advertorial-gastronomos-protaseis]])
-- [x] ✓ 2026-12-01 Social accounts Antemisaris/Greenmart → Γαστρονόμος — Ιωάννα ([[2026-12-01-antemisaris-timologio-gastronomos]])
-
-**Τρέχοντα (στις 2026-11-27)**
-- [ ] Αφαίρεση κάρτας Τσάπαλου από τα leads XENIA (δεν είναι lead — Δήμος 2026-11-26) — Ιωάννα ([[2026-11-26-antemisaris-koropi-harmony]])
-- [ ] Post καρυοθραυστών ως collage «Όλοι οι Καρυοθραύστες έως -30%» (από σχέδια διαθέσιμα στο site) — Ιωάννα — από 2026-11-25 ([[2026-11-04-antemisaris-xmas-hiring-tryptyxa-update-2026-11-26]])
-- [ ] Πρόταση χριστουγεννιάτικου γυρίσματος για Greenmart (εβδομάδα 2026-11-23) — απάντηση πελάτη δεν φαίνεται, κόστος δεν αναφέρθηκε — Ιωάννα ↔ Ζάχος ([[2026-11-04-antemisaris-xmas-hiring-tryptyxa-update-2026-11-23]])
-- [ ] Εξόφληση τιμολογίων GROW #1324, #1332, #1335, #1336, #1338 / καρτέλας — λογιστήριο Antemisaris (πληρωμή δεν φαίνεται στις πηγές· νέο τιμολόγιο + καρτέλα 2026-12-01 με **υπόλοιπο 14.266,20 €**, [[2026-12-01-antemisaris-timologio-gastronomos]]) ([[2026-11-03-antemisaris-xenia-timologio-prokatavolis]], [[2026-11-11-antemisaris-timologio-parousiasis-proexoflisi]], [[2026-11-23-xenia-timologia-exoflisis]], [[2026-11-25-antemisaris-timologio-1338]], [[2026-11-24-antemisaris-kartela-pelati]])
+**Ανοιχτά — τρέχοντα**
+- [ ] Σχόλια/έγκριση advertorial 2 Γαστρονόμου — Ζάχος (cc Λευτέρης/Θοδωρής) — από 2026-12-10 ([[2026-12-11-mikra-paraskevi]])
+- [ ] Ολοσέλιδη Πρωτοχρονιάτικου (20,5×27,5 +0,5 bleed, CMYK 300 dpi) → Καθημερινή — Ιωάννα — υλικό έως **2026-12-11** (Asana «αφιέρωμα Πρωτοχρονιάτικο», «ανταποδοτικά γαστρονόμος» λήγουν 11/12)· αποστολή δεν φαίνεται ([[2026-10-20-antemisaris-kathimerini-entoli-update-2026-11-23]], [[asana-board]])
+- [ ] Υπογραφή/σφραγίδα εντολής δημοσίευσης Γαστρονόμου (Δεκ., δωρεάν 0,01 €, Χριστίνα Τάτση) → Καθημερινή — Ιωάννα/Antemisaris — από 2026-12-03 ([[2026-10-20-antemisaris-kathimerini-entoli-update-2026-12-04]], [[2026-10-20-antemisaris-kathimerini-entoli-update-2026-11-24]])
+- [ ] Harmony showroom Κορωπί: συνάντηση **2026-12-14 14:00** + επεξεργασία Harmony Showroom.pptx (Ζάχος 2026-12-03) — Ιωάννα/Δήμος· Asana «ekthesi harmony design» — [[vassia-kataki]] — λήξη 2026-12-11 ([[2026-12-03-antemisaris-harmony-showroom]], [[2026-12-10_2026-12-17]], [[asana-board]])· σχετικά παλιά: «2026 Selection - FINAL Range Grow.xlsx» + logo Harmony (ερώτηση Δήμου 2026-08-13 χωρίς απάντηση) ([[2026-08-13-antemisaris-koropi-range-harmony]])
+- [ ] Σημάνσεις HQ/καταστημάτων/φυτωρίου + κατάλογος χονδρικής (θέματα συνάντησης 2026-12-10) — Ιωάννα (Asana «σημάνσεις» λήγει 11/12)· [[marianna-vourna]] «σημάνσεις γραφεία/φυτώριο» εκπρόθεσμο από 2026-12-09 ([[2026-12-08-antemisaris-recap-epomena-vimata]], [[asana-board]])
+- [ ] Αποφάσεις πελάτη από το recap 2026-12-08: νηπιαγωγείο (πώς το χειριζόμαστε· φωτό + AI «μη δεσμευτικές»), logo podcast, meetups αρχιτεκτόνων/workshops φυτωρίου, πληροφορίες για προβολή έργων, κανάλια ισπανικών εταιρειών (Λευτέρης) — Ζάχος/Λευτέρης ([[2026-12-08-antemisaris-recap-epomena-vimata]])
+- [ ] B2B αρχισυνταξία Μαραθώνας & Κορωπί + γύρισμα πριν τις γιορτές — Ιωάννα — Asana «αρχισυνταξία B2B Antemisaris» λήγει 2026-12-14 ([[2026-12-08-antemisaris-recap-epomena-vimata]], [[asana-board]])
+- [ ] Πρόταση νέου γυρίσματος greenmart (συνδέεται με την αναπάντητη πρόταση xmas γυρίσματος 2026-11-23) — Ιωάννα ([[2026-12-08-antemisaris-recap-epomena-vimata]], [[2026-11-04-antemisaris-xmas-hiring-tryptyxa-update-2026-11-23]])
+- [ ] SEO report + στόχοι/στρατηγική — GROW (💭 Δήμος) ([[2026-12-08-antemisaris-recap-epomena-vimata]])
+- [ ] Εταιρικό video: τελευταίο γύρισμα στον Άγιο Δημήτριο τον Απρίλιο 2027· Asana «Εταιρικό video» (Ιωάννα) εκπρόθεσμο από 2026-10-30 ([[2026-12-08-antemisaris-recap-epomena-vimata]], [[2026-10-21-asana-snapshot]])
+- [ ] Follow-up leads XENIA + αφαίρεση κάρτας Τσάπαλου (δεν είναι lead — Δήμος 2026-11-26) — Ιωάννα — από 2026-11-26 ([[2026-11-26-antemisaris-koropi-harmony]])
+- [ ] Post καρυοθραυστών ως collage «Όλοι οι Καρυοθραύστες έως -30%» — Ιωάννα — από 2026-11-25 ([[2026-11-04-antemisaris-xmas-hiring-tryptyxa-update-2026-11-26]])
+- [ ] Εξόφληση τιμολογίων GROW #1324, #1332, #1335, #1336, #1338 / καρτέλας — **υπόλοιπο 14.266,20 €** (2026-12-01) — λογιστήριο Antemisaris — πληρωμή δεν φαίνεται ([[2026-12-01-antemisaris-timologio-gastronomos]], [[2026-11-03-antemisaris-xenia-timologio-prokatavolis]], [[2026-11-11-antemisaris-timologio-parousiasis-proexoflisi]], [[2026-11-23-xenia-timologia-exoflisis]], [[2026-11-25-antemisaris-timologio-1338]], [[2026-11-24-antemisaris-kartela-pelati]])
 - [ ] Τιμολόγιο υπολοίπου [[expopiece]] 6.785,80 € → προγραμματισμός πληρωμής — λογιστήριο GROW (δέσμευση Δήμου 2026-11-25) ([[2026-11-25-expopiece-xenia-ypoloipo]])
-- [ ] Εξόφληση υπολοίπου [[neon-arrow]] (Δελτίο Αποστολής–Τιμολόγιο No 379 + Πιστωτικό No 6 + καρτέλα ήρθαν 2026-11-20) — Δέσποινα / λογιστήριο GROW ([[2026-11-17-neonarrow-prosfora-koptika-lefka-update-2026-11-23]])
-- [ ] Τιμολόγιο dp Audiovisual ΤΠΥ-190 (LED XENIA) — καταχώριση/πληρωμή — Δήμος/λογιστήριο ([[2026-11-23-dp-audiovisual-timologio-led]])· τιμολόγιο προκαταβολής Audio-Tech (ζητήθηκε 2026-11-13) ([[2026-10-16-audiotech-led-xenia-update-2026-11-16]]) — 💭 Υπόθεση: μπορεί να πρόκειται για τον ίδιο προμηθευτή
+- [ ] Εξόφληση υπολοίπου [[neon-arrow]] (Δελτίο Αποστολής–Τιμολόγιο No 379 + Πιστωτικό No 6 + καρτέλα 2026-11-20) — Δέσποινα / λογιστήριο GROW ([[2026-11-17-neonarrow-prosfora-koptika-lefka-update-2026-11-23]])
+- [ ] Τιμολόγιο dp Audiovisual ΤΠΥ-190 (LED XENIA) — καταχώριση/πληρωμή — Δήμος/λογιστήριο ([[2026-11-23-dp-audiovisual-timologio-led]])· τιμολόγιο προκαταβολής Audio-Tech (ζητήθηκε 2026-11-13) ([[2026-10-16-audiotech-led-xenia-update-2026-11-16]]) — 💭 Υπόθεση: ίσως ο ίδιος προμηθευτής
 - [ ] Τιμολόγιο KNACK Creative Studio για Αντεμισάρη (2026-11-26) — καταχώριση — λογιστήριο ([[2026-11-26-knack-timologia-yiayia-antemisaris]])
 - [ ] Τιμολόγιο Homestores (σκαμπό) → εξόφληση — Homestores/Ιωάννα (2026-11-18 έστειλαν μόνο φωτογραφία) ([[2026-11-16-homestores-andreadis-skampo-update-2026-11-18]])
-- [ ] Επιστροφή tablets DK Rental (2026-11-24) και κλαρκ μαζέματος Expowork (2026-11-24) — επιβεβαίωση δεν φαίνεται στις πηγές ([[2026-11-13-xenia-tablets-enoikiasi-update-2026-11-18]], [[2026-11-19-xenia-klark-mazema-ypografi-exoflisi]])
-- [ ] 💭 Υπόθεση: εγκρίθηκε έμμεσα (τιμολόγια #1324 και εξόφλησης #1335 στάλθηκαν) — ρητή γραπτή έγκριση της προσφοράς XENIA 19.000 € από Lefteris/Theo δεν υπάρχει (από 2026-10-30) ([[2026-10-23-antemisaris-xenia-periptero-protaseis-update-2026-11-03]], [[2026-11-23-xenia-timologia-exoflisis]])
-- [ ] Πληρωμή εκτύπωσης / ώρα παράδοσης Α5 250 τμχ (Επιλογή) — ζητήθηκε 2026-11-11 — ασαφές ([[2026-11-10-antemisaris-entypa-merch-xenia-update-2026-11-12]])
-- [ ] Κατάλογος: 3 νέες προτάσεις εξωφύλλου στο ύφος του 1ου + φωτό κατοικίας στα Private Villas — Ιωάννα — «άμεσα», από 2026-11-02 ([[2026-10-30-antemisaris-katalogos-final-comments-update-2026-11-03]])
-- [ ] Τελική έγκριση ανανεωμένου video Greenmart (ελαιοραβδιστικό αντί τσουγκράνας) — Antemisaris — στάλθηκε 2026-11-02 ([[2026-10-29-greenmart-video-egkrisi-update-2026-11-03]])
-- [ ] Meta: «product browsing» ενεργό από 2026-10-28 στα sales ads — κρατάμε ή κλείνουμε (Advantage+ creative / Destination) — Δήμος/Ιωάννα ([[2026-10-26-admin-eidopoiiseis]], [[2026-10-28-admin-eidopoiiseis]])
+- [ ] Επιστροφή tablets DK Rental (2026-11-24) και κλαρκ μαζέματος Expowork (2026-11-24) — επιβεβαίωση δεν φαίνεται ([[2026-11-13-xenia-tablets-enoikiasi-update-2026-11-18]], [[2026-11-19-xenia-klark-mazema-ypografi-exoflisi]])
 - [ ] Λογότυπα/links social/site προς Gagos (BOX22) — Ιωάννα — από 2026-11-12 ([[2026-11-12-antemisaris-box22-gagos-xorigia]])
-- [ ] Αρχείο προϊόντων με highlights για posts — Greenmart — από 2026-09-15 ([[2026-09-18-greenmart-posts-volvoi-stihl]])
-- [ ] Features της Qorect (Leads Manager) για το εργαλείο leads της GROW — Δήμος — FYI από 2026-10-26 ([[2026-10-26-xenia-leads-manager-qorect]])
-- [ ] Ιδέα Δήμου: «λίγη κίνηση με AI» στα δημιουργικά / video-δείγμα AI κίνησης στις φωτό έργων — Ιωάννα — ασαφές αν προχώρησε ([[2026-09-18-greenmart-posts-volvoi-stihl]], [[2026-11-12-antemisaris-sos-enimerosi-xenia-update-2026-11-16]])
 
-**Από Asana (snapshot 2026-10-21 — να επιβεβαιωθούν)**
-- [ ] Εταιρικό video («70-100 σκηνές»/craftware) — Ιωάννα — έως 2026-10-30, ακόμα εκπρόθεσμο στα briefs 2026-11-23 → 26 ([[2026-10-21-asana-snapshot]], [[2026-11-26]])
-- [ ] «greenmart click» (logo κλικ → greenmart.gr, «check plz» στον Δήμο 2026-10-27) — Ιωάννα/Vassia ([[2026-10-21-asana-snapshot]], [[2026-10-27-asana-eidopoiiseis]])
-- [ ] Catalogue redesign · map φυλλαδίου (+english) · σημάνσεις γραφεία/φυτώριο ([[marianna-vourna]]) · «katastima BBQ» · «ekthesi harmony» + οικονομική προσφορά · σχεδιασμός landing · digital υπογραφή · podcast logo — Ιωάννα/Vassia — όλα ⚠️ εκπρόθεσμα στο snapshot ([[2026-10-21-asana-snapshot]])
+**Ανοιχτά — παλιά (>30 ημέρες, χωρίς νέα πηγή)**
+- [ ] 💭 Υπόθεση: εγκρίθηκε έμμεσα (τιμολόγια #1324 και εξόφλησης #1335 στάλθηκαν) — ρητή γραπτή έγκριση της προσφοράς XENIA 19.000 € από Lefteris/Theo δεν υπάρχει (παλιό, από 2026-10-30) ([[2026-10-23-antemisaris-xenia-periptero-protaseis-update-2026-11-03]], [[2026-11-23-xenia-timologia-exoflisis]])
+- [ ] Πληρωμή εκτύπωσης / ώρα παράδοσης Α5 250 τμχ (Επιλογή) — ζητήθηκε 2026-11-11 — ασαφές (παλιό) ([[2026-11-10-antemisaris-entypa-merch-xenia-update-2026-11-12]])
+- [ ] Κατάλογος: 3 νέες προτάσεις εξωφύλλου στο ύφος του 1ου + φωτό κατοικίας στα Private Villas — Ιωάννα — «άμεσα» (παλιό, από 2026-11-02)· 💭 Υπόθεση: συνδέεται με το Asana «catalogue redesign» ([[vassia-kataki]], εκπρόθεσμο από 2026-12-08) ([[2026-10-30-antemisaris-katalogos-final-comments-update-2026-11-03]], [[asana-board]])
+- [ ] Τελική έγκριση ανανεωμένου video Greenmart (ελαιοραβδιστικό αντί τσουγκράνας) — Antemisaris (παλιό, από 2026-11-02) ([[2026-10-29-greenmart-video-egkrisi-update-2026-11-03]])
+- [ ] Meta: «product browsing» ενεργό από 2026-10-28 στα sales ads — κρατάμε ή κλείνουμε — Δήμος/Ιωάννα (παλιό) ([[2026-10-26-admin-eidopoiiseis]], [[2026-10-28-admin-eidopoiiseis]])
+- [ ] Αρχείο προϊόντων με highlights για posts — Greenmart (παλιό, από 2026-09-15) ([[2026-09-18-greenmart-posts-volvoi-stihl]])
+- [ ] Features της Qorect (Leads Manager) για το εργαλείο leads της GROW — Δήμος — FYI (παλιό, από 2026-10-26) ([[2026-10-26-xenia-leads-manager-qorect]])
+- [ ] Ιδέα Δήμου: «λίγη κίνηση με AI» στα δημιουργικά / video-δείγμα AI κίνησης — Ιωάννα — 2026-12-08 η Ιωάννα έστειλε AI εικόνες για το νηπιαγωγείο (💭 σχετικό) (παλιό) ([[2026-09-18-greenmart-posts-volvoi-stihl]], [[2026-11-12-antemisaris-sos-enimerosi-xenia-update-2026-11-16]], [[2026-12-08-antemisaris-recap-epomena-vimata]])
+- [ ] Asana (snapshot 2026-10-21 — να επιβεβαιωθούν): «greenmart click» (logo → greenmart.gr, «check plz» στον Δήμο 2026-10-27) · map φυλλαδίου (+english) · «katastima BBQ» · «ekthesi harmony» + οικονομική προσφορά · σχεδιασμός landing · digital υπογραφή · podcast logo — Ιωάννα/Vassia (παλιό) ([[2026-10-21-asana-snapshot]], [[2026-10-27-asana-eidopoiiseis]])
 
-**Έκλεισαν αυτή την εβδομάδα**
+**Κλεισμένα (τελευταίες 30 ημέρες)**
+- [x] ✓ 2026-12-10 10:15 «Antemisaris εδώ» (σημάνσεις + κατάλογος χονδρικής) — αποτέλεσμα: ασαφές ([[2026-12-10_2026-12-17]])
+- [x] ✓ 2026-12-10 Advertorial 2 Γαστρονόμου στάλθηκε στον Ζάχο για σχόλια (στόχος ήταν 2026-12-10) — Ιωάννα ([[2026-12-11-mikra-paraskevi]])
+- [x] ✓ 2026-12-08 Live links & screenshots advertorial 1 από Καθημερινή ([[2026-12-08-antemisaris-recap-epomena-vimata]])
+- [x] ✓ 2026-12-08 13:14 Recap συνάντησης 2026-12-03 στάλθηκε στον πελάτη — Ιωάννα (το ξαναπροώθησε στον Δήμο 11:27 «προς έγκριση»· έγκριση Δήμου δεν φαίνεται) ([[2026-12-08-antemisaris-recap-epomena-vimata]], [[2026-12-04-antemisaris-recap-synantisis]])
+- [x] ✓ 2026-12-03 11:00 Συνάντηση projects updates στα HQ (Showroom Koropi · Product Catalogue · HQ–Store Signage) — Ιωάννα/Δήμος· ακολούθησε Harmony Showroom.pptx ([[2026-11-30-antemisaris-projects-updates-3-12]], [[2026-12-03-antemisaris-harmony-showroom]], [[2026-11-26-antemisaris-koropi-harmony]])
+- [x] ✓ 2026-12-01 Social accounts Antemisaris/Greenmart → Γαστρονόμος — Ιωάννα ([[2026-12-01-antemisaris-timologio-gastronomos]])
+- [x] ✓ 2026-11-30 Advertorial 1 — υλικό + άρθρο «Από το μπαλκόνι στο πιάτο» (Asana ✓ 17:57)· ρητή έγκριση θέματος από Ζάχο: ασαφής ([[2026-10-20-antemisaris-kathimerini-entoli-update-2026-12-01]], [[2026-11-27-antemisaris-advertorial-gastronomos-protaseis-update-2026-12-01]], [[2026-11-27-antemisaris-advertorial-gastronomos-protaseis]])
 - [x] ✓ 2026-11-25 Τελικό κόστος Expopiece 9.170 € + ΦΠΑ εγκρίθηκε από Δήμο — αντικαθιστά την εκκρεμή υπογραφή V2 (από 2026-11-12) ([[2026-11-25-expopiece-xenia-ypoloipo]], [[2026-11-12-expopiece-nea-prosfora-v2-antemisaris]])
 - [x] ✓ 2026-11-25 Post δέντρου (BF 299 → 239 €) ([[2026-11-04-antemisaris-xmas-hiring-tryptyxa-update-2026-11-26]])
 - [x] ✓ 2026-11-24 Xmas posts (λαμπάκια 1000 LED 29,90 → 19,90 €) — Ζάχος «ΟΚ, προχωράμε!» ([[2026-11-04-antemisaris-xmas-hiring-tryptyxa-update-2026-11-25]])
@@ -91,8 +94,10 @@ updated: 2026-12-11
 - 2026-09-18: εγκρίθηκε το carousel post για τους φθινοπωρινούς βολβούς ([[2026-09-18-greenmart-posts-volvoi-stihl]]).
 
 ## Χρονολόγιο
+- **2026-12-11** — Meta receipt antemisaris (ποσό δεν αναφέρεται) ([[2026-12-11-admin-eidopoiiseis]]). Ημερολόγιο: «Antemisaris harmony» Δευ 2026-12-14 14:00 (επιβεβαίωση του 14/12) ([[2026-12-10_2026-12-17]]).
+- **2026-12-10** — 10:15 «Antemisaris εδώ» (σημάνσεις + κατάλογος χονδρικής) ([[2026-12-10_2026-12-17]]).
 - **2026-12-10** — Ιωάννα: advertorial για τον Γαστρονόμο (όμιλος + πράσινο σε εστίαση/φιλοξενία) στον Β. Ζάχο για σχόλια ([[2026-12-11-mikra-paraskevi]]).
-- **2026-12-08** — Ιωάννα έστειλε recap: γύρισμα Αγ. Δημητρίου τον Απρίλιο, νηπιαγωγείο (φωτό+AI), podcast περιμένει λογότυπο, meetups/workshops «θα τα προχωρήσουμε;», B2B αρχισυνταξία Μαραθώνας/Κορωπί, SEO report· συναντήσεις 10/12 10:15 (σημάνσεις, κατάλογος χονδρικής), 14/12 14:00 Harmony ([[2026-12-08-antemisaris-recap-epomena-vimata]]).
+- **2026-12-08** — Καθημερινή: live links & screenshots advertorial 1· Ιωάννα έστειλε recap: γύρισμα Αγ. Δημητρίου τον Απρίλιο, νηπιαγωγείο (φωτό+AI), podcast περιμένει λογότυπο, meetups/workshops «θα τα προχωρήσουμε;», B2B αρχισυνταξία Μαραθώνας/Κορωπί, SEO report· συναντήσεις 10/12 10:15 (σημάνσεις, κατάλογος χονδρικής), 14/12 14:00 Harmony ([[2026-12-08-antemisaris-recap-epomena-vimata]]).
 - 2026-12-04 — Ιωάννα → Δήμος: draft recap συνάντησης 3/12 «προς έγκριση» (video Απρ. 2027, νηπιαγωγείο, logo podcast, meetups αρχιτεκτόνων/workshops φυτωρίου, B2B αρχισυνταξία Μαραθώνας/Κορωπί, SEO report) ([[2026-12-04-antemisaris-recap-synantisis]]).
 - 2026-12-03 — 11:00 HQ meeting (Showroom Koropi · Product Catalogue · HQ–Store Signage) → 12:05 Ζάχος: Harmony Showroom.pptx στον Δήμο· νέο ραντεβού «Antemisaris εδώ» 2026-12-10 11:00· 17:01 Καθημερινή (Τάτση): εντολή δημοσίευσης Δεκ. για υπογραφή/σφραγίδα, χωρίς τιμολόγιο ([[2026-12-03-antemisaris-harmony-showroom]], [[2026-12-03_2026-12-10]], [[2026-10-20-antemisaris-kathimerini-entoli-update-2026-12-04]]).
 - 2026-12-01 — 09:38 λογιστήριο GROW → Ζάχο: τιμολόγιο + καρτέλα, υπόλοιπο 14.266,20 €· 17:58 Ιωάννα → Γαστρονόμο: social accounts, αναμονή live link ([[2026-12-01-antemisaris-timologio-gastronomos]]).
@@ -137,8 +142,7 @@ updated: 2026-12-11
 - 2026-10-20 — Η Ιωάννα ζητά από τον Ζάχο σφραγίδα/υπογραφή στην εντολή ανάθεσης της Καθημερινής (Γαστρονόμος, 20.984 € + ΦΠΑ)· follow-up κατάλογος 2026-10-23 11:00 ([[2026-10-20-antemisaris-kathimerini-entoli]], [[2026-10-21_2026-10-28]]).
 - 2026-10-23 — «Antemisaris follow-up κατάλογος» 11:00 (προγραμματισμένο) ([[2026-07-20_2026-11-03]]).
 - 2026-10-20 — «Antemisaris εκεί» 10:00 ([[2026-07-20_2026-11-03]]).
-- 2026-10-07 — «Antemisaris Xenia εκεί» 14:00 ([[2026-07-20_2026-11-03]]).
-- 2026-10-02 — «tsougrana.gr x greenmart» 12:00 (collaborations@tsougrana.gr, Ιωάννα, yannis.panagiotopoulos@gmail.com) ([[2026-07-20_2026-11-03]]).
+- 2026-10 (01–12) — 10-07 «Antemisaris Xenia εκεί» 14:00· 10-02 «tsougrana.gr x greenmart» 12:00 (collaborations@tsougrana.gr, Ιωάννα, yannis.panagiotopoulos@gmail.com) ([[2026-07-20_2026-11-03]]).
 - 2026-09 — «Antemisaris εκεί» 09-29 14:00· «Antemisaris follow-up» 09-07 12:00, «Antemisaris call» 09-11 12:00 (Ζάχος), «Kathimerini x Antemisaris» 09-23 11:00, «γύρισμα Αντεμισάρης» 09-24 14:00· 15→18/09 λίστα προϊόντων για posts, δημιουργικά βολβών & Stihl — εγκρίθηκαν οι βολβοί, διορθώσεις στα Stihl ([[2026-07-20_2026-11-03]], [[2026-09-18-greenmart-posts-volvoi-stihl]]).
 - 2026-08 — «ANTEMISARIS_OLYMPIC YACHT SHOW» 08-06· «Antemisaris εκεί» 08-11 και 08-13· αρχείο Κορωπί («2026 Selection - FINAL Range Grow.xlsx» + logo Harmony) στάλθηκε 08-12 ([[2026-07-20_2026-11-03]], [[2026-08-13-antemisaris-koropi-range-harmony]]).
 - 2026-07 — 07-21 ο Ζάχος προωθεί «FYI» την πρόταση της [[expowork]] για XENIA 2026· ο Δήμος τη δίνει σε Ιωάννα και Δέσποινα ([[2026-07-21-antemisaris-expowork-xenia-2026]]).
@@ -177,3 +181,5 @@ updated: 2026-12-11
 - Ο Δήμος παρακολουθεί εσωτερικά με σύντομες ερωτήσεις («έχει μπει task αυτό ;») ([[2026-08-13-antemisaris-koropi-range-harmony]]).
 - Στο Asana υπάρχει task «περίπτερο xenia» ([[vassia-kataki]]) μέσα στο «xenia» ([[2026-10-21-asana-snapshot]]) — 💭 Υπόθεση: η GROW κάνει τουλάχιστον σχεδιαστικό του περιπτέρου XENIA· η σχέση με την πρόταση της [[expowork]] μένει ασαφής.
 - 💭 Υπόθεση: το «Antemisaris Xenia εκεί» (2026-10-07) σημαίνει παρουσία στην έκθεση XENIA — η πηγή δεν το λέει ρητά.
+- **Ρυθμός Δεκεμβρίου:** εβδομαδιαίες δια ζώσης συναντήσεις με ένα θέμα η καθεμία (2026-12-03 HQ, 2026-12-10 σημάνσεις/κατάλογος, 2026-12-14 Harmony)· η Ιωάννα στέλνει γραπτό recap με ανοιχτές ερωτήσεις («Θα τα προχωρήσουμε;») και cc τους ιδιοκτήτες Λευτέρη/Θοδωρή ([[2026-12-08-antemisaris-recap-epomena-vimata]], [[2026-12-11-mikra-paraskevi]]).
+- Η Ιωάννα ζήτησε έγκριση Δήμου για το recap (2026-12-04 και ξανά 2026-12-08 11:27) και το έστειλε μόνη της 2026-12-08 13:14 — 💭 Υπόθεση: όταν ο Δήμος δεν απαντά, η ομάδα προχωρά μετά από ~4 ημέρες ([[2026-12-04-antemisaris-recap-synantisis]], [[2026-12-08-antemisaris-recap-epomena-vimata]]).

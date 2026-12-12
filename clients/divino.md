@@ -5,7 +5,7 @@ aliases: [Divino]
 status: ενεργός
 health: 🟢
 health_updated: 2026-12-01
-updated: 2026-12-10
+updated: 2026-12-12
 ---
 # Divino
 > Πελάτης web της GROW· ο freelancer [[george-andritsos]] κάνει τις διορθώσεις στο site.
@@ -15,39 +15,42 @@ updated: 2026-12-10
 - Ομάδα GROW: [[marina-papanastasiou]] · developer [[george-andritsos]].
 
 ## Τρέχουσα κατάσταση
-Στις 2026-11-25:
-- **HORECA 2027:** αναμονή απάντησης του [[dimitris-letkas]] στο rejection fee **1.000 € + ΦΠΑ** (πρόταση 2026-11-20)· τίποτα νέο 21–27/11 ([[2026-11-11-divino-horeca-2027-prosfora-periptero-update-2026-11-20]]).
-- **Site:** ελληνική (2026-11-17) και αγγλική εκδοχή (2026-11-20) έτοιμες στο divino.growagency.online· ο [[george-andritsos]] περιμένει από 2026-11-20 απάντηση της [[vassiliki-giannopoulou]] για language switcher (όπως Figma;) και social links, και ΟΚ για μεταφορά (μετά: SMTP, φόρμες) — καμία απάντηση ως 2026-11-23 ([[2026-10-13-divino-feedback-site-update-2026-11-23]]).
-- Asana «check divino» (Δήμος, due 2026-11-18) ⚠️ εκπρόθεσμο ακόμα 2026-11-25 ([[2026-11-25]]).
+- Στις 2026-12-09: το **site είναι έτοιμο** σε ελληνικά και αγγλικά, και ο [[george-andritsos]] ολοκλήρωσε τις μεταφράσεις 2026-12-07. Μένει η δημοσίευση. Τα divino.gr και divinocoffee.gr δεν είναι διαθέσιμα, οπότε η Βασιλική πρότεινε στον [[dimitris-letkas]] το **divinocoffee.com (15 € + ΦΠΑ/έτος)** και περιμένει ΟΚ ([[2026-12-07-mikra-deftera]], [[2026-12-09-mikra-tetarti]]).
+- Μετά τη μεταφορά ακολουθούν mailboxes/SMTP και φόρμες (Γιώργος). Το Asana «check divino» (Δήμος) είναι εκπρόθεσμο από 2026-11-18· στις 2026-12-07 η Βασιλική ρώτησε «να προχωρήσουμε;» ([[2026-12-07-mikra-deftera]], [[asana-board]]).
+- **HORECA 2027:** καμία απάντηση του Λετκα στο rejection fee **1.000 € + ΦΠΑ** από 2026-11-20 (21 ημέρες στις 2026-12-11) ([[2026-11-11-divino-horeca-2027-prosfora-periptero-update-2026-11-20]]).
+- ⚠️ Ασφάλεια: στις 2026-12-09 στάλθηκαν στοιχεία σύνδεσης Instagram σε απλό email προς 5 παραλήπτες ([στοιχείο παραλείφθηκε]) ([[2026-12-09-mikra-tetarti]]).
 - Πρόταση Divino & Caffè del Doge (2026-11-13): αν έγινε το call follow-up: ασαφές ([[2026-11-13-divino-caffe-del-doge-protasi-synergasias]]).
 
 ## Ανοιχτά & επόμενα βήματα
-- [ ] ΟΚ για divinocoffee.com (15 € + ΦΠΑ/έτος) — Λετκας/Divino — από 2026-12-09 ([[2026-12-09-mikra-tetarti]])
-- [ ] Απόφαση/ενημέρωση Γιώργου **πότε πάει live** (ελληνική εκδοχή έτοιμη, transfer στο domain) — Δήμος / Βασιλική — από 2026-11-17 ([[2026-10-13-divino-feedback-site-update-2026-11-18]])
-- [ ] **Check divino.growagency.online και ΟΚ για live** — Δήμος — **έως 2026-11-18** ⚠️ εκπρόθεσμο (Asana, ακόμα 2026-11-25) ([[2026-10-13-divino-feedback-site-update-2026-11-17]], [[2026-11-25]])
+**Ανοιχτά**
+- [ ] ΟΚ για divinocoffee.com (15 € + ΦΠΑ/έτος) → αγορά domain + δημοσίευση — Λετκας/Divino → Βασιλική — από 2026-12-09 ([[2026-12-09-mikra-tetarti]])
+- [ ] **Asana «check divino» / ΟΚ για live** — Δήμος — ⚠️ εκπρόθεσμο από 2026-11-18. Η Βασιλική ρώτησε 2026-12-07 «@Dimosthenis να προχωρήσουμε;» και 2026-12-09 έγραψε στον πελάτη ότι το site είναι έτοιμο ([[2026-10-13-divino-feedback-site-update-2026-11-17]], [[2026-12-07-mikra-deftera]], [[asana-board]])
+- [ ] Απάντηση στον Γιώργο: «υπάρχει εκκρεμότητα;» και ενέργειες μετά τη μεταφορά domain (ρώτησε 2026-12-07, και πριν 2026-11-09 και 2026-11-17) — Βασιλική ([[2026-12-07-mikra-deftera]], [[2026-10-13-divino-feedback-site-update-2026-11-18]])
 - [ ] Απάντηση στον Γιώργο: language switcher όπως στο Figma (ναι/όχι) + ποια social links κρατάμε — [[vassiliki-giannopoulou]] — από 2026-11-20 14:15 ([[2026-10-13-divino-feedback-site-update-2026-11-23]])
 - [ ] Legal pages (Terms of Use, Cookie Policy, Privacy Policy) — [[george-andritsos]] — δέσμευση για 2026-11-20· αν έγιναν: ασαφές ([[2026-10-13-divino-feedback-site-update-2026-11-23]])
 - [ ] Μετά τη μεταφορά στο domain: mailboxes & SMTP → έλεγχος φορμών — [[george-andritsos]] ([[2026-10-13-divino-feedback-site-update-2026-11-23]])
-- [x] ✓ (2026-11-17) Favicon για το site (τετράγωνο) — GROW γραφιστικό → Γιώργος — από 2026-11-16 ([[2026-10-13-divino-feedback-site-update-2026-11-17]])
-- [ ] (💭 η Βασιλική μίλησε τηλεφωνικά με τον Λετκα 2026-11-20 — αν καλύφθηκε και η πρόταση: ασαφές) Follow-up στον Λετκα για call πάνω στην πρόταση Divino & Caffè del Doge — Βασιλική — **2026-11-16** ([[2026-11-13-divino-caffe-del-doge-protasi-synergasias]])
-- [x] ✓ 2026-11-20 τηλέφωνο → νέα πρόταση με rejection fee 1.000 € + ΦΠΑ ([[2026-11-11-divino-horeca-2027-prosfora-periptero-update-2026-11-20]]) — Απάντηση στην προσφορά περιπτέρου HORECA 2027 — Divino (Λετκας) — **έως 2026-11-19** ([[2026-11-11-divino-horeca-2027-prosfora-periptero]])
-- [ ] Απάντηση Divino στο rejection fee 1.000 € + ΦΠΑ — Λετκας — από 2026-11-20 ([[2026-11-11-divino-horeca-2027-prosfora-periptero-update-2026-11-20]])
-- [ ] Call για τις υπόλοιπες προτάσεις συνεργασίας — Λετκας προτείνει ώρα → Βασιλική — από 2026-11-11 ([[2026-11-11-divino-horeca-2027-prosfora-periptero]])
-- [x] Απάντηση στον Γιώργο για την αγγλική εκδοχή — Μαρίνα / Βασιλική — από 2026-11-09 ([[2026-10-13-divino-feedback-site-update-2026-11-10]]) — ✓ 2026-11-12: θα την κάνει ο Γιώργος με κείμενα της Βασιλικής ([[2026-10-13-divino-feedback-site-update-2026-11-13]])
-- [x] Αφαίρεση Άρτας από τον χάρτη αντιπροσώπων + βίντεο αρχικής σε πλαίσιο (όχι full screen) — [[george-andritsos]] — από 2026-11-12 ([[2026-10-13-divino-feedback-site-update-2026-11-13]]) — ✓ 2026-11-13 13:06 ([[2026-10-13-divino-feedback-site-update-2026-11-16]])
-- [x] ✓ Feedback για το πλαίσιο του βίντεο — Βασιλική — 2026-11-16 ([[2026-10-13-divino-feedback-site-update-2026-11-17]])
+- [ ] 💭 Αλλαγή κωδικού Instagram του πελάτη, αφού τα στοιχεία στάλθηκαν σε απλό email σε 5 παραλήπτες (2026-12-09) — GROW/πελάτης ([[2026-12-09-mikra-tetarti]])
+- [ ] Απάντηση Divino στο rejection fee 1.000 € + ΦΠΑ (HORECA 2027) — Λετκας — από 2026-11-20 ([[2026-11-11-divino-horeca-2027-prosfora-periptero-update-2026-11-20]])
+- [ ] Follow-up στον Λετκα για call πάνω στην πρόταση Divino & Caffè del Doge — Βασιλική — **2026-11-16** (💭 η Βασιλική μίλησε τηλεφωνικά με τον Λετκα 2026-11-20 — αν καλύφθηκε και η πρόταση: ασαφές) ([[2026-11-13-divino-caffe-del-doge-protasi-synergasias]])
+- [ ] Call για τις υπόλοιπες προτάσεις συνεργασίας — ο Λετκας προτείνει ώρα → Βασιλική (παλιό, από 2026-11-11) ([[2026-11-11-divino-horeca-2027-prosfora-periptero]])
+- [ ] Απάντηση στις προτάσεις Ανδρίτσου: ακριβείς διευθύνσεις για όλα τα pins, τίτλος «Divino Κοζάνης», layout χάρτη στην Homepage (ίδιο μέγεθος + εικόνα/κείμενο) — Βασιλική / Μαρίνα (παλιό, από 2026-11-02) ([[2026-10-13-divino-feedback-site-update-2026-11-03]])
+- [ ] Mobile version χάρτη — [[george-andritsos]] — σε εξέλιξη (παλιό, από 2026-11-02) ([[2026-10-13-divino-feedback-site-update-2026-11-03]])
+- [ ] Εικόνες για το site — Divino — ασαφές (παλιό, από 2026-10-13) ([[2026-10-13-divino-feedback-site]])
+
+**Κλεισμένα**
+- [x] ✓ 2026-12-07 Μεταφράσεις Divino ολοκληρωμένες — [[george-andritsos]] ([[2026-12-07-mikra-deftera]])
 - [x] ✓ 2026-11-20 Αγγλική εκδοχή site έτοιμη (κείμενα στάλθηκαν 2026-11-16) — Γιώργος ([[2026-10-13-divino-feedback-site-update-2026-11-23]])
-- [x] ✓ 2026-11-13: η πρόταση στάλθηκε ως PDF ([[2026-11-13-divino-caffe-del-doge-protasi-synergasias]]) — Βελτίωση design της πρότασης υπηρεσιών (pptx Caffè del Doge) — Δήμος / Μαρίνα να βοηθήσουν τη Βασιλική — από 2026-11-12 ([[2026-11-12-divino-parousiasi-caffe-del-doge-voitheia]])
-- [ ] Απάντηση στις προτάσεις Ανδρίτσου: ακριβείς διευθύνσεις για όλα τα pins, τίτλος «Divino Κοζάνης», layout χάρτη στην Homepage (ίδιο μέγεθος + εικόνα/κείμενο) — Βασιλική / Μαρίνα — από 2026-11-02 ([[2026-10-13-divino-feedback-site-update-2026-11-03]])
-- [ ] Mobile version χάρτη — [[george-andritsos]] — σε εξέλιξη ([[2026-10-13-divino-feedback-site-update-2026-11-03]])
-- [x] Επίσκεψη «Divino εδώ» — 2026-11-06 14:00 ([[2026-11-03_2026-11-10]]) — 💭 έγινε: η Βασιλική αναφέρεται 2026-11-11 στο «ραντεβού μας» ([[2026-11-11-divino-horeca-2027-prosfora-periptero]])
-- [x] Έλεγχος/σχόλια για τον χάρτη αντιπροσώπων — ✓ 2026-11-02 feedback από Divino μέσω Βασιλικής ([[2026-10-13-divino-feedback-site-update-2026-11-03]]) — (divino.growagency.online/representatives) + διόρθωση popups στο mobile — Μαρίνα → Ανδρίτσος — από 2026-11-02 ([[2026-10-13-divino-feedback-site-update-2026-11-02]])
-- [ ] Εικόνες για το site — Divino — ασαφές ([[2026-10-13-divino-feedback-site]])
-- [x] Χάρτης αντιπροσώπων — George Andritsos — ✓ έτοιμος για έλεγχο 2026-11-02 ([[2026-10-13-divino-feedback-site-update-2026-10-28]])
+- [x] ✓ 2026-11-20 Απάντηση στην προσφορά περιπτέρου HORECA 2027 (προθεσμία 2026-11-19): μετά από τηλέφωνο, νέα πρόταση με rejection fee 1.000 € + ΦΠΑ ([[2026-11-11-divino-horeca-2027-prosfora-periptero]], [[2026-11-11-divino-horeca-2027-prosfora-periptero-update-2026-11-20]])
+- [x] ✓ 2026-11-17 Favicon για το site (τετράγωνο) — GROW γραφιστικό → Γιώργος ([[2026-10-13-divino-feedback-site-update-2026-11-17]])
+- [x] ✓ 2026-11-16 Feedback για το πλαίσιο του βίντεο — Βασιλική ([[2026-10-13-divino-feedback-site-update-2026-11-17]])
+- [x] ✓ 2026-11-13 13:06 Αφαίρεση Άρτας από τον χάρτη αντιπροσώπων + βίντεο αρχικής σε πλαίσιο (όχι full screen) — [[george-andritsos]] ([[2026-10-13-divino-feedback-site-update-2026-11-13]], [[2026-10-13-divino-feedback-site-update-2026-11-16]])
+- [x] ✓ 2026-11-13 Πρόταση Caffè del Doge (pptx) με βελτιωμένο design, στάλθηκε ως PDF — Βασιλική, με βοήθεια Δήμου/Μαρίνας ([[2026-11-12-divino-parousiasi-caffe-del-doge-voitheia]], [[2026-11-13-divino-caffe-del-doge-protasi-synergasias]])
+- [x] ✓ 2026-11-12 Απάντηση στον Γιώργο για την αγγλική εκδοχή: θα την κάνει ο Γιώργος με κείμενα της Βασιλικής — Μαρίνα / Βασιλική ([[2026-10-13-divino-feedback-site-update-2026-11-10]], [[2026-10-13-divino-feedback-site-update-2026-11-13]])
 
 ## Χρονολόγιο
 - **2026-12-09** — Βασιλική → Λετκας: site έτοιμο, μένει δημοσίευση· divino.gr/divinocoffee.gr μη διαθέσιμα → πρόταση **divinocoffee.com 15 € + ΦΠΑ/έτος** (αναμένει ΟΚ)· ⚠️ στοιχεία σύνδεσης Instagram στάλθηκαν σε απλό email ([[2026-12-09-mikra-tetarti]]).
-- **2026-12-07** — Γιώργος Γ.: μεταφράσεις Divino έτοιμες, ρωτά εκκρεμότητες (μεταφορά domain)· Βασιλική στο Asana «check divino»: «να προχωρήσουμε;» ([[2026-12-07-mikra-deftera]]).
+- **2026-12-07** — 10:34 Γιώργος Ανδρίτσος (george@gandritsos.com): μεταφράσεις Divino έτοιμες, ρωτά εκκρεμότητες (μεταφορά domain)· Βασιλική στο Asana «check divino»: «να προχωρήσουμε;» ([[2026-12-07-mikra-deftera]]).
+- 2026-11-28 → 2026-12-06 — Κανένα email από Divino ή Ανδρίτσο στα digests· το Asana «check divino» μένει εκπρόθεσμο ([[2026-12-07-mikra-deftera]]).
 - 2026-11-21 → 2026-11-27 — Κανένα νέο email από Divino ή Ανδρίτσο· Asana «check divino» παραμένει εκπρόθεσμο ([[2026-11-23]], [[2026-11-25]]).
 - **2026-11-20** — 14:15 ο [[george-andritsos]]: έτοιμο το αγγλικό site (divino.growagency.online/en/)· μένουν language switcher, social links, legal pages, μετά τη μεταφορά SMTP & φόρμες· 18:04 αποσύρει το θέμα μεταφράσεων αντιπροσώπων (💭 το «12:15» της προηγούμενης εγγραφής από το inbox ήταν μάλλον ώρα UTC) ([[2026-10-13-divino-feedback-site-update-2026-11-23]]) · 15:30 Βασιλική: rejection fee 1.000 € + ΦΠΑ για πλήρη σχεδιαστική πρόταση HORECA 2027 ([[2026-11-11-divino-horeca-2027-prosfora-periptero-update-2026-11-20]]).
 - 2026-11-17 — Favicon ✓ · ελληνική εκδοχή έτοιμη με σωστά slugs (21:27) · ο Γιώργος ρωτά πότε live ([[2026-10-13-divino-feedback-site-update-2026-11-18]]).
@@ -67,6 +70,7 @@ updated: 2026-12-10
 - 2026-10-12 — Ο Δημήτρης Λετκας (CCO) ζητά: φωτογραφία εργοστασίου στις Υποδομές, αφαίρεση «Ροφήματα» και «Κατηγορίες συνεργατών», 6 νέα σημεία αντιπροσώπων· η Βασιλική απαντά 2026-10-13 ότι μικρές αλλαγές γίνονται απευθείας, δομικές «upon request» ([[2026-11-02-divino-xartis-antiprosopon]]).
 
 ## Οικονομικά
+- 2026-12-09: πρόταση domain **divinocoffee.com 15 € + ΦΠΑ/έτος** (Βασιλική → Λετκας) — αναμονή ΟΚ ([[2026-12-09-mikra-tetarti]]).
 - 2026-11-20: rejection fee **1.000 € + ΦΠΑ** για πλήρη σχεδιαστική πρόταση περιπτέρου HORECA 2027 (αφαιρείται από το agency fee αν προχωρήσουν) — αναμονή ([[2026-11-11-divino-horeca-2027-prosfora-periptero-update-2026-11-20]]).
 - Προσφορά περιπτέρου (2026-11-11) και πρόταση Divino & Caffè del Doge (2026-11-13): ποσά μόνο στα PDF ([[2026-11-11-divino-horeca-2027-prosfora-periptero]], [[2026-11-13-divino-caffe-del-doge-protasi-synergasias]]).
 
@@ -76,3 +80,5 @@ updated: 2026-12-10
 - Ο [[george-andritsos]] ρωτά επανειλημμένα για νεότερα/πότε live (2026-11-09, 2026-11-17) — 💭 Υπόθεση: η καθυστέρηση είναι στην πλευρά της GROW (έλεγχος Δήμου) ([[2026-10-13-divino-feedback-site-update-2026-11-10]], [[2026-10-13-divino-feedback-site-update-2026-11-18]]).
 - Η αγγλική εκδοχή (2026-11-20) έχει πλέον digest: [[2026-10-13-divino-feedback-site-update-2026-11-23]].
 - Ο [[george-andritsos]] δουλεύει με αριθμημένες λίστες εκκρεμοτήτων και κλειστές ερωτήσεις (ναι/όχι, «ποια links κρατάμε») — θέλει σύντομες απαντήσεις ανά σημείο ([[2026-10-13-divino-feedback-site-update-2026-11-23]]).
+- **Ο Ανδρίτσος ρωτά ξανά και ξανά «υπάρχει εκκρεμότητα;»** (2026-11-09, 2026-11-17, 2026-12-07). Η καθυστέρηση είναι στην πλευρά της GROW: το «check divino» του Δήμου είναι εκπρόθεσμο από 2026-11-18 και η Βασιλική ρωτά «να προχωρήσουμε;» ([[2026-12-07-mikra-deftera]], [[2026-10-13-divino-feedback-site-update-2026-11-18]]).
+- ⚠️ Αντίφαση (domain): οι πηγές του Νοεμβρίου μιλούν για «μεταφορά στο domain» σαν να υπήρχε ήδη domain του πελάτη, ενώ στις 2026-12-09 η Βασιλική γράφει ότι τα divino.gr και divinocoffee.gr δεν είναι διαθέσιμα και προτείνει νέο (divinocoffee.com). Έχει η Divino δικό της domain σήμερα; ([[2026-10-13-divino-feedback-site-update-2026-11-23]], [[2026-12-09-mikra-tetarti]])

@@ -1,7 +1,7 @@
 ---
 type: playbook
 title: "Playbook — demo Booking App για studio"
-updated: 2026-12-05
+updated: 2026-12-12
 ---
 # Playbook — demo Booking App για studio
 > Πώς στήνεται ένα demo του [[booking-app]] για υποψήφιο studio και πώς τρέχει ο κύκλος call → προσφορά, από την πρώτη περίπτωση: «Pilates by Anastasia» (2026-11-25 → 27). Πηγή: [[log]], [[booking-app]].
@@ -27,6 +27,12 @@ updated: 2026-12-05
 - 3 calls (Καϊάφα + Κοντομάρη 30/11 — ίδια ώρα με Tsimentodomi · Λαζόπουλος/Misi Beaute 2/12) · 2 νέα calls 8/12 (Μανολακάκη, Πισκοπάκη) · 0 νέες προσφορές.
 - Από τις 6 προσφορές 24–27/11: **2 απαντήσεις** (Breathe → demo 30/11 · [[roppas-studio]] 1/12: θέλει demo «προγράμματος ημέρας» πριν μιλήσει κόστος, αποφασίζει με συνεταίρο από 7/12) · **0 υπογραφές** ([[booking-app]]).
 - 💭 Υπόθεση: τα studios αποφασίζουν όταν δουν **το δικό τους σενάριο** να δουλεύει — η προσφορά πριν το demo δεν φέρνει απάντηση.
+
+## Funnel εβδομάδας 7–11/12
+- Meta GROW **0 leads** (λογαριασμός «account_needs_credit» από 7/12) ([[2026-12-11-weekly-report-data]]).
+- 3 calls (Μανολακάκη 8/12, Πισκοπάκη 9/12, Κόκκαλης 10/12) + Τόνια: call 8/12 14:00 → **προσφορά + demo 14:55** (ίδια μέρα — 1η φορά demo μαζί με προσφορά) ([[2026-12-08-booking-app-tonia-prosfora]]).
+- Demo Pilates by Anastasia σε look Vanessa (reskin) live 8/12 ([[log]]).
+- Σύνολο από 23/11: **7 προσφορές → 0 υπογραφές** (3η εβδομάδα). Αποτελέσματα των calls δεν γράφονται πουθενά ([[booking-app]]).
 
 ## Τι στράβωσε
 1. v1 με δεδομένα στον browser → ξαναφτιάχτηκε server-side 15′ μετά.

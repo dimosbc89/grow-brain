@@ -3,7 +3,7 @@ type: project
 title: "Εκθεσιακά περίπτερα (booth design & build)"
 aliases: [εκθεσιακά περίπτερα, περίπτερα, booths, expo design & build, expo booths]
 status: ενεργός
-updated: 2026-12-11
+updated: 2026-12-12
 ---
 # Εκθεσιακά περίπτερα
 > Γραμμή υπηρεσιών της GROW για σχεδιασμό και κατασκευή custom εκθεσιακών περιπτέρων, μαζί με περιφερειακές υπηρεσίες. Εδώ συγκεντρώνονται όλοι οι πελάτες και τα leads περιπτέρων.
@@ -16,14 +16,14 @@ updated: 2026-12-11
 - **Υπεργολάβοι κατασκευής:** [[expopiece]]· Epilogi Digital ([[epilogin]]) ([[2026-09-07-cocomat-xenia-booth-offer]])· [[expowork]] εμφανίζεται ως ανταγωνιστική πρόταση στην [[greenmart-antemisaris]] ([[2026-07-21-antemisaris-expowork-xenia-2026]]).
 - **Ομάδα GROW:** ο Δήμος (πωλήσεις, προτάσεις)· [[marina-papanastasiou]] (lead στην [[argyroplastics]], cc παντού)· [[vassiliki-giannopoulou]] (Account Director)· γραφιστικά/κατόψεις/φωτορεαλιστικά: [[vassia-kataki]], [[marianna-vourna]], [[fotini]]· [[despina-velissariou]] στα meetings ([[2026-09-01-gamestuff-expo-brief]], [[2026-10-20-argyroplastics-plastica-2026]], [[2026-07-20_2026-11-03]]).
 
-## Pipeline (στις 2026-12-04)
+## Pipeline (στις 2026-12-11)
 
 | Οργανισμός | Έκθεση | Μέγεθος | Κατάσταση | Πηγή |
 |---|---|---|---|---|
 | [[argyroplastics]] | Plastica 2026-11-06 → 09, H3 D17 | 10 × 3 m | **Κλεισμένο**, σε παραγωγή: γραφιστικά εγκρίθηκαν 2026-11-02, εκτυπωτικά στην Epilogi, Expowork ρεύμα/ανάρτηση/εξόφληση ✓· μένουν Υπ. Δηλώσεις· στήσιμο 2026-11-05· κατασκευαστής ρητά ασαφής (💭 Epilogi) | [[2026-10-20-argyroplastics-plastica-2026]], [[2026-11-02-expowork-d17-ypeuthynes-diloseis]], [[2026-11-02-argyroplastics-ektypotika-arxeia]] |
 | [[deturbo]] | DEFEA 2027, Hall 3 / B10 | 33 τ.μ. | Περιμένουμε budget από 2026-09-18 | [[2026-09-22-deturbo-defea-2027-periptero]] |
 | [[primowear]] | PRINTINGSHOW'26 / «Syskevasia 2026», Hall 4 / D16 | ασαφές | Meeting 2026-09-30· προσφορά ασαφής | [[2026-09-24-primowear-periptero-ekthesi-d16]], [[2026-07-20_2026-11-03]] |
-| [[metlen]] | ασαφές | ασαφές | Teams meeting 2026-09-18· αποτέλεσμα ασαφές | [[2026-09-09-metlen-booth-teams-meeting]], [[2026-07-20_2026-11-03]] |
+| [[metlen]] | ασαφές | ασαφές | Teams meeting 2026-09-18· αποτέλεσμα ασαφές· «Metlen x Grow Agency» 2026-12-15 13:00 στο ημερολόγιο (θέμα ασαφές) | [[2026-09-09-metlen-booth-teams-meeting]], [[2026-07-20_2026-11-03]], [[2026-12-09_2026-12-16]] |
 | [[gamestuff]] | Fantasy Festival 2026-10-02 → 04 | 3 × 4 m | Πρώτη πρόταση 2026-09-07, meetings 8–9/9· αν έκλεισε: ασαφές | [[2026-09-07-gamestuff-fantasy-festival-booth]] |
 | [[coco-mat]] | Xenia 2026 | ασαφές | **Χάθηκε** 2026-09-07 (άλλη εταιρεία) | [[2026-09-07-cocomat-xenia-booth-offer]] |
 | [[divino]] | HORECA 2027 | ασαφές | Προσφορά σχεδιασμού/επιμέλειας 2026-11-11 (Βασιλική)· 2026-11-20 μετά από τηλέφωνο: πλήρης σχεδιαστική πρόταση με **rejection fee 1.000 € + ΦΠΑ** — αναμονή | [[2026-11-11-divino-horeca-2027-prosfora-periptero]], [[2026-11-11-divino-horeca-2027-prosfora-periptero-update-2026-11-20]] |
@@ -31,10 +31,11 @@ updated: 2026-12-11
 | [[cryo]] | CosmoEstetica (από όνομα PDF) | ασαφές | Συνάντηση 2026-11-10· προσφορά Agency Fee 2026-11-11· αναμονή | [[2026-11-11-cryo-prosfora-periptero]] |
 | [[enersys]] | Agrothessaly 2027 (από όνομα PDF) | ασαφές | Meeting με Δήμο 2026-11-06· προσφορά κατασκευής 2026-11-11· αναμονή | [[2026-11-11-enersys-prosfora-periptero]] |
 | [[greenmart-antemisaris]] | Xenia 2026-11-21 → 23, Hall 2 A23-B25/A26-B27 | νησίδα 8,5 × 11 = 93,5 τ.μ. (από 2026-10-26) | **Ολοκληρώθηκε:** προσφορά GROW 19.000 € (2026-10-30)· μάζεμα 2026-11-24· τιμολόγιο εξόφλησης #1335 2026-11-23· Expopiece τελικό 9.170 € + ΦΠΑ, υπόλοιπο 6.785,80 € προς πληρωμή | [[2026-10-23-antemisaris-xenia-periptero-protaseis-update-2026-11-03]], [[2026-11-23-xenia-timologia-exoflisis]], [[2026-11-25-expopiece-xenia-ypoloipo]] |
-| [[krimatoglou]] | HORECA 2027, Hall 3 C22 + C24/D27 | 92,75 τ.μ. | Agency Fee 2026-11-17· call 2026-12-01 15:00 (Teams) — αποτέλεσμα ασαφές· 2026-12-04 αναμονή προσφοράς audio-tech για ντύσιμο κολόνας | [[2026-12-02-admin-eidopoiiseis]], [[2026-12-04-mikra-apogevma]] |
+| [[krimatoglou]] | HORECA 2027, Hall 3 C22 + C24/D27 | 92,75 τ.μ. (⚠️ ~94,25 στο αίτημα προς Expopiece) | Agency Fee 2026-11-17· call 2026-12-01· 2026-12-07 Booth_presentation 2 με 2 options → αναμονή επιλογής πελάτη· προσφορά Audio-Tech ήρθε 8/12· Expopiece εκκρεμεί | [[2026-12-08-updates-palion-threads]], [[2026-12-07-mikra-deftera]], [[2026-12-08-mikra-triti]] |
 | Tsimentodomi | ασαφές | ασαφές | Expo Booth Meeting 2026-11-30 14:00 (στο ημερολόγιο· αποτέλεσμα ασαφές) | [[2026-11-30_2026-12-07]], [[2026-12-04-weekly-report-data]] |
-| [[greenfence]] | ασαφές | ασαφές | Expo Booth meeting 2026-12-08 11:00 (Μαρίνα, 4/12) | [[2026-12-04-mikra-apogevma]] |
-| [[gossip-nails]] | Beauty, MEC Παιανίας, φθινόπωρο 2027 | ~20 τ.μ. | Inbound 2026-12-01· ζητά ενδεικτικό εύρος κόστους· κλήση 2026-12-07 12:00 | [[2026-12-01-gossip-nails-periptero-beauty-mec]], [[2026-12-01-gossip-nails-periptero-beauty-mec-update-2026-12-03]] |
+| [[greenfence]] | ασαφές | ασαφές | Call 2026-12-08 11:00 ✓ → εταιρική παρουσίαση· «Θα είμαστε σε επικοινωνία» | [[2026-12-08-mikra-triti]] |
+| eco-waste (κ. Ραφτόπουλος) | ασαφές | ασαφές | Νέο: Expo Booth meeting 2026-12-15 11:00 (Meet, Μαρίνα) | [[2026-12-09_2026-12-16]], [[2026-12-11_2026-12-18]] |
+| [[gossip-nails]] | Beauty, MEC Παιανίας, φθινόπωρο 2027 | ~20 τ.μ. | Inbound 2026-12-01· κλήση 2026-12-07 12:00 (ημερολόγιο· αποτέλεσμα ασαφές)· εύρος κόστους δεν φαίνεται να στάλθηκε | [[2026-12-01-gossip-nails-periptero-beauty-mec]], [[2026-12-01-gossip-nails-periptero-beauty-mec-update-2026-12-03]] |
 | [[nikolaou-periptero]] | ασαφές | ασαφές | Inbound· 2026-12-02 υλικό + ερωτηματολόγιο (Μαρίνα)· αναμονή | [[2026-12-02-periptero-nikolaou-lead]] |
 | [[elmon]] | DEFEA 2027 | ασαφές | Προσφορά 2026-11-10 (Μαρίνα)· αναμονή | [[2026-11-10-elmon-defea-2027-prosfora-periptero]] |
 | Σγουρομάλλης | Souvenir Expo Greece 2027 | ασαφές | Agency Fee 2026-11-17 (Μαρίνα)· αναμονή | [[2026-11-17-periptero-prosfora-sgouromallis]] |
@@ -45,20 +46,18 @@ updated: 2026-12-11
 Από παλαιότερες συνομιλίες: ιδέες περιπτέρου για την Kouvelas S.A. ([[2026-10-20-prohgoumenes-synomilies-claude]]).
 
 ## Τρέχουσα κατάσταση
-Στις 2026-12-04:
-- **Εβδομάδα 7–11/12:** Meta «Expo Stands GR» **σταμάτησε από 7/12** — ο λογαριασμός GROW AGENCY έχει όλες τις καμπάνιες off με `account_needs_credit` (1,69 € / 0 leads)· νέο ραντεβού Expo Booth eco-waste (Ραφτόπουλος) 15/12 11:00 ([[2026-12-11-weekly-report-data]]).
-- **Εβδομάδα 30/11–4/12:** 3 νέα inbound leads — [[gossip-nails]] (1/12, κλήση 7/12), [[nikolaou-periptero]] (2/12, υλικό στάλθηκε), [[greenfence]] (meeting 8/12)· Meta «Expo Stands GR» 86,21 € / 7 leads (12,32 €/lead, από 14,82) ([[2026-12-04-weekly-report-data]]).
-- Calls: Tsimentodomi 2026-11-30 14:00 και [[krimatoglou]] 2026-12-01 15:00 — αποτελέσματα δεν φαίνονται σε email· νέες προσφορές περιπτέρου: καμία ([[2026-11-30_2026-12-07]], [[2026-12-02-admin-eidopoiiseis]], [[2026-12-04-weekly-report-data]]).
-- Κριματόγλου: η Βάσια Κ. πιέζει την [[audio-tech]] (2026-12-04) για προσφορά ντυσίματος κολόνας ([[2026-12-04-mikra-apogevma]]).
-- XENIA ([[greenmart-antemisaris]]) κλειστή: εκκρεμούν εξόφληση #1335 από Antemisaris και υπόλοιπο [[expopiece]] 6.785,80 € ([[2026-11-23-xenia-timologia-exoflisis]], [[2026-11-25-expopiece-xenia-ypoloipo]]).
-- 9 προσφορές/παρουσιάσεις Νοεμβρίου (Divino, Enersys, Cryo, Tsianakas, ELMON, Σγουρομάλλης, Afrokoptiki, Τρία Δέλτα, Παπαβέργος) χωρίς νέα απάντηση ([[2026-11-11-divino-horeca-2027-prosfora-periptero-update-2026-11-20]]).
+Στις 2026-12-11:
+- **Εβδομάδα 7–11/12:** Meta «Expo Stands GR» **σταματημένη από 7/12** (λογαριασμός GROW AGENCY `account_needs_credit`· 1,69 € / 0 leads)· calls [[gossip-nails]] (7/12) και [[greenfence]] (8/12 → παρουσίαση)· νέο ραντεβού eco-waste (Ραφτόπουλος) 15/12 11:00· METLEN 15/12 13:00 ([[2026-12-11-weekly-report-data]], [[2026-12-08-mikra-triti]], [[2026-12-09_2026-12-16]]).
+- [[krimatoglou]]: Booth_presentation 2 με 2 options (7/12)· Audio-Tech έστειλε προσφορά (8/12)· αναμονή επιλογής πελάτη + προσφοράς [[expopiece]] ([[2026-12-08-updates-palion-threads]], [[2026-12-07-mikra-deftera]], [[2026-12-08-mikra-triti]]).
+- Νέες προσφορές περιπτέρου προς πελάτες την εβδομάδα: καμία (μόνο παρουσίαση GreenFence) ([[2026-12-11-weekly-report-data]]).
+- XENIA ([[greenmart-antemisaris]]): εξόφληση #1335 και υπόλοιπο [[expopiece]] 6.785,80 € — χωρίς νέα πηγή από 2026-11-26· 9 προσφορές Νοεμβρίου (Divino, Enersys, Cryo, Tsianakas, ELMON, Σγουρομάλλης, Afrokoptiki, Τρία Δέλτα, Παπαβέργος) χωρίς νέα απάντηση ([[2026-11-25-expopiece-xenia-ypoloipo]], [[2026-11-23-xenia-timologia-exoflisis]]).
 
 ## Ανοιχτά & επόμενα βήματα
-- [ ] [[gossip-nails]]: κλήση 2026-12-07 12:00 + ενδεικτικό εύρος κόστους (~20 τ.μ., με/χωρίς ΦΠΑ) — Δήμος ([[2026-12-01-gossip-nails-periptero-beauty-mec-update-2026-12-03]])
-- [ ] [[greenfence]]: Expo Booth meeting 2026-12-08 11:00 — Δήμος/Μαρίνα ([[2026-12-04-mikra-apogevma]])
+- [ ] [[gossip-nails]]: ενδεικτικό εύρος κόστους (~20 τ.μ., με/χωρίς ΦΠΑ) μετά την κλήση 2026-12-07 — Δήμος ([[2026-12-01-gossip-nails-periptero-beauty-mec]], [[2026-12-11-weekly-report-data]])
+- [ ] [[greenfence]]: follow-up μετά την παρουσίαση της 2026-12-08 (έκθεση/τ.μ./budget ακόμα ασαφή) — Μαρίνα ([[2026-12-08-mikra-triti]])
+- [ ] eco-waste (κ. Ραφτόπουλος): Expo Booth meeting 2026-12-15 11:00 — Μαρίνα ([[2026-12-11_2026-12-18]])
+- [ ] [[krimatoglou]]: επιλογή option Α/Β (πελάτης) + προσφορά [[expopiece]] για τις 2 εκδοχές → offer κατασκευαστικών — Μαρίνα/Δήμος — από 2026-12-07 ([[2026-12-08-updates-palion-threads]], [[2026-12-07-mikra-deftera]])
 - [ ] [[nikolaou-periptero]]: απάντηση/κράτηση call — κ. Νικολάου — από 2026-12-02 ([[2026-12-02-periptero-nikolaou-lead]])
-- [ ] [[krimatoglou]]: αποτέλεσμα call 2026-12-01 + προσφορά [[audio-tech]] για ντύσιμο κολόνας (ζητήθηκε 2026-11-27, ξανά 2026-12-04) — Μαρίνα/Βάσια Κ. ([[2026-12-02-admin-eidopoiiseis]], [[2026-12-04-mikra-apogevma]])
-- [ ] ⚠️ [[krimatoglou]]: προσχέδιο περιπτέρου (92,75 τ.μ.) — ζητήθηκε «εντός» 2026-11-27, αποστολή δεν φαίνεται σε email ([[2026-11-12-krimatoglou-horeca-2027-fotografies-update-2026-11-27]])
 - [ ] Tsimentodomi: αποτέλεσμα του Expo Booth Meeting 2026-11-30 14:00 και επόμενο βήμα — Μαρίνα — ασαφές· ⚠️ ήταν την ίδια ώρα με booking call Κοντομάρη ([[2026-11-30_2026-12-07]])
 - [ ] XENIA: πληρωμή υπολοίπου [[expopiece]] 6.785,80 € — λογιστήριο (forward Δήμου στη Βασιλική 2026-11-26) ([[2026-11-25-expopiece-xenia-ypoloipo]], [[2026-11-26-admin-eidopoiiseis]])
 - [ ] XENIA: εξόφληση τιμολογίου #1335 — Antemisaris — από 2026-11-23 ([[2026-11-23-xenia-timologia-exoflisis]])
@@ -66,24 +65,26 @@ updated: 2026-12-11
 - [ ] [[afrokoptiki]]: απάντηση για κατασκευή / υλικά / πάτωμα — Μαρίνα (cc Δήμος) — από 2026-11-18 ([[2026-11-17-periptero-afrokoptiki-xaris-update-2026-11-19]])
 - [ ] [[tria-delta]]: επαναπρογραμματισμός συνάντησης — Μαρίνα / κ. Αϊβαλιώτης — από 2026-11-18 ([[2026-11-18-periptero-tria-delta-aivaliotis]])
 - [ ] [[papavergos]]: κάτοψη σημείου (πελάτης) → πρώτο σχέδιο περιπτέρου — Μαρίνα — εβδομάδα 2026-11-16 ([[2026-11-13-periptero-papavergos]])
-- [x] ✓ 2026-11-25 (προκαταβολή 4.585 € 2026-11-05· τελικό 9.170 € + ΦΠΑ εγκρίθηκε — [[2026-11-25-expopiece-xenia-ypoloipo]]) XENIA: υπογραφή Expopiece V2 + νέα προκαταβολή — Δήμος ([[2026-11-12-expopiece-nea-prosfora-v2-antemisaris]])
-- [x] ✓ 2026-11-20 τηλέφωνο Βασιλικής–Λετκα → νέα πρόταση με rejection fee ([[2026-11-11-divino-horeca-2027-prosfora-periptero-update-2026-11-20]]) — Απάντηση Divino στην προσφορά HORECA 2027 — Λετκας — **έως 2026-11-19** + call για τις υπόλοιπες προτάσεις — Βασιλική ([[2026-11-11-divino-horeca-2027-prosfora-periptero]])
 - [ ] Απάντηση Divino στο rejection fee 1.000 € + ΦΠΑ — Λετκας — από 2026-11-20 ([[2026-11-11-divino-horeca-2027-prosfora-periptero-update-2026-11-20]])
 - [ ] Follow-up προσφορών ELMON (2026-11-10) και Σγουρομάλλη (2026-11-17) — Μαρίνα — χωρίς προθεσμία ([[2026-11-10-elmon-defea-2027-prosfora-periptero]], [[2026-11-17-periptero-prosfora-sgouromallis]])
 - [ ] Follow-up προσφορών Enersys / Cryo / Tsianakas (στάλθηκαν 2026-11-11) — Μαρίνα — χωρίς προθεσμία ([[2026-11-11-enersys-prosfora-periptero]], [[2026-11-11-cryo-prosfora-periptero]], [[2026-11-11-tsianakas-prosfora-periptero]])
-- [x] Argyroplastics: προσφορά κατασκευαστικών — Μαρίνα — ✓ εγκρίθηκε 2026-10-26 ([[2026-10-26-plastica-offer-kataskevastika]])
-- [x] Argyroplastics: ρεύμα, ανάρτηση, εξόφληση Expowork — ✓ 2026-11-02 ([[2026-11-02-expowork-d17-ypeuthynes-diloseis]])
-- [ ] (μερικώς ✓: εκθέτη/κατασκευαστή 2026-11-03· ηλεκτρολόγου έλειπε — [[2026-11-02-expowork-d17-ypeuthynes-diloseis-update-2026-11-04]]) Argyroplastics: Υπ. Δηλώσεις ηλεκτρολόγου/κατασκευαστή/μηχανικού (σφραγίδα + υπογραφή) — Μαρίνα — πριν το στήσιμο 2026-11-05 ([[2026-11-02-expowork-d17-ypeuthynes-diloseis]])
-- [ ] ⚠️ Argyroplastics: ρητή επιβεβαίωση κατασκευαστή (💭 Epilogi) — Δήμος ([[2026-11-02-argyroplastics-ektypotika-arxeia]])
-- [x] — (η έκθεση έγινε 21–23/11 και στάλθηκε τιμολόγιο εξόφλησης #1335 2026-11-23· ρητή γραπτή έγκριση του ποσού δεν φάνηκε ποτέ — [[2026-11-23-xenia-timologia-exoflisis]]) (Expopiece υπογράφηκε + προκαταβολή 2026-11-03 — [[2026-10-23-antemisaris-xenia-expopiece-update-2026-11-04]]) XENIA: ρητή έγκριση προσφοράς 19.000 € από Antemisaris → μετά υπογραφή/προκαταβολή Expopiece — Antemisaris / GROW ([[2026-10-23-antemisaris-xenia-periptero-protaseis-update-2026-11-03]])
-- [x] ✓ κάτοψη 2026-10-29, προσφορά Expopiece 2026-10-29, kW video wall 2026-11-12 ([[2026-10-23-antemisaris-xenia-expopiece-update-2026-10-30]], [[2026-11-03-expopiece-ypeuthyni-dilosi-antemisaris-update-2026-11-13]]) — XENIA/Antemisaris: προσαρμογή Option 2 + νέα κάτοψη στην Expopiece — Δέσποινα — **2026-10-29**· kW video wall (Audio-tech, ζητήθηκαν 2026-10-27)· κοστολόγηση (+ κατασκευή πίσω από video wall) — Expopiece ([[2026-10-23-antemisaris-xenia-expopiece-update-2026-10-28]], [[2026-10-16-audiotech-led-xenia-update-2026-10-28]])
-- [ ] DETURBO: budget → δύο προτάσεις — DETURBO, μετά GROW — από 2026-09-18 ([[2026-09-22-deturbo-defea-2027-periptero]])
-- [ ] Primowear: προσφορά για το D16 — GROW — ασαφές αν στάλθηκε ([[2026-09-24-primowear-periptero-ekthesi-d16]])
-- [ ] METLEN: follow-up μετά το meeting της 2026-09-18 — Δήμος — ασαφές ([[2026-07-20_2026-11-03]])
-- [ ] GameStuff: τελική πρόταση με κοστολόγηση / καταγραφή αποτελέσματος — Δήμος — ασαφές ([[2026-09-07-gamestuff-fantasy-festival-booth]])
-- [ ] Περίπτερο Deturbo (σχεδιασμός) — [[vassia-kataki]] — έως 2026-10-23 ([[2026-10-21-asana-snapshot]])
-- [ ] Περίπτερο Agroma — χωρίς ανάθεση — χωρίς due. Πελάτης/έκθεση: ασαφή, δεν υπάρχει άλλη πηγή ([[2026-10-21-asana-snapshot]])
-- [ ] ⚠️ Αντίφαση: ο πίνακας γράφει για τη [[deturbo]] «Περιμένουμε budget από 2026-09-18», όμως στο Asana υπάρχει ενεργό task σχεδιασμού του περιπτέρου με due 2026-10-23. Ήρθε το budget; Ρώτα τον Δήμο ([[2026-10-21-asana-snapshot]])
+- [ ] METLEN: follow-up μετά το meeting της 2026-09-18 — Δήμος — (παλιό, από 2026-09-18)· νέο «Metlen x Grow Agency» 2026-12-15 13:00 στο ημερολόγιο (αν αφορά περίπτερο: ασαφές) ([[2026-07-20_2026-11-03]], [[2026-12-09_2026-12-16]])
+- [ ] Argyroplastics: Υπ. Δηλώσεις ηλεκτρολόγου/κατασκευαστή/μηχανικού — Μαρίνα — (παλιό, από 2026-11-02· μερικώς ✓ εκθέτη/κατασκευαστή 2026-11-03, ηλεκτρολόγου έλειπε· η έκθεση έγινε 2026-11-06→09) ([[2026-11-02-expowork-d17-ypeuthynes-diloseis]], [[2026-11-02-expowork-d17-ypeuthynes-diloseis-update-2026-11-04]])
+- [ ] ⚠️ Argyroplastics: ρητή επιβεβαίωση κατασκευαστή (💭 Epilogi) — Δήμος — (παλιό, από 2026-11-02) ([[2026-11-02-argyroplastics-ektypotika-arxeia]])
+- [ ] DETURBO: budget → δύο προτάσεις — DETURBO, μετά GROW — (παλιό, από 2026-09-18) ([[2026-09-22-deturbo-defea-2027-periptero]])
+- [ ] Primowear: προσφορά για το D16 — GROW — (παλιό, από 2026-09-19), ασαφές αν στάλθηκε ([[2026-09-24-primowear-periptero-ekthesi-d16]])
+- [ ] GameStuff: τελική πρόταση με κοστολόγηση / καταγραφή αποτελέσματος — Δήμος — (παλιό, από 2026-09-07) ([[2026-09-07-gamestuff-fantasy-festival-booth]])
+- [ ] Περίπτερο Deturbo (σχεδιασμός) — [[vassia-kataki]] — due 2026-10-23 (παλιό) ([[2026-10-21-asana-snapshot]])
+- [ ] Περίπτερο Agroma — χωρίς ανάθεση — χωρίς due (παλιό, από 2026-07-30). Πελάτης/έκθεση: ασαφή ([[2026-10-21-asana-snapshot]])
+- [ ] ⚠️ Αντίφαση: ο πίνακας γράφει για τη [[deturbo]] «Περιμένουμε budget από 2026-09-18», όμως στο Asana υπάρχει task σχεδιασμού του περιπτέρου με due 2026-10-23. Ήρθε το budget; Ρώτα τον Δήμο ([[2026-10-21-asana-snapshot]])
+- [x] ✓ 2026-12-08 [[greenfence]]: Expo Booth call 11:00 + εταιρική παρουσίαση 13:33 — Δήμος/Μαρίνα ([[2026-12-08-mikra-triti]])
+- [x] ✓ 2026-12-08 [[krimatoglou]]: προσφορά [[audio-tech]] για ντύσιμο κολόνας (ζητήθηκε 27/11 και 4/12) ([[2026-12-08-mikra-triti]])
+- [x] ✓ 2026-12-07 [[krimatoglou]]: σχέδιο περιπτέρου — Booth_presentation 2 με 2 options μετά το ραντεβού με τον Δήμο (αν το προσχέδιο είχε σταλεί εντός 27/11: ασαφές) ([[2026-12-08-updates-palion-threads]])
+- [x] ✓ 2026-12-07 [[gossip-nails]]: κλήση 12:00 (ημερολόγιο· αποτέλεσμα ασαφές) ([[2026-12-07_2026-12-14]])
+- [x] ✓ 2026-11-25 XENIA: υπογραφή Expopiece V2 + νέα προκαταβολή — Δήμος (προκαταβολή 4.585 € 2026-11-05· τελικό 9.170 € + ΦΠΑ εγκρίθηκε) ([[2026-11-12-expopiece-nea-prosfora-v2-antemisaris]], [[2026-11-25-expopiece-xenia-ypoloipo]])
+- [x] ✓ 2026-11-23 XENIA: ρητή έγκριση προσφοράς 19.000 € από Antemisaris — η έκθεση έγινε 21–23/11 και στάλθηκε τιμολόγιο εξόφλησης #1335· ρητή γραπτή έγκριση του ποσού δεν φάνηκε ποτέ (Expopiece υπογράφηκε + προκαταβολή 2026-11-03) ([[2026-10-23-antemisaris-xenia-periptero-protaseis-update-2026-11-03]], [[2026-11-23-xenia-timologia-exoflisis]], [[2026-10-23-antemisaris-xenia-expopiece-update-2026-11-04]])
+- [x] ✓ 2026-11-20 Divino: απάντηση στην προσφορά HORECA 2027 (έως 2026-11-19) → τηλέφωνο Βασιλικής–Λετκα → νέα πρόταση με rejection fee ([[2026-11-11-divino-horeca-2027-prosfora-periptero]], [[2026-11-11-divino-horeca-2027-prosfora-periptero-update-2026-11-20]])
+- [x] ✓ 2026-11-12 XENIA/Antemisaris: προσαρμογή Option 2 + νέα κάτοψη στην Expopiece (κάτοψη 2026-10-29, προσφορά Expopiece 2026-10-29, kW video wall 2026-11-12) — Δέσποινα / Expopiece / Audio-tech ([[2026-10-23-antemisaris-xenia-expopiece-update-2026-10-30]], [[2026-11-03-expopiece-ypeuthyni-dilosi-antemisaris-update-2026-11-13]], [[2026-10-23-antemisaris-xenia-expopiece-update-2026-10-28]], [[2026-10-16-audiotech-led-xenia-update-2026-10-28]])
 
 ## Αποφάσεις
 - [[2026-09-18-deturbo-proypologismos-prota]]: σε RFQ χωρίς budget, ζητάμε πρώτα εύρος προϋπολογισμού.
@@ -91,15 +92,18 @@ updated: 2026-12-11
 - Πρώτα στέλνουμε δημιουργικό πλαίσιο (κάτοψη, φωτορεαλιστικό, activations) και αναλυτική κοστολόγηση μετά το feedback (GameStuff, 2026-09-07) ([[2026-09-07-gamestuff-fantasy-festival-booth]]).
 
 ## Χρονολόγιο
-- **2026-12-04** — Νέο lead [[greenfence]] (meeting 8/12 11:00)· Βάσια Κ. → audio-tech: προσφορά ντυσίματος κολόνας Κριματόγλου «σήμερα»· εβδομάδα: Expo Stands 7 leads / 86,21 € ([[2026-12-04-mikra-apogevma]], [[2026-12-04-weekly-report-data]]).
+- 2026-12-11 — Meta «Expo Stands GR» off από 7/12 (`account_needs_credit`)· εβδομάδα 7–11/12: 1,69 € / 0 leads (30/11–4/12 ο λογαριασμός: 201,90 € / 12 leads). Στο ημερολόγιο: eco-waste (Ραφτόπουλος) Expo Booth 15/12 11:00 (η Μαρίνα αποδέχτηκε 11/12) · Metlen 15/12 13:00 ([[2026-12-11-weekly-report-data]], [[2026-12-11_2026-12-18]]).
+- **2026-12-08** — [[greenfence]]: call 11:00 → παρουσίαση 13:33 → «Θα είμαστε σε επικοινωνία»· [[krimatoglou]]: Βάσια Κ. προωθεί την προσφορά Audio-Tech ([[2026-12-08-mikra-triti]]).
+- **2026-12-07** — [[gossip-nails]]: κλήση 12:00 (ημερολόγιο)· [[krimatoglou]]: Booth_presentation 2 (2 options) στον πελάτη + αίτημα προσφοράς στην [[expopiece]] ([[2026-12-07_2026-12-14]], [[2026-12-08-updates-palion-threads]], [[2026-12-07-mikra-deftera]]).
+- **2026-12-04** — Νέο lead [[greenfence]] (meeting 8/12 11:00)· Βάσια Κ. → audio-tech: προσφορά ντυσίματος κολόνας Κριματόγλου «σήμερα»· εβδομάδα: Expo Stands 7 leads / 86,21 € (12,32 €/lead, από 14,82) ([[2026-12-04-mikra-apogevma]], [[2026-12-04-weekly-report-data]]).
 - **2026-12-02** — [[nikolaou-periptero]]: η Μαρίνα στέλνει παρουσίαση + δείγματα + ερωτηματολόγιο· [[gossip-nails]]: τηλέφωνο → κλήση 7/12 12:00 ([[2026-12-02-periptero-nikolaou-lead]], [[2026-12-01-gossip-nails-periptero-beauty-mec-update-2026-12-03]]).
 - **2026-12-01** — Νέο lead [[gossip-nails]]: Beauty @ MEC Παιανίας 2027, ~20 τ.μ., ζητά ενδεικτικό κόστος· call [[krimatoglou]] 15:00 (Teams) ([[2026-12-01-gossip-nails-periptero-beauty-mec]], [[2026-12-02-admin-eidopoiiseis]]).
 - **2026-11-30** — Expo Booth Meeting Tsimentodomi 14:00 (Meet) ([[2026-11-30_2026-12-07]]).
 - **2026-11-27** — GoodWork (Μαστορόπουλος, gwt.gr) ξαναστέλνει παρουσίαση στη Δέσποινα ως vendor περιπτέρων/σήμανσης (2025: 15.500/16.700 € + ΦΠΑ για XENIA, απορρίφθηκε ως εκτός budget) ([[2026-11-27-goodwork-parousiasi-despina]]).
 - **2026-11-27** — [[krimatoglou]]: η γραμματεία περιμένει το προσχέδιο «εντός της ημέρας»· Βάσια Κ. → audio-tech: προσφορά LED/πάνελ κολώνας· Μαρίνα στο Asana: ιδέα lounge ([[2026-11-12-krimatoglou-horeca-2027-fotografies-update-2026-11-27]]).
-- 2026-11-23 — XENIA: τιμολόγια εξόφλησης #1335 (σχεδιασμός & κατασκευή περιπτέρου) και #1336 (τρίπτυχο) προς Antemisaris (Ιωάννα) ([[2026-11-23-xenia-timologia-exoflisis]]).
 - **2026-11-26** — Νέο: **Expo Booth Meeting | Tsimentodomi 2026-11-30 14:00** (petros.r@tsimentodomi.gr αποδέχτηκε) ([[2026-11-27_2026-12-04]])· Δήμος forward τιμολογίου Expopiece στη Βασιλική ([[2026-11-26-admin-eidopoiiseis]]). Asana Βάσια Κ.: προσχέδιο περιπτέρου HoReCa (26/11), κάτοψη (27/11).
 - 2026-11-25 — ΧΕΝΙΑ/Αντεμισάρης: Expopiece κλείνει στα 9.170 € + ΦΠΑ, υπόλοιπο 6.785,80 € προς πληρωμή ([[2026-11-25-expopiece-xenia-ypoloipo]])
+- 2026-11-23 — XENIA: τιμολόγια εξόφλησης #1335 (σχεδιασμός & κατασκευή περιπτέρου) και #1336 (τρίπτυχο) προς Antemisaris (Ιωάννα) ([[2026-11-23-xenia-timologia-exoflisis]]).
 - **2026-11-23** — Νέος υποψήφιος AV προμηθευτής [[led-vision]] ([[2026-11-23-ledvision-av-exoplismos]]).
 - 2026-11-20 — Divino: rejection fee 1.000 € + ΦΠΑ για πλήρη σχεδιαστική πρόταση HORECA 2027 (Βασιλική, μετά από τηλέφωνο με Λετκα) ([[2026-11-11-divino-horeca-2027-prosfora-periptero-update-2026-11-20]]).
 - 2026-11-19 — Κριματόγλου: συνάντηση μεταφέρεται σε 01/12 15:00, προσχέδιο εντός 23–27/11 ([[2026-11-12-krimatoglou-horeca-2027-fotografies-update-2026-11-20]]).
@@ -138,6 +142,7 @@ updated: 2026-12-11
 - 💭 Υπόθεση/μάθημα XENIA 2026: οι υπεργολάβοι αυτοκόλλητων (τοποθέτηση) να κλείνονται με περιθώριο **μετά** την ολοκλήρωση της κατασκευής· στις 2026-11-19 το περίπτερο δεν ήταν έτοιμο και η τοποθέτηση χάθηκε ([[2026-11-17-neonarrow-prosfora-koptika-lefka-update-2026-11-20]]). Το κλαρκ μαζέματος κλείνεται ξεχωριστά από το κλαρκ στησίματος ([[2026-11-19-xenia-paraggelia-klark-expowork]]).
 - Μοτίβο (2026-11-19/20): οι prospects ζητούν **σχέδιο πριν αναθέσουν** — η Κριματόγλου προσχέδιο πριν τη συνάντηση, η Divino πλήρη πρόταση· απάντηση GROW: rejection fee 1.000 € + ΦΠΑ που συμψηφίζεται με το agency fee ([[2026-11-12-krimatoglou-horeca-2027-fotografies-update-2026-11-20]], [[2026-11-11-divino-horeca-2027-prosfora-periptero-update-2026-11-20]]).
 - Inbound περιπτέρων 2026-12-01/02: η Μαρίνα απαντά αυθημερόν ή την επόμενη μέρα με παρουσίαση + δείγματα + ερωτηματολόγιο (έκθεση, κάτοψη, budget, στόχοι) ή ζητά τηλέφωνο για τον Δήμο· οι prospects ρωτούν από την αρχή **εύρος κόστους** και τι περιλαμβάνει (Gossip Nails) ([[2026-12-02-periptero-nikolaou-lead]], [[2026-12-01-gossip-nails-periptero-beauty-mec]]).
+- Inbound/leads περιπτέρων (ξανά 2026-12-08): μετά το πρώτο call η Μαρίνα στέλνει εταιρική παρουσίαση την ίδια μέρα (GreenFence ~2,5 ώρες μετά)· οι prospects απαντούν γενικά («Θα είμαστε σε επικοινωνία») χωρίς budget — το budget/τ.μ. δεν καταγράφεται σε email μετά το call ([[2026-12-08-mikra-triti]]).
 - Η XENIA «τρώει» το capacity: η Μαρίνα μετέθεσε το προσχέδιο Κριματόγλου λόγω της έκθεσης ([[2026-11-12-krimatoglou-horeca-2027-fotografies-update-2026-11-20]]).
 - Μοτίβο (ξανά 2026-11-27): η [[krimatoglou]] θέλει το σχέδιο πριν τη συνάντηση και κυνηγά την προθεσμία μέσω γραμματείας την ίδια μέρα ([[2026-11-12-krimatoglou-horeca-2027-fotografies-update-2026-11-27]]).
 - XENIA 2026 κόστος έναντι τιμής: προσφορά GROW 19.000 € · κατασκευή [[expopiece]] τελικά 9.170 € + ΦΠΑ ([[2026-10-23-antemisaris-xenia-periptero-protaseis-update-2026-11-03]], [[2026-11-25-expopiece-xenia-ypoloipo]]). 💭 Υπόθεση: μένουν και τα κόστη Expowork/Neon Arrow/AV — το καθαρό περιθώριο είναι ασαφές.

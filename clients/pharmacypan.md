@@ -5,7 +5,7 @@ aliases: [PharmacyPan, pharmacypan.gr, Φαρμακείο Πανόπουλος, 
 status: ενεργός
 health: 🟡
 health_updated: 2026-12-01
-updated: 2026-12-08
+updated: 2026-12-12
 ---
 # Φαρμακείο Πανόπουλος Αχαρνές (pharmacypan.gr)
 > Φαρμακείο στις Αχαρνές του [[paris-panopoulos]]· η GROW κρατά domain/email του pharmacypan.gr, γράφει άρθρα για το site και κάνει γυρίσματα.
@@ -16,35 +16,38 @@ updated: 2026-12-08
 - **Επαφές:** [[paris-panopoulos]] (φαρμακοποιός)· george@gandritsos.com στο «PharmacyPan review» της 2026-09-30, ρόλος ασαφής ([[2026-07-20_2026-11-03]]).
 - **Ομάδα GROW:** [[vassiliki-giannopoulou]] (επικοινωνία με πελάτη, review άρθρων)· ο Δήμος· [[marina-papanastasiou]] σε τιμολόγηση domain ([[2026-08-07-pharmacypan-phishing-spam]], [[2026-10-12-pharmacy-article-review-link]], [[2026-09-07-cretaforce-pharmacypan-domain-renewal]]).
 
-## Τρέχουσα κατάσταση (στις 2026-11-19)
-- **Ακουστικά — συμφωνητικά (2026-11-19 15:14):** η Βασιλική έστειλε στον [[paris-panopoulos]] 2 ιδιωτικά συμφωνητικά — **μηνιαίο performance** και **landing page** — για υπογραφή (όροι/ποσά μόνο στα PDF), μετά την αποδοχή της 2026-11-04 ([[2026-11-19-pharmacypan-idiotika-symfonitika-akoustika]], [[2026-11-04-pharmacypan-apodoxi-akoustika]]).
-- **Αναπάντητο:** ο Πάρης ρωτά από 2026-11-04 «πώς θα παρακολουθούμε τα mail που μαζεύονται»· η Βασιλική το ξαναπροώθησε στον Δήμο 2026-11-09 και 2026-11-18 — απάντηση Δήμου: δεν φαίνεται ([[2026-11-03-pharmacypan-prosfora-landing-ads-update-2026-11-19]]).
-- Οικονομικά: υπόλοιπο καρτέλας **1.674,00 €** στις 2026-11-04 (μετά το τιμολόγιο της εταιρικής παρουσίασης ακουστικών) ([[2026-11-04-pharmacypan-apodoxi-akoustika]]).
+## Τρέχουσα κατάσταση
+- Στις 2026-12-11: ο [[paris-panopoulos]] ρώτησε 2026-11-04 «πώς θα παρακολουθούμε τα mail που μαζεύονται» και περιμένει ακόμα (37 ημέρες). Απάντηση του Δήμου δεν φαίνεται, παρότι η Βασιλική το ξαναπροώθησε 2026-11-09 και 2026-11-18 ([[2026-11-03-pharmacypan-prosfora-landing-ads-update-2026-11-19]], [[2026-12-11]]).
+- **Ακουστικά:** τα 2 ιδιωτικά συμφωνητικά (μηνιαίο performance + landing page) στάλθηκαν 2026-11-19. Επιστροφή υπογεγραμμένων δεν φαίνεται ([[2026-11-19-pharmacypan-idiotika-symfonitika-akoustika]]).
+- Στις 2026-12-07 ο [[george-andritsos]] ρώτησε τη Βασιλική αν υπάρχει εκκρεμότητα για Divino/PharmacyPan. Απάντηση δεν φαίνεται ([[2026-12-07-mikra-deftera]]).
+- Asana: «Vicky event 22–23/12» ([[vassia-kataki]], εκπρόθεσμο από 2026-12-10) και «τύποι κολλαγόνου» ([[vasia-s]], από 2026-12-09) ([[asana-board]]).
+- Οικονομικά: υπόλοιπο καρτέλας **1.674,00 €** στις 2026-11-04 ([[2026-11-04-pharmacypan-apodoxi-akoustika]]).
 
 ## Ανοιχτά & επόμενα βήματα
+**Ανοιχτά**
+- [ ] **Απάντηση στον Πάρη: πώς βλέπει τα leads + έναρξη landing/Ads.** Πρώτα χρειάζεται εξήγηση του Δήμου στη Βασιλική για το τι ζητά ο Πάρης — Δήμος — ο Πάρης περιμένει από 2026-11-04 (37 ημέρες στις 2026-12-11), η Βασιλική από 2026-11-09, με υπενθύμιση 2026-11-18 ([[2026-11-04-pharmacypan-apodoxi-akoustika]], [[2026-11-03-pharmacypan-prosfora-landing-ads-update-2026-11-10]], [[2026-11-03-pharmacypan-prosfora-landing-ads-update-2026-11-19]], [[2026-12-11]])
 - [ ] Υπογραφή & επιστροφή 2 ιδιωτικών συμφωνητικών (performance μηνιαίο + landing page Ακουστικών) — [[paris-panopoulos]] — από 2026-11-19 ([[2026-11-19-pharmacypan-idiotika-symfonitika-akoustika]])
-- [ ] Εξήγηση στη Βασιλική τι ζητά ο Πάρης (απάντηση 4/11) — Δήμος — από 2026-11-09 ([[2026-11-03-pharmacypan-prosfora-landing-ads-update-2026-11-10]]) · νέα υπενθύμιση Βασιλικής 2026-11-18 ([[2026-11-03-pharmacypan-prosfora-landing-ads-update-2026-11-19]])
-- [ ] Απάντηση στον Πάρη: πώς βλέπει τα leads + έναρξη landing/Ads ([[2026-11-04-pharmacypan-apodoxi-akoustika]])
-- [ ] Feedback στο τρίπτυχο φυλλάδιο ακουστικών — [[paris-panopoulos]] — από 2026-11-02 ([[2026-11-02-pharmacypan-flyer-akoustika]]) · 💭 Υπόθεση: εγκρίθηκε, αφού τα εκτυπωτικά (3fold_A4print.pdf) στάλθηκαν 2026-11-03 ([[2026-11-03-pharmacypan-prosfora-landing-ads]])
-- [ ] Εξόφληση υπολοίπου (1.829,00 € στις 2026-10-27 → 1.674,00 € στις 2026-11-04) — Πανόπουλος ([[2026-10-27-accounting-timologia-kartelles]], [[2026-11-04-pharmacypan-apodoxi-akoustika]])
-- [x] Παρουσιάσεις για τον Πάρι (για υλικά/ραντεβού) — GROW — «επειγόντως» (2026-10-22) ([[2026-10-13-pharmacypan-arthra-elegxos]]) — ✓ εκτυπωτικά εταιρικής παρουσίασης στάλθηκαν 2026-11-03, τιμολογήθηκε 2026-11-04 ([[2026-11-03-pharmacypan-prosfora-landing-ads]], [[2026-11-04-pharmacypan-apodoxi-akoustika]])
-- [ ] 💭 Αλλαγή κωδικού του email που στάλθηκε σε απλό κείμενο στο thread (2026-09-29) — GROW ([[2026-10-20-pharmacypan-auto-emails]])
-**GROW**
-- [ ] «25/10 Παγκόσμια ημέρα κατά του καρκίνου του μαστού» tasks — [[vassia-kataki]] — έως 2026-10-22 ([[2026-10-21-asana-snapshot]])
-- [ ] «FAK Σπιτιού» — [[marianna-vourna]] — έως 2026-09-25 ⚠️ εκπρόθεσμο ([[2026-10-21-asana-snapshot]])
-- [ ] Site Pharmacy Pan — [[vassia-kataki]] — έως 2026-07-29 ⚠️ εκπρόθεσμο (task από 2025-01-09) ([[2026-10-21-asana-snapshot]])
-- [x] Ακουστικά: εταιρική παρουσίαση — [[vassiliki-giannopoulou]] — έως 2026-09-30 ([[2026-10-21-asana-snapshot]]) — ✓ εκτυπωτικά 2026-11-03 ([[2026-11-03-pharmacypan-prosfora-landing-ads]])
-- [ ] Ακουστικά: προσαρμογή σχεδιαστικού — [[vassiliki-giannopoulou]] / [[vassia-kataki]] (subtask) — έως 2026-10-12 / 2026-10-19 ⚠️ εκπρόθεσμο ([[2026-10-21-asana-snapshot]])
-- [ ] Ακουστικά: «μηνιαίο fee» — χωρίς ανάθεση — χωρίς due, χωρίς κίνηση από 2026-06-05 ([[2026-10-21-asana-snapshot]])
-- [ ] Review των άρθρων του pharmacypan.gr — [[vassiliki-giannopoulou]] — χωρίς ημερομηνία ([[2026-10-12-pharmacy-article-review-link]])
-- [ ] Τιμολόγηση ανανέωσης domain στον πελάτη («Τιμολόγιο Πανόπουλος») — [[vassiliki-giannopoulou]] / [[marina-papanastasiou]] — ασαφές αν έγινε ([[2026-09-07-cretaforce-pharmacypan-domain-renewal]])
-- [ ] Ενημέρωση πελάτη ότι το «Webmail Revalidation» είναι spam — [[vassiliki-giannopoulou]] — ασαφές αν έγινε ([[2026-08-07-pharmacypan-phishing-spam]])
+- [ ] Απάντηση στον Γιώργο Ανδρίτσο «υπάρχει εκκρεμότητα;» — Βασιλική — από 2026-12-07 ([[2026-12-07-mikra-deftera]])
+- [ ] Asana: «Vicky event 22–23/12» — [[vassia-kataki]] — ⚠️ εκπρόθεσμο από 2026-12-10 · «τύποι κολλαγόνου» — [[vasia-s]] — ⚠️ από 2026-12-09 ([[asana-board]])
+- [ ] Εξόφληση υπολοίπου (1.829,00 € στις 2026-10-27 → 1.674,00 € στις 2026-11-04) — Πανόπουλος (παλιό, από 2026-10-27) ([[2026-10-27-accounting-timologia-kartelles]], [[2026-11-04-pharmacypan-apodoxi-akoustika]])
+- [ ] Feedback στο τρίπτυχο φυλλάδιο ακουστικών — [[paris-panopoulos]] (παλιό, από 2026-11-02) ([[2026-11-02-pharmacypan-flyer-akoustika]]) · 💭 Υπόθεση: εγκρίθηκε, αφού τα εκτυπωτικά (3fold_A4print.pdf) στάλθηκαν 2026-11-03 ([[2026-11-03-pharmacypan-prosfora-landing-ads]])
+- [ ] 💭 Αλλαγή κωδικού του email που στάλθηκε σε απλό κείμενο στο thread (2026-09-29) — GROW (παλιό) ([[2026-10-20-pharmacypan-auto-emails]])
+
+**GROW (παλιά)**
+- [ ] Asana (snapshot 2026-10-21, παλιό): «25/10 Παγκόσμια ημέρα κατά του καρκίνου του μαστού» — [[vassia-kataki]] — έως 2026-10-22 · «FAK Σπιτιού» — [[marianna-vourna]] — ⚠️ από 2026-09-25 · Site Pharmacy Pan — [[vassia-kataki]] — ⚠️ από 2026-07-29 (task από 2025-01-09) · Ακουστικά: προσαρμογή σχεδιαστικού — [[vassiliki-giannopoulou]] / [[vassia-kataki]] — ⚠️ από 2026-10-12 / 2026-10-19 · Ακουστικά: «μηνιαίο fee» — χωρίς ανάθεση/due, χωρίς κίνηση από 2026-06-05 ([[2026-10-21-asana-snapshot]])
+- [ ] Review των άρθρων του pharmacypan.gr — [[vassiliki-giannopoulou]] — χωρίς ημερομηνία (παλιό, από 2026-10-12) ([[2026-10-12-pharmacy-article-review-link]])
+- [ ] Τιμολόγηση ανανέωσης domain στον πελάτη («Τιμολόγιο Πανόπουλος») — [[vassiliki-giannopoulou]] / [[marina-papanastasiou]] — ασαφές αν έγινε (παλιό, από 2026-09-07) ([[2026-09-07-cretaforce-pharmacypan-domain-renewal]])
+- [ ] Ενημέρωση πελάτη ότι το «Webmail Revalidation» είναι spam — [[vassiliki-giannopoulou]] — ασαφές αν έγινε (παλιό, από 2026-08-07) ([[2026-08-07-pharmacypan-phishing-spam]])
+
+**Κλεισμένα**
+- (κανένα νέο από 2026-11-12. Τα παλαιότερα κλεισμένα, δηλαδή τα εκτυπωτικά εταιρικής παρουσίασης/τρίπτυχου που στάλθηκαν 2026-11-03 και τιμολογήθηκαν 2026-11-04, υπάρχουν στο Χρονολόγιο)
 
 ## Αποφάσεις
 - 2026-08-07 — Το email «Webmail Revalidation» για το axarnes@pharmacypan.gr είναι phishing/spam· καμία ενέργεια ([[2026-08-07-pharmacypan-phishing-spam]]).
 
 ## Χρονολόγιο
-- **2026-12-07** — Γιώργος Γ. ρωτά Βασιλική αν υπάρχει εκκρεμότητα με PharmacyPan ([[2026-12-07-mikra-deftera]]).
+- 2026-12-07 → 2026-12-11 — Τα πρωινά briefs σημειώνουν κάθε μέρα ως ανοιχτή την ερώτηση του Πάρη για τα leads (33 → 37 ημέρες). Asana: «τύποι κολλαγόνου» (Βάσια Σ., λήξη 2026-12-09) και «Vicky event 22–23/12» (Βάσια Κ., λήξη 2026-12-10) εκπρόθεσμα ([[2026-12-07]], [[2026-12-11]], [[asana-board]]).
+- **2026-12-07** — 10:34 ο Γιώργος Ανδρίτσος (george@gandritsos.com) ρωτά τη Βασιλική αν υπάρχει εκκρεμότητα με Divino/PharmacyPan ([[2026-12-07-mikra-deftera]]).
 - 2026-11-19 — Η Βασιλική στέλνει στον Πάρη τα ιδιωτικά συμφωνητικά (performance + landing page) Ακουστικών για υπογραφή ([[2026-11-19-pharmacypan-idiotika-symfonitika-akoustika]]).
 - 2026-11-18 — Η Βασιλική ξαναστέλνει στον Δήμο την ερώτηση του Πάρη για την παρακολούθηση των leads ([[2026-11-03-pharmacypan-prosfora-landing-ads-update-2026-11-19]]).
 - 2026-11-09 — Η Βασιλική ρωτά τον Δήμο «τι εννοεί» ο Πάρης στην απάντηση της 4/11 ([[2026-11-03-pharmacypan-prosfora-landing-ads-update-2026-11-10]]).
@@ -79,3 +82,4 @@ updated: 2026-12-08
 - Όλη η επικοινωνία με τον Πάρη περνά από τη [[vassiliki-giannopoulou]]· όταν χρειάζεται απάντηση του Δήμου, εκείνη ξαναπροωθεί το ίδιο email χωρίς σχόλιο (2026-11-04, 11-09, 11-18) — ο Πάρης περιμένει από 2026-11-04, η Βασιλική από 2026-11-09 ([[2026-11-03-pharmacypan-prosfora-landing-ads-update-2026-11-19]], [[2026-11-04-pharmacypan-apodoxi-akoustika]]).
 - Ο Πάρης αποφασίζει γρήγορα και γραπτά («Συμφωνώ εδώ οπότε προχωράμε»), αλλά θέλει να καταλαβαίνει πώς θα βλέπει τα αποτελέσματα/leads ([[2026-11-04-pharmacypan-apodoxi-akoustika]]).
 - ⚠️ Αντίφαση: το υπόλοιπο της καρτέλας **έπεσε** από 1.829,00 € (2026-10-27) σε 1.674,00 € (2026-11-04) παρότι στο μεταξύ μπήκε νέο τιμολόγιο (εταιρική παρουσίαση)· πληρωμή στο μεσοδιάστημα δεν φαίνεται στις πηγές — ρώτα τον Δήμο/λογιστήριο ([[2026-10-27-accounting-timologia-kartelles]], [[2026-11-04-pharmacypan-apodoxi-akoustika]]).
+- **Ο Πάρης περιμένει 37 ημέρες** (2026-11-04 → 2026-12-11) απάντηση για τη μέτρηση των leads, και η αποδεκτή δουλειά (landing + Google Ads ακουστικών) δεν φαίνεται να ξεκίνησε. Το εμπόδιο είναι η απάντηση του Δήμου προς τη Βασιλική, όχι ο πελάτης ([[2026-11-03-pharmacypan-prosfora-landing-ads-update-2026-11-19]], [[2026-12-11]]).

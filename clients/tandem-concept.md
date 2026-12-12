@@ -5,7 +5,7 @@ aliases: [TANDEM, Tandem, TANDEM CONCEPT Ι.Κ.Ε., Tandem Boutique, tandemconce
 status: ενεργός
 health: 🟢
 health_updated: 2026-12-01
-updated: 2026-12-11
+updated: 2026-12-12
 ---
 # Tandem Concept
 > Μπουτίκ στο Κολωνάκι (Vanessa Wu, Christian Villa, SU κ.ά.) των [[caroline-hafouri]] και [[george-chalhoub]]. Η GROW στήνει το WooCommerce e-shop tandemconcept.gr με όλες τις διασυνδέσεις (Viva, Epsilon, BIZ Courier, BOX NOW) και ετοιμάζει video content με τους ιδρυτές.
@@ -22,106 +22,81 @@ updated: 2026-12-11
 - **Ομάδα GROW:** ο Δήμος (integrations, Epsilon, προϊόντα, κύρια επικοινωνία)· [[despina-velissariou]] και [[vassia-kataki]] (review design/περιεχομένου με τον developer) ([[2026-10-08-tandem-review-eshop-developer]])· η [[despina-velissariou]] έχει και τον οδηγό της συνέντευξης ([[2026-10-19-tandem-interview-questions]])· [[vassiliki-giannopoulou]] σε cc ([[2026-10-08-tandem-review-eshop-developer]]).
 
 ## Τρέχουσα κατάσταση
-- Στις 2026-12-04: call «Tandem x Grow» 15:30 και αποστολή **Tandem 90 Day Strategy 2027** (PDF, από pptx της Δέσποινας) σε George & Caroline — αποτέλεσμα call και του meeting 2026-12-03 15:00: ασαφές ([[2026-12-04-tandem-plan]], [[2026-12-03-tandem-90-day-strategy]], [[2026-12-03_2026-12-10]]).
-- **3PL/BIZ:** Vanessa Wu 48 ζεύγη = booking 810028142 (επιβεβαίωση BIZ 2026-12-02)· τα 6 κουτιά είναι στο Κολωνάκι, status «Missing» στο WooCommerce. Η Tandem αλλάζει ροή (παραλαβή στο κατάστημα → έλεγχος → BIZ) και ζητά συγχρονισμό WooCommerce/Epsilon/3PL. BIZ 2026-12-03: το PL κατεβαίνει από BIZ LiNK Supplies στο booking· θέλει screenshots των προβλημάτων ([[2026-12-02-tandem-biz-booking-810028142]], [[2026-12-02-tandem-biz-booking-810028142-update-2026-12-04]]).
-- ✓ Epsilon: Vanessa Wu W26 (2026-11-27) και Maison Perenne W26 (2026-11-28, μόνο Κολωνάκι) — επιβεβαίωσε η Caroline ([[2026-11-20-tandem-vanessa-wu-winter-2026-update-2026-11-30]], [[2026-11-28-tandem-maison-perenne-epsilon]]).
-- **Opening:** στο GROW Agency Calendar **2026-12-08 19:00** (σταθερά 2026-12-01 → 12-04)· επιλογή catering/photo-video: ασαφές ([[2026-12-04_2026-12-11]], [[2026-11-26-tandem-opening-quotations]]). ⚠️ Αντίφαση: emails 2026-11-23/24 έλεγαν opening 2026-12-01 19:00 — ποια ισχύει; ([[2026-11-24-tandem-opening-invitation]], [[2026-12-01_2026-12-08]])
-- Site: ανοιχτά 3 σχόλια Caroline (2026-11-27) + 4 τελευταίες διορθώσεις (2026-11-19)· BOX NOW / BIZ LiNK auto-sync ακόμα ανοιχτά ([[2026-11-20-tandem-vanessa-wu-winter-2026-update-2026-11-30]], [[2026-11-19-tandem-last-corrections-website]]).
+Στις 2026-12-11: ο George έστειλε αποδεικτικό πληρωμής τιμολογίου GROW (ποσό ασαφές) και ευχαρίστησε τη Σοφία για την επίσκεψη της Τρίτης 2026-12-08, ημέρα του «Tandem opening» 19:00 στο GROW Agency Calendar ([[2026-12-11-mikra-paraskevi]], [[2026-12-07_2026-12-14]]).
+- **Ads:** Meta live από 2026-12-07 (website visits + add-to-cart)· Google Shopping μέσω CSS περιμένει verification Google· budget Δεκεμβρίου **500 €** (Meta+Google, απόφαση Caroline)· apparel μόνο ως «available exclusively at the Tandem boutique in Kolonaki» ([[2026-12-07-tandem-ads-budget-apparel]], [[2026-12-05-tandem-campaign-feedback-update-2026-12-08]]).
+- **3PL:** τα 48 κουτιά Vanessa Wu (booking 810028142) παραδόθηκαν στη BIZ αλλά φαίνονται «missing» στο WooCommerce — «Please check and update us» (George 2026-12-08), αναπάντητο ως 2026-12-11 ([[2026-12-08-mikra-triti]]).
+- **Αναπάντητα στον George από 2026-12-05:** personas, κοινότητα Κυπρίων, Influencer Mom, apparel σε AI model ([[2026-12-05-tandem-campaign-feedback]]).
+- **Site:** ανοιχτά 3 σχόλια Caroline (2026-11-27) + 4 διορθώσεις (2026-11-19)· BOX NOW / BIZ LiNK auto-sync ακόμα ανοιχτά ([[2026-11-20-tandem-vanessa-wu-winter-2026-update-2026-11-30]], [[2026-11-19-tandem-last-corrections-website]]).
 
 ## Ανοιχτά & επόμενα βήματα
-- [ ] Έλεγχος sync BIZ ↔ WooCommerce για τα 48 κουτιά Vanessa Wu — Δήμος ([[2026-12-08-mikra-triti]])
-- [ ] Brief για opening 8/12 (attendees, catering, φωτογράφος) — Δήμος/Δέσποινα — **2026-12-07** ([[2026-12-05-tandem-campaign-feedback]])
-- [ ] Απάντηση George: (✓ 7/12 έναρξη Meta + apparel μόνο για κατάστημα) — μένουν personas, Κύπριοι, Influencer Mom, apparel σε AI model — Δήμος — ASAP ([[2026-12-05-tandem-campaign-feedback]])
-- [ ] Apparel υλικό για ads (links/κωδικοί προϊόντων, όχι screenshots) — Tandem· στάλθηκαν lookbook Whyci + boutique video 7/12 → GROW να τα αξιολογήσει ([[2026-12-07-tandem-ads-budget-apparel]])
-- [ ] Google Shopping launch μετά το verification· split budget **500 € Δεκ.** (Meta+Google) — Δήμος ([[2026-12-07-tandem-ads-budget-apparel]])
-**Τρέχοντα (στις 2026-12-04)**
+**Ανοιχτά — τρέχουσα εβδομάδα**
+- [ ] Απάντηση στον George για τα 48 κουτιά Vanessa Wu «missing» στο WooCommerce (έλεγχος sync BIZ ↔ WooCommerce) — Δήμος — από 2026-12-08 ([[2026-12-08-mikra-triti]])
+- [ ] Απάντηση George: personas, κοινότητα Κυπρίων, Influencer Mom, apparel των brands σε AI model — Δήμος — «ASAP», από 2026-12-05 (✓ 2026-12-07 απαντήθηκαν έναρξη Meta + apparel μόνο για το κατάστημα) ([[2026-12-05-tandem-campaign-feedback]], [[2026-12-05-tandem-campaign-feedback-update-2026-12-08]])
+- [ ] Apparel υλικό για ads: η Tandem να στείλει links lookbooks + κωδικούς/ονόματα προϊόντων (όχι screenshots)· ήρθαν lookbook Whyci (screenshots) και boutique video «tandem-reel 2.MP4» 2026-12-07 → GROW να τα αξιολογήσει ([[2026-12-07-tandem-ads-budget-apparel]])
+- [ ] Google Shopping launch μετά το verification, μέσα στο budget 500 € Δεκ. (Meta+Google) — Δήμος ([[2026-12-07-tandem-ads-budget-apparel]])
+- [ ] Pop-up −10% στην πρώτη αγορά (πρόταση Caroline): «not for now as a pop up we will check how to put it» — Δήμος — από 2026-12-07 ([[2026-12-07-tandem-ads-budget-apparel]])
+- [ ] Asana: Opening reel — [[vassia-kataki]] — λήξη 2026-12-11· «Tandem» και «Tandem story» — Βάσια Κ. — εκπρόθεσμα από 2026-12-07· George video Tandem — [[fotini]] — εκπρόθεσμο από 2026-11-20· Photos change — Δήμος — εκπρόθεσμο από 2026-11-27 ([[asana-board]])
 - [ ] Screenshots/βίντεο προβλημάτων plugin BIZ → BIZ support — Δήμος — από 2026-12-03 ([[2026-12-02-tandem-biz-booking-810028142-update-2026-12-04]])
-- [ ] Νέα ροή παραλαβών (κατάστημα → έλεγχος → BIZ) συγχρονισμένη με WooCommerce/Epsilon/3PL — Δήμος + George — συζήτηση στα calls 2026-12-03/04, αποτέλεσμα ασαφές ([[2026-12-02-tandem-biz-booking-810028142]], [[2026-12-04-tandem-plan]])
-- [ ] Ετικέτες 6 κουτιών Κολωνάκι με booking 810028142 + αποστολή στη BIZ + screenshot «Missing» — Caroline ([[2026-12-02-tandem-biz-booking-810028142]])
-- [ ] Feedback George/Caroline στο Tandem 90 Day Strategy 2027 — Tandem — από 2026-12-04 ([[2026-12-04-tandem-plan]])
+- [ ] Νέα ροή παραλαβών (κατάστημα → έλεγχος → BIZ) συγχρονισμένη με WooCommerce/Epsilon/3PL — Δήμος + George — συζητήθηκε στα calls 2026-12-03/04, αποτέλεσμα ασαφές ([[2026-12-02-tandem-biz-booking-810028142]], [[2026-12-04-tandem-plan]])
+- [ ] Feedback George/Caroline στο Tandem 90 Day Strategy 2027 — Tandem — από 2026-12-04· στις 2026-12-05 ο George έδωσε feedback/επιλογή μόνο για τα December creatives ([[2026-12-04-tandem-plan]], [[2026-12-05-tandem-campaign-feedback]])
 - [ ] Site (Caroline 2026-11-27): πραγματικές φωτογραφίες καταστήματος στο «Our Philosophy» (στάλθηκαν στη Δέσποινα) · μεγαλύτερο apparel carousel · header (μόνο στο laptop της) — Δήμος/[[despina-velissariou]] ([[2026-11-20-tandem-vanessa-wu-winter-2026-update-2026-11-30]])
+- [ ] Τελευταίες διορθώσεις e-shop (2026-11-19): φίλτρο μείωσης κειμένου, εικονίδιο γλώσσας στο header, αντικατάσταση AI φωτογραφιών με του φωτογράφου (link από [[despina-velissariou]]), μεγαλύτερο apparel carousel — Δήμος/Δέσποινα — ήταν για την εβδομάδα 2026-11-23 ([[2026-11-19-tandem-last-corrections-website]])
+- [ ] Επιβεβαίωση BIZ ότι τα Christian Villa FW 2026 (booking 810027890, 3 κιβώτια) είναι στο stock — BIZ — έπρεπε έως 2026-11-25· υπενθύμιση Δήμου 2026-11-26 ([[2026-11-16-tandem-biz-packing-list-update-2026-11-27]], [[2026-11-19-tandem-easybiz-booking]], [[2026-11-19-tandem-cv-bags-biz-product]])
+- [ ] Ημερομηνίες για το Rooftop Edit (5/12, 12/12, 19/12, 26/12) — Tandem — απάντηση δεν φαίνεται ([[2026-11-24-tandem-rooftop-edit-popup-hilton]])
+- [ ] Αποθήκευση PDF packing list σε κάθε inbound booking μέσω BIZ LiNK (ή τοπικός φάκελος στο WooCommerce) — Δήμος — από 2026-11-19· η BIZ (2026-12-02/03): το plugin δεν το αποθηκεύει, κατέβασμα χειροκίνητα από BIZ LiNK Supplies· για νέους κωδικούς νέο booking ([[2026-11-16-tandem-biz-packing-list-update-2026-11-20]], [[2026-12-02-tandem-biz-booking-810028142]], [[2026-12-02-tandem-biz-booking-810028142-update-2026-12-04]])
 
-**Κλεισμένα αυτή την εβδομάδα**
-- [x] ✓ 2026-12-04 Review Tandem 90 Day Strategy 2027 (pptx Δέσποινας) → στάλθηκε ως PDF σε George/Caroline — Δήμος ([[2026-12-03-tandem-90-day-strategy]], [[2026-12-04-tandem-plan]])
-- [x] ✓ 2026-12-03 09:29 Απάντηση BIZ: email μόνο αν το BIZ Packing List δεν είναι συνημμένο στο inbound· το PL κατεβαίνει από BIZ LiNK Supplies τη στιγμή του booking ([[2026-12-02-tandem-biz-booking-810028142-update-2026-12-04]], [[2026-12-02-tandem-biz-booking-810028142]])
-- [x] ✓ 2026-12-02 booking 810028142 επιβεβαιώθηκε από BIZ — **BIZ: επίσημο packing list + slot παράδοσης για τα 48 ζεύγη Vanessa Wu (inbound «Submitted» 27/11, PDF δεν κατέβηκε)** — Aliki (BIZ) — ο Δήμος ρώτησε 2026-11-28· η Caroline περιμένει «if we're good to deliver» ([[2026-11-28-tandem-biz-packing-list-vanessa-wu]], [[2026-11-20-tandem-vanessa-wu-winter-2026-update-2026-11-30]], [[2026-12-02-tandem-biz-booking-810028142]])
-- [x] ✓ 2026-11-28 Maison Perenne W26 στο Epsilon (Κολωνάκι) — Caroline «checked and correct» ([[2026-11-28-tandem-maison-perenne-epsilon]])
-
-**Τρέχοντα (στις 2026-11-27)**
-- [x] ✓ Epsilon stock νέα λίστα (Κολωνάκι) + WooCommerce import Vanessa Wu W26 — Δήμος — «Everything ready» 2026-11-27 10:44, η Caroline επιβεβαίωσε «all is correct» ([[2026-11-20-tandem-vanessa-wu-winter-2026-update-2026-11-30]]) ([[2026-11-20-tandem-vanessa-wu-winter-2026-update-2026-11-27]], [[2026-11-23-tandem-epsilon-kolonaki-excel]], [[2026-11-20-tandem-vanessa-wu-winter-2026]])
-- [ ] Επιβεβαίωση BIZ ότι τα Christian Villa FW 2026 (booking 810027890, 3 κιβώτια) είναι στο stock και διαθέσιμα — BIZ — ολοκλήρωση έπρεπε έως 2026-11-25· υπενθύμιση Δήμου με email 2026-11-26 (το τηλέφωνο που ζήτησε η Caroline 2026-11-19 δεν φάνηκε) ([[2026-11-16-tandem-biz-packing-list-update-2026-11-27]], [[2026-11-19-tandem-easybiz-booking]], [[2026-11-19-tandem-cv-bags-biz-product]])
-- [ ] Επιλογή catering/photo-video/μπαλονιών για το opening (2026-12-01 κατά τα emails· 2026-12-08 κατά το ημερολόγιο) — Tandem — επιλογή δεν φαίνεται ως 2026-12-04 ([[2026-11-26-tandem-opening-quotations]], [[2026-12-04_2026-12-11]])
-- [ ] Έγκριση προσκλήσεων opening — Caroline/George ([[2026-11-24-tandem-opening-invitation]])
-- [ ] Ημερομηνίες για το Rooftop Edit (5/12, 12/12, 19/12, 26/12) — Tandem ([[2026-11-24-tandem-rooftop-edit-popup-hilton]])
-- [x] ✓ 2026-11-24 **Προσκλήσεις opening** (2 εκδοχές) — Δέσποινα/Βάσια Κ. (Asana) ([[2026-11-24-tandem-opening-invitation]])
-- [x] ✓ 2026-11-24 (Asana: social media links 16:20, Linktree 16:29, photo change 17:06) **Social icons site + photo change + Linktree** — Δήμος ([[2026-11-23-tandem-official-opening-event]])
-- [x] ✓ 2026-11-20 Εξόφληση υπολοίπου Fun Promotion 406,72 € + παράδοση hangers/τσαντών στο Κολωνάκι (ποιος πλήρωσε: ασαφές) — Δέσποινα ([[2026-11-20-fun-promotion-exoflisi-tandem]])
-- [ ] Τελευταίες διορθώσεις e-shop: φίλτρο μείωσης κειμένου, εικονίδιο γλώσσας στο header, αντικατάσταση AI φωτογραφιών με του φωτογράφου (link από [[despina-velissariou]]), μεγαλύτερο apparel carousel — Δήμος/Δέσποινα — εβδομάδα 2026-11-23 ([[2026-11-19-tandem-last-corrections-website]])
-- [ ] Αποθήκευση PDF packing list σε κάθε μελλοντικό inbound booking μέσω BIZ LiNK (ή τοπικός φάκελος στο WooCommerce) — Δήμος — από 2026-11-19· η BIZ (2026-12-02/03): το plugin δεν το αποθηκεύει, κατέβασμα χειροκίνητα από BIZ LiNK Supplies· για νέους κωδικούς νέο booking ([[2026-11-16-tandem-biz-packing-list-update-2026-11-20]], [[2026-12-02-tandem-biz-booking-810028142]], [[2026-12-02-tandem-biz-booking-810028142-update-2026-12-04]])
-- [x] ✗ η BIZ απάντησε 2026-11-19 ότι **δεν μπορεί** να το ξαναβγάλει· εντόπισε το booking 810027890 ([[2026-11-16-tandem-biz-packing-list-update-2026-11-20]]) — Επανέκδοση/αποστολή BIZ packing list από το booking της 2026-10-21 (3 κιβώτια Christian Villa FW 2026) — BIZ — από 2026-11-18 ([[2026-11-16-tandem-biz-packing-list-update-2026-11-19]])
-- [x] ✓ ο Δήμος απάντησε 2026-11-18 23:53 ([[2026-11-16-tandem-biz-packing-list-update-2026-11-19]]) — **Packing list για τα 3 κιβώτια Christian Villa** → BIZ (inbound) — Δήμος — από 2026-11-16 (αίτημα BIZ 2026-11-13) ([[2026-11-16-tandem-biz-packing-list]])
-- [ ] Απάντηση στη BIZ: επιβεβαίωση status «Processing» για fulfillment + νέα test παραγγελία για έλεγχο automatic order sync — Δήμος — από 2026-11-05, follow-up BIZ 2026-11-12 ([[2026-10-12-bizcourier-bizlink-fix-boxnow-update-2026-11-13]])
-- [ ] Επιστροφή test αποστολής SWS49373664 — BIZ — η Caroline ενέκρινε 2026-11-02 αλλά το email πήγε στον Δήμο· να επιβεβαιωθεί ότι το έλαβε η BIZ — Δήμος/Caroline ([[2026-11-02-tandem-bizcourier-cancel-test-order]])
-- [ ] Παράδοση/παραλαβή price tags & αυτοκόλλητων Print Kong + εξόφληση 385 € μετρητά — [[despina-velissariou]] — από 2026-11-02 ([[2026-10-20-tandem-price-tags-print-kong-update-2026-11-03]])
-- [ ] Πλάνο pre-Christmas καμπάνιας social + απάντηση για Q&A και test purchase — Δήμος/[[despina-velissariou]] — ζητήθηκε 2026-10-30 ([[2026-10-30-tandem-marketing-plan]])
-- [ ] Epsilon Su Apparel: ποσότητα 2 σε Blouse S047 Chili, Blouse S600 chocolate, Cardigan S031 Moka, Skirt S99 Nero + πρόθεμα brand («SU-…») στα scan codes — Δήμος — από 2026-10-28· 2026-10-29 ο Δήμος δεσμεύτηκε γραπτώς ότι θα γίνει (χωρίς ημερομηνία) ([[2026-10-27-tandem-su-apparel-epsilon-update-2026-10-30]])
-- [ ] Απάντηση στον George για το BOX NOW test — Δήμος — ρωτήθηκε ξανά 2026-10-28· ακόμα αναπάντητο στην απάντηση της 2026-10-29 ([[2026-10-27-tandem-su-apparel-epsilon-update-2026-10-30]])
-- [ ] Portfolio φωτογράφου (Andrew Chrmds) που προώθησε ο George — τι ζητείται: ασαφές ([[2026-10-28-tandem-portfolio-fotografou]])
-- [x] ✓ Εικόνες APPAREL (pptx) στην αρχή + διαγραφή 4 εικόνων — Δήμος — από 2026-10-21, ✓ 2026-10-23 ([[2026-10-21-tandem-pictures-apparel]], [[2026-10-21-tandem-pictures-apparel-update-2026-10-23]])
-- [x] Πληρωμή τιμολογίου #1295 (1.953,00 €) — Tandem — αποδεικτικό 2026-10-26· επιβεβαίωση είσπραξης από λογιστήριο εκκρεμεί ([[2026-10-23-tandem-timologio-brand-identity-update-2026-10-27]])
-- [x] Πληρωμή τιμολογίου #1285 (website τελική + fee β' μισού Οκτωβρίου) — Tandem — αποδεικτικό 2026-10-26 ([[2026-10-15-tandem-timologio-1285-pliromi]])
-- [ ] Αφαίρεση «TANDEM BOUTIQUE» από τα μελλοντικά τιμολόγια (επωνυμία μόνο TANDEM CONCEPT IKE) — λογιστήριο GROW ([[sofia-konstantopoulou]]) — από 2026-10-26 ([[2026-10-15-tandem-timologio-1285-pliromi]])
-- [ ] Στήσιμο Google Ads (brand keywords + ανταγωνιστές: Matchbox, Shoebox, Ginestra, Petridis studio, Free shop, Vestiaire, Mirina Tsantilis, Colori&Co) και META Ads 150 €/μήνα — GROW ([[despina-velissariou]] 💭) — εγκρίθηκε 2026-10-26 ([[2026-10-14-tandem-social-ads-strategy]])
-- [ ] Founder-led content με τους ιδρυτές — GROW/Tandem — χωρίς ημερομηνία ([[2026-10-14-tandem-social-ads-strategy]])
-**Υποσχέσεις του Δήμου**
-- [x] Πέρασμα Su Apparel FW 2026 στο Epsilon — Δήμος — ✓ 2026-10-28 00:59 ([[2026-10-27-tandem-su-apparel-epsilon]])
-- [x] Creative αλλαγές στο site από τη συνάντηση της 2026-10-13 — Δήμος — εβδομάδα 2026-10-19 ([[2026-10-16-tandem-eshop-bags-epsilon]])· στο Asana «αλλαγές Tandem» (Δήμος) ✓ 2026-10-20 ([[2026-10-21-asana-snapshot]]) — 💭 Υπόθεση: πρόκειται για τις ίδιες αλλαγές.
-- [ ] «Check plugin & solutions» — Δήμος (ανάθεση από Δέσποινα 2026-08-06) — ⚠️ εκπρόθεσμο από 2026-08-07 ([[2026-10-21-asana-snapshot]])
-- [ ] Υπόλοιπα final amendments: επιλογή γλωσσών, customer service, terms & policy, διαγραφή σημείου στο κείμενο Christian Villa, Gift option, βίντεο Christian Villa, νέες φωτογραφίες drone — Δήμος/GROW — χωρίς ημερομηνία ([[2026-10-17-tandem-website-final-amendments]])
-- [ ] Speed optimization — Δήμος — τελευταίο, αφού παραδοθούν όλες οι αλλαγές ([[2026-10-12-tandem-eshop-final-notes]])
-- [ ] Training στην Tandem για τη διαχείριση του site — Δήμος — ημερομηνία ασαφής ([[2026-10-10-tandem-website-user-guide]])
-- [ ] Έλεγχος μετά την αναβάθμιση BIZ LiNK 1.3.2 (Add Supply/booking) — Δήμος — το υποσχέθηκε 2026-10-26 18:24 ([[2026-10-12-bizcourier-bizlink-fix-boxnow-update-2026-10-27]])
-- [ ] Ρύθμιση BOX NOW στο WooCommerce: Sender Profile με το ίδιο sender CRM και service code 167, βήματα του οδηγού της BIZ — Δήμος — οι οδηγίες ήρθαν 2026-10-26 20:37 ([[2026-10-12-bizcourier-bizlink-fix-boxnow-update-2026-10-27]])
-- [ ] Ενημέρωση George/Caroline ότι το BOX NOW είναι live, μετά τη ρύθμιση — Δήμος — ο George ρώτησε 2026-10-26 ([[2026-10-26-tandem-inquiry-links-3pl]])
-- [ ] Audit όλων των links του site για νέα σφάλματα (μεταφράσεις) — Δήμος — από 2026-10-26 ([[2026-10-26-tandem-inquiry-links-3pl]])
-- [x] Διόρθωση ελληνικών links brands Christian Villa / Vanessa Wu — Δήμος — ✓ 2026-10-26 ([[2026-10-26-tandem-inquiry-links-3pl]])
+**Ανοιχτά — παλιά (>30 ημέρες, χωρίς νέα πηγή)**
+- [ ] Απάντηση στη BIZ: επιβεβαίωση status «Processing» για fulfillment + νέα test παραγγελία για automatic order sync — Δήμος — follow-up BIZ 2026-11-12 (παλιό, από 2026-11-05) ([[2026-10-12-bizcourier-bizlink-fix-boxnow-update-2026-11-13]])
+- [ ] Επιστροφή test αποστολής SWS49373664 — η Caroline ενέκρινε 2026-11-02 αλλά το email πήγε στον Δήμο· να επιβεβαιωθεί ότι το έλαβε η BIZ — Δήμος/Caroline (παλιό, από 2026-11-02) ([[2026-11-02-tandem-bizcourier-cancel-test-order]])
+- [ ] Παράδοση/παραλαβή price tags & αυτοκόλλητων Print Kong + εξόφληση 385 € μετρητά — [[despina-velissariou]] (παλιό, από 2026-11-02) ([[2026-10-20-tandem-price-tags-print-kong-update-2026-11-03]])
+- [ ] Πλάνο pre-Christmas καμπάνιας social + απάντηση για Q&A και test purchase — Δήμος/[[despina-velissariou]] (παλιό, από 2026-10-30) ([[2026-10-30-tandem-marketing-plan]]) — 💭 Υπόθεση: το πλάνο καλύφθηκε από το 90 Day Strategy και τα December creatives (2026-12-04/05)
+- [ ] Epsilon Su Apparel: ποσότητα 2 σε Blouse S047 Chili, Blouse S600 chocolate, Cardigan S031 Moka, Skirt S99 Nero + πρόθεμα «SU-…» στα scan codes — Δήμος — δέσμευση γραπτώς 2026-10-29 χωρίς ημερομηνία (παλιό, από 2026-10-28) ([[2026-10-27-tandem-su-apparel-epsilon-update-2026-10-30]])
+- [ ] Απάντηση στον George για το BOX NOW test — Δήμος (παλιό, από 2026-10-28) ([[2026-10-27-tandem-su-apparel-epsilon-update-2026-10-30]])
+- [ ] Portfolio φωτογράφου (Andrew Chrmds) που προώθησε ο George — τι ζητείται: ασαφές (παλιό, από 2026-10-28) ([[2026-10-28-tandem-portfolio-fotografou]])
+- [ ] Αφαίρεση «TANDEM BOUTIQUE» από τα μελλοντικά τιμολόγια (μόνο TANDEM CONCEPT IKE) — λογιστήριο GROW ([[sofia-konstantopoulou]]) (παλιό, από 2026-10-26) ([[2026-10-15-tandem-timologio-1285-pliromi]])
+- [ ] Στήσιμο Google Ads (brand keywords + ανταγωνιστές: Matchbox, Shoebox, Ginestra, Petridis studio, Free shop, Vestiaire, Mirina Tsantilis, Colori&Co) — GROW — εγκρίθηκε 2026-10-26· στις 2026-12-07 περιμένει verification Google (το Meta σκέλος ✓ 2026-12-07) ([[2026-10-14-tandem-social-ads-strategy]], [[2026-12-07-tandem-ads-budget-apparel]])
+- [ ] Founder-led content με τους ιδρυτές — GROW/Tandem — χωρίς ημερομηνία (παλιό, από 2026-10-14) ([[2026-10-14-tandem-social-ads-strategy]])
+- [ ] «Check plugin & solutions» — Δήμος (ανάθεση Δέσποινας 2026-08-06) — ⚠️ εκπρόθεσμο (παλιό, από 2026-08-07) ([[2026-10-21-asana-snapshot]])
+- [ ] Υπόλοιπα final amendments: επιλογή γλωσσών, customer service, terms & policy, διαγραφή σημείου στο κείμενο Christian Villa, Gift option, βίντεο Christian Villa, νέες φωτογραφίες drone — Δήμος/GROW (παλιό, από 2026-10-17) ([[2026-10-17-tandem-website-final-amendments]])
+- [ ] Speed optimization — Δήμος — τελευταίο, αφού παραδοθούν όλες οι αλλαγές (παλιό, από 2026-10-12) ([[2026-10-12-tandem-eshop-final-notes]])
+- [ ] Training στην Tandem για τη διαχείριση του site — Δήμος — ημερομηνία ασαφής (παλιό, από 2026-10-10) ([[2026-10-10-tandem-website-user-guide]])
+- [ ] Έλεγχος μετά την αναβάθμιση BIZ LiNK 1.3.2 (Add Supply/booking) — Δήμος — υπόσχεση 2026-10-26 18:24 (παλιό) ([[2026-10-12-bizcourier-bizlink-fix-boxnow-update-2026-10-27]])
+- [ ] Ρύθμιση BOX NOW στο WooCommerce: Sender Profile με το ίδιο sender CRM και service code 167, βήματα οδηγού BIZ — Δήμος (παλιό, από 2026-10-26) ([[2026-10-12-bizcourier-bizlink-fix-boxnow-update-2026-10-27]])
+- [ ] Ενημέρωση George/Caroline ότι το BOX NOW είναι live, μετά τη ρύθμιση — Δήμος (παλιό, από 2026-10-26) ([[2026-10-26-tandem-inquiry-links-3pl]])
+- [ ] Audit όλων των links του site για νέα σφάλματα (μεταφράσεις) — Δήμος (παλιό, από 2026-10-26) ([[2026-10-26-tandem-inquiry-links-3pl]])
 - [ ] Αποστολή κώδικα ή ανωνυμοποιημένων logs στη BIZ, αν τα ζητήσει — Δήμος — κατ' απαίτηση ([[2026-10-12-bizcourier-bizlink-fix-boxnow]])
-- [ ] Νομικά κείμενα (Terms of Service, Cancellation Policy κ.λπ.) — GROW — μόλις κλείσουν τα νομικά (ανοιχτό στις 2026-10-08) ([[2026-10-08-tandem-review-eshop-developer]])· στο Asana «Terms of Service etc.» — [[despina-velissariou]] — ⚠️ εκπρόθεσμο από 2026-10-12· η Δέσποινα έγραψε στον Δήμο 2026-10-01 «στα στέλνω και σε mail» και 2026-10-19 έκανε tag τη [[laurine-erasmus]] ([[2026-10-21-asana-snapshot]])
+- [ ] Νομικά κείμενα (Terms of Service, Cancellation Policy κ.λπ.) — GROW — στο Asana «Terms of Service etc.» — [[despina-velissariou]] — ⚠️ εκπρόθεσμο από 2026-10-12· η Δέσποινα έγραψε 2026-10-01 «στα στέλνω και σε mail» και 2026-10-19 έκανε tag τη [[laurine-erasmus]] (παλιό) ([[2026-10-08-tandem-review-eshop-developer]], [[2026-10-21-asana-snapshot]])
+- [ ] Asana (στις 2026-10-21): «▪️ Tandem e-shop creative» — [[vassia-kataki]] — εκπρόθεσμο από 2026-10-19 · «tandem review» — Vassia — από 2026-09-07 · Tote bags — Δέσποινα — από 2026-09-25 · Brand Video — Vassia — έως 2026-10-21 — κατάσταση σήμερα ασαφής (εκτός παραθύρου 30 ημ. του [[asana-board]]) (παλιό) ([[2026-10-21-asana-snapshot]])
+- [ ] Ευθυγράμμιση ποσοτήτων e-shop με το απόθεμα της αποθήκης Biz Courier — GROW — κατάσταση ασαφής (παλιό, από 2026-09-24) ([[2026-09-24-tandem-eshop-quantities]])
+- [ ] Έλεγχος των Su Apparel FW 2026 στο Epsilon — Caroline (παλιό, από 2026-10-28) ([[2026-10-27-tandem-su-apparel-epsilon]])
+- [ ] Feedback για τη γραμματοσειρά (η GROW προτείνει στοχευμένες αλλαγές αντί για γενική μείωση) — Caroline (παλιό, από 2026-10-17) ([[2026-10-17-tandem-website-final-amendments]])
+- [ ] Επιβεβαίωση χρωμάτων 6651/6602, βάρος του 6661 (κενό), έλεγχος ονομάτων προϊόντων, «please check» στις διορθώσεις της 2026-10-16 — Caroline (παλιό) ([[2026-10-16-tandem-eshop-bags-epsilon]])
+- [ ] Gift Card: πώς θα στηθεί — [[george-andritsos]] (παλιό, από 2026-10-08) ([[2026-10-08-tandem-review-eshop-developer]])
+- [ ] Επιβεβαίωση warehouse «BIZ GR Koropi», BIZ LiNK FF 1.3.0, και αν μένει ενεργό το compatibility layer της GROW — ασαφές (παλιό) ([[2026-10-12-bizcourier-woocommerce-admin-boxnow]], [[2026-10-12-bizcourier-bizlink-fix-boxnow-update-2026-10-27]])
+- [ ] Τι ακριβώς χρειάζεται η Tandem για το 3PL/stock (ο Δήμος ζήτησε διευκρίνιση 2026-10-26) — George — 💭 Υπόθεση: απαντήθηκε έμμεσα με τη νέα ροή παραλαβών της 2026-12-02 ([[2026-10-26-tandem-inquiry-links-3pl]], [[2026-12-02-tandem-biz-booking-810028142]])
+- [ ] Ραντεβού σύνδεσης POS με την Epsilon — George — όταν τελειώσει το εσωτερικό του καταστήματος (παλιό) ([[2026-09-07-epsilon-smart-advanced-mydata-provider]])
+- [ ] SKU management με το τεχνικό τμήμα της Epsilon — George (παλιό) ([[2026-09-07-epsilon-smart-advanced-mydata-provider]])
+- [ ] Επίσπευση προϊόντων που λείπουν από το e-shop αλλά υπάρχουν στο κατάστημα (η BIZ ζήτησε διευκρινίσεις τον Ιούνιο) — Tandem — ασαφές (παλιό) ([[2026-09-07-biz-courier-boxnow-codes]])
+- [ ] Ημερομηνία της video συνέντευξης και ποιος την τρέχει — ασαφές (💭 Υπόθεση: η Δέσποινα· πιθανώς το Q&A shooting 2026-10-26) (παλιό) ([[2026-10-19-tandem-interview-questions]])
+- [ ] Ασφάλεια: αλλαγή κωδικών που στάλθηκαν με απλό email (admin BIZ 2026-09-18, Epsilon 2026-08-31/09-01, email προς Caroline 2026-10-13) — GROW/Tandem (παλιό) ([[2026-10-12-bizcourier-woocommerce-admin-boxnow]], [[2026-09-01-tandem-epsilon-activation-code]], [[2026-10-13-tandem-diapistevtiria-caroline]])
 
-**Από Asana (στις 2026-10-21)**
-- [ ] «▪️ Tandem e-shop creative» (subtask του «Ε-shop map») — [[vassia-kataki]] — ⚠️ εκπρόθεσμο από 2026-10-19 ([[2026-10-21-asana-snapshot]])
-- [ ] «tandem review» — Vassia — ⚠️ εκπρόθεσμο από 2026-09-07 ([[2026-10-21-asana-snapshot]])
-- [ ] Tote bags — Δέσποινα — ⚠️ εκπρόθεσμο από 2026-09-25 ([[2026-10-21-asana-snapshot]])
-- [ ] Brand Video — Vassia — έως 2026-10-21 ([[2026-10-21-asana-snapshot]])
-- [ ] Ευθυγράμμιση ποσοτήτων e-shop με το απόθεμα της αποθήκης Biz Courier — GROW — από 2026-09-24, κατάσταση ασαφής ([[2026-09-24-tandem-eshop-quantities]])
-
-**Από τον πελάτη και τρίτους**
-- [ ] Έλεγχος των Su Apparel FW 2026 στο Epsilon — Caroline — από 2026-10-28 ([[2026-10-27-tandem-su-apparel-epsilon]])
-- [ ] Feedback για τη γραμματοσειρά (η GROW προτείνει στοχευμένες αλλαγές αντί για γενική μείωση) — Caroline — χωρίς ημερομηνία ([[2026-10-17-tandem-website-final-amendments]])
-- [ ] Επιβεβαίωση χρωμάτων 6651/6602, βάρος του 6661 (κενό), έλεγχος ονομάτων προϊόντων, «please check» στις διορθώσεις της 2026-10-16 — Caroline — χωρίς ημερομηνία ([[2026-10-16-tandem-eshop-bags-epsilon]])
-- [ ] Gift Card: πώς θα στηθεί — [[george-andritsos]] — ανοιχτό στις 2026-10-08 ([[2026-10-08-tandem-review-eshop-developer]])
-- [x] Απάντηση BIZ για την αναβάθμιση: η νέα έκδοση έχει τη διόρθωση, αναβαθμίστηκε σε 1.3.2 — BIZ (itsupport@) — ✓ 2026-10-26 ([[2026-10-12-bizcourier-bizlink-fix-boxnow-update-2026-10-27]])
-- [x] Ενεργοποίηση «Biz FF Last Mile Locker (BOX NOW) GR» και Service Code (167) — BIZ — ✓ 2026-10-26 ([[2026-10-12-bizcourier-bizlink-fix-boxnow-update-2026-10-27]])
-- [ ] Επιβεβαίωση warehouse «BIZ GR Koropi», BIZ LiNK FF 1.3.0, και αν μένει ενεργό το compatibility layer της GROW — ασαφές ([[2026-10-12-bizcourier-woocommerce-admin-boxnow]], [[2026-10-12-bizcourier-bizlink-fix-boxnow-update-2026-10-27]])
-- [ ] Τι ακριβώς χρειάζεται η Tandem για το 3PL/stock (ο Δήμος ζήτησε διευκρίνιση 2026-10-26) — George — χωρίς απάντηση ([[2026-10-26-tandem-inquiry-links-3pl]])
-- [ ] Ραντεβού σύνδεσης POS με την Epsilon — George — όταν τελειώσει το εσωτερικό του καταστήματος· ο πάροχος έχει ραντεβού από μέσα Οκτωβρίου ([[2026-09-07-epsilon-smart-advanced-mydata-provider]])
-- [ ] SKU management με το τεχνικό τμήμα της Epsilon — George — χωρίς ημερομηνία ([[2026-09-07-epsilon-smart-advanced-mydata-provider]])
-- [ ] Επίσπευση προϊόντων που λείπουν από το e-shop αλλά υπάρχουν στο κατάστημα: η BIZ ζήτησε διευκρινίσεις τον Ιούνιο, χωρίς απάντηση στο thread — Tandem — ασαφές ([[2026-09-07-biz-courier-boxnow-codes]])
-- [ ] Ημερομηνία της video συνέντευξης και ποιος την τρέχει — ασαφές (💭 Υπόθεση: η Δέσποινα) ([[2026-10-19-tandem-interview-questions]])
-- [ ] Ασφάλεια: αλλαγή κωδικών που στάλθηκαν με απλό email (admin BIZ 2026-09-18, Epsilon 2026-08-31/09-01, email προς Caroline 2026-10-13) — GROW/Tandem — χωρίς ημερομηνία ([[2026-10-12-bizcourier-woocommerce-admin-boxnow]], [[2026-09-01-tandem-epsilon-activation-code]], [[2026-10-13-tandem-diapistevtiria-caroline]])
-
-**Ολοκληρωμένα**
-- [x] Σύνδεση Viva payments — Δήμος — 2026-08-26 ([[2026-08-27-tandem-viva-payments-api]])
-- [x] Αγορά Epsilon Smart Advanced + API module — George — 2026-08-26 ([[2026-08-28-tandem-epsilon-smart-offer-api]])
-- [x] Αποδοχή παρόχου A.1112 στο myDATA — George — 2026-09-07 ([[2026-09-07-epsilon-smart-advanced-mydata-provider]])
-- [x] BIZ LiNK Onboarding Questionnaire (WooCommerce) — Δήμος — 2026-09-14 ([[2026-09-14-tandem-bizcourier-it-coordination]])
-- [x] Admin λογαριασμός για τη BIZ στο tandemconcept.gr — Δήμος — 2026-09-18 ([[2026-10-12-bizcourier-woocommerce-admin-boxnow]])
-- [x] Οδηγός χρήσης (PDF) και χρήστης shop manager για την Caroline — Δήμος — 2026-10-10 ([[2026-10-10-tandem-website-user-guide]])
-- [x] Διόρθωση Add Supply (κενά bookings) στο BIZ LiNK 1.1.28 — Δήμος — 2026-10-12 ([[2026-10-12-bizcourier-bizlink-fix-boxnow]])
-- [x] Πρόσβαση του George στο dashboard — Δήμος — 2026-10-14 ([[2026-10-16-tandem-eshop-bags-epsilon]])
-- [x] Έλεγχος sync e-shop ↔ Epsilon — Δήμος — 2026-10-15 ([[2026-10-16-tandem-eshop-bags-epsilon]])
-- [x] Composition, description, ονόματα, typo «it's → its» — Δήμος — 2026-10-17 ([[2026-10-17-tandem-website-final-amendments]])
-- [x] «Mail creation» — Δήμος — ✓ 2026-10-20· «▪️ coming soon» — Vassia — ✓ 2026-10-15· QR sticker — Vassia — ✓ 2026-09-25 ([[2026-10-21-asana-snapshot]])
+**Κλεισμένα (τελευταίες 30 ημέρες)**
+- [x] ✓ 2026-12-10 Αποδεικτικό πληρωμής τιμολογίου GROW — George ([[2026-12-11-mikra-paraskevi]])
+- [x] ✓ 2026-12-10 Asana: PR event invitation — [[vassia-kataki]] ([[asana-board]], [[2026-12-11-mikra-paraskevi]])
+- [x] ✓ ≤2026-12-08 Τα 6 κουτιά / 48 ζεύγη Vanessa Wu (booking 810028142) παραδόθηκαν στη BIZ — «delivered to BIZ» κατά τον George (ετικέτες/screenshot «Missing» ήταν της Caroline) ([[2026-12-08-mikra-triti]], [[2026-12-02-tandem-biz-booking-810028142]])
+- [x] ~ 2026-12-08 Opening (19:00): το brief που ζήτησε ο George για 2026-12-07 (attendees, catering, φωτογράφος), η επιλογή catering/photo-video/μπαλονιών και η έγκριση προσκλήσεων **δεν φαίνονται σε email** — έληξαν με το opening ([[2026-12-05-tandem-campaign-feedback]], [[2026-11-26-tandem-opening-quotations]], [[2026-11-24-tandem-opening-invitation]], [[2026-12-07_2026-12-14]])
+- [x] ✓ 2026-12-07 Meta καμπάνιες live + απάντηση για apparel («exclusively at the Tandem boutique in Kolonaki») + budget Δεκ. 500 € (Caroline) — Δήμος ([[2026-12-07-tandem-ads-budget-apparel]], [[2026-12-05-tandem-campaign-feedback-update-2026-12-08]])
+- [x] ✓ 2026-12-04 Review Tandem 90 Day Strategy 2027 (pptx Δέσποινας) → στάλθηκε ως PDF σε George/Caroline — Δήμος ([[2026-12-03-tandem-90-day-strategy]], [[2026-12-04-tandem-plan]])
+- [x] ✓ 2026-12-03 09:29 Απάντηση BIZ: email μόνο αν το BIZ Packing List δεν είναι συνημμένο στο inbound· το PL κατεβαίνει από BIZ LiNK Supplies τη στιγμή του booking ([[2026-12-02-tandem-biz-booking-810028142-update-2026-12-04]])
+- [x] ✓ 2026-12-02 Booking 810028142 επιβεβαιώθηκε από BIZ (packing list + slot για τα 48 ζεύγη Vanessa Wu· ο Δήμος ρώτησε 2026-11-28) ([[2026-11-28-tandem-biz-packing-list-vanessa-wu]], [[2026-12-02-tandem-biz-booking-810028142]])
+- [x] ✓ 2026-11-28 Maison Perenne W26 στο Epsilon (Κολωνάκι) — Caroline «checked and correct» ([[2026-11-28-tandem-maison-perenne-epsilon]])
+- [x] ✓ 2026-11-27 Epsilon stock νέα λίστα (Κολωνάκι) + WooCommerce import Vanessa Wu W26 — Δήμος — «Everything ready» 10:44, Caroline «all is correct» ([[2026-11-20-tandem-vanessa-wu-winter-2026-update-2026-11-30]], [[2026-11-20-tandem-vanessa-wu-winter-2026-update-2026-11-27]], [[2026-11-23-tandem-epsilon-kolonaki-excel]])
+- [x] ✓ 2026-11-24 Προσκλήσεις opening (2 εκδοχές) — Δέσποινα/Βάσια Κ. (Asana) ([[2026-11-24-tandem-opening-invitation]])
+- [x] ✓ 2026-11-24 Social icons site + photo change + Linktree — Δήμος (Asana 16:20/16:29/17:06) ([[2026-11-23-tandem-official-opening-event]])
+- [x] ✓ 2026-11-20 Εξόφληση υπολοίπου Fun Promotion 406,72 € + παράδοση hangers/τσαντών στο Κολωνάκι — Δέσποινα ([[2026-11-20-fun-promotion-exoflisi-tandem]])
+- [x] ✗ 2026-11-19 Η BIZ απάντησε ότι **δεν μπορεί** να ξαναβγάλει το packing list του booking 2026-10-21 (3 κιβώτια Christian Villa)· εντόπισε το booking 810027890 ([[2026-11-16-tandem-biz-packing-list-update-2026-11-20]], [[2026-11-16-tandem-biz-packing-list-update-2026-11-19]])
+- [x] ✓ 2026-11-18 23:53 Packing list για τα 3 κιβώτια Christian Villa → BIZ — Δήμος ([[2026-11-16-tandem-biz-packing-list-update-2026-11-19]], [[2026-11-16-tandem-biz-packing-list]])
+- Κλεισμένα πριν από 2026-11-12 (Viva, Epsilon, myDATA A.1112, BIZ onboarding/admin, οδηγός χρήσης, Add Supply fix, dashboard George, sync Epsilon, final amendments 10-17, Mail creation/coming soon/QR, εικόνες APPAREL, Su Apparel στο Epsilon, ελληνικά links, BIZ LiNK 1.3.2, BOX NOW code 167, πληρωμές #1285/#1295): βλ. Χρονολόγιο.
 
 ## Αποφάσεις
 - [[2026-08-26-tandem-epsilon-smart-advanced]]: Epsilon Smart Advanced + API module, σύνδεση μέσω του bridge της GROW.
@@ -135,7 +110,9 @@ updated: 2026-12-11
 - Ο Δήμος διαφώνησε με την προσθήκη «KLK» σε διπλά SKU (διαφορετικοί κωδικοί για το ίδιο προϊόν μπορεί να φέρουν προβλήματα)· η Caroline το είχε ήδη κάνει ([[2026-10-16-tandem-eshop-bags-epsilon]]).
 
 ## Χρονολόγιο
-- **2026-12-10** — George: αποδεικτικό πληρωμής τιμολογίου GROW· Asana ✓ PR event invitation (Βάσια Κ.) ([[2026-12-11-mikra-paraskevi]]).
+- **2026-12-11** — Google Merchant Center case 3-6877000042151: ο Δήμος ενεργοποίησε τα Shopping ads ως marketing method στο MC, «Pending initial review» — 💭 Υπόθεση: αφορά την Tandem (Merchant Center μέσω CSS 2026-12-07)· η πηγή δεν το λέει ([[2026-12-11-serres-christmas-src]]).
+- **2026-12-10** — George: αποδεικτικό πληρωμής τιμολογίου GROW (προς accounting) + ευχαριστεί τη Σοφία για την επίσκεψη της Τρίτης 2026-12-08· Asana ✓ PR event invitation (Βάσια Κ.) ([[2026-12-11-mikra-paraskevi]]).
+- **2026-12-08** — **Tandem opening 19:00** (GROW Agency Calendar)· λύνει την παλιά αντίφαση (emails 2026-11-23/24 έλεγαν 2026-12-01): ισχύει 2026-12-08. Brief/catering/φωτογράφος: δεν φαίνονται σε email ([[2026-12-07_2026-12-14]], [[2026-12-11-mikra-paraskevi]]). Meta receipt Tandem 23,00 € (7–8/12) ([[2026-12-09-admin-eidopoiiseis]]).
 - **2026-12-08** — George: τα τελευταία 48 κουτιά Vanessa Wu στη BIZ φαίνονται missing στο WooCommerce ενώ υπάρχουν στο stock BIZ — «Please check and update us» (αναπάντητο) ([[2026-12-08-mikra-triti]]).
 - **2026-12-07** — Δήμος: **Meta καμπάνιες live** (visits/add-to-cart), Merchant Center μέσω CSS (Google Ads περιμένουν verification)· πρόταση budget Δεκ. 500–700 € → **Caroline: 500 €** + ιδέα pop-up −10% πρώτης αγοράς (Δήμος: «not for now»). Apparel: μόνο «exclusively at the Tandem boutique in Kolonaki»· ζήτησε υλικό· Caroline έστειλε lookbook Whyci, George «tandem-reel 2.MP4» ([[2026-12-07-tandem-ads-budget-apparel]], [[2026-12-05-tandem-campaign-feedback-update-2026-12-08]]).
 - 2026-12-05 — George: feedback + **επιλογή December creatives** (zip)· θέλει apparel των brands πάνω στο AI model για Χριστούγεννα· ζητά έναρξη καμπάνιας, personas, κοινότητα Κυπρίων, Influencer Mom «ASAP» και **brief Δευτέρα 7/12 για το opening Τρ 8/12** (attendees, catering, φωτογράφος) ([[2026-12-05-tandem-campaign-feedback]]).
@@ -144,7 +121,7 @@ updated: 2026-12-11
 - 2026-12-03 — BIZ: οδηγίες packing list + αίτημα screenshots· Δέσποινα: 90 Day Strategy 2027 ([[2026-12-02-tandem-biz-booking-810028142-update-2026-12-04]], [[2026-12-03-tandem-90-day-strategy]]).
 - 2026-12-02 — BIZ booking 810028142 (Vanessa Wu 48 ζεύγη, 6 κουτιά στο Κολωνάκι, «Missing» στο WooCommerce)· ο George: μετά από λάθη στις 2 πρώτες παραλαβές, παραλαβή στο κατάστημα → έλεγχος → BIZ, «synchronise… in a smart way»· η BIZ ζητά booking number/PL σε κάθε email και νέο booking για νέους κωδικούς· ερώτηση Δήμου (17:11) απαντήθηκε 2026-12-03 ([[2026-12-02-tandem-biz-booking-810028142]]).
 - 2026-12-01 — Κλείστηκε meeting Tandem x Grow 2026-12-03 15:00 (Meet· Δήμος, Caroline, George accepted) ([[2026-12-02_2026-12-09]], [[2026-12-03_2026-12-10]]).
-- **2026-12-01** — GROW Agency Calendar: «**Tandem opening» 2026-12-08 19:00** (δημιουργία 24/11 Δέσποινα, ενημ. 25/11) — ⚠️ Αντίφαση με «opening 2026-12-01» σε αυτή τη σελίδα ([[2026-12-01_2026-12-08]]).
+- **2026-12-01** — GROW Agency Calendar: «**Tandem opening» 2026-12-08 19:00** (δημιουργία 24/11 Δέσποινα, ενημ. 25/11) — (η αντίφαση με «opening 2026-12-01» λύθηκε: βλ. 2026-12-08) ([[2026-12-01_2026-12-08]]).
 - **2026-11-28** — Δήμος: Maison Perenne W26 στο Epsilon (Κολωνάκι, 8 styles/15 variants/15 τμχ, χωρίς sync e-shop) → Caroline «checked and correct» ([[2026-11-28-tandem-maison-perenne-epsilon]])· email στη BIZ για packing list Vanessa Wu (48 ζεύγη) ([[2026-11-28-tandem-biz-packing-list-vanessa-wu]]).
 - **2026-11-27** — Δήμος «Everything ready» (site, Woo + Epsilon, Κολωνάκι)· Caroline: σωστά + 3 σχόλια site + παράδοση στο 3PL · 2026-11-27 inbound booking 48 ζευγών στο BIZ LiNK ([[2026-11-20-tandem-vanessa-wu-winter-2026-update-2026-11-30]]).
 - **2026-11-27** — Asana: «Tandem PR Event» (Δέσποινα)· το opening 2026-12-01 19:00 δεν φαίνεται πια στο GROW Agency Calendar (26–27/11) ([[2026-11-26_2026-12-03]], [[2026-11-27_2026-12-04]]).
@@ -190,14 +167,12 @@ updated: 2026-12-11
 - 2026-10-17 — Διορθώθηκαν composition/description/ονόματα/typo· ο Δήμος εξηγεί γιατί δεν προτείνει γενική μείωση γραμματοσειράς ([[2026-10-17-tandem-website-final-amendments]]).
 - 2026-10-16 — Η Caroline στέλνει «Website final amendments» βάσει import template Excel ([[2026-10-17-tandem-website-final-amendments]]).
 - 2026-10-15 — Πιστωτικό #40 και νέο τιμολόγιο #1285 (website τελική πληρωμή + fee β' μισού Οκτωβρίου), μετά από διόρθωση στοιχείων βάσει ΓΕΜΗ που ζήτησε ο George 2026-10-14 ([[2026-10-15-tandem-timologio-1285-pliromi]]).
+- 2026-10-14/15 — Πρόσβαση του George στο dashboard (10-14) και έλεγχος sync e-shop ↔ Epsilon (10-15) — Δήμος ([[2026-10-16-tandem-eshop-bags-epsilon]])· Asana ✓ «▪️ coming soon» — Vassia (10-15) ([[2026-10-21-asana-snapshot]]).
 - 2026-10-14 — Η Δέσποινα στέλνει στρατηγική Ads μετά τη συνάντηση 2026-10-13: Google Ads (350 € ελάχιστο σε 2 μήνες για coupon), META 150–200 €/μήνα, TikTok αργότερα· το πρώτο teasing post ανέβηκε ([[2026-10-14-tandem-social-ads-strategy]]).
 - 2026-10-13 → 2026-10-16 — Τσάντες Christian Villa FW 26 σε e-shop και Epsilon· διορθώσεις αποθεμάτων/μεγεθών (BK2892 CH, SD2868 CM/V, BA2909B, SD2880OR)· Vanessa Wu SS 2026 στο Epsilon (όχι για e-shop): 39 νέες variations, 8 υπήρχαν ήδη· το «SD2793» μετονομάστηκε σε «Zena OR» ([[2026-10-16-tandem-eshop-bags-epsilon]]).
 - 2026-10-13 — Συνάντηση «Tandem εδώ» 10:30 ([[2026-07-20_2026-11-03]])· ο Δήμος στέλνει στην Caroline email με κωδικό πρόσβασης [διαπιστευτήρια παραλείφθηκαν] ([[2026-10-13-tandem-diapistevtiria-caroline]]).
-- 2026-10-12 — Σημειώσεις του George (κατηγορία παπουτσιών στη σελίδα Christian Villa, βίντεο, φωτογραφίες, ταχύτητα)· ο Δήμος ζητά να έρθουν όλα στη συνάντηση της επομένης ([[2026-10-12-tandem-eshop-final-notes]]).
-- 2026-10-12 — Fix στο Add Supply του BIZ LiNK και 6 ερωτήσεις πριν το BOX NOW ([[2026-10-12-bizcourier-bizlink-fix-boxnow]])· η Aliki στέλνει οδηγό Scribe για BOX NOW, ο Δήμος ζητά ενεργοποίηση ([[2026-10-12-bizcourier-woocommerce-admin-boxnow]]).
-- 2026-10-10 — Οδηγός χρήσης e-shop (PDF) και χρήστης shop manager για την Caroline ([[2026-10-10-tandem-website-user-guide]]).
-- 2026-10-08 — «Tandem εκεί (Δήμος)» 15:30 ([[2026-07-20_2026-11-03]])· κλείνει το design review («δεν έχουμε κάποιο άλλο σχόλιο») ([[2026-10-08-tandem-review-eshop-developer]]).
-- 2026-09 — 09-24: ποσότητες από την Caroline (απόθεμα BIZ, ίδια μοντέλα και αποκλειστικά Κολωνακίου) ([[2026-09-24-tandem-eshop-quantities]])· 09-01: σύνδεση Epsilon Smart (αναμένεται validation), Epsilon Bridge έτοιμο από τέλη Ιουλίου και 3PL Bridge έτοιμο, ο Δήμος ζητά login links ([[2026-09-01-tandem-epsilon-eshop-bridge]], [[2026-09-01-tandem-epsilon-activation-code]])· 09-07: ο George ολοκληρώνει το A.1112 στο myDATA, ο Δήμος ζητά κωδικούς Box Now ([[2026-09-07-epsilon-smart-advanced-mydata-provider]], [[2026-09-07-biz-courier-boxnow-codes]])· 09-08: call Δήμου–Aliki (BIZ) 14:00 ([[2026-07-20_2026-11-03]])· 09-14: BIZ LiNK Onboarding Questionnaire (WooCommerce, όχι Shopify) «Finished» ([[2026-09-14-tandem-bizcourier-it-coordination]])· 09-18: admin για τη BIZ στο WooCommerce ([[2026-10-12-bizcourier-woocommerce-admin-boxnow]]), ο Δήμος γράφει «Μας πέθαναν», αργή φόρτωση ([[2026-10-08-tandem-review-eshop-developer]]).
+- 2026-10 (01–12) — 10-08: «Tandem εκεί (Δήμος)» 15:30, κλείνει το design review («δεν έχουμε κάποιο άλλο σχόλιο») ([[2026-07-20_2026-11-03]], [[2026-10-08-tandem-review-eshop-developer]])· 10-10: οδηγός χρήσης e-shop (PDF) και shop manager για την Caroline ([[2026-10-10-tandem-website-user-guide]])· 10-12: σημειώσεις George (κατηγορία παπουτσιών Christian Villa, βίντεο, φωτογραφίες, ταχύτητα) — όλα στη συνάντηση της επομένης ([[2026-10-12-tandem-eshop-final-notes]]), fix Add Supply στο BIZ LiNK 1.1.28 + 6 ερωτήσεις πριν το BOX NOW ([[2026-10-12-bizcourier-bizlink-fix-boxnow]]), η Aliki στέλνει οδηγό Scribe για BOX NOW, ο Δήμος ζητά ενεργοποίηση ([[2026-10-12-bizcourier-woocommerce-admin-boxnow]]).
+- 2026-09 — 09-24: ποσότητες από την Caroline (απόθεμα BIZ, ίδια μοντέλα και αποκλειστικά Κολωνακίου) ([[2026-09-24-tandem-eshop-quantities]])· 09-01: σύνδεση Epsilon Smart (αναμένεται validation), Epsilon Bridge έτοιμο από τέλη Ιουλίου και 3PL Bridge έτοιμο, ο Δήμος ζητά login links ([[2026-09-01-tandem-epsilon-eshop-bridge]], [[2026-09-01-tandem-epsilon-activation-code]])· 09-07: ο George ολοκληρώνει το A.1112 στο myDATA, ο Δήμος ζητά κωδικούς Box Now ([[2026-09-07-epsilon-smart-advanced-mydata-provider]], [[2026-09-07-biz-courier-boxnow-codes]])· 09-08: call Δήμου–Aliki (BIZ) 14:00 ([[2026-07-20_2026-11-03]])· 09-14: BIZ LiNK Onboarding Questionnaire (WooCommerce, όχι Shopify) «Finished» ([[2026-09-14-tandem-bizcourier-it-coordination]])· 09-25: Asana ✓ QR sticker (Vassia) ([[2026-10-21-asana-snapshot]])· 09-18: admin για τη BIZ στο WooCommerce ([[2026-10-12-bizcourier-woocommerce-admin-boxnow]]), ο Δήμος γράφει «Μας πέθαναν», αργή φόρτωση ([[2026-10-08-tandem-review-eshop-developer]]).
 - 2026-08 — 08-07 «Tandem εδώ», 08-14 «tandem call» ([[2026-07-20_2026-11-03]])· 08-26: ο Δήμος συνδέει τη Viva ([[2026-08-27-tandem-viva-payments-api]]), υπογραφή/πληρωμή Epsilon ([[2026-08-28-tandem-epsilon-smart-offer-api]])· 08-28: online meeting Tandem × BIZ × λογιστής (εκτός ΕΕ, χαμένα δέματα, επιστροφές) και «proceed» στην Epsilon ([[2026-08-26-online-appointment-bizcourier-tandem]], [[2026-08-28-tandem-epsilon-smart-offer-api]])· 08-31: το setup Epsilon Digital το κάνει ο πελάτης/λογιστής ([[2026-08-31-tandem-epsilon-digital-provider-setup]]).
 - 2026-07 — 07-09: ξεκινά το thread «Tandem Review» με τον developer ([[2026-10-08-tandem-review-eshop-developer]])· 07-27: ο λογιστής ρωτά για το corporate site, ο George είχε προωθήσει χωρίς feedback, ο Δήμος «feel free to call me» ([[2026-07-27-tandem-corporate-site]]).
 - 2026-06 — 06-04: ο George ζητά από τη BIZ κωδικούς Box Now για το widget lockers ([[2026-09-07-biz-courier-boxnow-codes]]).
@@ -205,7 +180,9 @@ updated: 2026-12-11
 - 2026-04 — 04-27: ο George συστήνει τον Δήμο ως e-shop designer στη BIZ Courier ([[2026-09-14-tandem-bizcourier-it-coordination]]).
 
 ## Οικονομικά
-- Τιμολόγιο #1295 (2026-10-23): τελική πληρωμή Brand Identity 1.953,00 € — αποδεικτικό πληρωμής 2026-10-26 ([[2026-10-23-tandem-timologio-brand-identity]], [[2026-10-23-tandem-timologio-brand-identity-update-2026-10-27]]).
+- Τιμολόγιο GROW (2026-12): αποδεικτικό πληρωμής από τον George 2026-12-10 — αριθμός/ποσό ασαφή ([[2026-12-11-mikra-paraskevi]]).
+- Ads Δεκεμβρίου: media budget **500 €** συνολικά Meta + Google (πρόταση Δήμου 500–700 €, απόφαση Caroline 2026-12-07)· Meta receipt 23,00 € (7–8/12) ([[2026-12-07-tandem-ads-budget-apparel]], [[2026-12-09-admin-eidopoiiseis]]).
+- Τιμολόγιο #1295 (2026-10-23): τελική πληρωμή Brand Identity 1.953,00 € — αποδεικτικό πληρωμής 2026-10-26, επιβεβαίωση είσπραξης από λογιστήριο: ασαφές ([[2026-10-23-tandem-timologio-brand-identity]], [[2026-10-23-tandem-timologio-brand-identity-update-2026-10-27]]).
 - Τιμολόγιο #1285 (2026-10-15, αντικατέστησε το #1283 μέσω πιστωτικού #40): τελική πληρωμή website + μηνιαίο fee β' μισού Οκτωβρίου — ποσό ασαφές — αποδεικτικό πληρωμής 2026-10-26 ([[2026-10-15-tandem-timologio-1285-pliromi]]). Υπάρχει δηλαδή μηνιαίο fee (ποσό ασαφές).
 - Ads media budget (πληρώνει ο πελάτης): Google Ads ελάχιστο 350 € σε 2 μήνες· META 150 €/μήνα ([[2026-10-14-tandem-social-ads-strategy]]).
 - Αμοιβή της GROW για e-shop/integrations/video: ασαφές (ποσά μόνο στα PDF τιμολογίων).
@@ -228,3 +205,6 @@ updated: 2026-12-11
 - **Ο George αποφασίζει τις αλλαγές διαδικασίας** (νέα ροή παραλαβών 2026-12-02, μετά από λάθη στις 2 πρώτες παραλαβές) και ζητά από τον Δήμο να τις «συγχρονίσει έξυπνα» με WooCommerce/Epsilon/3PL ([[2026-12-02-tandem-biz-booking-810028142]]).
 - **BIZ:** θέλει booking number ή BIZ Packing List σε κάθε email, νέο booking για νέους κωδικούς, και screenshots/βίντεο για κάθε πρόβλημα πριν κάνει escalation· ο Δήμος έγραψε ότι «their system is not so automated as they promised» και ότι οι οδηγίες «are not helpful» ([[2026-12-02-tandem-biz-booking-810028142]], [[2026-12-02-tandem-biz-booking-810028142-update-2026-12-04]]).
 - Μάθημα: το packing list του BIZ LiNK δεν αποθηκεύεται — κατέβασέ το τη στιγμή του booking (ξανά 2026-11-27 με τα 48 ζεύγη Vanessa Wu· η BIZ το επιβεβαίωσε 2026-12-02) ([[2026-11-16-tandem-biz-packing-list-update-2026-11-20]], [[2026-11-28-tandem-biz-packing-list-vanessa-wu]], [[2026-12-02-tandem-biz-booking-810028142]]).
+- **Ποιος αποφασίζει τι (εβδομάδα 2026-12-07):** η Caroline αποφασίζει το ad budget (500 € Δεκ.) και προτείνει promos (pop-up −10%)· ο George διαλέγει creatives και ζητά κατεύθυνση καμπάνιας (personas, Κύπριοι, Influencer Mom) «ASAP» ([[2026-12-07-tandem-ads-budget-apparel]], [[2026-12-05-tandem-campaign-feedback]]).
+- Υλικό για ads: ο Δήμος ζητά links lookbooks + κωδικούς/ονόματα προϊόντων, **όχι screenshots** (χάνεται ανάλυση) (2026-12-07) ([[2026-12-05-tandem-campaign-feedback-update-2026-12-08]]).
+- Πληρωμές: ξανά γρήγορο αποδεικτικό από τον George (2026-12-10) ([[2026-12-11-mikra-paraskevi]]).

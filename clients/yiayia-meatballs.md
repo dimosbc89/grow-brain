@@ -5,7 +5,7 @@ aliases: [Υιάγια, Yiayia, Yiayia Meatballs, Υιάγια Home of Meatballs
 status: ενεργός
 health: 🟢
 health_updated: 2026-12-01
-updated: 2026-12-09
+updated: 2026-12-12
 ---
 # Υιάγια (Yiayia Meatballs)
 > Εστιατόριο με κεφτεδάκια («Home of Meatballs») της [[maria-drouza]]· πελάτης full-service της GROW: site, web game, εταιρικά email, social/TikTok & influencers, μενού, packaging και γυρίσματα.
@@ -18,101 +18,78 @@ updated: 2026-12-09
 - **Domains:** yiayiameatballs.gr· foodhugs.gr = άλλο project της Μαρίας ([[2026-10-20-yiayia-website-new-version]]).
 
 ## Τρέχουσα κατάσταση
-- Στις 2026-12-04: **Loyalty App** — η παρουσίαση οθονών στάλθηκε 2026-12-01 08:33 (Βασιλική)· η Μαρία: «Είναι φανταστικό!»· ανοιχτά: **τιμές + μοντέλα display οθονών από τον Δήμο** (υπόσχεση 2026-12-01), σύνδεση με Comnet (POS), πόντοι ανά πιάτο (Κώστας) ([[2026-12-01-yiayia-loyalty-app-drouza-erotiseis]], [[2026-12-04-weekly-report-data]]).
-- Sticker «Υιάγια Umami»: η Μαρία «όλα ΤΕΛΕΙΑ» + διόρθωση (μπιλάκι κολιέ) 2026-12-01 → εκτυπωτικό αρχείο στάλθηκε 2026-12-03 ([[2026-12-01-umami-stickers-xmas-profile]], [[2026-12-03-mikra-threads]]).
-- Σε αναμονή απόφασης πελάτη: Christmas campaign 2026 (από τη συνάντηση 2026-11-24), monthly report Οκτ–Νοε (2026-11-25), μοντάζ Τέλος Πάγγων (2026-11-17) ([[2026-11-20-yiayia-synantisi-christmas-campaign-update-2026-11-24]], [[2026-11-25-yiayia-monthly-report-oct-nov]]).
-- Packaging NAK: σακουλάκια + χαρτοπετσέτες σε παραγγελία από 2026-11-18 (παράδοση ασαφής)· εκκρεμούν βεζετάλ, τσάντα, μπωλ ([[2026-11-18-yiayia-nak-xartopetseta-paraggelia]], [[2026-11-17-yiayia-ektypomena-mpol-nak]]).
-- Τεχνικά/Δήμος: Meta ad account Yiayia Food Hugs disabled από 2026-11-10· login εταιρικών email (από 2026-10-31)· online menu (Asana έως 2026-11-27)· Cloudflare: bot traffic στο yiayiameatballs.gr 83% στις 2026-11-30 (συνήθως 61%) ([[2026-11-10-meta-yiayia-ad-account-plirwmi]], [[2026-10-09-yiayiameatballs-etairika-emails-update-2026-11-02]], [[2026-12-03-admin-eidopoiiseis]]).
+Στις 2026-12-08: **οι Meta διαφημίσεις είναι σε παύση** — το ad account Yiayia Food Hugs είναι disabled (πληρωμή απορρίφθηκε 2026-11-09/10 και ξανά 2026-12-06)· η Βασιλική ενημέρωσε Μαρία/Κώστα «λόγω ανεπαρκούς υπολοίπου στην κάρτα» και έστειλε τα ενδοκοινοτικά Νοεμβρίου ([[2026-12-08-mikra-triti]], [[2026-12-07-admin-eidopoiiseis]], [[2026-11-10-meta-yiayia-ad-account-plirwmi]]).
+- **Loyalty App:** η παρουσίαση οθονών άρεσε («Είναι φανταστικό!», 2026-12-01)· εκκρεμούν **τιμές + μοντέλα display οθονών από τον Δήμο** (υπόσχεση 2026-12-01, δεν φαίνεται ως 2026-12-11), Comnet (POS), πόντοι ανά πιάτο (Κώστας) ([[2026-12-01-yiayia-loyalty-app-drouza-erotiseis]]).
+- **Packaging NAK:** ✓ χάρτινη τσάντα 28x17x29 εγκρίθηκε και παραγγέλθηκαν **50.000 τμχ** (2026-12-07)· σακουλάκια + χαρτοπετσέτες σε παραγγελία από 2026-11-18 (χρόνοι παράδοσης ζητήθηκαν ξανά 2026-12-07)· μπωλ: αναμένεται ανοιχτό PDF ([[2026-12-08-updates-palion-threads]], [[2026-12-07-mikra-savvatokyriako]]).
+- **Σε αναμονή πελάτη:** Christmas campaign 2026 (από 2026-11-24), monthly report Οκτ–Νοε (2026-11-25), μοντάζ Τέλος Πάγγων (2026-11-17) ([[2026-11-20-yiayia-synantisi-christmas-campaign-update-2026-11-24]], [[2026-11-25-yiayia-monthly-report-oct-nov]], [[2026-11-02-yiayia-creators-telospaggon-lagoudis-update-2026-11-18]]).
+- **Δήμος/τεχνικά:** online menu (Asana, εκπρόθεσμο από 2026-11-27)· login εταιρικών email (από 2026-10-31)· Cloudflare bot traffic 83% στις 2026-11-30 ([[asana-board]], [[2026-10-09-yiayiameatballs-etairika-emails-update-2026-11-02]], [[2026-12-03-admin-eidopoiiseis]]).
 
 ## Ανοιχτά & επόμενα βήματα
-- [ ] Meta Yiayia Food Hugs disabled — εξόφληση/κάρτα — Δήμος/Βασιλική — άμεσα ([[2026-12-07-admin-eidopoiiseis]])
-**Τρέχοντα (στις 2026-12-04)**
-- [ ] Τιμές + μοντέλα display οθονών (μέσω εταιρείας audiovisual) → Μαρία Δρούζα — Δήμος — υπόσχεση 2026-12-01, δεν φαίνεται ως 2026-12-04 ([[2026-12-01-yiayia-loyalty-app-drouza-erotiseis]], [[2026-12-04-weekly-report-data]])
+**Ανοιχτά — τρέχοντα**
+- [ ] **Meta ad account Yiayia Food Hugs disabled** — εξόφληση/κάρτα (ο πελάτης ενημερώθηκε 2026-12-08 για ανεπαρκές υπόλοιπο) — πελάτης / Δήμος / Βασιλική — από 2026-11-09, ξανά 2026-12-06 ([[2026-11-09-yiayia-meta-nak-timologio]], [[2026-12-07-admin-eidopoiiseis]], [[2026-12-08-mikra-triti]])
+- [ ] Τιμές + μοντέλα display οθονών (μέσω εταιρείας audiovisual) → Μαρία Δρούζα — Δήμος — υπόσχεση 2026-12-01, δεν φαίνεται ως 2026-12-11 ([[2026-12-01-yiayia-loyalty-app-drouza-erotiseis]], [[2026-12-04-weekly-report-data]])
 - [ ] Σύνδεση loyalty app με Comnet (POS) — έλεγχος — GROW ([[2026-12-01-yiayia-loyalty-app-drouza-erotiseis]])
 - [ ] Πόντοι ανά πιάτο για το loyalty — Κώστας Τζεβελέκος ([[2026-12-01-yiayia-loyalty-app-drouza-erotiseis]])
 - [ ] Native builds loyalty app (repo grow-loyalty, «eas/yiayia») απέτυχαν 2026-11-30/12-01 — έλεγχος — Δήμος ([[2026-12-01-yiayia-loyalty-app-presentation]])
-- [ ] Cloudflare: αύξηση bot traffic στο yiayiameatballs.gr (83% 2026-11-30) — απόφαση για Bot Report / Super Bot Fight Mode (Pro plan) — Δήμος ([[2026-12-03-admin-eidopoiiseis]])
-- [x] ✓ 2026-12-03 10:50 Διόρθωση sticker Umami (μπιλάκι κολιέ γιαγιάς) + εκτυπωτικό αρχείο → Μαρία (cc Τζεβελέκος) — Βασιλική/Μαριάννα (επιλογή σχεδίου από τη Μαρία: ασαφής) ([[2026-12-01-umami-stickers-xmas-profile]], [[2026-12-03-mikra-threads]])
-- [x] ✓ 2026-12-01 08:33 Αποστολή παρουσίασης loyalty app (οθόνες) στη Yiayia — Βασιλική ([[2026-12-01-yiayia-loyalty-app-presentation]], [[2026-12-01-yiayia-loyalty-app-drouza-erotiseis]])
-- [x] ✓ 2026-12-01 10:27 Απαντήσεις Δήμου στα ερωτήματα loyalty (ξεχωριστοί κωδικοί ταμιών, Wolt/efood ναι αν ο πελάτης έχει το app) ([[2026-12-01-yiayia-loyalty-app-drouza-erotiseis]])
-
-**Τρέχοντα (στις 2026-11-27)**
-- [ ] Έλεγχος αυτοκόλλητου «Υιάγια Umami» + ανανεωμένων εκτυπωτικών πριν σταλούν — Μαρία/Τζεβελέκος — από 2026-11-25 12:23 (2026-12-01 «όλα ΤΕΛΕΙΑ» στις προτάσεις sticker· εκτυπωτικό 2026-12-03· τελική έγκριση: ασαφής) ([[2026-11-13-yiayia-take-away-menu-allages-timon-update-2026-11-26]], [[2026-12-01-umami-stickers-xmas-profile]])
-- [ ] Ενημέρωση online menu — Δήμος (Asana) — έως 2026-11-27 (αν έγινε: ασαφές) ([[2026-11-27]])
+- [ ] Cloudflare: bot traffic στο yiayiameatballs.gr (83% 2026-11-30, συνήθως 61%) — απόφαση για Bot Report / Super Bot Fight Mode (Pro plan) — Δήμος ([[2026-12-03-admin-eidopoiiseis]])
+- [ ] Asana: ενημέρωση online menu — Δήμος — εκπρόθεσμο από 2026-11-27 · xmas πιάτο — Βασιλική — λήξη 2026-12-11 ([[asana-board]], [[2026-11-27]])
 - [ ] Απόφαση/feedback για την πρόταση Christmas campaign 2026 — Μαρία Δρούζα — μετά τη συνάντηση 2026-11-24 ([[2026-11-20-yiayia-synantisi-christmas-campaign-update-2026-11-24]])
 - [ ] Σχόλια στο monthly report Οκτ–Νοε — πελάτης — από 2026-11-25 ([[2026-11-25-yiayia-monthly-report-oct-nov]])
-- [x] ✓ 2026-11-23 14:21 (⚠️ 3 ημέρες μετά την υπόσχεση «έως τέλος 2026-11-20») Πρόταση Christmas campaign 2026 — Βασιλική ([[2026-11-20-yiayia-synantisi-christmas-campaign-update-2026-11-24]])
-- [x] ✓ 2026-11-24 14:30 Συνάντηση «Υιάγια εδώ» στο γραφείο — Βασιλική ([[2026-11-20-yiayia-synantisi-24-11-calendar]], [[2026-11-25-yiayia-monthly-report-oct-nov]])
-- [x] ✓ 2026-11-25 Εκτύπωση take away menu — απάντηση στο «θέλετε προσφορές;» (2026-11-20): τυπώνει ο πελάτης στο δικό του τυπογραφείο ([[2026-11-13-yiayia-take-away-menu-allages-timon-update-2026-11-23]], [[2026-11-13-yiayia-take-away-menu-allages-timon-update-2026-11-26]])
-- [x] ✓ 2026-11-25 (εγκρίθηκε, τυπώνει ο πελάτης) Ενσωμάτωση 3 διορθώσεων take away menu (πουρές 1,00 € στον μπακαλιάρο, «ξυλόφουρνος» εκτός, κεντράρισμα FUZE) + τελική έκδοση προς έγκριση — Βασιλική — από 2026-11-19 ([[2026-11-13-yiayia-take-away-menu-allages-timon-update-2026-11-20]])
-- [ ] Ημερομηνία παράδοσης: σακουλάκια 150 κιλά + χαρτοπετσέτες 24×24 ασπρόμαυρες 10 κιβώτια — NAK → Βασιλική — από 2026-11-18 ([[2026-11-09-yiayia-meta-nak-timologio-update-2026-11-19]], [[2026-11-18-yiayia-nak-xartopetseta-paraggelia]])
-- [ ] Ανοιχτό PDF μακέτας μπωλ 750/500 ml → έλεγχος/έγκριση — NAK → Βασιλική — από 2026-11-17 ([[2026-11-17-yiayia-ektypomena-mpol-nak]])
 - [ ] Σχόλια/έγκριση νέου μοντάζ Τέλος Πάγγων — Μαρία Δρούζα — από 2026-11-17 ([[2026-11-02-yiayia-creators-telospaggon-lagoudis-update-2026-11-18]])
-- [x] ✓ Έλεγχος ανανεωμένου take away menu — Τζεβελέκος — απάντησε 2026-11-19 με 3 μικρές διορθώσεις ([[2026-11-13-yiayia-take-away-menu-allages-timon-update-2026-11-18]], [[2026-11-13-yiayia-take-away-menu-allages-timon-update-2026-11-20]])
-- [x] ✓ (στάλθηκε 2026-11-17, αναμονή σχολίων Μαρίας) Νέο μοντάζ Τέλος Πάγγων (κόψιμο εισαγωγής, «το νου σου στον ΚΕΦΤΕ», «Έχει επιτυχία;…», Γιώργος νωρίτερα) — Βασιλική — από 2026-11-16 ([[2026-11-02-yiayia-creators-telospaggon-lagoudis-update-2026-11-17]])
-- [ ] Street activation vid.1: αφαίρεση κυρίας που απέσυρε την έγκριση + σκορ μέσα στα safe areas — Μαριάννα ανέβασε νέα έκδοση 2026-11-16, έγκριση Βασιλικής — ([[2026-11-16-asana-yiayia-street-activation-timologisi]])
-- [ ] Τιμολόγηση review stand & stickers — Λογιστήριο — η Μαρίνα το ξαναζητά 2026-11-16 ([[2026-11-16-asana-yiayia-street-activation-timologisi]])
+- [ ] Τελική έγκριση sticker «Υιάγια Umami» (2026-12-01 «όλα ΤΕΛΕΙΑ» στις προτάσεις· εκτυπωτικό στάλθηκε 2026-12-03· επιλογή σχεδίου/τελικό ok: ασαφή) — Μαρία/Τζεβελέκος ([[2026-11-13-yiayia-take-away-menu-allages-timon-update-2026-11-26]], [[2026-12-01-umami-stickers-xmas-profile]], [[2026-12-03-mikra-threads]])
+- [ ] Ημερομηνία παράδοσης: σακουλάκια 150 κιλά + χαρτοπετσέτες 24×24 ασπρόμαυρες 10 κιβώτια — NAK → Βασιλική — από 2026-11-18· η Βασιλική ξαναρώτησε 2026-12-07 ([[2026-11-18-yiayia-nak-xartopetseta-paraggelia]], [[2026-12-08-updates-palion-threads]])
+- [ ] Ανοιχτό PDF μακέτας μπωλ 750/500 ml → έλεγχος/έγκριση — NAK → Βασιλική — από 2026-11-17· ξαναζητήθηκε 2026-12-07 ([[2026-11-17-yiayia-ektypomena-mpol-nak]], [[2026-12-08-updates-palion-threads]])
+- [ ] Παράδοση χάρτινης τσάντας 28x17x29 (50.000 τμχ) — NAK — παραγγελία 2026-12-07, παράδοση/κόστος ασαφή ([[2026-12-08-updates-palion-threads]])
+- [ ] Φύλλο βεζετάλ (💭 Υπόθεση: η «μακέτα για φύλλο βεζετάλ 25x35 είναι οκ» της Βασιλικής 2026-12-09 αφορά την Υιάγια — η πηγή δεν λέει πελάτη, [[2026-12-09-mikra-tetarti]]): απάντηση NAK στις παρατηρήσεις (κλίμακα + κάτω σχεδιαστικό) + έγκριση — NAK/GROW + πελάτης — από 2026-11-13 (η τσάντα ✓ 2026-12-07) ([[2026-11-13-yiayia-maketes-pros-ektyposi-nak]], [[2026-11-09-yiayia-meta-nak-timologio-update-2026-11-19]])
+- [ ] Street activation vid.1: αφαίρεση κυρίας που απέσυρε την έγκριση + σκορ μέσα στα safe areas — Μαριάννα ανέβασε νέα έκδοση 2026-11-16, έγκριση Βασιλικής ([[2026-11-16-asana-yiayia-street-activation-timologisi]])
+- [ ] Τιμολόγηση review stand & stickers — Λογιστήριο — η Μαρίνα το ξαναζήτησε 2026-11-16 ([[2026-11-16-asana-yiayia-street-activation-timologisi]])
 - [ ] Τελική έγκριση προς τον τυπογράφο για παραγωγή (σακουλάκια σάντουιτς, λαδόκολλες, σακούλες) με 2339 U/C — Βασιλική — από 2026-11-13 ([[2026-11-04-yiayia-pantone-street-activation-update-2026-11-16]])
-- [ ] Απάντηση NAK στις παρατηρήσεις (κλίμακα + κάτω σχεδιαστικό φύλλου βεζετάλ, σεμεδάκι στην τσάντα) — NAK — από 2026-11-13 ([[2026-11-13-yiayia-maketes-pros-ektyposi-nak]])
-- [x] ✓ (στάλθηκε 2026-11-17) Ενσωμάτωση αλλαγών Τζεβελέκου στο take away menu + νέα μακέτα προς έγκριση — GROW (Βασιλική) — από 2026-11-13 ([[2026-11-13-yiayia-take-away-menu-allages-timon]])
-- [x] ✓ 2026-11-13: 2339 U/C + ασπρόμαυρη χαρτοπετσέτα ([[2026-11-04-yiayia-pantone-street-activation-update-2026-11-16]]) — Διευκρίνιση προς Μαρία (ποια υλικά έχουν διαφορετικό Pantone) + απόφαση ασπρόμαυρης χαρτοπετσέτας + τελική έγκριση χρωμάτων σακουλακιών σάντουιτς / λαδόκολλας για να ξεκινήσει η παραγωγή — Βασιλική ↔ Μαρία — από 2026-11-12 ([[2026-11-04-yiayia-pantone-street-activation-update-2026-11-13]])
-- [ ] Παραλαβή plexi stand + αυτοκολλήτων από Print Kong **στη GROW** (όχι πια στο Σταδίου 61) → μεταφορά στο κατάστημα — Βάσια — από 2026-11-11 ([[2026-10-16-stand-plexi-printkong-update-2026-11-12]])
-- [ ] Έγκριση μακετών NAK (σακουλάκια ✓ 2026-11-18 + παραγγελία 150 κιλά· φύλλο βεζετάλ εκκρεμεί) — GROW + πελάτης — από 2026-11-09 ([[2026-11-09-yiayia-meta-nak-timologio]], [[2026-11-09-yiayia-meta-nak-timologio-update-2026-11-19]])
-- [ ] **Meta ad account Yiayia Food Hugs — πληρωμή απορρίφθηκε, ads σε παύση από 2026-11-09 09:00** — εξόφληση/αλλαγή κάρτας — Δήμος / Βασιλική ([[2026-11-09-yiayia-meta-nak-timologio]])
-- [x] ✓ 2026-11-13: ασπρόμαυρη, χωρίς Pantone ([[2026-11-04-yiayia-pantone-street-activation-update-2026-11-16]]) — Επιλογή Pantone U χαρτοπετσέτας — Δήμος / Βάσια — από 2026-11-02 ([[2026-10-29-yiayia-xartopetseta-maketa-update-2026-11-04]])
-- [ ] Έγκριση μακέτας τσάντας 28x17x29 (NAK) — GROW + πελάτης ([[2026-11-03-yiayia-xartini-tsanta]])
-- [x] ✓ 2026-11-25 ([[2026-11-13-yiayia-take-away-menu-allages-timon-update-2026-11-26]]) Έγκριση take away menus — Μαρία Δρούζα / Τζεβελέκος — 2026-11-13 ήρθαν αλλαγές τιμών/περιεχομένου, θέλει νέα μακέτα ([[2026-11-13-yiayia-take-away-menu-allages-timon]]) ([[2026-11-03-yiayia-take-away-menu]])
-- [ ] Νέα κατεύθυνση σε ΤέλοςΠάγγων (μανιφέστο, χωρίς μακαρονάδες) και Λαγούδη (απλό σενάριο, όχι kung fu) + προγραμματισμός γυρισμάτων — [[vassiliki-giannopoulou]] — από 2026-11-02 ([[2026-11-02-yiayia-creators-telospaggon-lagoudis]])
-- [ ] Follow-up για δημοσίευση της «επιστολής» (περιοδικό/άρθρο), όπως ζήτησε η Μαρία — GROW (💭 Δήμος, μαζί με το ΔΤ) — από 2026-11-02 ([[2026-11-02-yiayia-creators-telospaggon-lagoudis]])
-- [x] ✓ (ξεπεράστηκε: ασπρόμαυρη χαρτοπετσέτα 2026-11-13, [[2026-11-04-yiayia-pantone-street-activation-update-2026-11-16]]) Επιλογή Pantone U για τη ροζ χαρτοπετσέτα (κοντά στο #f69893) από τη λίστα της NAK + έγκριση μακέτας — [[vassia-kataki]] / Βασιλική — από 2026-11-02 ([[2026-10-29-yiayia-xartopetseta-maketa-update-2026-11-03]])
-- [ ] **Login εταιρικών emails αποτυγχάνει** (Outlook: «δεν βρίσκει account», webmail: «login failed») — έλεγχος λογαριασμών + απάντηση στη [[maria-drouza]] — Δήμος — από 2026-10-31 («όχι επείγον, από Δευτέρα») ([[2026-10-09-yiayiameatballs-etairika-emails-update-2026-11-02]])
-- [ ] Εξόφληση #1291 (γυρίσματα 2026-10-23) — Yiayia — από 2026-10-27 ([[2026-10-27-accounting-timologia-kartelles]])
-- [ ] Auth code + mailboxes για yiayiafoodhugs.gr — theway.gr (Γιώργος) — από 2026-10-22 ([[2026-10-22-yiayia-domain-metafora]])
-- [x] Feedback για τα σενάρια «ΤέλοςΠάγγων» — Μαρία Δρούζα — ✓ 2026-11-02 (απόρριψη του test video, ζητά πιο απλό) ([[2026-11-02-yiayia-creators-telospaggon-lagoudis]]) — αρχικά από 2026-10-22 ([[2026-10-22-yiayia-telospaggon-senaria]])
-- [ ] Asana «ΔΤ αποστολή» — Δήμος — **due 2026-10-23** ⚠️ εκπρόθεσμο· η Βασιλική ρώτησε 2026-11-02 12:20 «παίζει να ασχοληθείς με αυτό σήμερα;» ([[2026-11-02-asana-yiayia-dt-apostoli]])
-- [ ] Τελικό οκ και παραγγελία εκτυπωτικών· μέτρηση υδρογείου 2026-10-23 — [[vassiliki-giannopoulou]] ([[2026-10-20-yiayia-ektypotika]])
-**Υποσχέσεις του Δήμου**
-- [x] Απάντηση στους υπεύθυνους του server για το foodhugs.gr — Δήμος — ✓ 2026-10-22 αίτημα μεταφοράς domain ([[2026-10-22-yiayia-domain-metafora]])· η landing: Asana «menu landing» ✓ 22/10 ([[2026-10-20-yiayia-website-new-version]])
-- [ ] AnyDesk call με τη Μαρία και επιτόπου διορθώσεις site — Δήμος — 2026-10-20 ~14:30 ([[2026-10-20-yiayia-website-new-version]])
-- [ ] «Yiayia Pastas» (9 εικόνες από τη Μαρία) — Δήμος («on It») — χωρίς ημερομηνία· ακριβές παραδοτέο ασαφές ([[2026-10-16-yiayia-pastas-photos]])
-- [x] ✓ 2026-11-25 (το take away menu 25×35,7 cm EN/GR εγκρίθηκε· τα 4–5 πλαστικοποιημένα: ασαφές) Μακέτα take-away μενού (κάθετο, μικρότερο από Α3) και 4–5 πλαστικοποιημένα GR/EN — Δήμος — δέσμευση 2026-08-07 ([[2026-08-07-yiayia-follow-up-meeting]])
 
-**GROW**
-- [ ] Σωστές φωτογραφίες για το μενού του site — γραφίστες GROW — ανοιχτό από 2026-10-17 ([[2026-10-20-yiayia-website-new-version]])
-- [ ] Όνομα επόμενου creator/influencer προς Μαρία — [[vassiliki-giannopoulou]] — έως 2026-10-21 πρωί ([[2026-10-20-yiayia-website-new-version]])
-- [ ] Διαθεσιμότητες για street interviews («αυτό ή το επόμενο ΣΚ») — [[vassiliki-giannopoulou]] — χωρίς ημερομηνία ([[2026-10-20-yiayia-website-new-version]])
-- [ ] Post για την 28η Οκτωβρίου — [[vassiliki-giannopoulou]] — έως 2026-10-28 ([[2026-10-20-yiayia-website-new-version]])
-- [ ] Πιο σύντομη εκδοχή του «YIAYIA_Meatball_Catcher_Promo.mp4» με άλλο τέλος — [[vassia-kataki]] / [[vassiliki-giannopoulou]] — χωρίς ημερομηνία ([[2026-10-16-yiayia-meatball-catcher-promo]])
-- [ ] Concept/κατευθύνσεις influencers και συμφωνία προϊόντων — [[vassiliki-giannopoulou]] — χωρίς ημερομηνία ([[2026-10-07-yiayia-street-activation-content]])
-- [ ] Έλεγχος των 2–3 creators που έστειλαν μόνοι τους DM στο Instagram — GROW — χωρίς ημερομηνία ([[2026-10-07-yiayia-street-activation-content]])
-- [ ] Αλλαγές packaging (HOME OF MEATBALLS + QR, νέος κωδικός μπωλ) πριν την εκτύπωση του μεγάλου μπωλ — [[ioanna-chalkiadaki]] — στόχος εκτύπωσης Σεπτ. 2026· κατάσταση ασαφής ([[2026-08-05-yiayia-packaging-cls]], [[2026-08-07-yiayia-follow-up-meeting]])· στο Asana «▪️ αλλαγές packaging» ανοιχτό, ανάθεση [[fotini]], ⚠️ εκπρόθεσμο από 2026-09-01, subtasks (χαρτοπετσέτες, χαρτί περιτυλίγματος, τσάντα, σακουλάκι, κυπελλάκι, μπωλ) στη [[vassia-kataki]] χωρίς due ([[2026-10-21-asana-snapshot]])
-**Από Asana (στις 2026-10-21)**
-- [ ] Σημάνσεις καταστήματος έξω (υδρόγειος αυτοκόλλητο, σήμανση έξω velcro) — [[fotini]] — ⚠️ εκπρόθεσμο από 2026-08-26 ([[2026-10-21-asana-snapshot]])
-- [ ] Αυτοκολλητάκι τραπεζιών (+ QR) — [[vassiliki-giannopoulou]] / [[vassia-kataki]] — ⚠️ εκπρόθεσμο από 2026-10-02 ([[2026-10-21-asana-snapshot]])
-- [ ] Review sign — Βασιλική / Vassia — ⚠️ εκπρόθεσμο από 2026-10-14 ([[2026-10-21-asana-snapshot]])
-- [ ] ΔΤ αποστολή — Βασιλική — ⚠️ εκπρόθεσμο από 2026-10-09 ([[2026-10-21-asana-snapshot]])
-- [ ] Colouring πλάνων — Βασιλική / [[marianna-vourna]] — ⚠️ εκπρόθεσμο από 2026-10-20 ([[2026-10-21-asana-snapshot]])
-- [ ] Ελληνική γραμματοσειρά (Yiayia Greek Font, έρευνα από Vassia εκπρόθεσμη από 2026-10-05) — Βασιλική — έως 2026-10-23 / 2026-10-30 ([[2026-10-21-asana-snapshot]])
-- [ ] Content calendar Q4 — Βασιλική — χωρίς due ([[2026-10-21-asana-snapshot]])
-- [ ] «▪️ σχεδιασμός delivery menu» — Vassia — ⚠️ εκπρόθεσμο από 2026-08-10 (βλ. ⚠️ Αντίφαση στις Σημειώσεις) ([[2026-10-21-asana-snapshot]])
-- [ ] Sitemap (subtask του «▪️ redesign website», που είναι ✓) — Ιωάννα — ⚠️ εκπρόθεσμο από 2026-07-13 ([[2026-10-21-asana-snapshot]])
-- [ ] Λίστα microinfluencers για έγκριση + έρευνα για «τη γιαγιά της Πάρου» — [[ioanna-chalkiadaki]] — κατάσταση ασαφής ([[2026-08-07-yiayia-follow-up-meeting]])
-- [ ] Ψηφιακό αρχείο video για τις οθόνες του καταστήματος (μετά τον έλεγχο τιμών μενού) — GROW — κατάσταση ασαφής ([[2026-08-07-yiayia-follow-up-meeting]])
-- [ ] Τι κάνει η Βασιλική με τα 12 εικόνες + 3 βίντεο (hf_20260922_…) που της έστειλε ο Δήμος — ασαφές ([[2026-09-22-yiayia-higgsfield-assets]])
+**Ανοιχτά — παλιά (>30 ημέρες, χωρίς νέα πηγή)**
+- [ ] Παραλαβή plexi stand + αυτοκολλήτων Print Kong **στη GROW** → μεταφορά στο κατάστημα — Βάσια (παλιό, από 2026-11-11) ([[2026-10-16-stand-plexi-printkong-update-2026-11-12]])
+- [ ] Νέα κατεύθυνση σε ΤέλοςΠάγγων (μανιφέστο, χωρίς μακαρονάδες) και Λαγούδη (απλό σενάριο, όχι kung fu) + προγραμματισμός γυρισμάτων — [[vassiliki-giannopoulou]] — μερικώς: νέο μοντάζ Τέλος Πάγγων 2026-11-17 (παλιό, από 2026-11-02) ([[2026-11-02-yiayia-creators-telospaggon-lagoudis]])
+- [ ] Follow-up για δημοσίευση της «επιστολής» (περιοδικό/άρθρο), όπως ζήτησε η Μαρία — GROW (💭 Δήμος, μαζί με το ΔΤ) (παλιό, από 2026-11-02) ([[2026-11-02-yiayia-creators-telospaggon-lagoudis]])
+- [ ] **Login εταιρικών emails αποτυγχάνει** (Outlook: «δεν βρίσκει account», webmail: «login failed») — έλεγχος + απάντηση στη [[maria-drouza]] — Δήμος (παλιό, από 2026-10-31) ([[2026-10-09-yiayiameatballs-etairika-emails-update-2026-11-02]])
+- [ ] Εξόφληση #1291 (γυρίσματα 2026-10-23) — Yiayia (παλιό, από 2026-10-27) ([[2026-10-27-accounting-timologia-kartelles]])
+- [ ] Auth code + mailboxes για yiayiafoodhugs.gr — theway.gr (Γιώργος) (παλιό, από 2026-10-22) ([[2026-10-22-yiayia-domain-metafora]])
+- [ ] Asana «ΔΤ αποστολή» — Δήμος (due 2026-10-23) / Βασιλική (due 2026-10-09) — ⚠️ εκπρόθεσμο· η Βασιλική ρώτησε 2026-11-02 «παίζει να ασχοληθείς με αυτό σήμερα;» (παλιό) ([[2026-11-02-asana-yiayia-dt-apostoli]], [[2026-10-21-asana-snapshot]])
+- [ ] Τελικό οκ και παραγγελία εκτυπωτικών· μέτρηση υδρογείου 2026-10-23 — [[vassiliki-giannopoulou]] (παλιό) ([[2026-10-20-yiayia-ektypotika]])
+- [ ] AnyDesk call με τη Μαρία και επιτόπου διορθώσεις site — Δήμος — 2026-10-20 ~14:30 (αν έγινε: ασαφές) (παλιό) ([[2026-10-20-yiayia-website-new-version]])
+- [ ] «Yiayia Pastas» (9 εικόνες από τη Μαρία) — Δήμος («on It») — παραδοτέο ασαφές (παλιό, από 2026-10-16) ([[2026-10-16-yiayia-pastas-photos]])
+- [ ] 4–5 πλαστικοποιημένα μενού GR/EN — Δήμος — δέσμευση 2026-08-07· το take away menu ✓ 2026-11-25, τα πλαστικοποιημένα ασαφή (παλιό) ([[2026-08-07-yiayia-follow-up-meeting]])
+- [ ] Σωστές φωτογραφίες για το μενού του site — γραφίστες GROW (παλιό, από 2026-10-17) ([[2026-10-20-yiayia-website-new-version]])
+- [ ] Όνομα επόμενου creator/influencer προς Μαρία — [[vassiliki-giannopoulou]] — ήταν έως 2026-10-21 (παλιό) ([[2026-10-20-yiayia-website-new-version]])
+- [ ] Διαθεσιμότητες για street interviews — [[vassiliki-giannopoulou]] — 💭 Υπόθεση: καλύφθηκε από το street activation 2026-11-07 (παλιό) ([[2026-10-20-yiayia-website-new-version]], [[2026-11-04-yiayia-pantone-street-activation]])
+- [ ] Post για την 28η Οκτωβρίου — [[vassiliki-giannopoulou]] — ήταν έως 2026-10-28, αν έγινε: ασαφές (παλιό) ([[2026-10-20-yiayia-website-new-version]])
+- [ ] Πιο σύντομη εκδοχή του «YIAYIA_Meatball_Catcher_Promo.mp4» με άλλο τέλος — [[vassia-kataki]] / [[vassiliki-giannopoulou]] (παλιό· βλ. 💭 στις Σημειώσεις) ([[2026-10-16-yiayia-meatball-catcher-promo]])
+- [ ] Concept/κατευθύνσεις influencers και συμφωνία προϊόντων — [[vassiliki-giannopoulou]] (παλιό) ([[2026-10-07-yiayia-street-activation-content]])
+- [ ] Έλεγχος των 2–3 creators που έστειλαν μόνοι τους DM στο Instagram — GROW (παλιό) ([[2026-10-07-yiayia-street-activation-content]])
+- [ ] Αλλαγές packaging (HOME OF MEATBALLS + QR, νέος κωδικός μπωλ) πριν την εκτύπωση του μεγάλου μπωλ — [[ioanna-chalkiadaki]] — στόχος Σεπτ. 2026· Asana «▪️ αλλαγές packaging» — [[fotini]] — ⚠️ εκπρόθεσμο από 2026-09-01, subtasks στη [[vassia-kataki]] (παλιό) ([[2026-08-05-yiayia-packaging-cls]], [[2026-08-07-yiayia-follow-up-meeting]], [[2026-10-21-asana-snapshot]])
+- [ ] Asana (στις 2026-10-21): σημάνσεις έξω (υδρόγειος, velcro) — [[fotini]] — από 2026-08-26 · αυτοκολλητάκι τραπεζιών (+QR) — Βασιλική/[[vassia-kataki]] — από 2026-10-02 · Review sign — από 2026-10-14 · Colouring πλάνων — Βασιλική/[[marianna-vourna]] — από 2026-10-20 · Ελληνική γραμματοσειρά — Βασιλική (στο [[asana-board]] 2026-12-11: εκπρόθεσμη από 2026-11-26, 💭 ίδια εργασία) · Content calendar Q4 · «▪️ σχεδιασμός delivery menu» — Vassia — από 2026-08-10 (βλ. ⚠️ Αντίφαση στις Σημειώσεις) · Sitemap — Ιωάννα — από 2026-07-13 (παλιό) ([[2026-10-21-asana-snapshot]])
+- [ ] Λίστα microinfluencers για έγκριση + έρευνα για «τη γιαγιά της Πάρου» — [[ioanna-chalkiadaki]] — ασαφές (παλιό) ([[2026-08-07-yiayia-follow-up-meeting]])
+- [ ] Ψηφιακό αρχείο video για τις οθόνες του καταστήματος (μετά τον έλεγχο τιμών μενού) — GROW — ασαφές (παλιό) ([[2026-08-07-yiayia-follow-up-meeting]])
+- [ ] Τι κάνει η Βασιλική με τις 12 εικόνες + 3 βίντεο (hf_20260922_…) — ασαφές (παλιό) ([[2026-09-22-yiayia-higgsfield-assets]])
+- [ ] Απάντηση για αλλαγή ονόματος «Υιάγια Pastas» σε efood/Wolt — [[maria-drouza]] (παλιό) ([[2026-10-20-yiayia-website-new-version]])
+- [ ] Νέο υλικό: νέα πιάτα και εξωτερικά με τις καρέκλες — πελάτης/GROW — «σε λίγες μέρες» από 2026-09-10 (παλιό) ([[2026-09-10-drouza-photo-material-feedback]])
+- [ ] Εξόφληση τιμολογίου GROW («άμεσα» από 2026-08-03, ποσό ασαφές) — [[maria-drouza]] — ασαφές αν έγινε (παλιό) ([[2026-08-04-yiayia-exoflisi-timologiou]])
+- [ ] Ρύθμιση εταιρικών email (ΣΚ 10–11/10) — [[maria-drouza]] — βλ. login 2026-10-31 (παλιό) ([[2026-10-09-yiayiameatballs-etairika-emails]])
+- [ ] Δημοσιεύσεις από το editorial (~1.200 emails) — αναμονή (παλιό) ([[2026-10-20-yiayia-website-new-version]])
 
-**Πελάτης**
-- [ ] Απάντηση για αλλαγή ονόματος «Υιάγια Pastas» σε efood/Wolt — [[maria-drouza]] — χωρίς ημερομηνία ([[2026-10-20-yiayia-website-new-version]])
-- [ ] Νέο υλικό: νέα πιάτα και εξωτερικά του μαγαζιού με τις καρέκλες — πελάτης/GROW — «σε λίγες μέρες» από 2026-09-10 ([[2026-09-10-drouza-photo-material-feedback]])
-- [ ] Εξόφληση τιμολογίου GROW («άμεσα» από 2026-08-03, ποσό ασαφές) — [[maria-drouza]] — ασαφές αν έγινε ([[2026-08-04-yiayia-exoflisi-timologiou]])
-- [ ] Ρύθμιση εταιρικών email (ΣΚ 10–11/10) — [[maria-drouza]] — ασαφές αν ολοκληρώθηκε ([[2026-10-09-yiayiameatballs-etairika-emails]])
-- [ ] Δημοσιεύσεις από το editorial (~1.200 emails) — αναμονή ([[2026-10-20-yiayia-website-new-version]])
-
-**Έγιναν**
-- [x] Νέα έκδοση site ανέβηκε — Δήμος — 2026-10-17 ([[2026-10-20-yiayia-website-new-version]])
-- [x] 3 εταιρικά mailboxes (hello@, maria@, kostas@yiayiameatballs.gr) με οδηγίες — Δήμος — 2026-10-08/09 ([[2026-10-09-yiayiameatballs-etairika-emails]])
-- [x] Game + πλατφόρμα εξαργύρωσης κουπονιών — Δήμος — 2026-09-17 ([[2026-09-17-yiayia-game-launch]])
-- [x] Έγκριση κόστους outdoor activation (200€) και ερωτήσεων Q&A — Μαρία ([[2026-10-07-yiayia-street-activation-content]])
-- [x] Design site σε PDF (web/mobile, 2 εκδοχές footer & playlist) — Ιωάννα — 2026-08-12 ([[2026-08-12-yiayia-updated-website-pdf]])
+**Κλεισμένα (τελευταίες 30 ημέρες)**
+- [x] ✓ 2026-12-07 Έγκριση μακέτας χάρτινης τσάντας 28x17x29 (NAK, διορθωμένη 2026-12-04· QR μακριά από το δίπλωμα) + παραγγελία 50.000 τμχ — Βασιλική ([[2026-12-07-mikra-savvatokyriako]], [[2026-12-08-updates-palion-threads]], [[2026-11-03-yiayia-xartini-tsanta]])
+- [x] ✓ 2026-12-06 «Προς ενημέρωση» (2 screenshots της Μαρίας) → Δήμος: «ai outsourcing… πιθανόν scam» ([[2026-12-06-yiayia-pros-enimerosi]])
+- [x] ✓ 2026-12-03 10:50 Διόρθωση sticker Umami (μπιλάκι κολιέ) + εκτυπωτικό αρχείο → Μαρία (cc Τζεβελέκος) — Βασιλική/Μαριάννα ([[2026-12-01-umami-stickers-xmas-profile]], [[2026-12-03-mikra-threads]])
+- [x] ✓ 2026-12-01 08:33 Αποστολή παρουσίασης loyalty app (οθόνες) — Βασιλική ([[2026-12-01-yiayia-loyalty-app-presentation]])
+- [x] ✓ 2026-12-01 10:27 Απαντήσεις Δήμου στα ερωτήματα loyalty (ξεχωριστοί κωδικοί ταμιών, Wolt/efood ναι αν ο πελάτης έχει το app) ([[2026-12-01-yiayia-loyalty-app-drouza-erotiseis]])
+- [x] ✓ 2026-11-25 Take away menu 25×35,7 cm EN/GR εγκρίθηκε (Μαρία/Τζεβελέκος), με τις 3 διορθώσεις (πουρές 1,00 €, «ξυλόφουρνος» εκτός, κεντράρισμα FUZE)· τυπώνει ο πελάτης στο δικό του τυπογραφείο ([[2026-11-13-yiayia-take-away-menu-allages-timon-update-2026-11-26]], [[2026-11-13-yiayia-take-away-menu-allages-timon-update-2026-11-20]], [[2026-11-03-yiayia-take-away-menu]])
+- [x] ✓ 2026-11-24 14:30 Συνάντηση «Υιάγια εδώ» στο γραφείο — Βασιλική ([[2026-11-20-yiayia-synantisi-24-11-calendar]], [[2026-11-25-yiayia-monthly-report-oct-nov]])
+- [x] ✓ 2026-11-23 14:21 (⚠️ 3 ημέρες μετά την υπόσχεση «έως τέλος 2026-11-20») Πρόταση Christmas campaign 2026 — Βασιλική ([[2026-11-20-yiayia-synantisi-christmas-campaign-update-2026-11-24]])
+- [x] ✓ 2026-11-19 Έλεγχος ανανεωμένου take away menu — Τζεβελέκος (3 μικρές διορθώσεις) ([[2026-11-13-yiayia-take-away-menu-allages-timon-update-2026-11-20]])
+- [x] ✓ 2026-11-18 Έγκριση σακουλακιών NAK + παραγγελία 150 κιλά ([[2026-11-09-yiayia-meta-nak-timologio-update-2026-11-19]])
+- [x] ✓ 2026-11-17 Νέο μοντάζ Τέλος Πάγγων στάλθηκε (κόψιμο εισαγωγής, «το νου σου στον ΚΕΦΤΕ», «Έχει επιτυχία;…», Γιώργος νωρίτερα) — Βασιλική ([[2026-11-02-yiayia-creators-telospaggon-lagoudis-update-2026-11-17]])
+- [x] ✓ 2026-11-17 Αλλαγές Τζεβελέκου στο take away menu + νέα μακέτα — Βασιλική ([[2026-11-13-yiayia-take-away-menu-allages-timon]])
+- [x] ✓ 2026-11-13 Pantone: 2339 U/C + ασπρόμαυρη χαρτοπετσέτα (Μαρία)· η επιλογή Pantone U για ροζ χαρτοπετσέτα ξεπεράστηκε ([[2026-11-04-yiayia-pantone-street-activation-update-2026-11-16]], [[2026-10-29-yiayia-xartopetseta-maketa-update-2026-11-03]])
+- Κλεισμένα πριν από 2026-11-12 (site 2026-10-17, mailboxes 2026-10-08/09, game 2026-09-17, outdoor activation 200 €, design PDF 2026-08-12, feedback σεναρίων 2026-11-02, foodhugs.gr 2026-10-22): βλ. Χρονολόγιο.
 
 ## Αποφάσεις
 - 2026-11-19 — Πουρές ως συνοδευτικό στο take away menu: **1,00 €** παντού (όχι 1,20 €) — Τζεβελέκος ([[2026-11-13-yiayia-take-away-menu-allages-timon-update-2026-11-20]]).
@@ -126,6 +103,7 @@ updated: 2026-12-09
 - 2026-10-20: κατηγορία μενού «Meatballs on Pasta»· το μενού διανομής δεν τυπώνεται· μουσική game «videogames music 8bit sick robot» (2η επιλογή «8-bit arcade»)· τα βίντεο των creators μένουν ως repost/UGC στο TikTok ([[2026-10-20-yiayia-website-new-version]]).
 
 ## Χρονολόγιο
+- **2026-12-11** — Asana: «xmas πιάτο» (Βασιλική) λήγει 11/12· «ενημέρωση online menu» (Δήμος) εκπρόθεσμο από 27/11· οι τιμές οθονών loyalty προς Μαρία δεν φαίνονται 10 ημέρες μετά την υπόσχεση ([[asana-board]], [[2026-12-01-yiayia-loyalty-app-drouza-erotiseis]]).
 - **2026-12-08** — Βασιλική στον πελάτη: οι διαφημίσεις **έχουν διακοπεί** λόγω ανεπαρκούς υπολοίπου στην κάρτα (+ ενδοκοινοτικά Νοεμβρίου) ([[2026-12-08-mikra-triti]]).
 - **2026-12-07** — Βασιλική: ✓ έγκριση μακέτας χάρτινης τσάντας NAK + παραγγελία **50.000 τμχ**· ζήτησε PDF μπωλ + χρόνους παραλαβής χαρτοπετσετών/σακουλακιών ([[2026-12-08-updates-palion-threads]]). Meta Yiayia Food Hugs παραμένει disabled ([[2026-12-08-admin-eidopoiiseis]]).
 - 2026-12-06 — Meta: ad account **Yiayia Food Hugs** disabled (απορρίφθηκε πληρωμή) ([[2026-12-07-admin-eidopoiiseis]])· Μαρία Δρούζα «Προς ενημέρωση» (2 screenshots) → Δήμος: «ai outsourcing… πιθανόν scam» ([[2026-12-06-yiayia-pros-enimerosi]]).
@@ -167,13 +145,13 @@ updated: 2026-12-09
 - 2026-10-18 — Η Μαρία ρωτά για το foodhugs.gr και διαλέγει 8-bit μουσική για το game ([[2026-10-20-yiayia-website-new-version]]).
 - 2026-10-17 — Νέο site ολοκληρώθηκε (σε test responsiveness, ζητήθηκε review) + νέο βίντεο game ([[2026-10-20-yiayia-website-new-version]]).
 - 2026-10-16 — Η Μαρία στέλνει 9 εικόνες «Yiayia Pastas»· ο Δήμος «on It» ([[2026-10-16-yiayia-pastas-photos]]). Εσωτερικά ζητά πιο σύντομο promo του game ([[2026-10-16-yiayia-meatball-catcher-promo]]).
-- 2026-10-08/09 — Παράδοση εταιρικών email ([[2026-10-09-yiayiameatballs-etairika-emails]]).
-- 2026-10-07 — Η Μαρία προωθεί ξανά το email της στη Βασιλική ([[2026-10-07-yiayia-street-activation-content]]).
+- 2026-10 (01–12) — 10-08/09: παράδοση 3 εταιρικών mailboxes (hello@, maria@, kostas@) με οδηγίες ([[2026-10-09-yiayiameatballs-etairika-emails]])· 10-07: η Μαρία προωθεί ξανά το email της στη Βασιλική· εγκρίθηκαν κόστος outdoor activation 200 € και ερωτήσεις Q&A ([[2026-10-07-yiayia-street-activation-content]]).
 - 2026-09 — 09-22 ο Δήμος στέλνει στη Βασιλική 12 εικόνες + 3 βίντεο (πιθανώς Higgsfield) ([[2026-09-22-yiayia-higgsfield-assets]])· 09-17 launch game + /redeem ([[2026-09-17-yiayia-game-launch]])· 09-11 ο Δήμος στέλνει «YIAYIA STREET Q&A + TASTING ACTIVATION.pdf» και η Βασιλική αναλαμβάνει το account ([[2026-10-07-yiayia-street-activation-content]])· 09-10 feedback Μαρίας στο υλικό (καλύτερα video files 86, 117, 119) ([[2026-09-10-drouza-photo-material-feedback]])· ημερολόγιο «Υιάγια εδώ» 09-08 15:00, «Γιάγια εκεί» 09-15 15:00 ([[2026-07-20_2026-11-03]]).
 - 2026-08 — 08-12 design site σε PDF, ο Δήμος «Οκ το ξεκινάω» ([[2026-08-12-yiayia-updated-website-pdf]])· 08-11 «Υιαyia εδω» 12:00 ([[2026-07-20_2026-11-03]])· 08-05 αρχεία packaging στην Ιωάννα ([[2026-08-05-yiayia-packaging-cls]])· 08-03/04 η Μαρία ζητά συγγνώμη για την εξόφληση, ο Δήμος «Δεν υπάρχει λόγος για άγχος» ([[2026-08-04-yiayia-exoflisi-timologiou]])· 07-31→08-07 follow-up συνάντησης: calendar ενεργειών (ζήτηση FranchiseCo), μενού, store visuals, packaging, influencers, Figma previews site και μενού GR/EN ([[2026-08-07-yiayia-follow-up-meeting]]).
 - 2026-07 — 07-28 ο Κώστας στέλνει αρχεία packaging CLS ([[2026-08-05-yiayia-packaging-cls]]) και «YIAYIA εδώ» 11:00· 07-24 «tik tok γύρισμα yiayia» 14:30 ([[2026-07-20_2026-11-03]]).
 
 ## Οικονομικά
+- 2026-12-07: παραγγελία 50.000 χάρτινων τσαντών 28x17x29 στη NAK (Βασιλική) — κόστος δεν φαίνεται στο email ([[2026-12-08-updates-palion-threads]]).
 - 2026-11-02: τιμολόγιο Νοεμβρίου προς Μαρία (cc Κώστας) — ποσό μόνο στο PDF ([[2026-11-03-admin-eidopoiiseis]])· τιμολόγιο Epilogi προς GROW για δουλειές Υιάγια + Overoll (ποσό Υιάγια μόνο στο PDF) ([[2026-11-02-epilogi-timologio-yiayia-overoll]]).
 - #1291 (2026-10-27): γυρίσματα 2026-10-23 — ποσό μόνο στο PDF ([[2026-10-27-accounting-timologia-kartelles]]).
 - Outdoor/street activation: 150€ videographer + 50€ παρουσιάστρια = 200€ — εγκρίθηκε ([[2026-10-07-yiayia-street-activation-content]]).
@@ -197,3 +175,6 @@ updated: 2026-12-09
 - **Ενθουσιώδης, γρήγορη έγκριση στα δημιουργικά** («Είναι φανταστικό!», «όλα ΤΕΛΕΙΑ!!!! Γελάω πολύ με το καράτε κιντ») αλλά πάντα με μία λεπτομέρεια προς διόρθωση (μπιλάκι κολιέ) ([[2026-12-01-umami-stickers-xmas-profile]], [[2026-12-01-yiayia-loyalty-app-drouza-erotiseis]]).
 - **Επέκταση:** το επόμενο κατάστημα θα έχει καθιστό + take out (Μαρία, 2026-12-01) ([[2026-12-01-yiayia-loyalty-app-drouza-erotiseis]]).
 - Ο Δήμος είχε υποσχεθεί το site «πριν φύγει ο μήνας» (Αύγουστος 2026) ([[2026-08-12-yiayia-updated-website-pdf]])· η «νέα έκδοση» ανέβηκε 2026-10-17 ([[2026-10-20-yiayia-website-new-version]]). Αν υπήρξε ενδιάμεση live έκδοση: ασαφές.
+- **Πληρωμές ads:** η κάρτα του πελάτη για το Meta ad account Yiayia Food Hugs απορρίπτεται επανειλημμένα (2026-11-09, 2026-11-10, 2026-12-06)· η GROW ενημερώνει γραπτώς (Βασιλική 2026-12-08) ([[2026-11-09-yiayia-meta-nak-timologio]], [[2026-11-10-meta-yiayia-ad-account-plirwmi]], [[2026-12-07-admin-eidopoiiseis]], [[2026-12-08-mikra-triti]]).
+- Η Μαρία προωθεί στη GROW ύποπτα μηνύματα «Προς ενημέρωση» χωρίς σχόλιο· ο Δήμος απαντά ο ίδιος (2026-12-06) ([[2026-12-06-yiayia-pros-enimerosi]]).
+- NAK: η Βασιλική εγκρίνει και παραγγέλνει απευθείας με email (τσάντα 50.000 τμχ, 2026-12-07)· το κόστος δεν φαίνεται στα emails ([[2026-12-08-updates-palion-threads]]).

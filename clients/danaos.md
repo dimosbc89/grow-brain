@@ -5,7 +5,7 @@ aliases: [DANAOS, Danaos, ΔΑΝΑΟΣ, Danaos Stores, danaos-stores.gr, ΔΑΝ�
 status: ενεργός
 health: 🟡
 health_updated: 2026-12-01
-updated: 2026-12-09
+updated: 2026-12-12
 ---
 # Πολυκατάστημα ΔΑΝΑΟΣ
 > Πολυκατάστημα με eshop (danaos-stores.gr), εταιρεία ΔΑΝΑΟΣ ΑΦΟΙ ΓΕΩΡΓΙΟΠΟΥΛΟΙ ΑΕΒΕ. Η GROW τρέχει Google Ads (PMax) και Meta. Ο πελάτης ζητά περισσότερη επικοινωνία και καθυστερημένα τιμολόγια.
@@ -28,29 +28,31 @@ updated: 2026-12-09
   ([[2026-08-25-danaos-google-ads-pmax-budget]], [[2026-09-09-danaos-meta-invoices-june-july]])
 
 ## Τρέχουσα κατάσταση
-Στις 2026-11-26:
-- **Pre Black Friday (από 2026-11-19):** η [[fjola-skraqi]] περιμένει εικαστικά + ads από 2026-11-16/18· αποστολή της GROW δεν φαίνεται (briefs 2026-11-23→25)· κανένα νέο email του πελάτη την εβδομάδα 21–27/11 ([[2026-11-16-danaos-pre-black-friday-update-2026-11-19]], [[2026-11-25]]).
-- **Tagora:** το sync Danaos Stores (+ LeatherBrands) αποτυγχάνει καθημερινά από 2026-11-04 — τελευταίο 2026-11-26 21:40· τα προϊόντα μένουν online ([[2026-11-23-tagora-danaos-sync-apotyxia]], [[2026-11-24-tagora-danaos-sync-apotyxia]], [[2026-11-26-admin-eidopoiiseis]]).
+- Στις 2026-12-10: η δαπάνη Google Ads Νοεμβρίου για τα Danaos Stores ήταν **1.825,31 €** (report του [[nikos-moulinos]] προς τον Δήμο, 2026-12-09). Αν στάλθηκε στον πελάτη: δεν φαίνεται ([[2026-12-09-admin-eidopoiiseis]]).
+- **Tagora:** το sync Danaos Stores (+ LeatherBrands) αποτυγχάνει κάθε βράδυ από 2026-11-04, τελευταία φορά 2026-12-09 23:10 (πάνω από 5 εβδομάδες) ([[2026-12-10-admin-eidopoiiseis]], [[2026-12-07-admin-eidopoiiseis]], [[2026-11-30-admin-eidopoiiseis]]).
+- **Σιωπή πελάτη:** κανένα email της ΔΑΝΑΟΣ μετά το excel Pre Black Friday (2026-11-18) ως 2026-12-11. Αν η GROW έστειλε εικαστικά/ads Pre BF: δεν φαίνεται ([[2026-11-16-danaos-pre-black-friday-update-2026-11-19]], [[2026-12-11]]).
 - Ανοιχτά από παλιά: σχόλια στο report Οκτωβρίου (στάλθηκε 2026-11-13), budget Νοεμβρίου (από 2026-10-22), τιμολόγια Meta Ιουν–Ιουλ (από 2026-08-06), brief/assets για τον [[nikos-moulinos]] (από 2026-10-21) ([[2026-11-13-danaos-october-report]], [[2026-10-22-danaos-budget-noemvrios]], [[2026-09-09-danaos-meta-invoices-june-july]], [[2026-10-30-nikos-moulinos-timologio-a1014-update-2026-11-16]]).
 
 ## Ανοιχτά & επόμενα βήματα
-- [ ] **Εικαστικά + ads Pre Black Friday** (προσφορές από 2026-11-19) — Δήμος/GROW — **έως 2026-11-19** ⚠️ εκπρόθεσμο· αποστολή δεν φαίνεται ως 2026-11-25 ([[2026-11-16-danaos-pre-black-friday]], [[2026-11-16-danaos-pre-black-friday-update-2026-11-19]], [[2026-11-25]])
-- [x] Report Οκτωβρίου — Δήμος — υποσχέθηκε «μέσα στην ημέρα» **2026-11-12** ([[2026-11-04-danaos-report-oktovriou-update-2026-11-13]]) — ✓ στάλθηκε 2026-11-13 13:56 ([[2026-11-13-danaos-october-report]])
-- [x] Ραντεβού με τη Φιόλα για Black Friday campaigns / δημιουργικά — Δήμος/Φιόλα — **2026-11-13** — ✓ ορίστηκε 14:00–15:00 (Meet)· αν έγινε: ασαφές ([[2026-11-13-danaos-black-friday-meeting]])
+**Ανοιχτά**
+- [ ] Διόρθωση sync Danaos Stores στο [[tagora]]: αποτυγχάνει κάθε μέρα από 2026-11-04, τελευταία φορά 2026-12-09 23:10 — Δήμος ([[2026-11-14-tagora-danaos-sync-apetyxe]], [[2026-11-26-admin-eidopoiiseis]], [[2026-12-10-admin-eidopoiiseis]])
+- [ ] Report Νοεμβρίου προς τη ΔΑΝΑΟΣ (ο Μουλίνος έστειλε τα νούμερα 2026-12-09: 1.825,31 €). 💭 Υπόθεση: ο πελάτης το περιμένει, όπως ζήτησε το report Οκτωβρίου 2026-11-04 — Δήμος ([[2026-12-09-admin-eidopoiiseis]], [[2026-11-04-danaos-report-oktovriou]])
+- [ ] **Εικαστικά + ads Pre Black Friday** (προσφορές από 2026-11-19) — Δήμος/GROW — ⚠️ προθεσμία ήταν 2026-11-19 και αποστολή δεν φαίνεται ως 2026-12-11. 💭 Υπόθεση: πλέον ξεπερασμένο, αφού η περίοδος Black Friday πέρασε ([[2026-11-16-danaos-pre-black-friday]], [[2026-11-16-danaos-pre-black-friday-update-2026-11-19]], [[2026-11-25]])
 - [ ] Σχόλια στο report Οκτωβρίου — Danaos — από 2026-11-13 ([[2026-11-13-danaos-october-report]])
-- [ ] Διόρθωση sync Danaos Stores στο [[tagora]] — αποτυχία καθημερινά από 2026-11-04, τελευταία 2026-11-26 — Δήμος ([[2026-11-14-tagora-danaos-sync-apetyxe]], [[2026-11-19-tagora-danaos-leatherbrands-sync]], [[2026-11-26-admin-eidopoiiseis]])
-- [x] ✓ Πλάνο Black Friday offers — Φιόλα — ήρθε 2026-11-16 (Pre BF από 2026-11-19· εικαστικά βλ. παραπάνω) ([[2026-11-16-danaos-pre-black-friday]]) — αρχικά: Φιόλα → Δήμος 2026-11-12 ([[2026-11-04-danaos-report-oktovriou-update-2026-11-13]])
-- [x] Απάντηση στο αίτημα report/ραντεβού/BF-CM — Δήμος — ✓ 2026-11-12 09:15 ([[2026-11-04-danaos-report-oktovriou-update-2026-11-13]])
-- [ ] Απάντηση για budget Νοεμβρίου (3.000 € ή μία πλατφόρμα) — ΔΑΝΑΟΣ — από 2026-10-22 ([[2026-10-22-danaos-budget-noemvrios]])
 - [ ] Assets + πλάνο (brief) για τον [[nikos-moulinos]] — Δήμος — «ετοιμάζεται» (2026-10-21) ⚠️ εκπρόθεσμο· υπενθυμίσεις Νίκου 2026-10-30, 11-03, 11-13 ([[2026-10-05-google-ads-freelancer-moulinos-update-2026-10-22]], [[2026-10-30-nikos-moulinos-timologio-a1014-update-2026-11-16]])
-- [ ] Τιμολόγια Meta Ιουνίου–Ιουλίου προς τη ΔΑΝΑΟΣ, τα ζήτησε η Βαρβάρα από το λογιστήριο — [[vassiliki-giannopoulou]] / [[marina-papanastasiou]] — ο πελάτης περιμένει από 2026-08-06 ([[2026-09-09-danaos-meta-invoices-june-july]])
-- [ ] Πλάνο Οκτωβρίου–Νοεμβρίου, Black Friday και budget, ως αποτέλεσμα της συνάντησης της 2026-10-01 — GROW — ασαφές τι συμφωνήθηκε ([[2026-09-28-danaos-call-meeting]])
-- [ ] Μηνιαία τακτική συνάντηση (πρόταση του Δήμου) — η αποδοχή από τον πελάτη είναι ασαφής ([[2026-09-28-danaos-call-meeting]])
-- [ ] Στοιχεία margin και προτεραιότητες προϊόντων για το segmentation της PMax — πελάτης — ζητήθηκαν παλιότερα και ξανά πριν από 2026-08-25 ([[2026-08-25-danaos-google-ads-pmax-budget]])
-- [ ] Διόρθωση επαφής: το skraqi.danaos@gmail.com δεν υπάρχει (bounce)· σωστό είναι το fjolaskraqi.danaos@gmail.com — GROW ([[2026-10-01-danaos-report-trimhnou]])
-- [ ] Αλλαγή κωδικών από τη Μαρία μέσα από το προφίλ της, μετά την ειδοποίηση διαρροής της Google — πελάτης — δεν έχει επιβεβαιωθεί ([[2026-09-09-danaos-google-password-alert]])
-- [x] Συνάντηση με reports — Δήμος — 2026-10-01 ([[2026-09-28-danaos-call-meeting]])
-- [x] Τριμηνιαίο report Ιούν–Αύγ 2026 — Δήμος — 2026-10-01 ([[2026-10-01-danaos-report-trimhnou]])
+- [ ] Απάντηση για budget Νοεμβρίου (3.000 € ή μία πλατφόρμα) — ΔΑΝΑΟΣ (παλιό, από 2026-10-22) ([[2026-10-22-danaos-budget-noemvrios]])
+- [ ] Τιμολόγια Meta Ιουνίου–Ιουλίου προς τη ΔΑΝΑΟΣ, που τα ζήτησε η Βαρβάρα από το λογιστήριο — [[vassiliki-giannopoulou]] / [[marina-papanastasiou]] — ο πελάτης περιμένει (παλιό, από 2026-08-06) ([[2026-09-09-danaos-meta-invoices-june-july]])
+- [ ] Πλάνο Οκτωβρίου–Νοεμβρίου, Black Friday και budget, ως αποτέλεσμα της συνάντησης της 2026-10-01 — GROW — ασαφές τι συμφωνήθηκε (παλιό, από 2026-10-01) ([[2026-09-28-danaos-call-meeting]])
+- [ ] Μηνιαία τακτική συνάντηση (πρόταση του Δήμου) — η αποδοχή από τον πελάτη είναι ασαφής (παλιό, από 2026-09-28) ([[2026-09-28-danaos-call-meeting]])
+- [ ] Στοιχεία margin και προτεραιότητες προϊόντων για το segmentation της PMax — πελάτης — ζητήθηκαν ξανά πριν από 2026-08-25 (παλιό) ([[2026-08-25-danaos-google-ads-pmax-budget]])
+- [ ] Διόρθωση επαφής: το skraqi.danaos@gmail.com δεν υπάρχει (bounce)· σωστό είναι το fjolaskraqi.danaos@gmail.com — GROW (παλιό, από 2026-10-01) ([[2026-10-01-danaos-report-trimhnou]])
+- [ ] Αλλαγή κωδικών από τη Μαρία μέσα από το προφίλ της, μετά την ειδοποίηση διαρροής της Google — πελάτης — δεν έχει επιβεβαιωθεί (παλιό, από 2026-09-09) ([[2026-09-09-danaos-google-password-alert]])
+
+**Κλεισμένα**
+- [x] ✓ Πλάνο Black Friday offers — Φιόλα — ήρθε 2026-11-16 (Pre BF από 2026-11-19). Αρχικά: Φιόλα → Δήμος 2026-11-12 ([[2026-11-16-danaos-pre-black-friday]], [[2026-11-04-danaos-report-oktovriou-update-2026-11-13]])
+- [x] ✓ 2026-11-13 13:56 Report Οκτωβρίου — Δήμος — είχε υποσχεθεί «μέσα στην ημέρα» 2026-11-12 ([[2026-11-04-danaos-report-oktovriou-update-2026-11-13]], [[2026-11-13-danaos-october-report]])
+- [x] ✓ 2026-11-13 Ραντεβού με τη Φιόλα για Black Friday campaigns / δημιουργικά — ορίστηκε 14:00–15:00 (Meet). 💭 έγινε («σε συνέχεια του τελευταίου call», 2026-11-16) ([[2026-11-13-danaos-black-friday-meeting]], [[2026-11-16-danaos-pre-black-friday]])
+- [x] ✓ 2026-11-12 09:15 Απάντηση στο αίτημα report/ραντεβού/BF-CM — Δήμος ([[2026-11-04-danaos-report-oktovriou-update-2026-11-13]])
 
 ## Αποφάσεις
 - 2026-10-05: η ένδειξη ότι το περιεχόμενο είναι AI-generated μένει στις διαφημίσεις Google. Ο Δήμος: «Είναι υποχρεωτικό σε όλα» ([[2026-10-05-danaos-ads-ai-label]]).
@@ -58,7 +60,8 @@ updated: 2026-12-09
 - 2026-09-09: η πελάτισσα αλλάζει τους κωδικούς μπαίνοντας η ίδια στο προφίλ της, όχι από το κουμπί του email ([[2026-09-09-danaos-google-password-alert]]).
 
 ## Χρονολόγιο
-- 2026-12-09 — Google Ads Νοεμβρίου 1.825,31 €· Tagora sync ✗ ξανά 8/12 ([[2026-12-09-admin-eidopoiiseis]]).
+- 2026-12-09 — 08:00 ο [[nikos-moulinos]] στέλνει στον Δήμο (cc Βασιλική) τα Google Ads reports Νοεμβρίου: Danaos Stores **1.825,31 €** ([[2026-12-09-admin-eidopoiiseis]]).
+- 2026-11-29 → 2026-12-09 — Tagora: το sync Danaos Stores & LeatherBrands αποτυγχάνει κάθε βράδυ (29/11 22:10 · 2/12 22:30 · 3/12 22:30 · 6/12 22:40 · 7/12 22:50 · 8/12 23:00 · 9/12 23:10) ([[2026-11-30-admin-eidopoiiseis]], [[2026-12-03-admin-eidopoiiseis]], [[2026-12-04-admin-eidopoiiseis]], [[2026-12-07-admin-eidopoiiseis]], [[2026-12-08-admin-eidopoiiseis]], [[2026-12-09-admin-eidopoiiseis]], [[2026-12-10-admin-eidopoiiseis]]). Κανένα email του πελάτη 2026-11-19 → 2026-12-11.
 - 2026-11-20 → 2026-11-26 — Tagora: το sync Danaos Stores & LeatherBrands αποτυγχάνει κάθε βράδυ (22/11 21:10 · 23/11 21:20 · 24/11 21:30 · 26/11 21:40) ([[2026-11-23-tagora-danaos-sync-apotyxia]], [[2026-11-24-tagora-danaos-sync-apotyxia]], [[2026-11-26-admin-eidopoiiseis]]). Κανένα email του πελάτη 21–27/11.
 - 2026-11-19 — Tagora: sync Danaos Stores απέτυχε ξανά (20:50), ενώ τρέχει το Pre Black Friday ([[2026-11-19-tagora-danaos-leatherbrands-sync]]).
 - 2026-11-18 — Η Φιόλα στέλνει excel Pre Black Friday (ποσοστά/εταιρείες από 2026-11-19) ([[2026-11-16-danaos-pre-black-friday-update-2026-11-19]]).
@@ -81,7 +84,9 @@ updated: 2026-12-09
 ## Οικονομικά
 - Το budget του Αυγούστου δεν ορίστηκε στο thread ([[2026-08-25-danaos-google-ads-pmax-budget]]).
 - Τιμολόγια Meta Ιουνίου–Ιουλίου: εκκρεμούν ([[2026-09-09-danaos-meta-invoices-june-july]]).
-- Η αμοιβή της GROW και τα budgets είναι ασαφή: δεν υπάρχουν στις πηγές.
+- Google Ads δαπάνη Νοεμβρίου 2026 (Danaos Stores): **1.825,31 €** (report Μουλίνου 2026-12-09) ([[2026-12-09-admin-eidopoiiseis]]).
+- Budget Νοεμβρίου/Black Friday: η Φιόλα όρισε 2.500 € (και για Meta)· ο Δήμος ζήτησε 3.000 € ή μία πλατφόρμα (2026-10-22) ([[2026-10-22-danaos-budget-noemvrios]]).
+- Η αμοιβή της GROW είναι ασαφής: δεν υπάρχει στις πηγές.
 
 ## Σημειώσεις
 - Ο Δήμος τις μιλά φιλικά: «Καλημέρα και καλή εβδομάδα κορίτσια,» ([[2026-09-28-danaos-call-meeting]]).
@@ -91,3 +96,4 @@ updated: 2026-12-09
 - Το μοτίβο καθυστέρησης συνεχίζει: αίτημα report 2026-11-04 → απάντηση 2026-11-12 μετά από «Kind reminder» (2026-11-10)· excel Pre BF 2026-11-18 → καμία απάντηση ως 2026-11-19 ([[2026-11-04-danaos-report-oktovriou-update-2026-11-11]], [[2026-11-04-danaos-report-oktovriou-update-2026-11-13]], [[2026-11-16-danaos-pre-black-friday-update-2026-11-19]]).
 - 💭 Υπόθεση: η συνάντηση «DANAOS BLACK FRIDAY» της 2026-11-13 έγινε — το email της 2026-11-16 γράφει «σε συνέχεια του τελευταίου call» ([[2026-11-16-danaos-pre-black-friday]]).
 - ⚠️ Αντίφαση: στις 2026-11-12 η Φιόλα έγραψε ότι τα Black Friday offers ξεκινούν **2026-11-16**· στις 2026-11-16 ότι τα **Pre** Black Friday ξεκινούν **2026-11-19** (τη 16/11 μπαίνουν μόνο «κάποια είδη»). Η παλιά κατάσταση έγραφε «BF offers ξεκινούν σήμερα 2026-11-16» ([[2026-11-04-danaos-report-oktovriou-update-2026-11-13]], [[2026-11-16-danaos-pre-black-friday]]).
+- **Η σιωπή άλλαξε πλευρά (2026-11-19 → 2026-12-11):** μετά το excel Pre BF (2026-11-18) ούτε ο πελάτης έγραψε ούτε φαίνεται αποστολή της GROW, ενώ τα ads τρέχουν (δαπάνη Νοεμβρίου 1.825,31 €). 💭 Υπόθεση: κίνδυνος για τη σχέση, ή επικοινωνία εκτός email (τηλέφωνο/Meet) που δεν καταγράφεται ([[2026-11-16-danaos-pre-black-friday-update-2026-11-19]], [[2026-12-09-admin-eidopoiiseis]], [[2026-12-11]]).

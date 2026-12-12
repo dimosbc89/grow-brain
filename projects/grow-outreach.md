@@ -3,7 +3,7 @@ type: project
 title: "GROW outreach & marketing (δικό μας)"
 aliases: [GROW marketing, cold outreach, ActiveCampaign, ΙΕΚ καμπάνια, @grow.agency.online, GROW social]
 status: ενεργός
-updated: 2026-12-11
+updated: 2026-12-12
 ---
 # GROW outreach & marketing
 > Το marketing της ίδιας της [[grow-agency]]: cold email καμπάνιες μέσω ActiveCampaign (ΙΕΚ/εκπαίδευση, εκθεσιακά περίπτερα), υλικό για τα social και τα flyers της GROW, events και press.
@@ -18,43 +18,48 @@ updated: 2026-12-11
 - **Inbound:** τα inquiries έρχονται στο hello@growagency.online, π.χ. η [[ilirika]] κατόπιν σύστασης ([[2026-08-27-ilirika-b2b-advertising-inquiry]]).
 - **Ομάδα:** ο Δήμος (καμπάνιες, κείμενα). Forwards των απαντήσεων πάνε στη [[marina-papanastasiou]] και τη [[vassiliki-giannopoulou]] ([[2026-09-24-primowear-periptero-ekthesi-d16]]).
 
-## Τρέχουσα κατάσταση (στις 2026-11-19)
-- **[[global-foods]] × The Hospitality Jam:** 2026-11-19 η [[marina-papanastasiou]] έστειλε το συμφωνητικό χορηγίας 8+1 επεισοδίων «όπως το συνεννοηθήκαμε» για υπογραφή/σφραγίδα (πρόταση 8.000 €)· επόμενα γυρίσματα 2026-11-25, 12-01, 12-05 ([[2026-11-10-globalfoods-podcast-georgiadis-protasi-update-2026-11-20]], [[2026-11-10-globalfoods-podcast-georgiadis-protasi-update-2026-11-16]]).
-- **ActiveCampaign / GDPR:** το ελληνικό outreach του [[booking-app]] (2026-11-17) έφερε αίτημα DaFit για άμεση αφαίρεση + «re-indexing στην google» («δεν έχετε νομικό δικαίωμα») — η Μαρίνα το έστειλε στον Δήμο ως «SOS SOS»· ενέργεια: δεν φαίνεται ([[2026-11-17-booking-app-outreach-dafit-unsubscribe]]).
-- **Mediterranean College:** η παρουσίαση στάλθηκε 2026-11-13· απάντηση εκκρεμεί ([[2026-10-20-hospitality-jam-mediterranean-college-update-2026-11-16]]).
-- **TikTok LIVE:** καμία απάντηση του Δήμου στη [[marilena-rentzou]] από 2026-11-02 16:07 (19 ημέρες)· JKD Agency: ανοιχτό από 2026-10-27 ([[2026-10-19-tiktok-live-agency-protasi-update-2026-11-03]], [[2026-10-27-outbound-jkd-lead-gen-pitch]]).
+## Τρέχουσα κατάσταση
+Στις 2026-12-11:
+- **Meta λογαριασμός GROW AGENCY:** όλες οι καμπάνιες off με `account_needs_credit` από 7/12 (εβδομάδα 7–11/12: 2,61 €, 0 leads· 30/11–4/12: 201,90 € / 12 leads) ([[2026-12-11-weekly-report-data]]).
+- **Νέες επαφές εβδομάδας (9):** Kalos Luxury Home (call 9/12), candles-maker.gr (παρουσίαση 8/12), Pilates by Tonia & Κόκκαλης ([[booking-app]]), Physiohub, ΚΑΛΛΙΟΠΗ ΚΟΥΡΟΥ, eco-waste ([[ekthesiaka-periptera]]), Rospy (17/12), «Harris» ([[2026-12-11-weekly-report-data]]).
+- **The Hospitality Jam:** NEW CULT (Αναστασία Κανατά) call Παρ 2026-12-11 12:00 με την Ιωάννα ([[2026-12-08-mikra-triti-update-2026-12-10]]). Global Foods: 2026-12-08 το accounting@ έστειλε στον [[dimitris-georgiadis]] «τιμολόγιο αμοιβής για τη χορηγεία της Global Foods»· υπογεγραμμένο συμφωνητικό 8+1: δεν φαίνεται ([[2026-12-08-mikra-triti]]).
+- **DaFit/GDPR:** αφαίρεση + re-indexing ακόμα χωρίς ενέργεια (από 17/11, 24 ημέρες)· TikTok LIVE (από 2026-11-02) και Mediterranean College (από 2026-11-13) χωρίς νέα ([[2026-11-17-booking-app-outreach-dafit-unsubscribe]], [[2026-12-11]]).
 
 ## Ανοιχτά & επόμενα βήματα
-- [ ] **Αφαίρεση DaFit από τη λίστα ActiveCampaign + απάντηση για «re-indexing»** — Δήμος/Μαρίνα — άμεσα, από 2026-11-17 ([[2026-11-17-booking-app-outreach-dafit-unsubscribe]])
+- [ ] **Αφαίρεση DaFit από τη λίστα ActiveCampaign + απάντηση για «re-indexing»** — Δήμος/Μαρίνα — άμεσα, από 2026-11-17· ακόμα ανοιχτό 2026-12-11 ([[2026-11-17-booking-app-outreach-dafit-unsubscribe]], [[2026-12-11]])
+- [ ] Meta λογαριασμός GROW AGENCY: πίστωση/πληρωμή (`account_needs_credit`) ή απόφαση να μείνει off — Δήμος — από 2026-12-07 ([[2026-12-11-weekly-report-data]])
+- [ ] NEW CULT (The Hospitality Jam): αποτέλεσμα call 2026-12-11 12:00 — Ιωάννα ([[2026-12-08-mikra-triti-update-2026-12-10]])
+- [ ] Νέες επαφές 7–11/12: επόμενο βήμα για Kalos Luxury Home (call 9/12), candles-maker.gr (παρουσίαση 8/12), «Harris» (inquiry 7/12, αναπάντητο από τον ίδιο), Rospy (εδώ 2026-12-17 13:00) — Μαρίνα/Βασιλική ([[2026-12-11-weekly-report-data]], [[2026-12-08-mikra-triti]], [[2026-12-11]])
 - [ ] Υπογεγραμμένο/σφραγισμένο συμφωνητικό 8+1 επεισοδίων — Global Foods ([[elpida-plavou]]) — από 2026-11-19 ([[2026-11-10-globalfoods-podcast-georgiadis-protasi-update-2026-11-20]])
 - [ ] **Απάντηση στη Marilena Rentzou (TikTok LIVE) / νέο ραντεβού onboarding** — Δήμος — εκκρεμεί από 2026-11-02 16:07 ([[2026-10-19-tiktok-live-agency-protasi-update-2026-11-03]])
-- [ ] JKD Agency: κλείνουμε call ή όχι (ζητούν booking αντί για γραπτή πρόταση κόστους) — Δήμος — από 2026-10-27, χωρίς προθεσμία ([[2026-10-27-outbound-jkd-lead-gen-pitch]])
-- [ ] Mediterranean College: πρόταση με ή χωρίς αμοιβή — Δήμος / [[despina-velissariou]] — από 2026-10-22 ([[2026-10-22-mediterranean-college-paketo]])
-- [ ] Mediterranean College: έλεγχος της πρότασης (Google Slides) που ανέβασε η [[ioanna-chalkiadaki]] — Δήμος — από 2026-11-12 ([[2026-11-12-asana-mediterranean-college-protasi]]) — ⚠️ η πρόταση **στάλθηκε** στον πελάτη 2026-11-13· αν προηγήθηκε έλεγχος Δήμου: ασαφές ([[2026-10-20-hospitality-jam-mediterranean-college-update-2026-11-16]])
-- [ ] Απάντηση Mediterranean College στην παρουσίαση — από 2026-11-13 ([[2026-10-20-hospitality-jam-mediterranean-college-update-2026-11-16]])
+- [ ] Mediterranean College: απάντηση στην παρουσίαση — από 2026-11-13 ([[2026-10-20-hospitality-jam-mediterranean-college-update-2026-11-16]])
+- [ ] Mediterranean College: έλεγχος της πρότασης (Google Slides) της [[ioanna-chalkiadaki]] — Δήμος — από 2026-11-12 — ⚠️ η πρόταση **στάλθηκε** στον πελάτη 2026-11-13· αν προηγήθηκε έλεγχος Δήμου: ασαφές ([[2026-11-12-asana-mediterranean-college-protasi]], [[2026-10-20-hospitality-jam-mediterranean-college-update-2026-11-16]])
+- [ ] Mediterranean College: πρόταση με ή χωρίς αμοιβή — Δήμος / [[despina-velissariou]] — (παλιό, από 2026-10-22) ([[2026-10-22-mediterranean-college-paketo]])
 - [ ] Podcast3 (Hospitality Jam): νέο cut με σημειώσεις Ιωάννας — [[fotini]] — cover due 2026-11-18 ([[2026-11-11-asana-podcast3-first-cut]])
-- [x] Απόφαση/απάντηση για TikTok LIVE Agency μετά τα 3 έγγραφα — Δήμος — από 2026-10-21· η TikTok ρώτησε ξανά 2026-10-26 ([[2026-10-19-tiktok-live-agency-protasi-update-2026-10-22]], [[2026-10-19-tiktok-live-agency-protasi-update-2026-10-27]]) — ✓ 2026-10-30: προχωράμε, call 2026-11-02 16:00 ([[2026-10-19-tiktok-live-agency-protasi-update-2026-10-30]])
-- [ ] Απάντηση στον Paralos για χρέωση συμμετοχής στο Hospitality Jam — [[ioanna-chalkiadaki]] (💭 Υπόθεση: θέλει γραμμή από τον Δήμο)· follow-up για call 2026-10-26, ακόμη αναπάντητο ([[2026-10-20-hospitality-jam-paralos]], [[2026-10-20-hospitality-jam-paralos-update-2026-10-27]])
-- [ ] Παρουσίαση στην Papoutsanis — [[ioanna-chalkiadaki]] ([[2026-10-20-hospitality-jam-papoutsanis]])
-- [ ] Καμπάνια ΙΕΚ: το preheader («Από την σχεδίαση του εκθεσιακού σας περιπτέρου...») έμεινε από την καμπάνια περιπτέρων και πρέπει να διορθωθεί πριν την κανονική αποστολή — Δήμος — ασαφές αν έγινε ([[2026-07-30-test-newsletter-iek-eggrafes]])
-- [ ] Primowear: προσφορά για το D16 — GROW — ζητήθηκε 2026-09-19 ([[2026-09-24-primowear-periptero-ekthesi-d16]])
-- [ ] Startup Revolution AI Summit (Σκόπια, 1–4/10): η Ana ζήτησε αριθμό ατόμων για custom offer (attendees ή branded booth). Απάντηση δεν φαίνεται· το event έχει περάσει ([[2026-09-17-startup-revolution-ai-summit-skopje]])
-- [ ] «flyer new green grow» (3 png προς Βασιλική, 2026-09-17): σκοπός και χρήση ασαφή ([[2026-09-17-flyer-new-green-grow]])
-- [ ] Λίστα δημοσιογράφων «greek_media_press_list.xlsx» (στην ομάδα, 2026-10-07): για ποιον πελάτη/σκοπό, ασαφές ([[2026-10-07-lista-dimosiografon-press]])
-- [x] Call με τη Marilena Rentzou (TikTok LIVE) — ✓ 2026-10-21 16:30 — θέμα: η GROW ως TikTok LIVE Agency ([[2026-10-19-tiktok-live-agency-protasi]])
-- [ ] Posts Εβδομάδας (subtasks: Βασιλική, Δέσποινα, Ιωάννα, Μαρίνα) — Μαρίνα — due 2026-10-09 ⚠️ εκπρόθεσμο ([[2026-10-21-asana-snapshot]]). 💭 Υπόθεση: posts για τα social της GROW.
-- [ ] go-shipping Offer — Δήμος — χωρίς due, υλικό της Μαρίνας από 2026-09-29 ([[2026-10-21-asana-snapshot]])
-- [ ] Check Padel Presentation: ραντεβού για να παρουσιαστεί (όχι αποστολή) — Δήμος — due 2026-09-24 ⚠️ εκπρόθεσμο ([[2026-10-21-asana-snapshot]]). 💭 Υπόθεση: αφορά το PadelTech (βλ. «Αλλαγές PadelTech» στο [[dimos-founder]]).
-- [ ] Post Promoters — Δήμος (ανάθεση Μαρίνας) — due 2026-09-15 ⚠️ εκπρόθεσμο ([[2026-10-21-asana-snapshot]])
-- [ ] Δημιουργικό social - Grow — [[vassia-kataki]] — due 2026-07-03 ⚠️ εκπρόθεσμο ([[2026-10-21-asana-snapshot]])
-- [ ] «Events» και «Influence» (από 2024-11-04) — [[vassiliki-giannopoulou]] — χωρίς due· περιεχόμενο ασαφές ([[2026-10-21-asana-snapshot]])
+- [ ] JKD Agency: κλείνουμε call ή όχι (ζητούν booking αντί για γραπτή πρόταση κόστους) — Δήμος — (παλιό, από 2026-10-27) ([[2026-10-27-outbound-jkd-lead-gen-pitch]])
+- [ ] Απάντηση στον Paralos για χρέωση συμμετοχής στο Hospitality Jam — [[ioanna-chalkiadaki]] (💭 Υπόθεση: θέλει γραμμή από τον Δήμο)· follow-up για call 2026-10-26, αναπάντητο — (παλιό, από 2026-10-20) ([[2026-10-20-hospitality-jam-paralos]], [[2026-10-20-hospitality-jam-paralos-update-2026-10-27]])
+- [ ] Παρουσίαση στην Papoutsanis — [[ioanna-chalkiadaki]] — (παλιό, από 2026-10-20) ([[2026-10-20-hospitality-jam-papoutsanis]])
+- [ ] Καμπάνια ΙΕΚ: διόρθωση preheader («Από την σχεδίαση του εκθεσιακού σας περιπτέρου...») πριν την κανονική αποστολή — Δήμος — (παλιό, από 2026-07-30), ασαφές αν έγινε ([[2026-07-30-test-newsletter-iek-eggrafes]])
+- [ ] Primowear: προσφορά για το D16 — GROW — (παλιό, από 2026-09-19) ([[2026-09-24-primowear-periptero-ekthesi-d16]])
+- [ ] Startup Revolution AI Summit (Σκόπια, 1–4/10): η Ana ζήτησε αριθμό ατόμων· απάντηση δεν φαίνεται· το event έχει περάσει — (παλιό, από 2026-09-17) ([[2026-09-17-startup-revolution-ai-summit-skopje]])
+- [ ] «flyer new green grow» (3 png προς Βασιλική): σκοπός και χρήση ασαφή — (παλιό, από 2026-09-17) ([[2026-09-17-flyer-new-green-grow]])
+- [ ] Λίστα δημοσιογράφων «greek_media_press_list.xlsx»: για ποιον πελάτη/σκοπό, ασαφές — (παλιό, από 2026-10-07) ([[2026-10-07-lista-dimosiografon-press]])
+- [ ] Posts Εβδομάδας (subtasks: Βασιλική, Δέσποινα, Ιωάννα, Μαρίνα) — Μαρίνα — due 2026-10-09 ⚠️ εκπρόθεσμο (παλιό) ([[2026-10-21-asana-snapshot]]). 💭 Υπόθεση: posts για τα social της GROW.
+- [ ] go-shipping Offer — Δήμος — χωρίς due (παλιό, υλικό της Μαρίνας από 2026-09-29) ([[2026-10-21-asana-snapshot]])
+- [ ] Check Padel Presentation: ραντεβού για να παρουσιαστεί (όχι αποστολή) — Δήμος — due 2026-09-24 ⚠️ εκπρόθεσμο (παλιό) ([[2026-10-21-asana-snapshot]]). 💭 Υπόθεση: αφορά το PadelTech (βλ. «Αλλαγές PadelTech» στο [[dimos-founder]]).
+- [ ] Post Promoters — Δήμος (ανάθεση Μαρίνας) — due 2026-09-15 ⚠️ εκπρόθεσμο (παλιό) ([[2026-10-21-asana-snapshot]])
+- [ ] Δημιουργικό social - Grow — [[vassia-kataki]] — due 2026-07-03 ⚠️ εκπρόθεσμο (παλιό) ([[2026-10-21-asana-snapshot]])
+- [ ] «Events» και «Influence» (από 2024-11-04) — [[vassiliki-giannopoulou]] — χωρίς due· περιεχόμενο ασαφές (παλιό) ([[2026-10-21-asana-snapshot]])
+- [x] ✓ 2026-12-10 NEW CULT: ώρα call επιβεβαιώθηκε (Παρ 11/12 12:00) — Ιωάννα ([[2026-12-08-mikra-triti-update-2026-12-10]])
 
 ## Αποφάσεις
 - 2026-10-27 — Θέση του Δήμου για εξωτερικούς lead-gen providers: πληρωμή μόνο με σαφές κόστος/διαδικασία και αφού φέρουν ≥ 2 πελάτες· «We have payed more than 10 times similar services and never received back something worth mentioning.» ([[2026-10-27-outbound-jkd-lead-gen-pitch]])
 
 ## Χρονολόγιο
+- **2026-12-11** — NEW CULT/Hospitality Jam call 12:00 (Ιωάννα· όχι στο ημερολόγιο, ίδια ώρα με HotelBrain) ([[2026-12-11-weekly-report-data]], [[2026-12-11]]).
 - **2026-12-11** — Meta λογαριασμός GROW AGENCY: όλες οι καμπάνιες off με `account_needs_credit` από 7/12 (εβδομάδα 7–11/12: 2,61 €, 0 leads)· νέες επαφές εβδομάδας: Kalos Luxury Home, candles-maker.gr, Pilates by Tonia, Κόκκαλης, Physiohub, ΚΑΛΛΙΟΠΗ ΚΟΥΡΟΥ, eco-waste, Rospy, «Harris» ([[2026-12-11-weekly-report-data]]).
-- 2026-12-08 — NEW CULT/Hospitality Jam: call Παρασκευή 11/12 12:00 (πρόταση Κανατά)· παρουσίαση GROW σε candles-maker.gr· νέα ραντεβού Kalos Luxury Home & Thomais Mousidou 9/12 ([[2026-12-08-mikra-triti]]).
+- 2026-12-10 — 08:00 Ιωάννα → Κανατά: «Η Παρασκευή στις 12.00 εξυπηρετεί» ([[2026-12-08-mikra-triti-update-2026-12-10]]). 11:45 από το hello@ θετική απάντηση στο Pathmonk Presents (video interview ~30΄ για paid media — προβολή, όχι lead) ([[2026-12-11-mikra-paraskevi]]).
+- 2026-12-08 — 13:41 accounting@ → [[dimitris-georgiadis]]: «τιμολόγιο αμοιβής για τη χορηγεία της Global Foods» ([[2026-12-08-mikra-triti]]). NEW CULT/Hospitality Jam: call Παρασκευή 11/12 12:00 (πρόταση Κανατά)· παρουσίαση GROW σε candles-maker.gr· νέα ραντεβού Kalos Luxury Home & Thomais Mousidou 9/12 ([[2026-12-08-mikra-triti]]).
 - **2026-12-07** — The Hospitality Jam: NEW CULT (Αναστασία Κανατά) θέλει call· Ιωάννα πρότεινε Τετ 9/12 ή Παρ 11/12 12:00–16:00 ([[2026-12-07-mikra-deftera]]).
 - 2026-11-19 — Global Foods: η Μαρίνα στέλνει το συμφωνητικό «8_plus_1_Sponsored_Episodes» για υπογραφή ([[2026-11-10-globalfoods-podcast-georgiadis-protasi-update-2026-11-20]]).
 - 2026-11-17 — Ελληνικό outreach Booking App μέσω ActiveCampaign («από €49/μήνα + ΦΠΑ, εγκατάσταση από €180»)· DaFit ζητά αφαίρεση + re-indexing → «SOS SOS» προς Δήμο ([[2026-11-17-booking-app-outreach-dafit-unsubscribe]]).

@@ -5,7 +5,7 @@ aliases: [HHE, ΗΗΕ, Hellenic Heritage Evolution, Heritage Escape, Τσικλ�
 status: ενεργός
 health: 🟢
 health_updated: 2026-12-01
-updated: 2026-12-10
+updated: 2026-12-12
 ---
 # Hellenic Heritage Evolution (HHE): Heritage Escape / Τσικλητήρεια
 > Πελάτης της ομάδας της Δέσποινας με events. Το Heritage Escape ήταν τριήμερο στο Costa Navarino, 18–20/9/2026, και τα Τσικλητήρεια είναι αγώνας με εγγραφές. Η GROW κάνει Meta Ads, αναζήτηση sponsors και συναντήσεις follow-up κάθε 1–2 εβδομάδες. Βασική επαφή είναι ο Δημήτρης Καραμπάτσος.
@@ -26,57 +26,54 @@ updated: 2026-12-10
 - **Σχετικά:** [[karampatsos-law]], με ασαφή σχέση. Βλ. Σημειώσεις.
 
 ## Τρέχουσα κατάσταση
-- Στις 2026-12-04: outreach χορηγών **Heritage Escape 2027 (Costa Navarino 16–18/4/2027)** σε πλήρη ροή — Βάσια Σ. 4 email 2026-12-03 (Mitropolitiko, EY Greece, CITY College York, NYC Thessaloniki), Arma Beauty 2026-12-02· καμία απάντηση ακόμα ([[2026-12-03-heritage-escape-costa-navarino-outreach]], [[2026-12-02-heritage-escape-arma-beauty]]).
-- Ζεστά leads: **Kafea Terra** (meeting ✓ 2026-12-02, περιμένουμε «σκέψεις» για πακέτο) · **L'Oréal** (όχι γκολφ — θέλει πρόταση για γήπεδα tennis + ευρύτερη συνεργασία) · **METLEN** online meeting 2026-12-15 13:00 ([[2026-12-01-heritage-escape-kafea-terra-update-2026-12-03]], [[2026-11-30-heritage-escape-loreal-matellas-update-2026-12-02]], [[2026-11-20-heritage-escape-outreach-energy-corporates-update-2026-12-01]]).
-- Αρνήσεις εβδομάδας: ❌ LactaFilms (2026-12-01), ❌ Coffee Island (2026-12-02, χορηγίες 2027 ήδη κλεισμένες)· από πριν ❌ Optima, ❌ Vodafone ([[2026-12-01-heritage-escape-lactafilms-arnisi]], [[2026-12-02-heritage-escape-coffee-island-arnisi]]).
-- Brands που ανακοινώνονται (2026-12-02): μ & Βίκος, Avance (συμφωνητικό ακόμα μη υπογεγραμμένο), Tesla, Access Fashion, MAD· ✓ αλλαγή ημερομηνίας στο site HHE (IN.DEV.IN, 2026-11-30) ([[2026-12-01-heritage-escape-kafea-terra-update-2026-12-03]], [[2026-11-25-hhe-indevin-allagi-imerominias-update-2026-12-01]]).
-- Η Δέσποινα off 2026-12-03 → 07· επόμενο «ΗΗΕ follow up» 2026-12-08 12:00· βεβαίωση εξόφλησης στάλθηκε στην Έλενα Κοντογόνη 2026-12-03 ([[2026-12-02_2026-12-09]], [[2026-12-03-mikra-threads]]).
+- Στις 2026-12-09: το outreach χορηγών **Heritage Escape 2027 (Costa Navarino 16–18/4/2027)** συνεχίζει. Νέα pitches: 2026-12-04 σε Mastercard, Alpha Bank CSR και ΕΤΕ CSR, 2026-12-08 στη Mastercard (Σταματία Τζώρτζη), 2026-12-09 σε Vando και στη Θωμαΐς Μουσίδου, που είναι θετική («θα επανέλθω») ([[2026-12-07-mikra-savvatokyriako]], [[2026-12-08-mikra-triti]], [[2026-12-09-mikra-tetarti]]).
+- Κλεισμένα ραντεβού: **METLEN** online 2026-12-15 13:00 («Metlen x Grow Agency») και **Pitch Mastercard** 2026-12-16 10:00 (Δέσποινα) ([[2026-12-11_2026-12-18]], [[2026-12-09_2026-12-16]]).
+- Ζεστά leads χωρίς νέα αυτή την εβδομάδα: Kafea Terra, L'Oréal (tennis), Arma Beauty, Avance (το συμφωνητικό δεν έχει επιστραφεί υπογεγραμμένο). Αρνήσεις ως τώρα: Optima, Vodafone, LactaFilms, Coffee Island ([[2026-12-01-heritage-escape-kafea-terra-update-2026-12-03]], [[2026-11-30-heritage-escape-loreal-matellas-update-2026-12-02]], [[2026-12-02-heritage-escape-coffee-island-arnisi]]).
+- «ΗΗΕ follow up» 2026-12-08. Ο πελάτης ζήτησε τις λίστες πριν από τη συνάντηση και η Δέσποινα υποσχέθηκε να τις στείλει «μέσα στην ημέρα ή αύριο». Αποστολή δεν φαίνεται ως 2026-12-11 ([[2026-12-08-mikra-triti]], [[2026-12-07_2026-12-14]]).
+- Τσικλητήρεια: το αποδεικτικό πληρωμής του τιμολογίου Print Kong εκκρεμεί από 2026-11-11. Ξαναζητήθηκε 2026-12-09 ([[2026-12-09-mikra-tetarti]]).
 
 ## Ανοιχτά & επόμενα βήματα
-**Τρέχοντα (στις 2026-12-04)**
+**Heritage Escape 2027 — ανοιχτά**
+- [ ] Λίστες προς ΗΗΕ (υπόσχεση 2026-12-08 «μέσα στην ημέρα ή αύριο») — Δέσποινα — δεν φαίνεται ως 2026-12-11 ([[2026-12-08-mikra-triti]])
+- [ ] Online meeting METLEN (Boudali) 2026-12-15 13:00 — Μαρίνα — η πρόσκληση είναι πλέον στο ημερολόγιο ([[2026-11-20-heritage-escape-outreach-energy-corporates-update-2026-12-01]], [[2026-12-08_2026-12-15]])
+- [ ] Pitch Mastercard 2026-12-16 10:00 — Δέσποινα· στο Asana «Mastercard UK Heritage» με λήξη 2026-12-11 ([[2026-12-08-mikra-triti]], [[2026-12-09_2026-12-16]], [[asana-board]])
+- [ ] Follow up στη Θωμαΐς Μουσίδου («θα με ενδιέφερε η συμμετοχή») και απάντηση Vando (Γκολώνη/Καπράλου) — Δέσποινα ([[2026-12-09-mikra-tetarti]])
+- [ ] Απαντήσεις Alpha Bank CSR και ΕΤΕ CSR (outreach 2026-12-04) — Βασιλική ([[2026-12-07-mikra-savvatokyriako]])
 - [ ] Απάντηση Kafea Terra για πακέτο χορηγίας — Φιλιώ Χατζηδάκη ([[2026-12-01-heritage-escape-kafea-terra-update-2026-12-03]])
 - [ ] Απάντηση Arma Beauty (κ. Στεφανής) — follow up μετά 7/12 — Δέσποινα ([[2026-12-02-heritage-escape-arma-beauty]])
-- [ ] Πρόταση tennis για L'Oréal (La Roche-Posay/CeraVe) — Δέσποινα (off 3–7/12) / ασαφές ποιος ([[2026-11-30-heritage-escape-loreal-matellas-update-2026-12-02]])
-- [ ] Online meeting METLEN (Boudali) 2026-12-15 13:00 — Μαρίνα — πρόσκληση δεν φαίνεται ακόμα ([[2026-11-20-heritage-escape-outreach-energy-corporates-update-2026-12-01]])
-- [ ] Απαντήσεις στα 4 outreach της 2026-12-03 (Mitropolitiko, EY Greece, CITY College York, NYC Thessaloniki) και στην «Κατερίνα» (2026-11-30) — follow up — Βάσια Σ. / Δέσποινα ([[2026-12-03-heritage-escape-costa-navarino-outreach]], [[2026-11-30-heritage-escape-katerina-outreach]])
-- [x] ✓ 2026-12-02 11:42 Follow-up μετά το meeting Kafea Terra (metrics WGD 2025 + λίστα brands) — Δέσποινα ([[2026-12-01-heritage-escape-kafea-terra-update-2026-12-03]], [[2026-12-01-heritage-escape-kafea-terra]])
-- [x] ✓ 2026-12-01 16:08 Απάντηση L'Oréal για moment Τένις 2027 (WGD 2025 Insights + ιδέα γηπέδων tennis / cruises) — Δέσποινα → απάντηση L'Oréal 18:36: όχι γκολφ, ναι συζήτηση tennis ([[2026-11-30-heritage-escape-loreal-matellas]], [[2026-11-30-heritage-escape-loreal-matellas-update-2026-12-02]])
-- [x] ✗ 2026-12-01 LactaFilms · ✗ 2026-12-02 Coffee Island — αρνήθηκαν χορηγία ([[2026-12-01-heritage-escape-lactafilms-arnisi]], [[2026-12-02-heritage-escape-coffee-island-arnisi]])
-**Heritage Escape 2027**
+- [ ] Πρόταση tennis για L'Oréal (La Roche-Posay/CeraVe) — ποιος: ασαφές (Δέσποινα;) ([[2026-11-30-heritage-escape-loreal-matellas-update-2026-12-02]])
+- [ ] Απαντήσεις στα 4 outreach της 2026-12-03 (Mitropolitiko, EY Greece, CITY College York, NYC Thessaloniki) και στην «Κατερίνα» (2026-11-30) — Βάσια Σ. / Δέσποινα ([[2026-12-03-heritage-escape-costa-navarino-outreach]], [[2026-11-30-heritage-escape-katerina-outreach]])
 - [ ] Υπογεγραμμένο συμφωνητικό + κατεύθυνση activation (πέρα από κύβους/beach flags) — Avance — ζητήθηκε ξανά 2026-11-25 ([[2026-11-13-heritage-escape-2027-avance-update-2026-11-26]])
 - [ ] Νέα συμφωνητικά confirmed partners (νέες ημερομηνίες) · πακέτα στο booking site — Δέσποινα ([[2026-11-23-heritage-escape-follow-up-call]])
-- [x] ✓ 2026-11-30 Αλλαγή ημερομηνίας womens-golf-experience σε 16–18/4/2027 (+ 4ο project Heritage Escape στο site HHE — αν έγινε: ασαφές) — IN.DEV.IN («Έγινε η αλλαγή, μπορείτε να την ελέγξετε») / έλεγχος Δέσποινα ([[2026-11-25-hhe-indevin-allagi-imerominias]], [[2026-11-25-hhe-indevin-allagi-imerominias-update-2026-12-01]])
 - [ ] Επαφή από marketing Coffee Lab — Coffee Lab — από 2026-11-25 ([[2026-11-25-heritage-escape-coffee-lab]])
-- [ ] Απαντήσεις στα 16 cold emails ενέργειας/ναυτιλίας — από 2026-11-20 ([[2026-11-20-heritage-escape-outreach-energy-corporates]])
-- [ ] Αποστολή mail χορηγών golf — Δέσποινα / ομάδα — σε εξέλιξη (Optima, Vodafone, Coffee Lab 2026-11-24/25)· Asana «Heritage mail to send» ⚠️ εκπρόθεσμο από 2026-11-25 ([[2026-11-19-heritage-escape-costa-navarino-golf-mail]], [[2026-11-26]])
+- [ ] Απαντήσεις στα 16 cold emails ενέργειας/ναυτιλίας — από 2026-11-20 (μόνο η METLEN απάντησε) ([[2026-11-20-heritage-escape-outreach-energy-corporates]])
+- [ ] Αποστολή mail χορηγών golf — Δέσποινα / ομάδα — σε εξέλιξη· Asana «Heritage mail to send» ⚠️ εκπρόθεσμο από 2026-11-25 ([[2026-11-19-heritage-escape-costa-navarino-golf-mail]], [[2026-11-26]])
 - [ ] Τελική επιβεβαίωση σχεδίων/τεμαχίων τσαντών-μαντηλιών (ή updated σχέδιο) — Access Fashion (Giannis Lekkas) — «το επόμενο διάστημα» ([[2026-11-13-heritage-escape-2027-access-fashion-update-2026-11-20]])
+- [ ] Asana: «Follow Up phones Heritage» — Δέσποινα — ⚠️ εκπρόθεσμο από 2026-12-02 · «New contacts Heritage» — Δήμος — ⚠️ εκπρόθεσμο από 2026-11-27 · «Mail Karampatsos generic» — Δήμος — ⚠️ εκπρόθεσμο από 2026-11-10 ([[asana-board]])
+
+**Τσικλητήρεια — ανοιχτά**
+- [ ] Αποδεικτικό πληρωμής ή ημερομηνία εξόφλησης του τιμολογίου Print Kong — HHE (Καραμπάτσος / Νάντια) — από 2026-11-11· ξαναζητήθηκε 2026-12-09 ([[2026-11-11-hhe-timologia-tsiklitiria-printkong]], [[2026-12-09-mikra-tetarti]])
+- [ ] Εβδομαδιαίο report πωλήσεων και εγγραφών για το optimization — πελάτης (Δημήτρης) — (παλιό, από 2026-08-09) ([[2026-08-09-tsikliteria-meta-campaigns-report]])
+- [ ] Απόφαση για budget τουλάχιστον 700 € σε social ads και αξιοποίηση της χορηγίας Viber — πελάτης — (παλιό, από 2026-08-09) ([[2026-08-09-tsikliteria-meta-campaigns-report]])
+- [ ] Συνέχιση optimization με βάση το εβδομαδιαίο report — Δήμος / [[despina-velissariou]] — εφόσον έρθει το report (παλιό, από 2026-08-09) ([[2026-08-09-tsikliteria-meta-campaigns-report]])
+- [ ] Επαναποστολή του report στο kfk@karampatsos.com (επέστρεψε, mailbox γεμάτο) — GROW — (παλιό, από 2026-08-09) ([[2026-08-09-tsikliteria-meta-campaigns-report]])
+
+**Παλιότερα (πιθανώς ξεπερασμένα)**
+- [ ] Meeting «ΗΗΕ x Grow» 2026-11-03 11:00 — αν έγινε: ασαφές (παλιό, από 2026-10-27) ([[2026-10-27-hhe-meeting-2026-11-03-accepted]], [[2026-11-03_2026-11-10]])
+- [ ] Απάντηση της Boutari (Maria Moschou) για χορηγία — (παλιό, από 2026-07-23), πιθανώς ξεπερασμένο ([[2026-07-24-costa-navarino-heritage-escape]])
+- [ ] Ενημέρωση της πρότασης προς Viber με απονομή βραβείου στο gala — [[despina-velissariou]] — (παλιό, από 2026-07-24) ([[2026-07-24-viber-heritage-escape-ideas]])
+- [ ] Απολογισμός του Heritage Escape (18–20/9) — GROW — ασαφές αν έγινε (παλιό, από 2026-09-20)
+- [ ] Asana (snapshot 2026-10-21, παλιό): «Landing HE 2027» — Δήμος — έως 2026-10-26 · «Αλλαγές στα πακέτα & τη δομή» — [[despina-velissariou]] — ⚠️ από 2026-10-14 · «Παρουσίαση Heritage Escape 2027» — [[vassia-kataki]] — ⚠️ από 2026-10-15 (💭 Υπόθεση: καλύφθηκε από τις παρουσιάσεις GR/EN της 2026-11-23, [[2026-11-23-heritage-escape-presentations-thesmikon]]) · «Next Steps ΗΗΕ» (+ FU) — Δέσποινα — ⚠️ από 2026-10-14 · «🟢Site Video» Heritage Escape — [[fotini]] — ⚠️ από 2026-06-22 · Τσικλητήρεια «carousel on off» — [[ioanna-chalkiadaki]] — ⚠️ από 2026-10-19 · «Κάθετο video Tsiklitiria» — Φωτεινή — χωρίς due · subtask «Αφίσα Τσικλητήρεια» (Ιωάννα, due 2026-08-25) ανοιχτό ενώ το parent είναι ✓ 2026-09-10 (💭 πιθανώς ξεχασμένο) ([[2026-10-21-asana-snapshot]])
+
+**Κλεισμένα**
+- [x] ✓ 2026-12-04 11:50–12:02 Outreach Costa Navarino σε Mastercard (νέο contact), csr@alpha.gr και csr@nbg.gr — Βασιλική, μετά το «Στείλε» της Μαρίνας ([[2026-12-07-mikra-savvatokyriako]])
+- [x] ✓ 2026-12-02 11:42 Follow-up μετά το meeting Kafea Terra (metrics WGD 2025 + λίστα brands) — Δέσποινα ([[2026-12-01-heritage-escape-kafea-terra-update-2026-12-03]], [[2026-12-01-heritage-escape-kafea-terra]])
+- [x] ✓ 2026-12-01 16:08 Απάντηση L'Oréal για moment Τένις 2027 (WGD 2025 Insights + ιδέα γηπέδων tennis / cruises) — Δέσποινα. Η L'Oréal απάντησε 18:36: όχι γκολφ, ναι σε συζήτηση για tennis ([[2026-11-30-heritage-escape-loreal-matellas]], [[2026-11-30-heritage-escape-loreal-matellas-update-2026-12-02]])
+- [x] ✗ 2026-12-01 LactaFilms · ✗ 2026-12-02 Coffee Island — αρνήθηκαν χορηγία ([[2026-12-01-heritage-escape-lactafilms-arnisi]], [[2026-12-02-heritage-escape-coffee-island-arnisi]])
+- [x] ✓ 2026-11-30 Αλλαγή ημερομηνίας womens-golf-experience σε 16–18/4/2027 — IN.DEV.IN («Έγινε η αλλαγή, μπορείτε να την ελέγξετε»), με έλεγχο της Δέσποινας. Αν μπήκε και 4ο project Heritage Escape στο site HHE: ασαφές ([[2026-11-25-hhe-indevin-allagi-imerominias]], [[2026-11-25-hhe-indevin-allagi-imerominias-update-2026-12-01]])
 - [x] ✓ 2026-11-24 Συνάντηση Avance στα γραφεία της 11:00 — Δέσποινα (recap 2026-11-25) ([[2026-11-13-heritage-escape-2027-avance-update-2026-11-26]])
 - [x] ✓ 2026-11-23 Παρουσιάσεις '27 Heritage Escape GR/EN (brands με πακέτα · θεσμικοί χωρίς) + template outreach — Δέσποινα ([[2026-11-23-heritage-escape-mail-body-presentations]], [[2026-11-23-heritage-escape-presentations-thesmikon]])
 - [x] ✓ 2026-11-19 Follow up με Avance και Access Fashion — Δέσποινα ([[2026-11-13-heritage-escape-2027-avance]], [[2026-11-13-heritage-escape-2027-access-fashion-update-2026-11-20]])
-
-**Τσικλητήρεια**
-- [ ] Αποδεικτικό πληρωμής ή ημερομηνία εξόφλησης τιμολογίου Print Kong — HHE (Καραμπάτσος / Νάντια) — από 2026-11-11 ([[2026-11-11-hhe-timologia-tsiklitiria-printkong]])
-- [ ] Εβδομαδιαίο report πωλήσεων και εγγραφών για το optimization — πελάτης (Δημήτρης) — από 2026-08-09 ([[2026-08-09-tsikliteria-meta-campaigns-report]])
-- [ ] Απόφαση για budget τουλάχιστον 700 € σε social ads και αξιοποίηση της χορηγίας Viber — πελάτης — από 2026-08-09 ([[2026-08-09-tsikliteria-meta-campaigns-report]])
-- [ ] Συνέχιση optimization με βάση το εβδομαδιαίο report — Δήμος / [[despina-velissariou]] — εφόσον έρθει το report ([[2026-08-09-tsikliteria-meta-campaigns-report]])
-- [ ] Επαναποστολή του report στο kfk@karampatsos.com (επέστρεψε, mailbox γεμάτο) — GROW — από 2026-08-09 ([[2026-08-09-tsikliteria-meta-campaigns-report]])
-
-**Παλιότερα (πιθανώς ξεπερασμένα)**
-- [ ] Meeting «ΗΗΕ x Grow» 2026-11-03 11:00 — αν έγινε: ασαφές ([[2026-10-27-hhe-meeting-2026-11-03-accepted]], [[2026-11-03_2026-11-10]])
-- [ ] Απάντηση της Boutari (Maria Moschou) για χορηγία — από 2026-07-23, πιθανώς ξεπερασμένο ([[2026-07-24-costa-navarino-heritage-escape]])
-- [ ] Ενημέρωση της πρότασης προς Viber με απονομή βραβείου στο gala — [[despina-velissariou]] — από 2026-07-24 ([[2026-07-24-viber-heritage-escape-ideas]])
-- [ ] Απολογισμός του Heritage Escape (18–20/9) — GROW — ασαφές αν έγινε
-
-**Από Asana (στις 2026-10-21)**
-- [ ] «Landing HE 2027» — Δήμος (ανάθεση από Δέσποινα 2026-10-12) — έως 2026-10-26 ([[2026-10-21-asana-snapshot]])
-- [ ] «Αλλαγές στα πακέτα & τη δομή» (subtask του Landing HE 2027) — [[despina-velissariou]] — ⚠️ εκπρόθεσμο από 2026-10-14 ([[2026-10-21-asana-snapshot]])
-- [ ] «Παρουσίαση Heritage Escape 2027» — [[vassia-kataki]] — ⚠️ εκπρόθεσμο από 2026-10-15 ([[2026-10-21-asana-snapshot]]) — 💭 Υπόθεση: καλύφθηκε από τις παρουσιάσεις GR/EN της 2026-11-23 ([[2026-11-23-heritage-escape-presentations-thesmikon]])
-- [ ] «Next Steps ΗΗΕ» (+ FU) — Δέσποινα (collaborators Δήμος, Ιωάννα, Βασιλική) — ⚠️ εκπρόθεσμο από 2026-10-14 ([[2026-10-21-asana-snapshot]])
-- [ ] «🟢Site Video» Heritage Escape — [[fotini]] — ⚠️ εκπρόθεσμο από 2026-06-22 ([[2026-10-21-asana-snapshot]])
-- [ ] Τσικλητήρεια: «carousel on off» — [[ioanna-chalkiadaki]] — ⚠️ εκπρόθεσμο από 2026-10-19· «Κάθετο video Tsiklitiria» — Φωτεινή — χωρίς due ([[2026-10-21-asana-snapshot]])
-- [ ] Τσικλητήρεια: subtask «Αφίσα Τσικλητήρεια» (Ιωάννα, due 2026-08-25) ανοιχτό ενώ το parent είναι ✓ 2026-09-10 — 💭 πιθανώς ξεχασμένο ([[2026-10-21-asana-snapshot]])
-- [x] Τσικλητήρεια: aftermovie ✓ 2026-10-14· πρόγραμμα & φωτό με ΕΟΤ ✓ 2026-10-15· SOS Ads Tsiklitiria (Δήμος) ✓ 2026-09-23· Upload Sponsors (Δήμος) ✓ 2026-09-10· Τιμολόγια Hellenic Heritage ([[marina-papanastasiou]]) ✓ 2026-09-18 ([[2026-10-21-asana-snapshot]])
-- [x] «HE changes» — Δέσποινα — ✓ 2026-10-12 ([[2026-10-21-asana-snapshot]])
 
 ## Αποφάσεις
 - 2026-11-19: Access Fashion — in-kind χορηγός (τσάντες + μαντήλια) Heritage Escape 2027 ([[2026-11-13-heritage-escape-2027-access-fashion-update-2026-11-20]]).
@@ -85,10 +82,10 @@ updated: 2026-12-10
 
 ## Χρονολόγιο
 - 2026-12-09 — Δέσποινα: Heritage Escape σε Vando (Γκολώνη/Καπράλου) και Θωμαΐς Μουσίδου (θετική, «θα επανέλθω»)· ξαναζητά αποδεικτικό πληρωμής Print Kong Τσικλητήρεια (από 11/11) ([[2026-12-09-mikra-tetarti]]).
-- 2026-12-08 — ΗΗΕ ζήτησε αλλαγή ώρας 11:00 + λίστες· Δέσποινα πρότεινε 11:30, λίστες «μέσα στην ημέρα ή αύριο» ([[2026-12-08-mikra-triti]]).
+- 2026-12-08 — ΗΗΕ ζήτησε αλλαγή ώρας 11:00 + λίστες· Δέσποινα πρότεινε 11:30, λίστες «μέσα στην ημέρα ή αύριο» ([[2026-12-08-mikra-triti]]). Στο ημερολόγιο «ΗΗΕ follow up» 12:00–13:00 (Δέσποινα, Ιωάννα, HHE, Καραμπάτσου, Κοντογόνη) ([[2026-12-07_2026-12-14]]). 11:56 Δέσποινα → Σταματία Τζώρτζη (Mastercard): πληροφορίες χορηγίας Heritage Escape 2027· νέο event «Pitch Mastercard (Despina)» 2026-12-16 10:00 ([[2026-12-08-mikra-triti]], [[2026-12-09_2026-12-16]]).
 - 2026-12-04 — Βασιλική: outreach Costa Navarino σε Mastercard (νέο contact), Alpha Bank CSR, ΕΤΕ CSR (Μαρίνα «Στείλε») ([[2026-12-07-mikra-savvatokyriako]]).
 - 2026-12-04 — Νέα sponsorship pitches Heritage Escape από τη Βασιλική (αναφέρονται στα δεδομένα της αναφοράς εβδομάδας· παραλήπτες: ασαφείς) ([[2026-12-04-weekly-report-data]]).
-- 2026-12-03 — 4 email outreach Costa Navarino (Βάσια Σ., 11:15–11:48)· 12:52 η Μαρίνα στέλνει στην Έλενα Κοντογόνη (cc Καραμπάτσος, Σιδηρόπουλος) βεβαίωση εξόφλησης «που συζητήσαμε» ([[2026-12-03-heritage-escape-costa-navarino-outreach]], [[2026-12-03-mikra-threads]]).
+- 2026-12-03 — 4 email outreach Costa Navarino (Βάσια Σ., 11:15–11:48)· 12:52 η Μαρίνα στέλνει στην Έλενα Κοντογόνη (cc Καραμπάτσος, Σιδηρόπουλος) βεβαίωση εξόφλησης «που συζητήσαμε»· η Δέσποινα off 2026-12-03 → 07 ([[2026-12-03-heritage-escape-costa-navarino-outreach]], [[2026-12-03-mikra-threads]], [[2026-12-02_2026-12-09]]).
 - 2026-12-02 — Kafea Terra meeting ✓ 11:00 + metrics WGD 2025 και brands (μ & Βίκος, Avance, Tesla, Access Fashion, MAD) ([[2026-12-01-heritage-escape-kafea-terra-update-2026-12-03]]) · Coffee Island όχι ([[2026-12-02-heritage-escape-coffee-island-arnisi]]) · pitch Arma Beauty ([[2026-12-02-heritage-escape-arma-beauty]]).
 - 2026-12-01 — L'Oréal: γκολφ εκτός πλαισίου, ενδιαφέρον για tennis ([[2026-11-30-heritage-escape-loreal-matellas-update-2026-12-02]])· LactaFilms: όχι ([[2026-12-01-heritage-escape-lactafilms-arnisi]])· Kafea Terra (Φιλιώ Χατζηδάκη): meeting 2026-12-02 11:00 ([[2026-12-01-heritage-escape-kafea-terra]]).
 - **2026-11-30** — METLEN (Boudali) ζήτησε online συνάντηση → **15/12 13:00** ([[2026-11-20-heritage-escape-outreach-energy-corporates-update-2026-12-01]])· L'Oréal (Ματέλλας, τώρα LRP & CeraVe) θα το μελετήσει, ρωτά για **moment Τένις 2027** ([[2026-11-30-heritage-escape-loreal-matellas]])· outreach Δέσποινας σε «Κατερίνα» ([[2026-11-30-heritage-escape-katerina-outreach]])· Indevin: ✓ αλλαγή στο site ([[2026-11-25-hhe-indevin-allagi-imerominias-update-2026-12-01]]).
@@ -110,7 +107,7 @@ updated: 2026-12-10
 - 2026-10-20 — Η Δέσποινα στην AFEA: το Heritage Escape μεταφέρθηκε «16-18 Απριλίου 2026» (⚠️ χρονιά ασαφής, 💭 2027 — επιβεβαιώθηκε 2027 στις 2026-11-25) και προτείνει call ([[2026-10-20-afea-heritage-escape]], [[2026-11-13-heritage-escape-2027-avance-update-2026-11-26]]).
 - 2026-10-15 12:00 — «HHE x Grow» με Δέσποινα, Ιωάννα, info@hhe, nantinekarampatsos@ και elenak… ([[2026-07-20_2026-11-03]]).
 - 2026-10-05 12:00 — «Grow x HHE» με Δέσποινα, dfkarampatsos@, Δήμο, elenakontogoni21@, info@hhe και Ιωάννα ([[2026-07-20_2026-11-03]]).
-- **2026-09 (σύνοψη)** — 09-01 και 09-15 «Τσικλητήρεια follow up» (dfkarampatsos@, Δέσποινα, Ιωάννα, nantinekarampatsos@, elenakontogo…) · 09-18 «ΗΗΕ» ολοήμερο ([[2026-07-20_2026-11-03]]) · 09-28 η Δέσποινα προώθησε τιμολόγια εκτυπώσεων (Print Kong), φωτογράφου (με παρακράτηση) και βιντεογράφου με αιτιολογία «Τσικλητήρεια» για τον ΕΟΤ ([[2026-11-11-hhe-timologia-tsiklitiria-printkong]]).
+- **2026-09 (σύνοψη)** — 09-01 και 09-15 «Τσικλητήρεια follow up» (dfkarampatsos@, Δέσποινα, Ιωάννα, nantinekarampatsos@, elenakontogo…) · 09-18 «ΗΗΕ» ολοήμερο ([[2026-07-20_2026-11-03]]) · 09-28 η Δέσποινα προώθησε τιμολόγια εκτυπώσεων (Print Kong), φωτογράφου (με παρακράτηση) και βιντεογράφου με αιτιολογία «Τσικλητήρεια» για τον ΕΟΤ ([[2026-11-11-hhe-timologia-tsiklitiria-printkong]]) · Asana: Upload Sponsors (Δήμος) ✓ 09-10, Τιμολόγια Hellenic Heritage ([[marina-papanastasiou]]) ✓ 09-18, SOS Ads Tsiklitiria (Δήμος) ✓ 09-23 ([[2026-10-21-asana-snapshot]]).
 - **2026-08 (σύνοψη)** — 08-06 η Δέσποινα ετοιμάζει screenshots Meta (campaigns, ad sets, countdown ad, «δυνατό run» ad) + link τιμολογίων και ο Δήμος τα στέλνει στον Δημήτρη με ανάλυση και πρόταση budget · 08-09 το cc στο kfk@karampatsos.com αποτυγχάνει (mailbox γεμάτο) ([[2026-08-09-tsikliteria-meta-campaigns-report]]) · «Follow up HHE» 08-06, 08-11 και 08-25 (με Ιωάννα και Δήμο) ([[2026-07-20_2026-11-03]]).
 - **2026-07 (σύνοψη)** — 07-22 «Viber x Grow Agency» και «Follow Up HHE» · 07-23 η Δέσποινα στέλνει πρόταση χορηγίας στη Boutari (Maria Moschou) με «HeritageEscape 2025_Insights» και «Heritage Escape 2026» και ιδέες για τη Viber στον Δήμο · 07-24 ο Δήμος προωθεί την πρόταση Boutari στα Mavrikosdim@gmail.com και dimitris@socialstream.gr χωρίς σχόλιο (λόγος ασαφής)· «Viber x Grow Follow Up» · 07-31 «Follow Up HHE» ([[2026-07-24-costa-navarino-heritage-escape]], [[2026-07-24-viber-heritage-escape-ideas]], [[2026-07-20_2026-11-03]]).
 - 2026-03 — Ξεκινούν οι κύριες Meta καμπάνιες για τα Τσικλητήρεια ([[2026-08-09-tsikliteria-meta-campaigns-report]]).
@@ -153,3 +150,6 @@ updated: 2026-12-10
 - **Fit μάρκας:** η L'Oréal (LRP/CeraVe) αρνήθηκε το γκολφ ως «εκτός πλαισίου της μάρκας» αλλά ζήτησε tennis — οι χορηγοί απαντούν σε άθλημα/αξίες της μάρκας, όχι στο event γενικά ([[2026-11-30-heritage-escape-loreal-matellas-update-2026-12-02]]).
 - **Οι θετικοί ζητούν γρήγορα online meeting** (METLEN 2026-11-30, Kafea Terra 2026-12-01 → συνάντηση την επομένη) — η GROW στέλνει Meet link + εταιρική παρουσίαση αμέσως· μετά από άρνηση (Coffee Island 2026-12-02) ξανά παρουσίαση υπηρεσιών GROW ([[2026-11-20-heritage-escape-outreach-energy-corporates-update-2026-12-01]], [[2026-12-01-heritage-escape-kafea-terra]], [[2026-12-02-heritage-escape-coffee-island-arnisi]]).
 - ⚠️ Αντίφαση (Tesla/Avance): το recap της 2026-11-23 γράφει αποκλειστικότητα «Tesla/Avance» ως μία κατηγορία, ενώ 2026-12-02 η Δέσποινα παρουσιάζει Avance (μεταφορά) και Tesla (automotive) ως ξεχωριστά brands που «ανακοινώνονται» — και το συμφωνητικό της Avance δεν έχει επιστραφεί υπογεγραμμένο. Είναι η Tesla επιβεβαιωμένη; ([[2026-11-23-heritage-escape-follow-up-call]], [[2026-12-01-heritage-escape-kafea-terra-update-2026-12-03]], [[2026-11-13-heritage-escape-2027-avance-update-2026-11-26]])
+- **Ποιος εγκρίνει την αποστολή outreach (ρητά, 2026-12-04):** η Βασιλική ρωτά αν το κείμενο είναι σωστό, ο Δήμος ρωτά «πού θέλει να σταλεί αυτό;» και η Μαρίνα δίνει το «Στείλε Βασιλική, εννοείται». Οι νέες επαφές CSR βρέθηκαν με «τον codex» ([[2026-12-07-mikra-savvatokyriako]]).
+- **Ο ΗΗΕ αργεί με τα αποδεικτικά πληρωμής.** Για το Print Kong η GROW ζήτησε αποδεικτικό 2026-11-11 και ξανά 2026-12-09, χωρίς απάντηση (28 ημέρες). Πριν από τις συναντήσεις ο πελάτης ζητά υλικό, π.χ. τις λίστες στις 2026-12-08, και αλλάζει την ώρα την ίδια μέρα ([[2026-11-11-hhe-timologia-tsiklitiria-printkong]], [[2026-12-09-mikra-tetarti]], [[2026-12-08-mikra-triti]]).
+- ⚠️ Αντίφαση (ώρα follow up 2026-12-08): το email του ΗΗΕ ζητά μεταφορά «του 11:00» και η Δέσποινα προτείνει 11:30, ενώ το ημερολόγιο έχει «ΗΗΕ follow up» 12:00–13:00. Ασαφές αν πρόκειται για την ίδια συνάντηση και τι ώρα έγινε ([[2026-12-08-mikra-triti]], [[2026-12-07_2026-12-14]]).
