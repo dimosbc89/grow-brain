@@ -3,9 +3,9 @@ type: client
 title: "Panagiotis Nikas / CoffeeXpert / Barista Academy"
 aliases: [Panagiotis Nikas, Νίκας, P. Nikas, Coffee Expert, CoffeeXpert, ΚΟΦΙ ΕΞΠΕΡΤ ΜΟΝΟΠΡΟΣΩΠΗ ΕΠΕ, Barista Academy, baristacademy.gr, barista-academy.gr, baristaexpert.gr, coffeexpert.gr, panagiotisnikas.com, panagiotis.nikas.official]
 status: ενεργός
-health: 🟡
-health_updated: 2026-12-01
-updated: 2026-12-12
+health: 🔴
+health_updated: 2026-12-14
+updated: 2026-12-14
 ---
 # Panagiotis Nikas / CoffeeXpert / Barista Academy
 > Ο [[panagiotis-nikas]] και οι επιχειρήσεις του (CoffeeXpert, Barista Academy, προσωπικό brand): η GROW τρέχει Meta Ads, κρατά τα sites/domains και λειτουργεί στην πράξη ως το IT/security help desk του — πολλά «copyright» phishing.
@@ -19,6 +19,7 @@ updated: 2026-12-12
 - **Σχετικά:** lead [[avek]] (συνάντηση «P. Nikas X AVEK» 2026-10-19)· 2box (kimon@2box.gr, «P. Nikas X 2box» 2026-08-05) ([[2026-07-20_2026-11-03]]).
 
 ## Τρέχουσα κατάσταση
+- **Στις 2026-12-14: κίνδυνος απώλειας social/YouTube.** Ο Νίκας (13/12) ζητά να σταματήσει η GROW τα social και το YouTube και να κρατήσει μόνο φιλοξενία σελίδων + υποστήριξη· εκφράζει δυσαρέσκεια για «χαμηλή υποστήριξη των τελευταίων μηνών» ([[2026-12-13-nikas-update-dysaresketa]]).
 - Στις 2026-12-11: για το **Nikas Podcast** οι ερωτήσεις δεν φαίνεται να δόθηκαν ακόμα στη Βασιλική. Η υπόσχεση του Δήμου «θα τις πάρεις Δευτέρα πρωί» (2026-12-07) πέρασε: είναι η 4η αναβολή (3/12, 4/12, 5/12, 7/12), και η Βασιλική ξαναρώτησε 2026-12-07 ([[2026-10-31-nikas-podcast-update-2026-12-07]], [[2026-12-08-updates-palion-threads]], [[2026-12-11]]).
 - Το «The Hospitality Jam γύρισμα» 2026-12-07 17:00 (Ιωάννα) υπάρχει στο ημερολόγιο. Αν έγινε και αν είναι το γύρισμα με τον Νίκα: ασαφές ([[2026-12-04_2026-12-11]]).
 - **baristacademy.gr:** Wordfence alerts κάθε μέρα από 2026-12-06 έως 2026-12-11 (αποτυχία ενημέρωσης plugins, 1 ληγμένη σύνδεση). Το κενό ασφαλείας μένει ανοιχτό από 2026-10-09 ([[2026-12-07-admin-eidopoiiseis]], [[2026-12-08-admin-eidopoiiseis]], [[2026-12-10-admin-eidopoiiseis]], [[2026-12-11-admin-eidopoiiseis]]).
@@ -27,6 +28,8 @@ updated: 2026-12-12
 
 ## Ανοιχτά & επόμενα βήματα
 **Ανοιχτά**
+- [ ] **Απάντηση στο «Update» του Νίκα (13/12): συνάντηση από κοντά + προσφορά μόνο hosting/υποστήριξη· τέλος social & YouTube** — Δήμος — άμεσα ([[2026-12-13-nikas-update-dysaresketa]])
+- [ ] Ανανέωση **baristacademy.network** πριν τη λήξη **2026-12-19** — Δήμος ([[2026-12-14-mikra-savvatokyriako]])
 - [ ] **Feedback Δήμου στις ερωτήσεις του podcast** (Google Doc της Βασιλικής 2026-12-02, νέο doc 2026-12-04) → αποστολή στον Νίκα — Δήμος → Βασιλική — υπόσχεση «Δευτέρα πρωί» = 2026-12-07, δεν φαίνεται ως 2026-12-11 (4η αναβολή) ([[2026-10-31-nikas-podcast-update-2026-12-03]], [[2026-10-31-nikas-podcast-update-2026-12-07]], [[2026-12-08-updates-palion-threads]])
 - [ ] Στοιχεία/διαδικασία καλεσμένου για το Nikas Podcast — Βασιλική («γράψτα» του Δήμου 2026-11-26) ([[2026-10-31-nikas-podcast-update-2026-11-27]])
 - [ ] Επιβεβαίωση ότι έγινε το γύρισμα «The Hospitality Jam» 2026-12-07 17:00 και ότι αφορά τον Νίκα — Ιωάννα ([[2026-12-04_2026-12-11]])
@@ -65,6 +68,7 @@ updated: 2026-12-12
 - Όλα τα «copyright/DMCA» και «Microsoft 365» emails χαρακτηρίστηκαν spam/phishing — καμία ενέργεια ([[2026-08-21-ninja-tune-copyright-spam-nikas]], [[2026-08-31-nikas-copyright-phishing-scam]], [[2026-09-01-coffeexpert-m365-phishing-check]], [[2026-09-15-barista-academy-copyright-spam]], [[2026-10-19-panagiotisnikas-copyright-spam]]).
 
 ## Χρονολόγιο
+- **2026-12-13** — ⚠️ Ο Νίκας γράφει στον Δήμο: δυσαρέσκεια για τη διαχείριση του λογαριασμού («δεν είσαι ενήμερος… σου έχω εκφράσει την δυσαρέσκειά μου»), ζητά **προσφορά μόνο για φιλοξενία σελίδων + υποστήριξη** και **να σταματήσουν social & YouTube**· «σημαντικά ζητήματα» θέλει να τα πει από κοντά ([[2026-12-13-nikas-update-dysaresketa]]). 2026-12-12: baristacademy.network λήγει 19/12 (fwd coffeexpert) ([[2026-12-14-mikra-savvatokyriako]]).
 - **2026-12-10** — coffeexpert προώθησε ενημερωτικό για τη HORECA 2027 (Α. Κυριαζόπουλος) ([[2026-12-11-mikra-paraskevi]]).
 - 2026-12-06 → 2026-12-11 — baristacademy.gr: Wordfence «problems found» κάθε μέρα, αποτυχία ενημέρωσης plugins, 1 connection ληγμένη/λήγει μέσα σε 7 ημέρες ([[2026-12-07-admin-eidopoiiseis]], [[2026-12-08-admin-eidopoiiseis]], [[2026-12-09-admin-eidopoiiseis]], [[2026-12-10-admin-eidopoiiseis]], [[2026-12-11-admin-eidopoiiseis]]).
 - **2026-12-07** — Βασιλική: «Είναι Δευτέρα πρωί 💅» — οι ερωτήσεις podcast δεν φαίνεται να στάλθηκαν (υπόσχεση Δήμου 5/12) ([[2026-12-08-updates-palion-threads]]).

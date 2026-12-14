@@ -5,7 +5,7 @@ aliases: [The Circle of Dining, The Dining Society, Circle of Dinning, cycle of 
 status: ενεργός
 health: 🟡
 health_updated: 2026-12-01
-updated: 2026-12-05
+updated: 2026-12-14
 ---
 # The Circle of Dining (Δημήτρης Γεωργιάδης)
 > Ο Executive Chef [[dimitris-georgiadis]] (Hilton) — η GROW δουλεύει το προσωπικό του brand (social, media kit, podcast/γυρίσματα) και το redesign + SEO του site The Circle of Dining.
@@ -71,6 +71,7 @@ updated: 2026-12-05
 - 2026-09/10: αν δεν υπάρχουν videos → AI videos· testimonials και γραπτά ([[2026-10-01-circle-of-dining-redesign]]).
 
 ## Χρονολόγιο
+- 2026-12-11 — ΣΚΑΪ/Cookout: έγινε η ραδιοφωνική κλήρωση για τραπέζι 2 ατόμων στο Rodopou· η νικήτρια καλεί μετά τις 14/12 — να ενημερωθεί το μαγαζί· ΣΚΑΪ ζητά και γεύματα για τις εκπομπές 24/12, 31/12, 1/1 ([[2026-12-14-mikra-savvatokyriako]]). Ιωάννα: αρχεία Aperitivo menu (Rodopou × Hops) στο τυπογραφείο ([[2026-12-14-mikra-savvatokyriako]]).
 - **2026-12-04** — 14:00 Ask Office (λογιστές Γεωργιάδη) → Ιωάννα, Δήμος: ΤΠΥ για το συμφωνητικό GROW–Γεωργιάδη (ποσό/κατεύθυνση ασαφή) ([[2026-12-04-mikra-apogevma]]).
 - **2026-12-03** — Reel The Rooftop Edit (Ιωάννα → Ανδρέας Καρλατήρας, cc Γεωργιάδης) για συνεργατικό post με @humanitygreece· «ξεκινά αυτό το Σάββατο… κάθε Σάββατο του Δεκεμβρίου» ([[2026-12-03-mikra-threads]]).
 - **2026-12-02** — 11:08 συμφωνητικό χορηγίας Global Foods στον Γεωργιάδη («όπως είπαμε χθες»)· 12:29/14:28 ΣΚΑΪ/Cookout.gr (Νάντια Λιάργκοβα) ζητά γεύματα Rodopou & Beyond για giveaways ([[2026-12-02-georgiadis-symfonitiko-xorigias-globalfoods]], [[2026-12-02-rodopou-skai-cookout-giveaway]]).

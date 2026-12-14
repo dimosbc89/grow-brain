@@ -3,7 +3,7 @@ type: admin
 title: "Hosting, servers & domains"
 aliases: [hosting, servers, domains, cloud.growagency.online, Plesk, Fastpath, Cretaforce, Papaki, Enartia]
 status: ενεργός
-updated: 2026-12-11
+updated: 2026-12-14
 ---
 # Hosting, servers & domains
 > Οι servers της GROW (Plesk στη [[fastpath]]) και οι registrars ([[papaki]]/[[enartia]], [[cretaforce]]) όπου η GROW κρατά τα domains των πελατών. Κάθε ανανέωση domain ξανατιμολογείται στον πελάτη.
@@ -50,6 +50,8 @@ updated: 2026-12-11
 - Το ticket 004632 για SSH στα mailboxes του academicals.gr περιμένει ακόμη απάντηση ([[2026-09-28-fastpath-ticket-ssh-academicals]]).
 
 ## Ανοιχτά & επόμενα βήματα
+- [ ] **FASTPATH #61293 (Νοέμβριος, 507,78 €) — Ticket 676680 διακοπή cloud.growagency.online** — Δήμος/Βασιλική — άμεσα· επιβεβαίωση αν πληρώθηκαν #61293 και #62689 ([[2026-12-14-admin-eidopoiiseis]])
+- [ ] jerryvasiliki.online έληξε 2026-12-01 — ανανέωση ή όχι; — Δήμος ([[2026-12-14-admin-eidopoiiseis]])
 - [ ] FASTPATH 507,78 € — εξόφληση έως 11/12 (υπόσχεση Δήμου) · ανανέωση eventsgreece.online πριν 13/12 ([[2026-12-09-admin-eidopoiiseis]])
 - [ ] Ολοκλήρωση μεταφοράς coolfix.gr στο Papaki GROW + ποιος πελάτης/τιμολόγηση — Δήμος — ασαφές ([[2026-12-03-coolfix-domain-metafora]])
 - [ ] Backup sk-office αποτυγχάνει (3/12, 4/12) — έλεγχος GitHub workflow — Δήμος ([[2026-12-04-admin-eidopoiiseis]])
@@ -88,6 +90,7 @@ updated: 2026-12-11
 - Κάθε ανανέωση domain πελάτη ξανατιμολογείται στον πελάτη (π.χ. «Τιμολόγιο Πανόπουλος», «25 + fpa to kathena») ([[2026-09-07-cretaforce-pharmacypan-domain-renewal]], [[2026-09-10-invoice-nikas-barista-domains]]).
 
 ## Χρονολόγιο
+- **2026-12-11/14** — ⚠️ **FASTPATH Ticket 676680: #61293 (Νοέμβριος, 507,78 €) ακόμα ανεξόφλητο — cloud.growagency.online «προγραμματισμένο προς απενεργοποίηση»**, δεδομένα κρατιούνται 7 ημ. μετά τη διακοπή· Papaki: **jerryvasiliki.online έληξε 1/12**, agapeathens.online 11/1, ekthesiakaperiptera.online 11/3· baristacademy.network 19/12· sk-office nightly backup failed (13/12)· Wordfence Popup Maker PSA· Tagora Danaos/LeatherBrands ([[2026-12-14-admin-eidopoiiseis]]).
 - **2026-12-10** — Pointer: υπενθύμιση finders.com.cy λήγει **16/12**· Meta: απορρίφθηκε πληρωμή ad account Rodop and Beyond ([[2026-12-11-admin-eidopoiiseis]]).
 - 2026-12-09 — FASTPATH: «Κανένα πρόβλημα», αναμένει εξόφληση έως Παρασκευή 11/12· Papaki: eventsgreece.online 4 ημέρες· Tagora Danaos/LeatherBrands ακόμα χαλασμένο· sk-office nightly backup απέτυχε· Wordfence alerts σε 10 sites ([[2026-12-10-admin-eidopoiiseis]]).
 - **2026-12-09** — Δήμος → FASTPATH: εξόφληση 507,78 € «μέχρι την Παρασκευή» (11/12)· Papaki: eventsgreece.online λήγει 13/12· Tagora: Danaos/LeatherBrands ✗ ξανά ([[2026-12-09-admin-eidopoiiseis]]).

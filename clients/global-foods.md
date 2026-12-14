@@ -5,7 +5,7 @@ aliases: [Global Foods, globalfoods.gr, app.globalfoods.gr, Globalapp]
 status: ενεργός
 health: 🟡
 health_updated: 2026-12-01
-updated: 2026-12-12
+updated: 2026-12-14
 ---
 # Global Foods
 > Εταιρεία τροφίμων/πρώτων υλών (άλευρα, μαγιά κ.ά.) με B2B εφαρμογή παραγγελιών app.globalfoods.gr («Globalapp, Built by GROW Agency»)· η GROW κάνει app, Google Ads, event content και γραφιστικά.
@@ -106,6 +106,7 @@ updated: 2026-12-12
 - Φυλλάδιο χωρίς φωτογραφίες συνταγών, με φωτογραφίες αλεύρων, μαγιάς και Lemady ([[2026-10-05-globalfoods-fylladio-seminario-detroit]]).
 
 ## Χρονολόγιο
+- 2026-12-11/12 — ✓ Unique posting plan: αλλαγές + post pretzela, ημερομηνίες στη σελ. 9 (Δέσποινα 11/12)· video Kids Bazaar στάλθηκε (Βάσια Σ.)· **Ελπίδα 12/12: κρατά το «απλό και λιτό» προφίλ για τη Global και ζητά αλλαγή cover και στις 2 εταιρείες** — απάντηση GROW δεν φαίνεται ([[2026-12-14-mikra-savvatokyriako]]).
 - **2026-12-10** — Εύη: **ούτε το QR της Unique λειτουργεί, ούτε της Global διορθώθηκε** (αναμονή από 3/12) ([[2026-12-03-globalfoods-qrcode-app-update-2026-12-11]]). Εύη: παροχές προβολής χορηγίας ΙΕΚ ΑΚΜΗ — «χρειαζόμαστε επιπλέον προβολή;»· Δέσποινα: +2 posts Detroit Pizza στο πλάνο Unique, αλλαγές 11/12 ([[2026-12-11-mikra-paraskevi]]).
 - **2026-12-09** — Δέσποινα: νέες εκδοχές φωτό προφίλ στην Ελπίδα· print αρχείο 4σέλιδου Meatwise στάλθηκε ([[2026-12-08-mikra-triti-update-2026-12-10]], [[2026-12-09-mikra-tetarti]]). Asana ✓ FISAN (Μαριάννα), ✓ Meatwise (Φωτεινή).
 - **2026-12-08** — Ελπίδα για φωτό προφίλ: «Όχι το μαύρο… το δεύτερο έχει σπασμένες μπάλες»· Μαρίνα ξανάστειλε Fisan Reel (4)· τιμολόγιο χορηγίας Global στον Δ. Γεωργιάδη ([[2026-12-08-mikra-triti]]).

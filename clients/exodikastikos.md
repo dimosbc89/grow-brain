@@ -5,7 +5,7 @@ aliases: [Exodikastikos, exodikastikos.info, Εξωδικαστικός]
 status: σε αναμονή
 health: 🟢
 health_updated: 2026-12-01
-updated: 2026-12-05
+updated: 2026-12-14
 ---
 # Exodikastikos.info
 > Πελάτης της GROW για SEO: η GROW έκανε SEO audit, 90ήμερο πλάνο και μετάβαση του site από WordPress σε Astro.
@@ -29,6 +29,7 @@ updated: 2026-12-05
 - Μετάβαση από WordPress σε Astro ([[2026-10-20-prohgoumenes-synomilies-claude]]).
 
 ## Χρονολόγιο
+- 2026-12-13 — νέο lead φόρμας (ρύθμιση οφειλών, φυσικό πρόσωπο) προς τον πελάτη ([[2026-12-14-mikra-savvatokyriako]]).
 - 2026-12-04 — 15:43 νέο «Exodikastikos Lead» από τη φόρμα ([[2026-12-04-mikra-apogevma]]).
 - 2026-12-02 — 12:18 νέο lead από τη φόρμα (ιδιώτης/ελεύθερος επαγγελματίας, ρύθμιση οφειλών ΑΑΔΕ/ΕΦΚΑ-ΚΕΑΟ) προς Δήμο + Σοφία Κωνσταντοπούλου ([[2026-12-02-omada-routines]]).
 - 2026-11-16 — Search Console: σελίδες του exodikastikos.info δεν ευρετηριάζονται — «Duplicate, Google chose different canonical than user» ([[2026-11-16-admin-eidopoiiseis]]).

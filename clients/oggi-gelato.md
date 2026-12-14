@@ -5,7 +5,7 @@ aliases: [Oggi]
 status: ενεργός
 health: 🟢
 health_updated: 2026-12-01
-updated: 2026-12-05
+updated: 2026-12-14
 ---
 # Oggi Gelato
 > Πελάτης Google Ads της GROW (παγωτό)· τον Σεπτέμβριο 2026 ετοιμάστηκε lifetime report της καμπάνιας.
@@ -49,6 +49,7 @@ updated: 2026-12-05
 - 2026-12-01: δοκιμαστική παραγγελία 20 T-shirts (option 1) στη Fratelli, τιμολόγηση απευθείας στην Oggi ([[2026-11-17-tshirts-prosfores-fratelli-printkong-update-2026-12-02]]).
 
 ## Χρονολόγιο
+- 2026-12-11 — Δέσποινα → Openline: νέα σχέδια stickers tiramisu με νέες γεύσεις, ίδιο μέγεθος ([[2026-12-14-mikra-savvatokyriako]]).
 - 2026-12-03 — 11:21 Μαρίνα → Fratelli: αποδεικτικό κατάθεσης δοκιμαστικής παραγγελίας (χρέωση OGGI NTOURAS E.E.) ([[2026-12-03-mikra-threads]]).
 - 2026-12-01 — 11:07 Δέσποινα: «Οι τιμές έχουν αλλάξει λόγω ποσότητας;» · 14:00 προχωράμε option 1, 20 τμχ, «10,50 €/τμχ» · 18:17 εντολή Fratelli, δεκτή κατ' εξαίρεση κάτω από το ελάχιστο 500 € ([[2026-11-17-tshirts-prosfores-fratelli-printkong-update-2026-12-02]]).
 - **2026-11-30** — Fratelli: τελικές τιμές δοκιμαστικής παραγγελίας T-shirts (κωδ. 1 7,50 €, κωδ. 2 8,77→9,50 €, εκτύπωση 4,00 €/τμχ, 10–15 εργάσιμες, 30% προκαταβολή) ([[2026-11-17-tshirts-prosfores-fratelli-printkong-update-2026-12-01]])· Δέσποινα → Openline: αυτοκόλλητα tiramisu 3×12 cm, 6 γεύσεις ([[2026-11-30-oggi-stickers-tiramisu-openline]]).

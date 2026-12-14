@@ -5,7 +5,7 @@ aliases: [Knack, Knack and Snack, Knack & Snack, @knackandsnack, knackandsnack@g
 status: ενεργός
 health: 🟡
 health_updated: 2026-12-01
-updated: 2026-12-12
+updated: 2026-12-14
 ---
 # Knack & Snack
 > Πελάτης εστίασης της GROW για σχεδόν έναν χρόνο (στις 2026-08): Google Ads, social media management και γυρίσματα· από εδώ βγήκε ο κανόνας του Δήμου για τα κείμενα διαφημίσεων.
@@ -78,6 +78,7 @@ updated: 2026-12-12
 - Προτεινόμενη δομή παραδοτέων (2026-08-06, αναμένει αποδοχή): Meta 3–4 posts/εβδ. + 7 Stories/εβδ.· TikTok 3–4 posts/εβδ.· 1–2 επαγγελματικά γυρίσματα/μήνα με τη Σήλια (14–16 προϊοντικά βίντεο + 20–25 φωτογραφίες ανά γύρισμα)· 1–2 γυρίσματα Reels/TikTok/μήνα από GROW ([[2026-08-06-knack-snack-organosi-synergasias]]).
 
 ## Χρονολόγιο
+- 2026-12-11/12 — Newsletter: «μια χαρά προχωράμε» (Σήλια 11/12)· η Βασιλική ζήτησε επιβεβαίωση λίστας παραληπτών· 12/12 14:43 στάλθηκε newsletter KNACK Athens «New things to see. New things to taste.» από media@knack.gr (💭 το newsletter της GROW) ([[2026-12-14-mikra-savvatokyriako]]).
 - **2026-12-10** — ✓ OPEN MATTER τελικά αρχεία στάλθηκαν (Βασιλική, εντός «έως Πέμπτη»)· ανανεωμένο newsletter για τελικό έλεγχο ([[2026-12-11-mikra-paraskevi]]).
 - **2026-12-09** — Βασιλική έστειλε προτάσεις OPEN MATTER web banner + IG story (Δήμος «ok» εσωτερικά)· Βίκυ επέλεξε banner + story (με Σήλια/Σπήλιο) ([[2026-12-08-mikra-triti-update-2026-12-10]]).
 - 2026-12-08 — Βίκυ έστειλε φωτογραφικό υλικό έκθεσης για OPEN MATTER banner/IG story ([[2026-12-08-mikra-triti]]).

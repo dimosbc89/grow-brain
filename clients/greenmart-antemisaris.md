@@ -5,7 +5,7 @@ aliases: [Antemisaris, Αντεμισάρης, Greenmart, greenmart.gr, antemisa
 status: ενεργός
 health: 🟡
 health_updated: 2026-12-01
-updated: 2026-12-12
+updated: 2026-12-14
 ---
 # Greenmart / Antemisaris
 > Η εταιρεία Antemisaris με το e-shop Greenmart (κήπος/φυτά/εργαλεία, π.χ. βολβοί, Stihl)· η GROW κάνει social posts, γυρίσματα, υποστήριξη σε εκθέσεις (XENIA 2026, Olympic Yacht Show) και τοποθέτηση προϊόντων στο Κορωπί.
@@ -94,6 +94,7 @@ updated: 2026-12-12
 - 2026-09-18: εγκρίθηκε το carousel post για τους φθινοπωρινούς βολβούς ([[2026-09-18-greenmart-posts-volvoi-stihl]]).
 
 ## Χρονολόγιο
+- 2026-12-11 — Ζάχος: διορθώσεις στο advertorial «Η γαστρονομία ανθίζει εκεί που υπάρχει πράσινο»· ✓ Ιωάννα έστειλε στην Καθημερινή υλικό 2ου advertorial + ολοσέλιδη Πρωτοχρονιάτικου τεύχους ([[2026-12-14-mikra-savvatokyriako]]). Σήμερα 14/12 14:00 «Antemisaris harmony» ([[2026-12-14_2026-12-21]]).
 - **2026-12-11** — Meta receipt antemisaris (ποσό δεν αναφέρεται) ([[2026-12-11-admin-eidopoiiseis]]). Ημερολόγιο: «Antemisaris harmony» Δευ 2026-12-14 14:00 (επιβεβαίωση του 14/12) ([[2026-12-10_2026-12-17]]).
 - **2026-12-10** — 10:15 «Antemisaris εδώ» (σημάνσεις + κατάλογος χονδρικής) ([[2026-12-10_2026-12-17]]).
 - **2026-12-10** — Ιωάννα: advertorial για τον Γαστρονόμο (όμιλος + πράσινο σε εστίαση/φιλοξενία) στον Β. Ζάχο για σχόλια ([[2026-12-11-mikra-paraskevi]]).
