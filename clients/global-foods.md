@@ -5,7 +5,7 @@ aliases: [Global Foods, globalfoods.gr, app.globalfoods.gr, Globalapp]
 status: ενεργός
 health: 🟡
 health_updated: 2026-12-01
-updated: 2026-12-14
+updated: 2026-12-15
 ---
 # Global Foods
 > Εταιρεία τροφίμων/πρώτων υλών (άλευρα, μαγιά κ.ά.) με B2B εφαρμογή παραγγελιών app.globalfoods.gr («Globalapp, Built by GROW Agency»)· η GROW κάνει app, Google Ads, event content και γραφιστικά.
@@ -21,6 +21,8 @@ updated: 2026-12-14
 - **Ομάδα GROW:** ο Δήμος (app, Ads report, προτάσεις)· [[marina-papanastasiou]] (συντονισμός event)· [[despina-velissariou]] (event, φυλλάδιο, βιντεογράφος) ([[2026-10-02-globalfoods-live-projector-videographer]], [[2026-10-05-globalfoods-fylladio-seminario-detroit]]).
 
 ## Τρέχουσα κατάσταση
+**Στις 2026-12-15:** QR app **Global ✓ διορθώθηκε** (14/12, επιβεβαίωσε η Εύη)· **της Unique όχι** — η Εύη ξαναέστειλε το QR 16:37 και περιμένει ([[2026-12-03-globalfoods-qrcode-app-update-2026-12-15]]). Ευχές: εγκρίθηκε το «5», ζητούν Πρωτοχρονιά + όλες τις γλώσσες· reel Bazaar ΟΚ με μικρή διόρθωση στο τέλος ([[2026-12-14-mikra-deftera]]).
+
 Στις 2026-12-10: **QR code του app αναπάντητο 7 ημέρες** — η Εύη (18:47): «ούτε της Unique λειτουργεί» και «δεν έχει διορθωθεί ούτε της Global»· αναπάντητο και το Christmas Selection που δείχνει ακόμα αφαιρεμένους κωδικούς (από 2026-12-04) ([[2026-12-03-globalfoods-qrcode-app-update-2026-12-11]], [[2026-11-30-globalfoods-christmas-selection-apps-update-2026-12-07]]).
 - **Content:** ✓ 4σέλιδο Ατζέντα 2027 Meatwise εγκρίθηκε 2026-12-07 → print PDF· Fisan reel (v4 2026-12-08) και Masdeu Tartlets video σε revision μετά τα σχόλια της Ελπίδας 2026-12-07 («Να βγάλουμε εντελώς τις τούρτες – ενδεχόμενο conflict με ΖΕΩ»)· φωτό προφίλ: 2 από 3 απορρίφθηκαν 2026-12-08, νέες εκδοχές 2026-12-09 ([[2026-12-07-globalfoods-masdeu-fisan-meatwise]], [[2026-12-08-mikra-triti]], [[2026-12-08-mikra-triti-update-2026-12-10]]).
 - **Unique / χορηγίες:** +2 posts Detroit Pizza στο posting plan Unique (2026-12-10)· η Εύη ρωτά αν χρειάζεται επιπλέον προβολή στη χορηγία ΙΕΚ ΑΚΜΗ (2026-12-10)· τιμολόγιο αμοιβής χορηγίας Global → Δ. Γεωργιάδης 2026-12-08 ([[2026-12-11-mikra-paraskevi]], [[2026-12-08-mikra-triti]]).
@@ -28,8 +30,10 @@ updated: 2026-12-14
 - **App:** ✓ 2026-11-30 λογαριασμοί ΧΑΜΠ/CRUST· Christmas Selection σε Global + Unique app ανοιχτό (sync κατηγοριών Softone κάθε 24 ώρες) ([[2026-11-30-globalfoods-app-logariasmoi-pelaton]], [[2026-11-30-globalfoods-christmas-selection-apps-update-2026-12-04]]).
 
 ## Ανοιχτά & επόμενα βήματα
+- [ ] Ευχές: εκδοχή Πρωτοχρονιάς όπως το «5» + ευχές σε όλες τις γλώσσες για πελάτες/προμηθευτές — [[vasia-s]]/[[vassia-kataki]] — από 2026-12-14 (Asana «Κάρτα ευχών 2027» 2026-12-17) ([[2026-12-14-mikra-deftera]])
+- [ ] Reel Φιλανθρωπικό Bazaar: πιο ομαλό τέλος — [[vasia-s]] — από 2026-12-14 ([[2026-12-14-mikra-deftera]])
 **Ανοιχτά — τρέχοντα**
-- [ ] **QR code app Global ΚΑΙ Unique δεν λειτουργούν** → έλεγχος + απάντηση στην Εύη — Δήμος/Μαρίνα — από 2026-12-03, ξαναγράφει 2026-12-10 (7 ημ. αναπάντητο) ([[2026-12-03-globalfoods-qrcode-app]], [[2026-12-03-globalfoods-qrcode-app-update-2026-12-11]])
+- [ ] **QR code app Unique δεν λειτουργεί** (Global ✓ 2026-12-14, [[2026-12-03-globalfoods-qrcode-app-update-2026-12-15]]) → έλεγχος + απάντηση στην Εύη — Δήμος/Μαρίνα — από 2026-12-03, ξαναγράφει 2026-12-10 (7 ημ. αναπάντητο) ([[2026-12-03-globalfoods-qrcode-app]], [[2026-12-03-globalfoods-qrcode-app-update-2026-12-11]])
 - [ ] Christmas Selection στα apps Global + Unique: αφαίρεση κωδικών που έβγαλε η Global (ακόμα ορατοί 2026-12-04, «από την Τετάρτη») + απάντηση· upload νέων/αντικατάστασης φωτό (Μαρίνα, από 2026-12-03)· εικονίδιο κατηγορίας (Βάσια Κ.) — Δήμος/Μαρίνα ([[2026-11-30-globalfoods-christmas-selection-apps-update-2026-12-07]], [[2026-11-30-globalfoods-christmas-selection-apps-update-2026-12-04]], [[2026-11-30-globalfoods-christmas-selection-apps]])
 - [ ] Revision Fisan reel (export manager με το όνομά του, όχι «master jamonero»· χωρίς «εβδομάδα»· πιο σύντομο· κάτι για την οικογένεια Fisan) — Μαρίνα — v4 στάλθηκε 2026-12-08, έγκριση δεν φαίνεται ([[2026-12-07-globalfoods-masdeu-fisan-meatwise]], [[2026-12-08-mikra-triti]])
 - [ ] Revision Masdeu Tartlets video (χωρίς ημερομηνία, ορθογραφικά exclusive, όχι banner Global με σίδερα, όχι «premium», καλύτερος ήχος, **χωρίς τούρτες** — μόνο ταρτάκια/σουδάκια/εκλέρ· social ή TV κάθετο;) — Μαρίνα/[[fotini]] (Asana «Masdue Tartlets x Global» εκπρόθεσμο από 2026-12-07) ([[2026-12-07-globalfoods-masdeu-fisan-meatwise]], [[asana-board]])
@@ -106,6 +110,7 @@ updated: 2026-12-14
 - Φυλλάδιο χωρίς φωτογραφίες συνταγών, με φωτογραφίες αλεύρων, μαγιάς και Lemady ([[2026-10-05-globalfoods-fylladio-seminario-detroit]]).
 
 ## Χρονολόγιο
+- **2026-12-14** — QR app: Global ✓, Unique ακόμα χαλασμένο· Εύη: «Εσείς το έχετε φτιάξει, το έχετε στο αρχείο σας» ([[2026-12-03-globalfoods-qrcode-app-update-2026-12-15]]). Ευχές & reel Bazaar: σχόλια Ελπίδας ([[2026-12-14-mikra-deftera]]).
 - 2026-12-11/12 — ✓ Unique posting plan: αλλαγές + post pretzela, ημερομηνίες στη σελ. 9 (Δέσποινα 11/12)· video Kids Bazaar στάλθηκε (Βάσια Σ.)· **Ελπίδα 12/12: κρατά το «απλό και λιτό» προφίλ για τη Global και ζητά αλλαγή cover και στις 2 εταιρείες** — απάντηση GROW δεν φαίνεται ([[2026-12-14-mikra-savvatokyriako]]).
 - **2026-12-10** — Εύη: **ούτε το QR της Unique λειτουργεί, ούτε της Global διορθώθηκε** (αναμονή από 3/12) ([[2026-12-03-globalfoods-qrcode-app-update-2026-12-11]]). Εύη: παροχές προβολής χορηγίας ΙΕΚ ΑΚΜΗ — «χρειαζόμαστε επιπλέον προβολή;»· Δέσποινα: +2 posts Detroit Pizza στο πλάνο Unique, αλλαγές 11/12 ([[2026-12-11-mikra-paraskevi]]).
 - **2026-12-09** — Δέσποινα: νέες εκδοχές φωτό προφίλ στην Ελπίδα· print αρχείο 4σέλιδου Meatwise στάλθηκε ([[2026-12-08-mikra-triti-update-2026-12-10]], [[2026-12-09-mikra-tetarti]]). Asana ✓ FISAN (Μαριάννα), ✓ Meatwise (Φωτεινή).

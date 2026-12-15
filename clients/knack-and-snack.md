@@ -5,7 +5,7 @@ aliases: [Knack, Knack and Snack, Knack & Snack, @knackandsnack, knackandsnack@g
 status: ενεργός
 health: 🟡
 health_updated: 2026-12-01
-updated: 2026-12-14
+updated: 2026-12-15
 ---
 # Knack & Snack
 > Πελάτης εστίασης της GROW για σχεδόν έναν χρόνο (στις 2026-08): Google Ads, social media management και γυρίσματα· από εδώ βγήκε ο κανόνας του Δήμου για τα κείμενα διαφημίσεων.
@@ -17,6 +17,8 @@ updated: 2026-12-14
 - **IG:** @knackandsnack ([[2026-10-20-prohgoumenes-synomilies-claude]]).
 
 ## Τρέχουσα κατάσταση
+**Στις 2026-12-15:** η Knack έστειλε τις **τελικές αλλαγές μενού** και επέλεξε κατάλογο αλλεργιογόνων (1η επιλογή, ΕΛ/EN μπρος-πίσω). ⚠️ Η 24media απέρριψε το banner OPEN MATTER (300×250, έως 400 kb) — 14/12 19:29, αναπάντητο. Newsletter ✓ στάλθηκε ([[2026-12-14-mikra-deftera]]).
+
 - Στις 2026-12-10: **OPEN MATTER** (24media → News247/Ladylike). Το αίτημα ήρθε 2026-12-07 και οι προτάσεις στάλθηκαν 2026-12-09. Η Βίκυ επέλεξε την ίδια μέρα και τα τελικά αρχεία στάλθηκαν ✓ 2026-12-10, μέσα στην προθεσμία «έως Πέμπτη» ([[2026-12-07-mikra-deftera]], [[2026-12-08-mikra-triti-update-2026-12-10]], [[2026-12-11-mikra-paraskevi]]).
 - **Newsletter:** σχόλια 2026-12-04 → ανανεωμένη μακέτα 2026-12-07 → 2026-12-10 στη Σήλια για τελικό έλεγχο ([[2026-11-17-knack-follow-up-next-steps-update-2026-12-07]], [[2026-12-08-updates-palion-threads]], [[2026-12-11-mikra-paraskevi]]).
 - Το γύρισμα «knack shooting» 2026-12-07 13:00 υπάρχει στο ημερολόγιο, αλλά αποτέλεσμα δεν φαίνεται σε email. Το Xmas dinner είναι 2026-12-15 ([[2026-12-04_2026-12-11]], [[2026-11-17-knack-follow-up-next-steps-update-2026-12-01]]).
@@ -24,8 +26,10 @@ updated: 2026-12-14
 - Υπόλοιπο καρτέλας 1.436,00 € (2026-11-11)· MyVenue 210 € + ΦΠΑ/έτος σε αναμονή· στο Asana «menu updates» (Βασιλική) εκπρόθεσμο από 2026-12-08 ([[2026-11-11-knack-snack-kartela]], [[asana-board]]).
 
 ## Ανοιχτά & επόμενα βήματα
+- [ ] **Διόρθωση banner OPEN MATTER: 300×250 px, έως 400 kb** — [[vassiliki-giannopoulou]] — άμεσα, από 2026-12-14 19:29 ([[2026-12-14-mikra-deftera]])
+- [ ] Τελικές αλλαγές μενού (6 σημεία) + αποστολή καταλόγου αλλεργιογόνων — [[vassiliki-giannopoulou]] — από 2026-12-14 ([[2026-12-14-mikra-deftera]])
 **Ανοιχτά**
-- [ ] Τελικό ΟΚ στο ανανεωμένο newsletter (στάλθηκε στη Σήλια 2026-12-10) → αποστολή — Knack / Βασιλική ([[2026-12-11-mikra-paraskevi]])
+- [x] ✓ 2026-12-14 (στάλθηκε· Asana ✓ Δήμος, [[2026-12-14-mikra-deftera]]) Τελικό ΟΚ στο ανανεωμένο newsletter (στάλθηκε στη Σήλια 2026-12-10) → αποστολή — Knack / Βασιλική ([[2026-12-11-mikra-paraskevi]])
 - [ ] **Mail Δήμου στη Knack: social media + deadlines** (υπόσχεση Βασιλικής 2026-11-30) — Δήμος — δεν φαίνεται ως 2026-12-11 ([[2026-11-17-knack-follow-up-next-steps-update-2026-12-01]], [[2026-11-17-knack-follow-up-next-steps-update-2026-12-04]], [[2026-12-11]])
 - [ ] **Posting calendar Δεκεμβρίου** (excel, visual + copy, IG/TikTok) — GROW — προθεσμία 2026-11-30 (ζητήθηκε ήδη στη συνάντηση της 2026-11-10/«9/11»)· δεν φαίνεται ως 2026-12-11 ([[2026-11-17-knack-follow-up-next-steps-update-2026-11-27]], [[2026-11-17-knack-follow-up-next-steps-update-2026-12-04]])
 - [ ] **Shop link «η σελίδα δεν υπάρχει»** — έλεγχος/απάντηση GROW — αναφέρθηκε 2026-12-03 ([[2026-11-17-knack-follow-up-next-steps-update-2026-12-04]])
@@ -78,6 +82,7 @@ updated: 2026-12-14
 - Προτεινόμενη δομή παραδοτέων (2026-08-06, αναμένει αποδοχή): Meta 3–4 posts/εβδ. + 7 Stories/εβδ.· TikTok 3–4 posts/εβδ.· 1–2 επαγγελματικά γυρίσματα/μήνα με τη Σήλια (14–16 προϊοντικά βίντεο + 20–25 φωτογραφίες ανά γύρισμα)· 1–2 γυρίσματα Reels/TikTok/μήνα από GROW ([[2026-08-06-knack-snack-organosi-synergasias]]).
 
 ## Χρονολόγιο
+- **2026-12-14** — Τελικές αλλαγές μενού & επιλογή αλλεργιογόνων· λογότυπο KNACK Athens σε όλες τις εκδοχές ✓· newsletter «Get together over art & pizza» ✓· πρόβλημα με το banner της 24media ([[2026-12-14-mikra-deftera]]).
 - 2026-12-11/12 — Newsletter: «μια χαρά προχωράμε» (Σήλια 11/12)· η Βασιλική ζήτησε επιβεβαίωση λίστας παραληπτών· 12/12 14:43 στάλθηκε newsletter KNACK Athens «New things to see. New things to taste.» από media@knack.gr (💭 το newsletter της GROW) ([[2026-12-14-mikra-savvatokyriako]]).
 - **2026-12-10** — ✓ OPEN MATTER τελικά αρχεία στάλθηκαν (Βασιλική, εντός «έως Πέμπτη»)· ανανεωμένο newsletter για τελικό έλεγχο ([[2026-12-11-mikra-paraskevi]]).
 - **2026-12-09** — Βασιλική έστειλε προτάσεις OPEN MATTER web banner + IG story (Δήμος «ok» εσωτερικά)· Βίκυ επέλεξε banner + story (με Σήλια/Σπήλιο) ([[2026-12-08-mikra-triti-update-2026-12-10]]).

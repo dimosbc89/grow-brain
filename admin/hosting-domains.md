@@ -3,7 +3,7 @@ type: admin
 title: "Hosting, servers & domains"
 aliases: [hosting, servers, domains, cloud.growagency.online, Plesk, Fastpath, Cretaforce, Papaki, Enartia]
 status: ενεργός
-updated: 2026-12-14
+updated: 2026-12-15
 ---
 # Hosting, servers & domains
 > Οι servers της GROW (Plesk στη [[fastpath]]) και οι registrars ([[papaki]]/[[enartia]], [[cretaforce]]) όπου η GROW κρατά τα domains των πελατών. Κάθε ανανέωση domain ξανατιμολογείται στον πελάτη.
@@ -27,6 +27,8 @@ updated: 2026-12-14
   - Ο Δήμος: τεχνικά (tickets, DNS).
 
 ## Τρέχουσα κατάσταση
+**Στις 2026-12-15:** FASTPATH #61293: καμία απόδειξη πληρωμής ακόμα (προς διακοπή από 11/12). Google Workspace στο **94%** του χώρου ([[2026-12-15-admin-eidopoiiseis]]).
+
 - **Στις 2026-12-04:** **coolfix.gr** («του Διονύση») έρχεται στον λογαριασμό Papaki της GROW από τη SmartStart — ο Δήμος έδωσε στοιχεία 3/12 ([[2026-12-03-coolfix-domain-metafora]]). Tagora sync απέτυχε ξανά (Danaos, LeatherBrands)· backup sk-office απέτυχε 2η μέρα· SSL 3CX ανανεώθηκε ([[2026-12-04-admin-eidopoiiseis]]).
 Στις 2026-11-20:
 - **Νέο .gr: posidonioathens.gr** καταχωρήθηκε 2026-11-19 15:11 μέσω [[cretaforce]] (φορέας Grow Agency EE, 2 έτη, **λήξη 2028-11-18**, 13,28 credits)· παραστατικό CretaForce **ΤΠΥ 24693, 30,00 €**· για ποιον πελάτη: ασαφές ([[2026-11-19-posidonioathens-gr-kataxorisi]]).
@@ -50,6 +52,7 @@ updated: 2026-12-14
 - Το ticket 004632 για SSH στα mailboxes του academicals.gr περιμένει ακόμη απάντηση ([[2026-09-28-fastpath-ticket-ssh-academicals]]).
 
 ## Ανοιχτά & επόμενα βήματα
+- [ ] Google Workspace 94%: ελευθέρωση ή αγορά χώρου πριν το 100% (14 ημ. περιθώριο, μετά read-only) — Δήμος — από 2026-12-14 ([[2026-12-15-admin-eidopoiiseis]])
 - [ ] **FASTPATH #61293 (Νοέμβριος, 507,78 €) — Ticket 676680 διακοπή cloud.growagency.online** — Δήμος/Βασιλική — άμεσα· επιβεβαίωση αν πληρώθηκαν #61293 και #62689 ([[2026-12-14-admin-eidopoiiseis]])
 - [ ] jerryvasiliki.online έληξε 2026-12-01 — ανανέωση ή όχι; — Δήμος ([[2026-12-14-admin-eidopoiiseis]])
 - [ ] FASTPATH 507,78 € — εξόφληση έως 11/12 (υπόσχεση Δήμου) · ανανέωση eventsgreece.online πριν 13/12 ([[2026-12-09-admin-eidopoiiseis]])

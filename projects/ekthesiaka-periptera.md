@@ -3,7 +3,7 @@ type: project
 title: "Εκθεσιακά περίπτερα (booth design & build)"
 aliases: [εκθεσιακά περίπτερα, περίπτερα, booths, expo design & build, expo booths]
 status: ενεργός
-updated: 2026-12-12
+updated: 2026-12-15
 ---
 # Εκθεσιακά περίπτερα
 > Γραμμή υπηρεσιών της GROW για σχεδιασμό και κατασκευή custom εκθεσιακών περιπτέρων, μαζί με περιφερειακές υπηρεσίες. Εδώ συγκεντρώνονται όλοι οι πελάτες και τα leads περιπτέρων.
@@ -17,6 +17,8 @@ updated: 2026-12-12
 - **Ομάδα GROW:** ο Δήμος (πωλήσεις, προτάσεις)· [[marina-papanastasiou]] (lead στην [[argyroplastics]], cc παντού)· [[vassiliki-giannopoulou]] (Account Director)· γραφιστικά/κατόψεις/φωτορεαλιστικά: [[vassia-kataki]], [[marianna-vourna]], [[fotini]]· [[despina-velissariou]] στα meetings ([[2026-09-01-gamestuff-expo-brief]], [[2026-10-20-argyroplastics-plastica-2026]], [[2026-07-20_2026-11-03]]).
 
 ## Pipeline (στις 2026-12-11)
+**Στις 2026-12-15:** νέο αίτημα [[elval-colour]] — HORECA 2027, A13 Hall 3, 5×5,5 μ.· ζητούν call σήμερα ([[2026-12-14-elval-colour-horeca-apticon]]). eco-waste call 11:00 ([[2026-12-15_2026-12-22]]).
+
 
 | Οργανισμός | Έκθεση | Μέγεθος | Κατάσταση | Πηγή |
 |---|---|---|---|---|
@@ -53,6 +55,7 @@ updated: 2026-12-12
 - XENIA ([[greenmart-antemisaris]]): εξόφληση #1335 και υπόλοιπο [[expopiece]] 6.785,80 € — χωρίς νέα πηγή από 2026-11-26· 9 προσφορές Νοεμβρίου (Divino, Enersys, Cryo, Tsianakas, ELMON, Σγουρομάλλης, Afrokoptiki, Τρία Δέλτα, Παπαβέργος) χωρίς νέα απάντηση ([[2026-11-25-expopiece-xenia-ypoloipo]], [[2026-11-23-xenia-timologia-exoflisis]]).
 
 ## Ανοιχτά & επόμενα βήματα
+- [ ] [[elval-colour]]: ώρα για call **2026-12-15** + δείγματα περιπτέρων — Δήμος ([[2026-12-14-elval-colour-horeca-apticon]])
 - [ ] [[gossip-nails]]: ενδεικτικό εύρος κόστους (~20 τ.μ., με/χωρίς ΦΠΑ) μετά την κλήση 2026-12-07 — Δήμος ([[2026-12-01-gossip-nails-periptero-beauty-mec]], [[2026-12-11-weekly-report-data]])
 - [ ] [[greenfence]]: follow-up μετά την παρουσίαση της 2026-12-08 (έκθεση/τ.μ./budget ακόμα ασαφή) — Μαρίνα ([[2026-12-08-mikra-triti]])
 - [ ] eco-waste (κ. Ραφτόπουλος): Expo Booth meeting 2026-12-15 11:00 — Μαρίνα ([[2026-12-11_2026-12-18]])

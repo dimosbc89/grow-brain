@@ -1,13 +1,14 @@
 ---
 type: index
 title: "Κατάλογος"
-updated: 2026-12-01
+updated: 2026-12-15
 ---
 # Κατάλογος
 
 > Όλες οι σελίδες του εγκεφάλου. Ξεκίνα από [[attention]] και [[rules]]. Ενημερώνεται σε κάθε ingest.
 
-## Πελάτες (63)
+## Πελάτες (64)
+- [[nalu|Nalu]] · _ενεργός_ — Επαφή Ιωάννα Λαμπριανίδου· ζητά newsletter προς concierge & hospitality (14/12).
 - [[academicals-foxacademy|Academicals / Fox Academy]] · _ενεργός_ — Δύο brands, Academicals και Fox Academy, με κοινή πλευρά πελάτη (Όμηρος, Αλεξ). Η GROW τρέχει Google Ads και για τα δύο και φιλοξενεί τα websites και…
 - [[agape|Agape]] · _ενεργός_ — Πελάτης της GROW με project στο Asana από 2026-03-13: branding (εφαρμογές, ταμπέλα, business card), airbnb brochure, wine video, ad campaigns και ιδέε…
 - [[alerta|Alerta (alerta-app.net)]] · _σε αναμονή_ — Mobile app για την οποία η GROW σχεδίασε onboarding 5 οθονών και paywall redesign.
@@ -72,7 +73,8 @@ updated: 2026-12-01
 - [[yourclima|Yourclima]] · _ενεργός_ — Πελάτης της GROW για εταιρικά email/hosting στο yourclima.com· επαφές ο christos-tsamis και ο manolis-kalomoiris.
 - [[brewhub|Brewhub]] · _ενεργός_ — Coffee shop (Brewhub Athens, Βασίλης Ζιούπας)· η GROW έφτιαξε Christmas creatives (cup, stickers) τον Νοέμβριο 2026.
 
-## Leads (36)
+## Leads (37)
+- [[elval-colour|Elval Colour (apticon)]] · _prospect_ — περίπτερο HORECA 2027, A13 Hall 3, 5×5,5 μ.· ζητούν call 2026-12-15.
 - [[gossip-nails|Gossip Nail Cosmetics]] · _prospect_ — περίπτερο ~20 τ.μ. για Beauty @ MEC Παιανίας (φθινόπωρο 2027)· ζητά ενδεικτικό κόστος (2026-12-01).
 - [[nikolaou-periptero|κ. Νικολάου — περίπτερο]] · _prospect_ — εκθεσιακό περίπτερο, στοιχεία έκθεσης ασαφή· η Μαρίνα έστειλε υλικό 2026-12-02.
 - [[greenfence|GreenFence]] · _prospect_ — εκθεσιακό περίπτερο· Expo Booth call 2026-12-08 11:00 (Μαρίνα).

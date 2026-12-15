@@ -1,7 +1,7 @@
 ---
 type: knowledge
 title: "Μνήμη τιμών"
-updated: 2026-12-14
+updated: 2026-12-15
 ---
 # Μνήμη τιμών
 > Τι προσφέραμε, τι έγινε δεκτό, τι χρεώνουν οι vendors. Μόνο αριθμοί από πηγές. Γράφεται από την εβδομαδιαία σύνθεση.
@@ -22,6 +22,9 @@ _Min–max από τις γραμμές του [[prices]] ως 2026-11-30 (μη�
 ## Προσφορές GROW
 | Ημ/νία | Πελάτης | Υπηρεσία | Τιμή | Αποτέλεσμα | Πηγή |
 |---|---|---|---|---|---|
+| 2026-12-14 | [[booking-app]] — κ. Κόκκαλης (MV Fitness Boutique) | Εφάπαξ χωρίς/με online πληρωμή · Starter / Pro / Studio+ ανά μήνα | **180 / 250 €** · **49 / 75 / από 125 €** + ΦΠΑ (έτος 490 / 750 / από 1.250 €) | αναμονή | [[2026-12-14-booking-app-prosfores-kourou-kokkalis]] |
+| 2026-12-14 | [[booking-app]] — Κούρου (Σώμα & Φως) | Προσφορά app (τιμές μόνο στο pptx) · extra ένταξης επιπλέον προγραμμάτων | extra **70–90 € + ΦΠΑ** | αναμονή | [[2026-12-14-booking-app-prosfores-kourou-kokkalis]] |
+| 2026-12-14 | [[hotelbrain]] social 4 brands | 1ος μήνας μειωμένος λόγω μεταβατικού χρόνου | **50%** της αμοιβής (ποσό μόνο στο PDF) | ✓ υπογραφή HotelBrain 2026-12-14 | [[2026-12-03-hotelbrain-protaseis-symvasi-update-2026-12-15]] |
 | 2026-12-07 | [[tandem-concept]] | Media budget Δεκεμβρίου (Meta + Google μαζί) — πρόταση 500–700 € | **500 €** | αποδεκτό (Caroline) | [[2026-12-07-tandem-ads-budget-apparel]] |
 | 2026-12-04 | [[hotelbrain]] Academy | Τιμολόγιο προκαταβολής 50% #1368 (επανασχεδιασμός website) | 50% του 1.150 € = 575 € + ΦΠΑ (κατά την εντολή Δήμου· ποσό τιμολογίου μόνο στο PDF) | στάλθηκε 2026-12-04 · ✓ πληρώθηκε 2026-12-10 ([[2026-12-08-mikra-triti-update-2026-12-11]]) | [[2026-12-04-hotelbrain-academy-prokatavoli]] |
 | 2026-12-01 | [[greenmart-antemisaris]] | Τιμολόγιο + καρτέλα πελάτη (αντικείμενο τιμολογίου ασαφές) | υπόλοιπο **14.266,20 €** | ανοιχτό | [[2026-12-01-antemisaris-timologio-gastronomos]] |
@@ -56,6 +59,7 @@ _Min–max από τις γραμμές του [[prices]] ως 2026-11-30 (μη�
 ## Κόστη vendors
 | Ημ/νία | Vendor | Τι | Τιμή | Για | Πηγή |
 |---|---|---|---|---|---|
+| 2026-12-14 | [[neon-arrow]] | 3D γράμματα/σχέδια plexiglass 10 mm, κατασκευή + τοποθέτηση | 475 € + ΦΠΑ | κατάστημα πελάτη (ασαφές) | [[2026-12-14-mikra-deftera]] |
 | 2026-12-09 | (registrar) | Domain divinocoffee.com — τιμή προς πελάτη | 15 € + ΦΠΑ/έτος | [[divino]] | [[2026-12-09-mikra-tetarti]] |
 | 2026-12-07 | Your Company Formations | Scan ή αποστολή πρωτοτύπου Statutory Letter (χωρίς ενεργό service) | £10 + VAT ανά γράμμα | [[grow-360-ltd]] | [[2026-12-04-grow360-statutory-letter-update-2026-12-08]] |
 | 2026-12-02/04 | [[dimitris-georgiadis]] (ΤΠΥ από Ask Office 4/12) | Συμφωνητικό χορηγίας Global Foods (Grow ↔ Γεωργιάδης) + τιμολόγιο | ασαφές (PDF) | [[global-foods]] | [[2026-12-02-georgiadis-symfonitiko-xorigias-globalfoods]], [[2026-12-04-mikra-apogevma]] |

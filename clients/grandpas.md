@@ -5,7 +5,7 @@ aliases: [Grandpa's, Grandpas]
 status: ενεργός
 health: 🟡
 health_updated: 2026-12-01
-updated: 2026-12-14
+updated: 2026-12-15
 ---
 # Grandpa's
 > Νέος πελάτης στο Asana (project από 2026-10-09): reels και redesign λογοτύπου.
@@ -17,6 +17,8 @@ updated: 2026-12-14
 - **Ομάδα GROW:** [[marianna-vourna]] (reels)· [[vassia-kataki]] (λογότυπο) ([[2026-10-21-asana-snapshot]]).
 
 ## Τρέχουσα κατάσταση
+**Στις 2026-12-15:** οι διαφημίσεις Meta έχουν **σταματήσει** — αποτυχία πληρωμής 14/12 19:44 ([[2026-12-15-admin-eidopoiiseis]]).
+
 Στις 2026-11-26:
 - **Logo Reveal video** στάλθηκε στη Βίκη 2026-11-26 (Μαρίνα, cc Κώστας) — αναμένεται γνώμη ([[2026-11-26-team-misc-timologia-logo-kartela]]). 💭 Υπόθεση: αφορά το νέο λογότυπο Grandpa's (προτάσεις Δήμου 2026-10-23)· η απόφαση πελάτη για το λογότυπο δεν φαίνεται σε email ([[2026-10-23-grandpas-new-logo]]).
 - Φωτογραφίες «παππού Κώστα» (2026-11-19) — αξιοποίηση ασαφής ([[2026-11-19-tsupies-fotografies-pappou]]).
@@ -24,6 +26,7 @@ updated: 2026-12-14
 - **Reel δρομέα:** της Μαριάννας, εκπρόθεσμο στο Asana από 2026-11-10 (κατάσταση 2026-11-27) ([[2026-11-27]]). Meta: πληρωμή Facebook Ads απορρίφθηκε 2026-10-26 ([[2026-10-26-admin-eidopoiiseis]]).
 
 ## Ανοιχτά & επόμενα βήματα
+- [ ] **Πληρωμή Meta Grandpa's για να ξαναρχίσουν οι ads** — Δήμος (κάρτα GROW ή πελάτη: ασαφές) — από 2026-12-14 ([[2026-12-15-admin-eidopoiiseis]])
 - [ ] Feedback στο Logo Reveal video — Βίκη — από 2026-11-26 ([[2026-11-26-team-misc-timologia-logo-kartela]])
 - [ ] Επιβεβαίωση λήψης + αξιοποίηση φωτογραφιών «παππού Κώστα» (λογότυπο/content;) — Μαρίνα / Δήμος — από 2026-11-19 ([[2026-11-19-tsupies-fotografies-pappou]])
 - [ ] Πληρωμή Facebook Ads απορρίφθηκε (2026-10-26 22:25) — ενημέρωση μέσου πληρωμής στο Ads Manager — Δήμος — άμεσα ([[2026-10-26-admin-eidopoiiseis]])
@@ -38,6 +41,7 @@ updated: 2026-12-14
 - —
 
 ## Χρονολόγιο
+- **2026-12-14** — Meta: «Payment failed. Ads Manager ads are paused» ([[2026-12-15-admin-eidopoiiseis]]).
 - 2026-12-14 — Meta: **η πληρωμή του ad account Grandpa's απορρίφθηκε** — ads σε κίνδυνο να σταματήσουν ([[2026-12-14-admin-eidopoiiseis]]).
 - **2026-11-26** — Logo reveal video στάλθηκε στη Vicky (Μαρίνα, cc Κώστας) ([[2026-11-26-team-misc-timologia-logo-kartela]]).
 - 2026-11-19 — Η Βίκη στέλνει 10 φωτογραφίες του «παππού Κώστα» ([[2026-11-19-tsupies-fotografies-pappou]]).

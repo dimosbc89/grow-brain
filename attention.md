@@ -1,34 +1,37 @@
 ---
 type: attention
 title: "Τι απασχολεί τον Δήμο τώρα"
-updated: 2026-12-14
+updated: 2026-12-15
 ---
-# Attention — 2026-12-14
+# Attention — 2026-12-15
 
 > Τα 5 projects που απασχολούν πραγματικά τον Δήμο, από τα email που έστειλε, τα εισερχόμενα και το ημερολόγιο. Το ξαναγράφει η πρωινή ενημέρωση κάθε μέρα.
 
-## 1. [[nikas-coffee-expert]] — ο πελάτης ζητά να σταματήσουν social & YouTube
-- **Κατάσταση:** Κυριακή 13/12 21:21 ο Νίκας έγραψε στον Δήμο: δυσαρέσκεια για τη διαχείριση («δεν είσαι ενήμερος για τον λογαριασμό μου»), ζητά **προσφορά μόνο για φιλοξενία σελίδων + υποστήριξη** και να σταματήσει η GROW social και YouTube· «σημαντικά ζητήματα» θέλει να τα πει από κοντά ([[2026-12-13-nikas-update-dysaresketa]]). Ανοιχτά από πριν: feedback ερωτήσεων podcast (4 αναβολές), καρτέλα από 2/11, baristacademy.network λήγει 19/12.
-- **Επόμενο βήμα:** απάντηση + συνάντηση από κοντά αυτή την εβδομάδα · απόφαση για την προσφορά hosting.
+## 1. [[hotelbrain]] — urbancity live, υπογραφή social, Academy
+- **Κατάσταση:** 14/12 ο Δήμος υποσχέθηκε urbancity **live «μέχρι το απόγευμα»** — επιβεβαίωση δεν φαίνεται ([[2026-12-14-hotelbrain-urbancity-gbp]]). Η HotelBrain **υπέγραψε το συμφωνητικό social** (1ος μήνας 50%) και περιμένει την υπογραφή της GROW, αποδοχή Meta και **Google Business primary owner πίσω σε εκείνους** ([[2026-12-03-hotelbrain-protaseis-symvasi-update-2026-12-15]]). Academy: συμφωνητικό με 5 προσθήκες από 10/12.
+- **Επόμενο βήμα:** επιβεβαίωση go-live στη Νίκη + τηλέφωνο για Google Business · υπογραφή.
 
-## 2. Οικονομικά & admin GROW — FASTPATH διακοπή, Meta πληρωμές
-- **Κατάσταση:** FASTPATH Ticket 676680 (11/12): το **#61293 (Νοέμβριος, 507,78 €)** εκκρεμεί και το **cloud.growagency.online** είναι «προς απενεργοποίηση» (7 ημ. διατήρηση δεδομένων)· απόδειξη πληρωμής δεν φαίνεται ([[2026-12-14-admin-eidopoiiseis]]). Meta: απορρίφθηκε η πληρωμή **Grandpa's** (14/12) μετά το **Rodop and Beyond** (10/12). Λογιστήριο: [[grand-gelato]] υπόλοιπο 2.043,60 €. jerryvasiliki.online έληξε 1/12.
-- **Επόμενο βήμα:** επιβεβαίωση πληρωμής #61293/#62689 σήμερα · κάρτες Meta Grandpa's & Rodopou.
+## 2. [[nikas-coffee-expert]] — ζητά τέλος social & YouTube
+- **Κατάσταση:** το email της 13/12 («Update», δυσαρέσκεια, προσφορά μόνο hosting/υποστήριξη, συνάντηση από κοντά) είναι αναπάντητο, 2 ημέρες ([[2026-12-13-nikas-update-dysaresketa]]). Στο Asana τρέχει ακόμα «java jives video» (14 & 16/12). baristacademy.network λήγει **19/12**.
+- **Επόμενο βήμα:** τηλέφωνο/ραντεβού αυτή την εβδομάδα · απόφαση αν συνεχίζεται το video.
 
-## 3. [[hotelbrain]] — urbancity, Academy συμφωνητικό, social takeover
-- **Κατάσταση:** η υπόσχεση urbancity «λογότυπο & site μέχρι αύριο» (10/12) δεν φαίνεται παραδομένη· Academy: προκαταβολή ✓, η Νίκη περιμένει συμφωνητικό με 5 προσθήκες (10/12)· social: ο Δήμος έστειλε λίστα προσβάσεων 11/12 και περιμένει «τα νέα προφίλ» ([[2026-12-11-serres-christmas-src]]). Search Console: νέα Soft 404 στο hotelbrain.com (14/12). Asana: Hotel Brain Rebranding (Βάσια Κ.) εκπρόθεσμο από 27/11.
-- **Επόμενο βήμα:** νέα ημερομηνία urbancity · συμφωνητικό Academy v2.
+## 3. [[ekthesiaka-periptera]] — νέο lead Elval Colour, HORECA 2027
+- **Κατάσταση:** [[elval-colour]] (A13 Hall 3, 5×5,5 μ., 12–15/02/2027) έστειλε όλο το υλικό και ζητά **call σήμερα** ([[2026-12-14-elval-colour-horeca-apticon]]). Σήμερα και eco-waste 11:00. Ανοιχτά: [[krimatoglou]], [[greenfence]], [[gossip-nails]].
+- **Επόμενο βήμα:** ώρα για το call + δείγματα περιπτέρων.
 
-## 4. [[global-foods]] — QR app, προφίλ/cover, Masdeu
-- **Κατάσταση:** QR app Global + Unique χαλασμένο (Εύη 10/12) — διόρθωση δεν φαίνεται. Ελπίδα 12/12: κρατά το «απλό και λιτό» προφίλ για τη Global και ζητά αλλαγή cover και στις 2 εταιρείες. ✓ Unique plan με ημερομηνίες (11/12), video Kids Bazaar. ΙΕΚ ΑΚΜΗ ερώτηση αναπάντητη. Masdue Tartlets (Φωτεινή) εκπρόθεσμο από 7/12.
-- **Επόμενο βήμα:** QR + απάντηση στην Εύη · covers · ΑΚΜΗ.
+## 4. [[global-foods]] — QR app Unique, ευχές, ΑΚΜΗ
+- **Κατάσταση:** QR Global ✓ 14/12· **της Unique όχι** — η Εύη ξαναέστειλε το QR 16:37 ([[2026-12-03-globalfoods-qrcode-app-update-2026-12-15]]). Ευχές: ΟΚ το «5», ζητούν Πρωτοχρονιά + όλες τις γλώσσες. ΙΕΚ ΑΚΜΗ και covers αναπάντητα.
+- **Επόμενο βήμα:** διόρθωση QR Unique με δοκιμή από κινητό · απάντηση στην Εύη.
 
-## 5. Εβδομάδα πελατών — Overoll 16/12, Tandem PR 17/12, Knack
-- **Κατάσταση:** [[overoll]] street activation 16/12 11:00· new menuboards αεροδρόμιο λήγει σήμερα (Βασιλική/Βάσια Κ.)· 1η μηνιαία συνάντηση δεν έχει κλειστεί. [[tandem-concept]] PR event Πέμπτη 17/12 18:30 (νέο στο ημερολόγιο)· ✓ Opening reel. [[knack-and-snack]]: newsletter εγκρίθηκε και 💭 στάλθηκε 12/12· mail social/deadlines από Δήμο εκκρεμεί από 30/11.
-- **Επόμενο βήμα:** κλείσιμο μηνιαίας Overoll · Knack mail.
+## 5. Οικονομικά & admin GROW — FASTPATH, Meta, χώρος Google
+- **Κατάσταση:** FASTPATH **#61293 (507,78 €)** προς διακοπή του cloud.growagency.online από 11/12 — απόδειξη δεν φαίνεται. Σε αυτόν τον server δείχνουν τα nameservers που δόθηκαν για το urbancity (💭 Υπόθεση από το όνομα cloud-ns1/ns2). **Meta Grandpa's: οι ads σταμάτησαν** (14/12 19:44). **Google Workspace στο 94%** του χώρου ([[2026-12-15-admin-eidopoiiseis]]).
+- **Επόμενο βήμα:** επιβεβαίωση πληρωμής #61293 σήμερα · κάρτα Meta Grandpa's · χώρος Workspace.
 
 ## Στο ραντάρ
-- Leads εβδομάδας: ΚΑΛΛΙΟΠΗ ΚΟΥΡΟΥ App **σήμερα 11:00** · Expo Booth Ραφτόπουλος (eco-waste) 15/12 11:00 · [[metlen]] 15/12 13:00 · Mastercard pitch 16/12 10:00 · **Rospy εδώ 17/12 13:00** · [[kolokytha-eshop]] · Physiohub.
-- [[serres-racing-circuit]]: Christmas AI video (υλικό ήρθε 11/12) + e-γνωριμία με ΓΔ (Τετ 13:00 ή Παρ πρωί) — απάντηση Δήμου εκκρεμεί.
-- [[circle-of-dining]] Rodopou: νικήτρια κλήρωσης ΣΚΑΪ καλεί από σήμερα — να ξέρει το μαγαζί.
-- Interview Τζατζο 15/12 16:00 (Βασιλική) · Marianna off 16–18/12 · Pathmonk interview 23/12 16:30.
+- [[karampatsos-law]]: η Νάντια ζητά καμπάνια Ισραήλ/Λίβανος/ΗΠΑ, ~500 €/μήνα, στο γραφείο ως 23/12 ([[2026-12-15-karampatsos-israel-golden-visa]]).
+- [[serres-racing-circuit]]: ώρα για e-γνωριμία με τον Γ.Δ. (💭 αύριο 13:00 ή Παρ πρωί) · Christmas AI video · ΔΤ F1 in Schools. [[nalu]]: newsletter concierge.
+- [[overoll]] street activation → **17/12 11:00** · 1η μηνιαία συνάντηση δεν έχει κλειστεί. [[tandem-concept]] PR event 17/12 18:30.
+- [[knack-and-snack]]: διόρθωση banner 24media · mail social/deadlines από Δήμο από 30/11.
+- [[booking-app]]: 2 νέες προσφορές (9 από 23/11, 0 υπογραφές) · [[wrapp]] περιμένει απάντηση.
+- Leads: [[metlen]] σήμερα 13:00 · Mastercard pitch 16/12 **15:30** · Rospy 17/12 13:00 · [[kolokytha-eshop]] · Physiohub.
+- Marianna off 16–18/12 · Pathmonk interview 23/12 16:30.

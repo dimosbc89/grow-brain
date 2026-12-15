@@ -5,7 +5,7 @@ aliases: [Panagiotis Nikas, Νίκας, P. Nikas, Coffee Expert, CoffeeXpert, Κ
 status: ενεργός
 health: 🔴
 health_updated: 2026-12-14
-updated: 2026-12-14
+updated: 2026-12-15
 ---
 # Panagiotis Nikas / CoffeeXpert / Barista Academy
 > Ο [[panagiotis-nikas]] και οι επιχειρήσεις του (CoffeeXpert, Barista Academy, προσωπικό brand): η GROW τρέχει Meta Ads, κρατά τα sites/domains και λειτουργεί στην πράξη ως το IT/security help desk του — πολλά «copyright» phishing.
@@ -27,6 +27,7 @@ updated: 2026-12-14
 - Οικονομικά: ο Νίκας περιμένει διορθωμένη καρτέλα από 2026-11-02 (961,00 € πληρωμή vs 1.829,00 € υπόλοιπο) ([[2026-11-02-nikas-kartela-pliromi-15-10]]).
 
 ## Ανοιχτά & επόμενα βήματα
+- [ ] ⚠️ Asana «java jives video» (project NIKAS· [[fotini]] 2026-12-14, [[vassiliki-giannopoulou]] 2026-12-16): να συνεχιστεί ή να σταματήσει, αφού ο πελάτης ζήτησε τέλος social/YouTube — Δήμος ([[asana-board]], [[2026-12-13-nikas-update-dysaresketa]])
 **Ανοιχτά**
 - [ ] **Απάντηση στο «Update» του Νίκα (13/12): συνάντηση από κοντά + προσφορά μόνο hosting/υποστήριξη· τέλος social & YouTube** — Δήμος — άμεσα ([[2026-12-13-nikas-update-dysaresketa]])
 - [ ] Ανανέωση **baristacademy.network** πριν τη λήξη **2026-12-19** — Δήμος ([[2026-12-14-mikra-savvatokyriako]])

@@ -5,7 +5,7 @@ aliases: [HHE, ΗΗΕ, Hellenic Heritage Evolution, Heritage Escape, Τσικλ�
 status: ενεργός
 health: 🟢
 health_updated: 2026-12-01
-updated: 2026-12-12
+updated: 2026-12-15
 ---
 # Hellenic Heritage Evolution (HHE): Heritage Escape / Τσικλητήρεια
 > Πελάτης της ομάδας της Δέσποινας με events. Το Heritage Escape ήταν τριήμερο στο Costa Navarino, 18–20/9/2026, και τα Τσικλητήρεια είναι αγώνας με εγγραφές. Η GROW κάνει Meta Ads, αναζήτηση sponsors και συναντήσεις follow-up κάθε 1–2 εβδομάδες. Βασική επαφή είναι ο Δημήτρης Καραμπάτσος.
@@ -81,6 +81,7 @@ updated: 2026-12-12
 - Ο πελάτης δεν δέχτηκε την custom πλατφόρμα εγγραφών της GROW και χρησιμοποιεί Reventy ([[2026-08-09-tsikliteria-meta-campaigns-report]]).
 
 ## Χρονολόγιο
+- **2026-12-14** — Δέσποινα: λίστα ομιλητών σε κοινό Google Sheet, η GROW θα προσθέσει ονόματα/κατηγορίες ([[2026-12-14-mikra-deftera]]).
 - 2026-12-09 — Δέσποινα: Heritage Escape σε Vando (Γκολώνη/Καπράλου) και Θωμαΐς Μουσίδου (θετική, «θα επανέλθω»)· ξαναζητά αποδεικτικό πληρωμής Print Kong Τσικλητήρεια (από 11/11) ([[2026-12-09-mikra-tetarti]]).
 - 2026-12-08 — ΗΗΕ ζήτησε αλλαγή ώρας 11:00 + λίστες· Δέσποινα πρότεινε 11:30, λίστες «μέσα στην ημέρα ή αύριο» ([[2026-12-08-mikra-triti]]). Στο ημερολόγιο «ΗΗΕ follow up» 12:00–13:00 (Δέσποινα, Ιωάννα, HHE, Καραμπάτσου, Κοντογόνη) ([[2026-12-07_2026-12-14]]). 11:56 Δέσποινα → Σταματία Τζώρτζη (Mastercard): πληροφορίες χορηγίας Heritage Escape 2027· νέο event «Pitch Mastercard (Despina)» 2026-12-16 10:00 ([[2026-12-08-mikra-triti]], [[2026-12-09_2026-12-16]]).
 - 2026-12-04 — Βασιλική: outreach Costa Navarino σε Mastercard (νέο contact), Alpha Bank CSR, ΕΤΕ CSR (Μαρίνα «Στείλε») ([[2026-12-07-mikra-savvatokyriako]]).
