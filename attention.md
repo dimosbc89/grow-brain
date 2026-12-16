@@ -1,37 +1,38 @@
 ---
 type: attention
 title: "Τι απασχολεί τον Δήμο τώρα"
-updated: 2026-12-15
+updated: 2026-12-16
 ---
-# Attention — 2026-12-15
+# Attention — 2026-12-16
 
 > Τα 5 projects που απασχολούν πραγματικά τον Δήμο, από τα email που έστειλε, τα εισερχόμενα και το ημερολόγιο. Το ξαναγράφει η πρωινή ενημέρωση κάθε μέρα.
 
-## 1. [[hotelbrain]] — urbancity live, υπογραφή social, Academy
-- **Κατάσταση:** 14/12 ο Δήμος υποσχέθηκε urbancity **live «μέχρι το απόγευμα»** — επιβεβαίωση δεν φαίνεται ([[2026-12-14-hotelbrain-urbancity-gbp]]). Η HotelBrain **υπέγραψε το συμφωνητικό social** (1ος μήνας 50%) και περιμένει την υπογραφή της GROW, αποδοχή Meta και **Google Business primary owner πίσω σε εκείνους** ([[2026-12-03-hotelbrain-protaseis-symvasi-update-2026-12-15]]). Academy: συμφωνητικό με 5 προσθήκες από 10/12.
-- **Επόμενο βήμα:** επιβεβαίωση go-live στη Νίκη + τηλέφωνο για Google Business · υπογραφή.
+## 1. [[hotelbrain]] — redirect urbancity, συμφωνητικό Academy
+- **Κατάσταση:** ✓ το συμφωνητικό social υπογράφηκε και από τη GROW, με τιμολόγιο #1375 (15/12). Ο Δήμος ανέλαβε το **redirect** από septembercityliving· go-live δεν επιβεβαιώθηκε. Η Νίκη έστειλε **2η υπενθύμιση για το συμφωνητικό Academy** ([[2026-12-14-hotelbrain-urbancity-gbp-update-2026-12-16]]).
+- **Επόμενο βήμα:** Academy με τις 5 προσθήκες, υπογεγραμμένο · redirect · favicon και «Urban City Living» στο hotelbraingroup.com · Google Business.
 
-## 2. [[nikas-coffee-expert]] — ζητά τέλος social & YouTube
-- **Κατάσταση:** το email της 13/12 («Update», δυσαρέσκεια, προσφορά μόνο hosting/υποστήριξη, συνάντηση από κοντά) είναι αναπάντητο, 2 ημέρες ([[2026-12-13-nikas-update-dysaresketa]]). Στο Asana τρέχει ακόμα «java jives video» (14 & 16/12). baristacademy.network λήγει **19/12**.
-- **Επόμενο βήμα:** τηλέφωνο/ραντεβού αυτή την εβδομάδα · απόφαση αν συνεχίζεται το video.
+## 2. [[tandem-concept]] — παράπονο για το γύρισμα της 8/12
+- **Κατάσταση:** ο George έγραψε «ripped-off» και «disappointment» για φωτογραφίες/videos 250 €. Απάντησαν ο Δήμος και η Δέσποινα· νέα απάντηση δεν φαίνεται. Τα **48 κουτιά Vanessa Wu** μένουν αναπάντητα από 8/12 ([[2026-12-15-tandem-photos-videos-parapono]]).
+- **Επόμενο βήμα:** απάντηση για τα 48 κουτιά πριν το PR event αύριο 18:30.
 
-## 3. [[ekthesiaka-periptera]] — νέο lead Elval Colour, HORECA 2027
-- **Κατάσταση:** [[elval-colour]] (A13 Hall 3, 5×5,5 μ., 12–15/02/2027) έστειλε όλο το υλικό και ζητά **call σήμερα** ([[2026-12-14-elval-colour-horeca-apticon]]). Σήμερα και eco-waste 11:00. Ανοιχτά: [[krimatoglou]], [[greenfence]], [[gossip-nails]].
-- **Επόμενο βήμα:** ώρα για το call + δείγματα περιπτέρων.
+## 3. [[ekthesiaka-periptera]] — Elval Colour, προσφορά έως 21/12
+- **Κατάσταση:** έφυγε προσφορά **2.700 € + ΦΠΑ** χωρίς την κατασκευή. Προτάθηκε video call σήμερα 11:30, 14:00 ή 15:00 ([[2026-12-14-elval-colour-horeca-apticon-update-2026-12-16]]). Ανοιχτά: [[krimatoglou]], [[greenfence]], [[gossip-nails]], eco-waste.
+- **Επόμενο βήμα:** επιβεβαίωση ώρας · εκτίμηση κόστους κατασκευής.
 
-## 4. [[global-foods]] — QR app Unique, ευχές, ΑΚΜΗ
-- **Κατάσταση:** QR Global ✓ 14/12· **της Unique όχι** — η Εύη ξαναέστειλε το QR 16:37 ([[2026-12-03-globalfoods-qrcode-app-update-2026-12-15]]). Ευχές: ΟΚ το «5», ζητούν Πρωτοχρονιά + όλες τις γλώσσες. ΙΕΚ ΑΚΜΗ και covers αναπάντητα.
-- **Επόμενο βήμα:** διόρθωση QR Unique με δοκιμή από κινητό · απάντηση στην Εύη.
+## 4. [[nikas-coffee-expert]] — ζητά τέλος social & YouTube
+- **Κατάσταση:** το email της 13/12 είναι αναπάντητο 3 ημέρες. Στις 15/12 ενέκρινε το βίντεο Java Jives χωρίς να αναφερθεί σε αυτό ([[2026-12-15-mikra-triti]]). baristacademy.network λήγει **19/12**.
+- **Επόμενο βήμα:** τηλέφωνο/ραντεβού αυτή την εβδομάδα · ανανέωση domain.
 
-## 5. Οικονομικά & admin GROW — FASTPATH, Meta, χώρος Google
-- **Κατάσταση:** FASTPATH **#61293 (507,78 €)** προς διακοπή του cloud.growagency.online από 11/12 — απόδειξη δεν φαίνεται. Σε αυτόν τον server δείχνουν τα nameservers που δόθηκαν για το urbancity (💭 Υπόθεση από το όνομα cloud-ns1/ns2). **Meta Grandpa's: οι ads σταμάτησαν** (14/12 19:44). **Google Workspace στο 94%** του χώρου ([[2026-12-15-admin-eidopoiiseis]]).
-- **Επόμενο βήμα:** επιβεβαίωση πληρωμής #61293 σήμερα · κάρτα Meta Grandpa's · χώρος Workspace.
+## 5. Οικονομικά & admin GROW — Δώρα, FASTPATH, Meta, METALEASE
+- **Κατάσταση:** Δώρα Χριστουγέννων **έως 21/12**. FASTPATH #61293 (507,78 €) χωρίς απόδειξη. **Meta GROW AGENCY ακόμα ανεξόφλητο**, καμπάνιες off από 7/12. METALEASE 132,99 € ληξιπρόθεσμα + 139,89 € σήμερα. Workspace στο 94% (14/12) ([[2026-12-16-admin-eidopoiiseis]]).
+- **Επόμενο βήμα:** FASTPATH πρώτα, γιατί είναι προς διακοπή · Meta · METALEASE.
 
 ## Στο ραντάρ
-- [[karampatsos-law]]: η Νάντια ζητά καμπάνια Ισραήλ/Λίβανος/ΗΠΑ, ~500 €/μήνα, στο γραφείο ως 23/12 ([[2026-12-15-karampatsos-israel-golden-visa]]).
-- [[serres-racing-circuit]]: ώρα για e-γνωριμία με τον Γ.Δ. (💭 αύριο 13:00 ή Παρ πρωί) · Christmas AI video · ΔΤ F1 in Schools. [[nalu]]: newsletter concierge.
-- [[overoll]] street activation → **17/12 11:00** · 1η μηνιαία συνάντηση δεν έχει κλειστεί. [[tandem-concept]] PR event 17/12 18:30.
-- [[knack-and-snack]]: διόρθωση banner 24media · mail social/deadlines από Δήμο από 30/11.
-- [[booking-app]]: 2 νέες προσφορές (9 από 23/11, 0 υπογραφές) · [[wrapp]] περιμένει απάντηση.
-- Leads: [[metlen]] σήμερα 13:00 · Mastercard pitch 16/12 **15:30** · Rospy 17/12 13:00 · [[kolokytha-eshop]] · Physiohub.
+- [[global-foods]]: QR Unique ακόμα ανοιχτό · διπλές παραγγελίες app («δεν είναι από εμάς») · ΙΕΚ ΑΚΜΗ.
+- Podcast: No Creatives 450 €/γύρισμα × 10, στάλθηκε σε [[dimitris-georgiadis]] και Ιωάννα ([[2026-12-15-no-creatives-prosfora-podcast]]). Mediterranean College θετικό, από το νέο έτος.
+- [[karampatsos-law]]: η Νάντια περιμένει γνώμη για Ισραήλ, στο γραφείο ως 23/12.
+- [[serres-racing-circuit]]: ώρα για e-γνωριμία με τον Γ.Δ. (💭 σήμερα 13:00 ή Παρ πρωί).
+- [[hellenic-heritage-evolution]]: Mastercard pitch σήμερα 15:30 · METLEN 15/12 14:30, αποτέλεσμα ασαφές · HE follow up 22/12.
+- [[overoll]] street activation 17/12 11:00 · 1η μηνιαία συνάντηση δεν έχει κλειστεί. [[knack-and-snack]]: σχόλια μενού · mail social/deadlines από 30/11.
+- [[booking-app]]: 2 προσφορές σε αναμονή · [[wrapp]] περιμένει απάντηση · Rospy 17/12 13:00.
 - Marianna off 16–18/12 · Pathmonk interview 23/12 16:30.

@@ -3,7 +3,7 @@ type: lead
 title: "METLEN Energy & Metals"
 aliases: [METLEN, Metlen, metlen.com]
 status: prospect
-updated: 2026-12-05
+updated: 2026-12-16
 ---
 # METLEN Energy & Metals
 > Μεγάλος όμιλος που απάντησε στην outreach της GROW για περίπτερα· έγινε Teams meeting με την ομάδα της κας Γεράκη στις 2026-09-18 και δεν ξέρουμε τι βγήκε.
@@ -14,6 +14,8 @@ updated: 2026-12-05
 - **Ομάδα GROW:** ο Δήμος· [[marina-papanastasiou]] (cc και meeting) ([[2026-09-09-metlen-booth-teams-meeting]], [[2026-07-20_2026-11-03]]).
 
 ## Τρέχουσα κατάσταση
+**Στις 2026-12-16:** η συνάντηση για το Heritage Escape μεταφέρθηκε από 13:00 σε **14:30** στις 15/12· αποτέλεσμα ασαφές ([[2026-12-15-mikra-triti]]).
+
 Στις 2026-11-30:
 - **Heritage Escape 2027 (χορηγία, [[hellenic-heritage-evolution]]):** η Polytimi Boudali (Senior CSR Officer, Chief of Staff Central Functions) απάντησε στο outreach της 2026-11-20 και ζήτησε online συνάντηση → κλείστηκε **2026-12-15 13:00** με τη Μαρίνα· πρόσκληση ημερολογίου δεν φαίνεται ακόμα ([[2026-11-20-heritage-escape-outreach-energy-corporates-update-2026-12-01]]).
 - Περίπτερο: τίποτα μετά το Teams meeting της 2026-09-18 — αποτέλεσμα ασαφές ([[2026-07-20_2026-11-03]]).
@@ -29,6 +31,7 @@ updated: 2026-12-05
 - Νέο Teams meeting: Παρασκευή 2026-09-18, 14:00 ([[2026-09-09-metlen-booth-teams-meeting]]).
 
 ## Χρονολόγιο
+- **2026-12-15** — Online συνάντηση 14:30 (Δέσποινα) ([[2026-12-15-mikra-triti]]).
 - **2026-11-30** — 16:58 Boudali ζήτησε διαδικτυακή συνάντηση για Heritage Escape· 17:04 Μαρίνα πρότεινε 14–15/12 · 17:08 Boudali: **15/12 13:00** ([[2026-11-20-heritage-escape-outreach-energy-corporates-update-2026-12-01]]).
 - **2026-11-20** — Outreach χορηγίας Heritage Escape 2027 ([[hellenic-heritage-evolution]]) από τη Μαρίνα προς Polytimi Boudali (09:45) & Georgia Kyriakidi (09:46), metlengroup.com· καμία απάντηση έως 2026-11-23 ([[2026-11-20-heritage-escape-outreach-energy-corporates]]).
 - 2026-09-18 — Teams meeting 14:00 με Marina, Καροπούλου, Γεράκη, Aliaga ([[2026-07-20_2026-11-03]]).

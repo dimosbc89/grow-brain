@@ -1,7 +1,7 @@
 ---
 type: index
 title: "Κατάλογος"
-updated: 2026-12-15
+updated: 2026-12-16
 ---
 # Κατάλογος
 
@@ -74,7 +74,7 @@ updated: 2026-12-15
 - [[brewhub|Brewhub]] · _ενεργός_ — Coffee shop (Brewhub Athens, Βασίλης Ζιούπας)· η GROW έφτιαξε Christmas creatives (cup, stickers) τον Νοέμβριο 2026.
 
 ## Leads (37)
-- [[elval-colour|Elval Colour (apticon)]] · _prospect_ — περίπτερο HORECA 2027, A13 Hall 3, 5×5,5 μ.· ζητούν call 2026-12-15.
+- [[elval-colour|Elval Colour (apticon)]] · _prospect_ — περίπτερο HORECA 2027, A13 Hall 3, 5×5,5 μ.· προσφορά 2.700 € + ΦΠΑ (15/12), ισχύει έως 2026-12-21.
 - [[gossip-nails|Gossip Nail Cosmetics]] · _prospect_ — περίπτερο ~20 τ.μ. για Beauty @ MEC Παιανίας (φθινόπωρο 2027)· ζητά ενδεικτικό κόστος (2026-12-01).
 - [[nikolaou-periptero|κ. Νικολάου — περίπτερο]] · _prospect_ — εκθεσιακό περίπτερο, στοιχεία έκθεσης ασαφή· η Μαρίνα έστειλε υλικό 2026-12-02.
 - [[greenfence|GreenFence]] · _prospect_ — εκθεσιακό περίπτερο· Expo Booth call 2026-12-08 11:00 (Μαρίνα).

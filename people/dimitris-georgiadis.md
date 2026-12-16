@@ -3,7 +3,7 @@ type: person
 title: "Δημήτρης Γεωργιάδης"
 aliases: [Dimitris Georgiadis, Georgiadis chef, Hilton σεφ, Dimitris.Georgiadis@hilton.com]
 status: ενεργός
-updated: 2026-12-04
+updated: 2026-12-16
 ---
 # Δημήτρης Γεωργιάδης
 > Executive Chef στα Hilton Garden Inn Athens Syggrou / Chania City και ÉRA Hotel Heraklion· πελάτης της GROW για το προσωπικό του brand και το [[circle-of-dining]].
@@ -23,6 +23,7 @@ updated: 2026-12-04
 - Έχει στείλει υλικό για το redesign· επόμενο γύρισμα 2026-10-22 13:00 ([[2026-10-01-circle-of-dining-redesign]], [[2026-07-20_2026-11-03]]).
 
 ## Ανοιχτά & επόμενα βήματα
+- [ ] Απόφαση για την προσφορά No Creatives (podcast, 450 €/γύρισμα × 10) — Δήμος/Γεωργιάδης/Ιωάννα — από 2026-12-15 ([[2026-12-15-no-creatives-prosfora-podcast]])
 - [ ] Υπογεγραμμένο συμφωνητικό χορηγίας Global Foods + τιμολόγιο — Γεωργιάδης — στάλθηκε 2/12 ([[2026-12-02-georgiadis-symfonitiko-xorigias-globalfoods]])
 - [ ] Πόσα γεύματα 2 ατόμων δίνει το Rodopou & Beyond στα giveaways ΣΚΑΪ/Cookout (Παρ. 16:30, 24/12, 31/12, 1/1) — Ιωάννα/Γεωργιάδης ([[2026-12-02-rodopou-skai-cookout-giveaway]])
 - [ ] Υπογεγραμμένο συμφωνητικό Rodopou & Beyond — Γεωργιάδης ([[2026-12-01-rodopou-beyond-symfonitiko-pop-up]])
@@ -35,6 +36,7 @@ updated: 2026-12-04
 - Βλ. [[circle-of-dining]], [[2026-08-11-circle-of-dining-apodoxi-450]].
 
 ## Χρονολόγιο
+- **2026-12-15** — Ο Δήμος του προώθησε προσφορά παραγωγής podcast ([[2026-12-15-no-creatives-prosfora-podcast]]).
 - 2026-12-04 — Ask Office (λογιστές) έστειλε σε Ιωάννα/Δήμο ΤΠΥ «για το συμφωνητικό μεταξύ Grow και κ. Γεωργιάδη»· ποσό/κατεύθυνση ασαφή ([[2026-12-04-mikra-apogevma]]).
 - 2026-12-02 — Συμφωνητικό χορηγίας Global Foods στάλθηκε (Ιωάννα) ([[2026-12-02-georgiadis-symfonitiko-xorigias-globalfoods]]) · ΣΚΑΪ/Cookout ζητά γεύματα Rodopou & Beyond για εορταστικά giveaways ([[2026-12-02-rodopou-skai-cookout-giveaway]]).
 - 2026-12-01 — Συμφωνητικό προς υπογραφή (Ιωάννα)· Humanity Greece ευχαριστεί για το pop-up market ([[2026-12-01-rodopou-beyond-symfonitiko-pop-up]]).

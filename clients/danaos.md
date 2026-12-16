@@ -5,7 +5,7 @@ aliases: [DANAOS, Danaos, ΔΑΝΑΟΣ, Danaos Stores, danaos-stores.gr, ΔΑΝ�
 status: ενεργός
 health: 🟡
 health_updated: 2026-12-01
-updated: 2026-12-12
+updated: 2026-12-16
 ---
 # Πολυκατάστημα ΔΑΝΑΟΣ
 > Πολυκατάστημα με eshop (danaos-stores.gr), εταιρεία ΔΑΝΑΟΣ ΑΦΟΙ ΓΕΩΡΓΙΟΠΟΥΛΟΙ ΑΕΒΕ. Η GROW τρέχει Google Ads (PMax) και Meta. Ο πελάτης ζητά περισσότερη επικοινωνία και καθυστερημένα τιμολόγια.
@@ -34,6 +34,7 @@ updated: 2026-12-12
 - Ανοιχτά από παλιά: σχόλια στο report Οκτωβρίου (στάλθηκε 2026-11-13), budget Νοεμβρίου (από 2026-10-22), τιμολόγια Meta Ιουν–Ιουλ (από 2026-08-06), brief/assets για τον [[nikos-moulinos]] (από 2026-10-21) ([[2026-11-13-danaos-october-report]], [[2026-10-22-danaos-budget-noemvrios]], [[2026-09-09-danaos-meta-invoices-june-july]], [[2026-10-30-nikos-moulinos-timologio-a1014-update-2026-11-16]]).
 
 ## Ανοιχτά & επόμενα βήματα
+- [ ] Χρήση χριστουγεννιάτικων εικαστικών που έστειλε η Φιόλα (2 zip, Christmas Collection) στις καμπάνιες — Δήμος / [[nikos-moulinos]] — από 2026-12-15 ([[2026-12-15-mikra-triti]])
 **Ανοιχτά**
 - [ ] Διόρθωση sync Danaos Stores στο [[tagora]]: αποτυγχάνει κάθε μέρα από 2026-11-04, τελευταία φορά 2026-12-09 23:10 — Δήμος ([[2026-11-14-tagora-danaos-sync-apetyxe]], [[2026-11-26-admin-eidopoiiseis]], [[2026-12-10-admin-eidopoiiseis]])
 - [ ] Report Νοεμβρίου προς τη ΔΑΝΑΟΣ (ο Μουλίνος έστειλε τα νούμερα 2026-12-09: 1.825,31 €). 💭 Υπόθεση: ο πελάτης το περιμένει, όπως ζήτησε το report Οκτωβρίου 2026-11-04 — Δήμος ([[2026-12-09-admin-eidopoiiseis]], [[2026-11-04-danaos-report-oktovriou]])
@@ -60,6 +61,7 @@ updated: 2026-12-12
 - 2026-09-09: η πελάτισσα αλλάζει τους κωδικούς μπαίνοντας η ίδια στο προφίλ της, όχι από το κουμπί του email ([[2026-09-09-danaos-google-password-alert]]).
 
 ## Χρονολόγιο
+- **2026-12-15** — Η Φιόλα Σκράκι έστειλε Xmas εικαστικά ([[2026-12-15-mikra-triti]]).
 - 2026-12-09 — 08:00 ο [[nikos-moulinos]] στέλνει στον Δήμο (cc Βασιλική) τα Google Ads reports Νοεμβρίου: Danaos Stores **1.825,31 €** ([[2026-12-09-admin-eidopoiiseis]]).
 - 2026-11-29 → 2026-12-09 — Tagora: το sync Danaos Stores & LeatherBrands αποτυγχάνει κάθε βράδυ (29/11 22:10 · 2/12 22:30 · 3/12 22:30 · 6/12 22:40 · 7/12 22:50 · 8/12 23:00 · 9/12 23:10) ([[2026-11-30-admin-eidopoiiseis]], [[2026-12-03-admin-eidopoiiseis]], [[2026-12-04-admin-eidopoiiseis]], [[2026-12-07-admin-eidopoiiseis]], [[2026-12-08-admin-eidopoiiseis]], [[2026-12-09-admin-eidopoiiseis]], [[2026-12-10-admin-eidopoiiseis]]). Κανένα email του πελάτη 2026-11-19 → 2026-12-11.
 - 2026-11-20 → 2026-11-26 — Tagora: το sync Danaos Stores & LeatherBrands αποτυγχάνει κάθε βράδυ (22/11 21:10 · 23/11 21:20 · 24/11 21:30 · 26/11 21:40) ([[2026-11-23-tagora-danaos-sync-apotyxia]], [[2026-11-24-tagora-danaos-sync-apotyxia]], [[2026-11-26-admin-eidopoiiseis]]). Κανένα email του πελάτη 21–27/11.

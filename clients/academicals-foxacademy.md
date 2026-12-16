@@ -5,7 +5,7 @@ aliases: [Academicals, Fox Academy, FoxAcademy, academicals.gr, ΠΑΠΑΠΕΤΡ
 status: ενεργός
 health: 🟢
 health_updated: 2026-12-01
-updated: 2026-11-12
+updated: 2026-12-16
 ---
 # Academicals / Fox Academy
 > Δύο brands, Academicals και Fox Academy, με κοινή πλευρά πελάτη (Όμηρος, Αλεξ). Η GROW τρέχει Google Ads και για τα δύο και φιλοξενεί τα websites και τα email τους, που έχουν ξεπεράσει κατά πολύ το πακέτο.
@@ -42,7 +42,7 @@ updated: 2026-11-12
 - Στις 2026-07-21 ο Δήμος προώθησε στον πελάτη μαζεμένα τα reports από Αύγουστο 2025 έως Μάιο 2026. Reports για Ιούνιο 2026 και μετά δεν υπάρχουν στις πηγές ([[2026-07-21-academicals-report-jan-2026]], [[2026-07-21-fox-academy-report-aug-2025]]).
 
 ## Ανοιχτά & επόμενα βήματα
-- [ ] Εξόφληση υπολοίπου 1.116,00 € — πελάτης (Όμηρος) — από 2026-11-11 ([[2026-11-11-academicals-kartela]])
+- [ ] Εξόφληση υπολοίπου **1.488 €** ([[2026-12-15-mikra-triti]]· ήταν 1.116,00 €) — πελάτης (Όμηρος) — από 2026-11-11 ([[2026-11-11-academicals-kartela]])
 - [ ] Επιλογή λύσης για τα email (διαγραφή, τοπική αρχειοθέτηση, Exchange Online Plan 2 ή Google Workspace) — πελάτης — από 2026-09-01 ([[2026-09-01-academicals-foxacademy-email-storage]])
 - [ ] Υλοποίηση της λύσης που θα επιλεγεί, πιθανόν και τοπική αρχειοθέτηση από τη GROW — Δήμος — μετά την επιλογή του πελάτη ([[2026-09-01-academicals-foxacademy-email-storage]])
 - [ ] Πρόσβαση SSH στα mailboxes του academicals.gr — [[fastpath]] — ticket από 2026-09-28 ([[2026-09-28-fastpath-ticket-ssh-academicals]])
@@ -55,6 +55,7 @@ updated: 2026-11-12
 - 2026-09-01: η GROW δεν επεκτείνει storage στους servers της (περίπου 100 €/μήνα επιπλέον) και συστήνει Microsoft ως οικονομικότερη λύση για 2 accounts. Βλ. [[2026-09-01-academicals-email-storage]] ([[2026-09-01-academicals-foxacademy-email-storage]]).
 
 ## Χρονολόγιο
+- **2026-12-15** — Μαρίνα → Όμηρος: υπόλοιπο **1.488 €**, ερώτηση για κατάθεση πριν το τέλος του έτους ([[2026-12-15-mikra-triti]]).
 - 2026-11-11 — Λογιστήριο GROW: καρτέλα πελάτη, υπόλοιπο 1.116,00 € ([[2026-11-11-academicals-kartela]]).
 - 2026-10-28 — Wordfence foxacademy.gr: critical, «The Plus Addons for Elementor» θέλει update (6.4/10)· 18 υπάρχοντα issues ([[2026-10-28-admin-eidopoiiseis]]).
 - 2026-10-27 — Wordfence foxacademy.gr: critical problem, «Really Simple Security» χρειάζεται update (security fixes, 8.8/10)· 18 υπάρχοντα issues βρέθηκαν ξανά ([[2026-10-26-admin-eidopoiiseis]]).

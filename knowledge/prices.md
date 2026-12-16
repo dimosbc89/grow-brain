@@ -1,7 +1,7 @@
 ---
 type: knowledge
 title: "Μνήμη τιμών"
-updated: 2026-12-15
+updated: 2026-12-16
 ---
 # Μνήμη τιμών
 > Τι προσφέραμε, τι έγινε δεκτό, τι χρεώνουν οι vendors. Μόνο αριθμοί από πηγές. Γράφεται από την εβδομαδιαία σύνθεση.
@@ -22,6 +22,7 @@ _Min–max από τις γραμμές του [[prices]] ως 2026-11-30 (μη�
 ## Προσφορές GROW
 | Ημ/νία | Πελάτης | Υπηρεσία | Τιμή | Αποτέλεσμα | Πηγή |
 |---|---|---|---|---|---|
+| 2026-12-15 | [[elval-colour]] (apticon, HORECA 2027, 5×5,5 μ.) | Agency fee περιπτέρου: μελέτη, 3D, συντονισμός, marketing, merch (χωρίς κατασκευή) · rejection fee | **2.700 € + ΦΠΑ** · 1.000 € + ΦΠΑ | αναμονή, έως 21/12 | [[2026-12-14-elval-colour-horeca-apticon-update-2026-12-16]] |
 | 2026-12-14 | [[booking-app]] — κ. Κόκκαλης (MV Fitness Boutique) | Εφάπαξ χωρίς/με online πληρωμή · Starter / Pro / Studio+ ανά μήνα | **180 / 250 €** · **49 / 75 / από 125 €** + ΦΠΑ (έτος 490 / 750 / από 1.250 €) | αναμονή | [[2026-12-14-booking-app-prosfores-kourou-kokkalis]] |
 | 2026-12-14 | [[booking-app]] — Κούρου (Σώμα & Φως) | Προσφορά app (τιμές μόνο στο pptx) · extra ένταξης επιπλέον προγραμμάτων | extra **70–90 € + ΦΠΑ** | αναμονή | [[2026-12-14-booking-app-prosfores-kourou-kokkalis]] |
 | 2026-12-14 | [[hotelbrain]] social 4 brands | 1ος μήνας μειωμένος λόγω μεταβατικού χρόνου | **50%** της αμοιβής (ποσό μόνο στο PDF) | ✓ υπογραφή HotelBrain 2026-12-14 | [[2026-12-03-hotelbrain-protaseis-symvasi-update-2026-12-15]] |
@@ -114,6 +115,8 @@ _Min–max από τις γραμμές του [[prices]] ως 2026-11-30 (μη�
 | 2026-11-19 | AWS | Budget «GrowCRM-Monthly-Cost» (πραγματικό $25,20, alert στα $25) | $100/μήνα | 💭 [[estia-crm]] | [[2026-11-19-aws-budget-growcrm]] |
 | 2026-11-19 | COPYTRACK (αξίωση) | Φωτό Tinos σε [[mr-mrs-white]]: άδεια ή αποζημίωση | 481,50 € ή 350,00 € | [[hotelbrain]] | [[2026-11-19-hotelbrain-copytrack-tinos-eikona]] |
 | 2026-11-26 | Print Kong | 3 plexiglass Α6 με γυριστή βάση | 105,00 € + ΦΠΑ | Elena (πελάτης ασαφής) | [[2026-11-26-team-misc-timologia-logo-kartela]] |
+| 2026-12-15 | No Creatives Agency | Podcast: γύρισμα ~2 ώρες, 3 κάμερες + φώτα, raw (πακέτο 10 επεισοδίων) | 450 €/γύρισμα (ΦΠΑ ασαφές) | [[dimitris-georgiadis]] | [[2026-12-15-no-creatives-prosfora-podcast]] |
+| 2026-12-15 | Pointer | Semi Dedicated Platinum finders.com.cy, ανανέωση | 38,32 € | finders.com.cy | [[2026-12-16-admin-eidopoiiseis]] |
 | 2026-11-27 | [[fastpath]] | Χρέωση #62689 (λήξη 2026-12-01) | 507,78 € | GROW | [[2026-11-26-admin-eidopoiiseis]] |
 
 

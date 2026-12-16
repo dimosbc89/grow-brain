@@ -5,7 +5,7 @@ aliases: [Panagiotis Nikas, Νίκας, P. Nikas, Coffee Expert, CoffeeXpert, Κ
 status: ενεργός
 health: 🔴
 health_updated: 2026-12-14
-updated: 2026-12-15
+updated: 2026-12-16
 ---
 # Panagiotis Nikas / CoffeeXpert / Barista Academy
 > Ο [[panagiotis-nikas]] και οι επιχειρήσεις του (CoffeeXpert, Barista Academy, προσωπικό brand): η GROW τρέχει Meta Ads, κρατά τα sites/domains και λειτουργεί στην πράξη ως το IT/security help desk του — πολλά «copyright» phishing.
@@ -19,6 +19,8 @@ updated: 2026-12-15
 - **Σχετικά:** lead [[avek]] (συνάντηση «P. Nikas X AVEK» 2026-10-19)· 2box (kimon@2box.gr, «P. Nikas X 2box» 2026-08-05) ([[2026-07-20_2026-11-03]]).
 
 ## Τρέχουσα κατάσταση
+**Στις 2026-12-16:** ο Νίκας ενέκρινε το 1ο βίντεο Java Jives (15/12, «Είναι οκ»). Το «Update» του για τέλος social/YouTube μένει αναπάντητο, 3 ημέρες ([[2026-12-15-mikra-triti]]).
+
 - **Στις 2026-12-14: κίνδυνος απώλειας social/YouTube.** Ο Νίκας (13/12) ζητά να σταματήσει η GROW τα social και το YouTube και να κρατήσει μόνο φιλοξενία σελίδων + υποστήριξη· εκφράζει δυσαρέσκεια για «χαμηλή υποστήριξη των τελευταίων μηνών» ([[2026-12-13-nikas-update-dysaresketa]]).
 - Στις 2026-12-11: για το **Nikas Podcast** οι ερωτήσεις δεν φαίνεται να δόθηκαν ακόμα στη Βασιλική. Η υπόσχεση του Δήμου «θα τις πάρεις Δευτέρα πρωί» (2026-12-07) πέρασε: είναι η 4η αναβολή (3/12, 4/12, 5/12, 7/12), και η Βασιλική ξαναρώτησε 2026-12-07 ([[2026-10-31-nikas-podcast-update-2026-12-07]], [[2026-12-08-updates-palion-threads]], [[2026-12-11]]).
 - Το «The Hospitality Jam γύρισμα» 2026-12-07 17:00 (Ιωάννα) υπάρχει στο ημερολόγιο. Αν έγινε και αν είναι το γύρισμα με τον Νίκα: ασαφές ([[2026-12-04_2026-12-11]]).
@@ -27,7 +29,7 @@ updated: 2026-12-15
 - Οικονομικά: ο Νίκας περιμένει διορθωμένη καρτέλα από 2026-11-02 (961,00 € πληρωμή vs 1.829,00 € υπόλοιπο) ([[2026-11-02-nikas-kartela-pliromi-15-10]]).
 
 ## Ανοιχτά & επόμενα βήματα
-- [ ] ⚠️ Asana «java jives video» (project NIKAS· [[fotini]] 2026-12-14, [[vassiliki-giannopoulou]] 2026-12-16): να συνεχιστεί ή να σταματήσει, αφού ο πελάτης ζήτησε τέλος social/YouTube — Δήμος ([[asana-board]], [[2026-12-13-nikas-update-dysaresketa]])
+- [x] ✓ 2026-12-15 — ολοκληρώθηκε και εγκρίθηκε από τον Νίκα ([[2026-12-15-mikra-triti]]) ⚠️ Asana «java jives video» (project NIKAS· [[fotini]] 2026-12-14, [[vassiliki-giannopoulou]] 2026-12-16): να συνεχιστεί ή να σταματήσει, αφού ο πελάτης ζήτησε τέλος social/YouTube — Δήμος ([[asana-board]], [[2026-12-13-nikas-update-dysaresketa]])
 **Ανοιχτά**
 - [ ] **Απάντηση στο «Update» του Νίκα (13/12): συνάντηση από κοντά + προσφορά μόνο hosting/υποστήριξη· τέλος social & YouTube** — Δήμος — άμεσα ([[2026-12-13-nikas-update-dysaresketa]])
 - [ ] Ανανέωση **baristacademy.network** πριν τη λήξη **2026-12-19** — Δήμος ([[2026-12-14-mikra-savvatokyriako]])
@@ -69,6 +71,7 @@ updated: 2026-12-15
 - Όλα τα «copyright/DMCA» και «Microsoft 365» emails χαρακτηρίστηκαν spam/phishing — καμία ενέργεια ([[2026-08-21-ninja-tune-copyright-spam-nikas]], [[2026-08-31-nikas-copyright-phishing-scam]], [[2026-09-01-coffeexpert-m365-phishing-check]], [[2026-09-15-barista-academy-copyright-spam]], [[2026-10-19-panagiotisnikas-copyright-spam]]).
 
 ## Χρονολόγιο
+- **2026-12-15** — ✓ Έγκριση βίντεο Java Jives + caption ([[2026-12-15-mikra-triti]]).
 - **2026-12-13** — ⚠️ Ο Νίκας γράφει στον Δήμο: δυσαρέσκεια για τη διαχείριση του λογαριασμού («δεν είσαι ενήμερος… σου έχω εκφράσει την δυσαρέσκειά μου»), ζητά **προσφορά μόνο για φιλοξενία σελίδων + υποστήριξη** και **να σταματήσουν social & YouTube**· «σημαντικά ζητήματα» θέλει να τα πει από κοντά ([[2026-12-13-nikas-update-dysaresketa]]). 2026-12-12: baristacademy.network λήγει 19/12 (fwd coffeexpert) ([[2026-12-14-mikra-savvatokyriako]]).
 - **2026-12-10** — coffeexpert προώθησε ενημερωτικό για τη HORECA 2027 (Α. Κυριαζόπουλος) ([[2026-12-11-mikra-paraskevi]]).
 - 2026-12-06 → 2026-12-11 — baristacademy.gr: Wordfence «problems found» κάθε μέρα, αποτυχία ενημέρωσης plugins, 1 connection ληγμένη/λήγει μέσα σε 7 ημέρες ([[2026-12-07-admin-eidopoiiseis]], [[2026-12-08-admin-eidopoiiseis]], [[2026-12-09-admin-eidopoiiseis]], [[2026-12-10-admin-eidopoiiseis]], [[2026-12-11-admin-eidopoiiseis]]).
