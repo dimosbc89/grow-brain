@@ -5,7 +5,7 @@ aliases: [Oggi]
 status: ενεργός
 health: 🟢
 health_updated: 2026-12-01
-updated: 2026-12-14
+updated: 2026-12-17
 ---
 # Oggi Gelato
 > Πελάτης Google Ads της GROW (παγωτό)· τον Σεπτέμβριο 2026 ετοιμάστηκε lifetime report της καμπάνιας.
@@ -16,6 +16,8 @@ updated: 2026-12-14
 - **Ομάδα GROW:** ο Δήμος· [[despina-velissariou]] ([[2026-09-10-oggi-google-ads-lifetime-report]])· στο Asana επίσης [[vassia-kataki]], [[marianna-vourna]], [[fotini]] ([[2026-10-21-asana-snapshot]]).
 
 ## Τρέχουσα κατάσταση
+**Στις 2026-12-17:** τα T-shirts Fratelli είναι κολλημένα στο κέντρο διαλογής από 2026-12-11 ([[2026-12-16-mikra-tetarti]]).
+
 - Στις 2026-12-04: **δοκιμαστική παραγγελία T-shirts στη Fratelli** — 20 τμχ (6 S / 10 M / 4 L), option 1 μπροστά + σχέδιο πίσω, «6,50 + 4,00 εκτύπωση = 10,50 €/τμχ» κατά τη Δέσποινα, τιμολόγηση απευθείας στην Oggi Ntouras Ε.Ε.· η Fratelli τη δέχτηκε κατ' εξαίρεση κάτω από το ελάχιστο 500 € (2026-12-01)· η Μαρίνα έστειλε αποδεικτικό κατάθεσης 2026-12-03· παράδοση 10–15 εργάσιμες ([[2026-11-17-tshirts-prosfores-fratelli-printkong-update-2026-12-02]], [[2026-12-03-mikra-threads]]).
 - ⚠️ Αντίφαση τιμής: η τελευταία τιμή Fratelli (2026-11-30) για τον κωδικό 1 ήταν **7,50 €/τμχ** (30 τμχ), ενώ η εντολή της Δέσποινας γράφει **6,50 €** — ποσό εντολής μόνο σε PDF ([[2026-11-17-tshirts-prosfores-fratelli-printkong-update-2026-12-02]]).
 - Αυτοκόλλητα tiramisu 3×12 cm (6 γεύσεις): αρχεία + mockups στάλθηκαν στην Openline 2026-11-30 — προσφορά/παράδοση δεν φαίνονται ([[2026-11-30-oggi-stickers-tiramisu-openline]]).
@@ -49,6 +51,7 @@ updated: 2026-12-14
 - 2026-12-01: δοκιμαστική παραγγελία 20 T-shirts (option 1) στη Fratelli, τιμολόγηση απευθείας στην Oggi ([[2026-11-17-tshirts-prosfores-fratelli-printkong-update-2026-12-02]]).
 
 ## Χρονολόγιο
+- **2026-12-16** — Fratelli: καθυστέρηση courier, έχουν κινηθεί ([[2026-12-16-mikra-tetarti]]).
 - 2026-12-11 — Δέσποινα → Openline: νέα σχέδια stickers tiramisu με νέες γεύσεις, ίδιο μέγεθος ([[2026-12-14-mikra-savvatokyriako]]).
 - 2026-12-03 — 11:21 Μαρίνα → Fratelli: αποδεικτικό κατάθεσης δοκιμαστικής παραγγελίας (χρέωση OGGI NTOURAS E.E.) ([[2026-12-03-mikra-threads]]).
 - 2026-12-01 — 11:07 Δέσποινα: «Οι τιμές έχουν αλλάξει λόγω ποσότητας;» · 14:00 προχωράμε option 1, 20 τμχ, «10,50 €/τμχ» · 18:17 εντολή Fratelli, δεκτή κατ' εξαίρεση κάτω από το ελάχιστο 500 € ([[2026-11-17-tshirts-prosfores-fratelli-printkong-update-2026-12-02]]).

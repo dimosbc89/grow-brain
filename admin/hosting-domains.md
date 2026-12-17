@@ -3,7 +3,7 @@ type: admin
 title: "Hosting, servers & domains"
 aliases: [hosting, servers, domains, cloud.growagency.online, Plesk, Fastpath, Cretaforce, Papaki, Enartia]
 status: ενεργός
-updated: 2026-12-16
+updated: 2026-12-17
 ---
 # Hosting, servers & domains
 > Οι servers της GROW (Plesk στη [[fastpath]]) και οι registrars ([[papaki]]/[[enartia]], [[cretaforce]]) όπου η GROW κρατά τα domains των πελατών. Κάθε ανανέωση domain ξανατιμολογείται στον πελάτη.
@@ -27,6 +27,8 @@ updated: 2026-12-16
   - Ο Δήμος: τεχνικά (tickets, DNS).
 
 ## Τρέχουσα κατάσταση
+**Στις 2026-12-17:** ⚠️ **eventsgreece.online έληξε στις 2026-12-13**, ανανεώνεται ακόμα. FASTPATH #61293: καμία απόδειξη. logaraslaw.com: critical Wordfence (MC4WP) ([[2026-12-17-admin-eidopoiiseis]]).
+
 **Στις 2026-12-16:** ✓ finders.com.cy ανανεώθηκε (38,32 €, Pointer). FASTPATH #61293: καμία απόδειξη ακόμα ([[2026-12-16-admin-eidopoiiseis]]).
 
 **Στις 2026-12-15:** FASTPATH #61293: καμία απόδειξη πληρωμής ακόμα (προς διακοπή από 11/12). Google Workspace στο **94%** του χώρου ([[2026-12-15-admin-eidopoiiseis]]).
@@ -54,6 +56,8 @@ updated: 2026-12-16
 - Το ticket 004632 για SSH στα mailboxes του academicals.gr περιμένει ακόμη απάντηση ([[2026-09-28-fastpath-ticket-ssh-academicals]]).
 
 ## Ανοιχτά & επόμενα βήματα
+- [ ] **eventsgreece.online έληξε 2026-12-13 — ανανέωση ή όχι;** — Δήμος — άμεσα ([[2026-12-17-admin-eidopoiiseis]])
+- [ ] logaraslaw.com: ενημέρωση MC4WP 4.12.2 → 4.15.1 (security) — Δήμος ([[2026-12-17-admin-eidopoiiseis]])
 - [ ] Google Workspace 94%: ελευθέρωση ή αγορά χώρου πριν το 100% (14 ημ. περιθώριο, μετά read-only) — Δήμος — από 2026-12-14 ([[2026-12-15-admin-eidopoiiseis]])
 - [ ] **FASTPATH #61293 (Νοέμβριος, 507,78 €) — Ticket 676680 διακοπή cloud.growagency.online** — Δήμος/Βασιλική — άμεσα· επιβεβαίωση αν πληρώθηκαν #61293 και #62689 ([[2026-12-14-admin-eidopoiiseis]])
 - [ ] jerryvasiliki.online έληξε 2026-12-01 — ανανέωση ή όχι; — Δήμος ([[2026-12-14-admin-eidopoiiseis]])
@@ -95,6 +99,7 @@ updated: 2026-12-16
 - Κάθε ανανέωση domain πελάτη ξανατιμολογείται στον πελάτη (π.χ. «Τιμολόγιο Πανόπουλος», «25 + fpa to kathena») ([[2026-09-07-cretaforce-pharmacypan-domain-renewal]], [[2026-09-10-invoice-nikas-barista-domains]]).
 
 ## Χρονολόγιο
+- **2026-12-16** — Papaki: eventsgreece.online έληξε· Wordfence σε 7 sites ([[2026-12-17-admin-eidopoiiseis]]).
 - **2026-12-15** — ✓ Ανανέωση finders.com.cy· Wordfence σε 7 sites ([[2026-12-16-admin-eidopoiiseis]]).
 - **2026-12-11/14** — ⚠️ **FASTPATH Ticket 676680: #61293 (Νοέμβριος, 507,78 €) ακόμα ανεξόφλητο — cloud.growagency.online «προγραμματισμένο προς απενεργοποίηση»**, δεδομένα κρατιούνται 7 ημ. μετά τη διακοπή· Papaki: **jerryvasiliki.online έληξε 1/12**, agapeathens.online 11/1, ekthesiakaperiptera.online 11/3· baristacademy.network 19/12· sk-office nightly backup failed (13/12)· Wordfence Popup Maker PSA· Tagora Danaos/LeatherBrands ([[2026-12-14-admin-eidopoiiseis]]).
 - **2026-12-10** — Pointer: υπενθύμιση finders.com.cy λήγει **16/12**· Meta: απορρίφθηκε πληρωμή ad account Rodop and Beyond ([[2026-12-11-admin-eidopoiiseis]]).

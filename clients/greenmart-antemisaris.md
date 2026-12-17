@@ -5,7 +5,7 @@ aliases: [Antemisaris, Αντεμισάρης, Greenmart, greenmart.gr, antemisa
 status: ενεργός
 health: 🟡
 health_updated: 2026-12-01
-updated: 2026-12-16
+updated: 2026-12-17
 ---
 # Greenmart / Antemisaris
 > Η εταιρεία Antemisaris με το e-shop Greenmart (κήπος/φυτά/εργαλεία, π.χ. βολβοί, Stihl)· η GROW κάνει social posts, γυρίσματα, υποστήριξη σε εκθέσεις (XENIA 2026, Olympic Yacht Show) και τοποθέτηση προϊόντων στο Κορωπί.
@@ -24,7 +24,7 @@ updated: 2026-12-16
 - Η XENIA (2026-11-21 → 23) έκλεισε· εκκρεμούν follow-up leads και επιβεβαίωση επιστροφών εξοπλισμού ([[2026-11-26-antemisaris-koropi-harmony]], [[2026-11-13-xenia-tablets-enoikiasi-update-2026-11-18]]).
 
 ## Ανοιχτά & επόμενα βήματα
-- [ ] Τελικό ΟΚ στο preview του 2ου advertorial gastronomos.gr — Ιωάννα/Antemisaris — από 2026-12-15 18:25 ([[2026-12-15-mikra-triti]])
+- [x] ✓ 2026-12-16 ([[2026-12-16-mikra-tetarti]]) Τελικό ΟΚ στο preview του 2ου advertorial gastronomos.gr — Ιωάννα/Antemisaris — από 2026-12-15 18:25 ([[2026-12-15-mikra-triti]])
 **Ανοιχτά — τρέχοντα**
 - [ ] Σχόλια/έγκριση advertorial 2 Γαστρονόμου — Ζάχος (cc Λευτέρης/Θοδωρής) — από 2026-12-10 ([[2026-12-11-mikra-paraskevi]])
 - [ ] Ολοσέλιδη Πρωτοχρονιάτικου (20,5×27,5 +0,5 bleed, CMYK 300 dpi) → Καθημερινή — Ιωάννα — υλικό έως **2026-12-11** (Asana «αφιέρωμα Πρωτοχρονιάτικο», «ανταποδοτικά γαστρονόμος» λήγουν 11/12)· αποστολή δεν φαίνεται ([[2026-10-20-antemisaris-kathimerini-entoli-update-2026-11-23]], [[asana-board]])
@@ -95,6 +95,7 @@ updated: 2026-12-16
 - 2026-09-18: εγκρίθηκε το carousel post για τους φθινοπωρινούς βολβούς ([[2026-09-18-greenmart-posts-volvoi-stihl]]).
 
 ## Χρονολόγιο
+- **2026-12-16** — ✓ ΟΚ στην Καθημερινή για το advertorial gastronomos.gr ([[2026-12-16-mikra-tetarti]]).
 - **2026-12-15** — Preview 2ου advertorial, προστέθηκαν 3 links ([[2026-12-15-mikra-triti]]).
 - 2026-12-11 — Ζάχος: διορθώσεις στο advertorial «Η γαστρονομία ανθίζει εκεί που υπάρχει πράσινο»· ✓ Ιωάννα έστειλε στην Καθημερινή υλικό 2ου advertorial + ολοσέλιδη Πρωτοχρονιάτικου τεύχους ([[2026-12-14-mikra-savvatokyriako]]). Σήμερα 14/12 14:00 «Antemisaris harmony» ([[2026-12-14_2026-12-21]]).
 - **2026-12-11** — Meta receipt antemisaris (ποσό δεν αναφέρεται) ([[2026-12-11-admin-eidopoiiseis]]). Ημερολόγιο: «Antemisaris harmony» Δευ 2026-12-14 14:00 (επιβεβαίωση του 14/12) ([[2026-12-10_2026-12-17]]).

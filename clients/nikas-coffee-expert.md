@@ -5,7 +5,7 @@ aliases: [Panagiotis Nikas, Νίκας, P. Nikas, Coffee Expert, CoffeeXpert, Κ
 status: ενεργός
 health: 🔴
 health_updated: 2026-12-14
-updated: 2026-12-16
+updated: 2026-12-17
 ---
 # Panagiotis Nikas / CoffeeXpert / Barista Academy
 > Ο [[panagiotis-nikas]] και οι επιχειρήσεις του (CoffeeXpert, Barista Academy, προσωπικό brand): η GROW τρέχει Meta Ads, κρατά τα sites/domains και λειτουργεί στην πράξη ως το IT/security help desk του — πολλά «copyright» phishing.
@@ -19,6 +19,8 @@ updated: 2026-12-16
 - **Σχετικά:** lead [[avek]] (συνάντηση «P. Nikas X AVEK» 2026-10-19)· 2box (kimon@2box.gr, «P. Nikas X 2box» 2026-08-05) ([[2026-07-20_2026-11-03]]).
 
 ## Τρέχουσα κατάσταση
+**Στις 2026-12-17:** ενέκρινε 2 posts Coffee Industry Awards (16/12). Το «Update» για τέλος social/YouTube μένει αναπάντητο 4 ημέρες ([[2026-12-16-mikra-tetarti]]). baristacademy.network λήγει 2026-12-19 ([[2026-12-17-admin-eidopoiiseis]]).
+
 **Στις 2026-12-16:** ο Νίκας ενέκρινε το 1ο βίντεο Java Jives (15/12, «Είναι οκ»). Το «Update» του για τέλος social/YouTube μένει αναπάντητο, 3 ημέρες ([[2026-12-15-mikra-triti]]).
 
 - **Στις 2026-12-14: κίνδυνος απώλειας social/YouTube.** Ο Νίκας (13/12) ζητά να σταματήσει η GROW τα social και το YouTube και να κρατήσει μόνο φιλοξενία σελίδων + υποστήριξη· εκφράζει δυσαρέσκεια για «χαμηλή υποστήριξη των τελευταίων μηνών» ([[2026-12-13-nikas-update-dysaresketa]]).
@@ -71,6 +73,7 @@ updated: 2026-12-16
 - Όλα τα «copyright/DMCA» και «Microsoft 365» emails χαρακτηρίστηκαν spam/phishing — καμία ενέργεια ([[2026-08-21-ninja-tune-copyright-spam-nikas]], [[2026-08-31-nikas-copyright-phishing-scam]], [[2026-09-01-coffeexpert-m365-phishing-check]], [[2026-09-15-barista-academy-copyright-spam]], [[2026-10-19-panagiotisnikas-copyright-spam]]).
 
 ## Χρονολόγιο
+- **2026-12-16** — «ΟΚ και στα δυο» posts Coffee Industry Awards ([[2026-12-16-mikra-tetarti]]).
 - **2026-12-15** — ✓ Έγκριση βίντεο Java Jives + caption ([[2026-12-15-mikra-triti]]).
 - **2026-12-13** — ⚠️ Ο Νίκας γράφει στον Δήμο: δυσαρέσκεια για τη διαχείριση του λογαριασμού («δεν είσαι ενήμερος… σου έχω εκφράσει την δυσαρέσκειά μου»), ζητά **προσφορά μόνο για φιλοξενία σελίδων + υποστήριξη** και **να σταματήσουν social & YouTube**· «σημαντικά ζητήματα» θέλει να τα πει από κοντά ([[2026-12-13-nikas-update-dysaresketa]]). 2026-12-12: baristacademy.network λήγει 19/12 (fwd coffeexpert) ([[2026-12-14-mikra-savvatokyriako]]).
 - **2026-12-10** — coffeexpert προώθησε ενημερωτικό για τη HORECA 2027 (Α. Κυριαζόπουλος) ([[2026-12-11-mikra-paraskevi]]).

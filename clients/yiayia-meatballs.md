@@ -5,7 +5,7 @@ aliases: [Υιάγια, Yiayia, Yiayia Meatballs, Υιάγια Home of Meatballs
 status: ενεργός
 health: 🟢
 health_updated: 2026-12-01
-updated: 2026-12-12
+updated: 2026-12-17
 ---
 # Υιάγια (Yiayia Meatballs)
 > Εστιατόριο με κεφτεδάκια («Home of Meatballs») της [[maria-drouza]]· πελάτης full-service της GROW: site, web game, εταιρικά email, social/TikTok & influencers, μενού, packaging και γυρίσματα.
@@ -18,6 +18,8 @@ updated: 2026-12-12
 - **Domains:** yiayiameatballs.gr· foodhugs.gr = άλλο project της Μαρίας ([[2026-10-20-yiayia-website-new-version]]).
 
 ## Τρέχουσα κατάσταση
+**Στις 2026-12-17:** η Βασιλική έστειλε 3 αισθητικές για short AI movie (Μαρία, Κώστας) και περιμένει επιλογή ([[2026-12-16-mikra-tetarti]]).
+
 Στις 2026-12-08: **οι Meta διαφημίσεις είναι σε παύση** — το ad account Yiayia Food Hugs είναι disabled (πληρωμή απορρίφθηκε 2026-11-09/10 και ξανά 2026-12-06)· η Βασιλική ενημέρωσε Μαρία/Κώστα «λόγω ανεπαρκούς υπολοίπου στην κάρτα» και έστειλε τα ενδοκοινοτικά Νοεμβρίου ([[2026-12-08-mikra-triti]], [[2026-12-07-admin-eidopoiiseis]], [[2026-11-10-meta-yiayia-ad-account-plirwmi]]).
 - **Loyalty App:** η παρουσίαση οθονών άρεσε («Είναι φανταστικό!», 2026-12-01)· εκκρεμούν **τιμές + μοντέλα display οθονών από τον Δήμο** (υπόσχεση 2026-12-01, δεν φαίνεται ως 2026-12-11), Comnet (POS), πόντοι ανά πιάτο (Κώστας) ([[2026-12-01-yiayia-loyalty-app-drouza-erotiseis]]).
 - **Packaging NAK:** ✓ χάρτινη τσάντα 28x17x29 εγκρίθηκε και παραγγέλθηκαν **50.000 τμχ** (2026-12-07)· σακουλάκια + χαρτοπετσέτες σε παραγγελία από 2026-11-18 (χρόνοι παράδοσης ζητήθηκαν ξανά 2026-12-07)· μπωλ: αναμένεται ανοιχτό PDF ([[2026-12-08-updates-palion-threads]], [[2026-12-07-mikra-savvatokyriako]]).
@@ -25,6 +27,7 @@ updated: 2026-12-12
 - **Δήμος/τεχνικά:** online menu (Asana, εκπρόθεσμο από 2026-11-27)· login εταιρικών email (από 2026-10-31)· Cloudflare bot traffic 83% στις 2026-11-30 ([[asana-board]], [[2026-10-09-yiayiameatballs-etairika-emails-update-2026-11-02]], [[2026-12-03-admin-eidopoiiseis]]).
 
 ## Ανοιχτά & επόμενα βήματα
+- [ ] Επιλογή αισθητικής short AI movie — Μαρία Δρούζα/Κώστας — από 2026-12-16 ([[2026-12-16-mikra-tetarti]])
 **Ανοιχτά — τρέχοντα**
 - [ ] **Meta ad account Yiayia Food Hugs disabled** — εξόφληση/κάρτα (ο πελάτης ενημερώθηκε 2026-12-08 για ανεπαρκές υπόλοιπο) — πελάτης / Δήμος / Βασιλική — από 2026-11-09, ξανά 2026-12-06 ([[2026-11-09-yiayia-meta-nak-timologio]], [[2026-12-07-admin-eidopoiiseis]], [[2026-12-08-mikra-triti]])
 - [ ] Τιμές + μοντέλα display οθονών (μέσω εταιρείας audiovisual) → Μαρία Δρούζα — Δήμος — υπόσχεση 2026-12-01, δεν φαίνεται ως 2026-12-11 ([[2026-12-01-yiayia-loyalty-app-drouza-erotiseis]], [[2026-12-04-weekly-report-data]])
@@ -103,6 +106,7 @@ updated: 2026-12-12
 - 2026-10-20: κατηγορία μενού «Meatballs on Pasta»· το μενού διανομής δεν τυπώνεται· μουσική game «videogames music 8bit sick robot» (2η επιλογή «8-bit arcade»)· τα βίντεο των creators μένουν ως repost/UGC στο TikTok ([[2026-10-20-yiayia-website-new-version]]).
 
 ## Χρονολόγιο
+- **2026-12-16** — Short AI movie: 3 screenshots, πρόταση «yiayia1» ([[2026-12-16-mikra-tetarti]]).
 - **2026-12-11** — Asana: «xmas πιάτο» (Βασιλική) λήγει 11/12· «ενημέρωση online menu» (Δήμος) εκπρόθεσμο από 27/11· οι τιμές οθονών loyalty προς Μαρία δεν φαίνονται 10 ημέρες μετά την υπόσχεση ([[asana-board]], [[2026-12-01-yiayia-loyalty-app-drouza-erotiseis]]).
 - **2026-12-08** — Βασιλική στον πελάτη: οι διαφημίσεις **έχουν διακοπεί** λόγω ανεπαρκούς υπολοίπου στην κάρτα (+ ενδοκοινοτικά Νοεμβρίου) ([[2026-12-08-mikra-triti]]).
 - **2026-12-07** — Βασιλική: ✓ έγκριση μακέτας χάρτινης τσάντας NAK + παραγγελία **50.000 τμχ**· ζήτησε PDF μπωλ + χρόνους παραλαβής χαρτοπετσετών/σακουλακιών ([[2026-12-08-updates-palion-threads]]). Meta Yiayia Food Hugs παραμένει disabled ([[2026-12-08-admin-eidopoiiseis]]).

@@ -5,7 +5,7 @@ aliases: [NOMUD, Nomud O.E., nomud.de]
 status: ενεργός
 health: 🟢
 health_updated: 2026-12-01
-updated: 2026-11-21
+updated: 2026-12-17
 ---
 # Nomud
 > Πελάτης με video shootings και Google Ads· η GROW χρειάζεται τον λογαριασμό Viva και τους κωδικούς του για κάποια ρύθμιση πληρωμών (σκοπός ασαφής).
@@ -16,6 +16,8 @@ updated: 2026-11-21
 - **Ομάδα GROW:** [[vassiliki-giannopoulou]]· ο Δήμος· [[nikos-moulinos]] (Google Ads) ([[2026-08-07-nomud-logariasmos-viva]], [[2026-10-05-google-ads-freelancer-moulinos]]).
 
 ## Τρέχουσα κατάσταση (στις 2026-11-13)
+**Στις 2026-12-17:** η Βασιλική ξαναρώτησε την Ελένη για την εταιρική παρουσίαση που στάλθηκε 2026-12-09 ([[2026-12-16-mikra-tetarti]]).
+
 - **Εταιρική παρουσίαση:** η [[vassiliki-giannopoulou]] την έστειλε 2026-11-13 15:58 στην Ελένη Κορακιανίτου για σχόλια — απάντηση: δεν φαίνεται ([[2026-11-13-nomud-etairiki-parousiasi]]).
 - **Google Ads:** ο [[nikos-moulinos]] περιμένει το brief από 2026-10-21 (υπενθυμίσεις 10-30, 11-03, 11-13) ([[2026-10-30-nikos-moulinos-timologio-a1014-update-2026-11-16]]).
 - **Tagora:** αίτηση μέσω plugin 2026-11-04 με 0 προϊόντα ([[2026-11-03-tagora-launch-update-2026-11-06]]). Site / Google shop / promo: εκπρόθεσμα στο Asana (2026-10-21) ([[2026-10-21-asana-snapshot]]).
@@ -35,6 +37,7 @@ updated: 2026-11-21
 - 2026-08-07: χρειάζονται και οι κωδικοί Viva (ο Δήμος: «nai») ([[2026-08-07-nomud-logariasmos-viva]]).
 
 ## Χρονολόγιο
+- **2026-12-16** — Υπενθύμιση Βασιλικής προς Ελένη ([[2026-12-16-mikra-tetarti]]).
 - 2026-11-13 — 15:58 στάλθηκε η εταιρική παρουσίαση (PDF) στην Ελένη (ek@nomud.de / ek@nomud.gr) για σχόλια· 3η υπενθύμιση Μουλινού για brief ([[2026-11-13-nomud-etairiki-parousiasi]], [[2026-10-30-nikos-moulinos-timologio-a1014-update-2026-11-16]]).
 - 2026-11-04 — Αίτηση στο Tagora μέσω plugin, 0 προϊόντα ([[2026-11-03-tagora-launch-update-2026-11-06]]).
 - 2026-11-03 — Ο Νίκος Μουλίνος ξαναζητά το brief ([[2026-10-30-nikos-moulinos-timologio-a1014-update-2026-11-04]]).

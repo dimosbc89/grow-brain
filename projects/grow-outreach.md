@@ -3,7 +3,7 @@ type: project
 title: "GROW outreach & marketing (δικό μας)"
 aliases: [GROW marketing, cold outreach, ActiveCampaign, ΙΕΚ καμπάνια, @grow.agency.online, GROW social]
 status: ενεργός
-updated: 2026-12-16
+updated: 2026-12-17
 ---
 # GROW outreach & marketing
 > Το marketing της ίδιας της [[grow-agency]]: cold email καμπάνιες μέσω ActiveCampaign (ΙΕΚ/εκπαίδευση, εκθεσιακά περίπτερα), υλικό για τα social και τα flyers της GROW, events και press.
@@ -19,6 +19,8 @@ updated: 2026-12-16
 - **Ομάδα:** ο Δήμος (καμπάνιες, κείμενα). Forwards των απαντήσεων πάνε στη [[marina-papanastasiou]] και τη [[vassiliki-giannopoulou]] ([[2026-09-24-primowear-periptero-ekthesi-d16]]).
 
 ## Τρέχουσα κατάσταση
+**Στις 2026-12-17:** Mediterranean College: απαντήθηκε «καμία επιπλέον επιβάρυνση», call 2026-12-17 13:00 ([[2026-12-16-mikra-tetarti]]).
+
 Στις 2026-12-11:
 - **Meta λογαριασμός GROW AGENCY:** όλες οι καμπάνιες off με `account_needs_credit` από 7/12 (εβδομάδα 7–11/12: 2,61 €, 0 leads· 30/11–4/12: 201,90 € / 12 leads) ([[2026-12-11-weekly-report-data]]).
 - **Νέες επαφές εβδομάδας (9):** Kalos Luxury Home (call 9/12), candles-maker.gr (παρουσίαση 8/12), Pilates by Tonia & Κόκκαλης ([[booking-app]]), Physiohub, ΚΑΛΛΙΟΠΗ ΚΟΥΡΟΥ, eco-waste ([[ekthesiaka-periptera]]), Rospy (17/12), «Harris» ([[2026-12-11-weekly-report-data]]).
@@ -26,7 +28,8 @@ updated: 2026-12-16
 - **DaFit/GDPR:** αφαίρεση + re-indexing ακόμα χωρίς ενέργεια (από 17/11, 24 ημέρες)· TikTok LIVE (από 2026-11-02) και Mediterranean College (από 2026-11-13) χωρίς νέα ([[2026-11-17-booking-app-outreach-dafit-unsubscribe]], [[2026-12-11]]).
 
 ## Ανοιχτά & επόμενα βήματα
-- [ ] **Mediterranean College (The Hospitality Jam): θετικοί** — απάντηση στο αν υπάρχει επιπλέον κόστος + πλάνο για αρχές 2027 — [[ioanna-chalkiadaki]] — από 2026-12-15 ([[2026-10-20-hospitality-jam-mediterranean-college-update-2026-12-16]])
+- [ ] Mediterranean College: έγκριση εμπορικού για 4 υποτροφίες + πλάνο Ιανουαρίου — Gina Chroni/Ιωάννα ([[2026-12-16-mikra-tetarti]])
+- [x] ✓ 2026-12-16 ([[2026-12-16-mikra-tetarti]]) **Mediterranean College (The Hospitality Jam): θετικοί** — απάντηση στο αν υπάρχει επιπλέον κόστος + πλάνο για αρχές 2027 — [[ioanna-chalkiadaki]] — από 2026-12-15 ([[2026-10-20-hospitality-jam-mediterranean-college-update-2026-12-16]])
 - [ ] **Αφαίρεση DaFit από τη λίστα ActiveCampaign + απάντηση για «re-indexing»** — Δήμος/Μαρίνα — άμεσα, από 2026-11-17· ακόμα ανοιχτό 2026-12-11 ([[2026-11-17-booking-app-outreach-dafit-unsubscribe]], [[2026-12-11]])
 - [ ] Meta λογαριασμός GROW AGENCY: πίστωση/πληρωμή (`account_needs_credit`) ή απόφαση να μείνει off — Δήμος — από 2026-12-07 ([[2026-12-11-weekly-report-data]])
 - [ ] NEW CULT (The Hospitality Jam): αποτέλεσμα call 2026-12-11 12:00 — Ιωάννα ([[2026-12-08-mikra-triti-update-2026-12-10]])
@@ -57,6 +60,7 @@ updated: 2026-12-16
 - 2026-10-27 — Θέση του Δήμου για εξωτερικούς lead-gen providers: πληρωμή μόνο με σαφές κόστος/διαδικασία και αφού φέρουν ≥ 2 πελάτες· «We have payed more than 10 times similar services and never received back something worth mentioning.» ([[2026-10-27-outbound-jkd-lead-gen-pitch]])
 
 ## Χρονολόγιο
+- **2026-12-16** — Mediterranean College: call για 17/12 13:00 ([[2026-12-16-mikra-tetarti]]).
 - **2026-12-15** — Mediterranean College: «θα μας ενδιέφερε να προχωρήσουμε», από το νέο έτος ([[2026-10-20-hospitality-jam-mediterranean-college-update-2026-12-16]]). Celestino (Heritage Escape): αρνητικό ([[2026-12-15-mikra-triti]]).
 - **2026-12-11** — NEW CULT/Hospitality Jam call 12:00 (Ιωάννα· όχι στο ημερολόγιο, ίδια ώρα με HotelBrain) ([[2026-12-11-weekly-report-data]], [[2026-12-11]]).
 - **2026-12-11** — Meta λογαριασμός GROW AGENCY: όλες οι καμπάνιες off με `account_needs_credit` από 7/12 (εβδομάδα 7–11/12: 2,61 €, 0 leads)· νέες επαφές εβδομάδας: Kalos Luxury Home, candles-maker.gr, Pilates by Tonia, Κόκκαλης, Physiohub, ΚΑΛΛΙΟΠΗ ΚΟΥΡΟΥ, eco-waste, Rospy, «Harris» ([[2026-12-11-weekly-report-data]]).

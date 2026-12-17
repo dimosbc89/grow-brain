@@ -1,7 +1,7 @@
 ---
 type: index
 title: "Κατάλογος"
-updated: 2026-12-16
+updated: 2026-12-17
 ---
 # Κατάλογος
 
@@ -73,7 +73,8 @@ updated: 2026-12-16
 - [[yourclima|Yourclima]] · _ενεργός_ — Πελάτης της GROW για εταιρικά email/hosting στο yourclima.com· επαφές ο christos-tsamis και ο manolis-kalomoiris.
 - [[brewhub|Brewhub]] · _ενεργός_ — Coffee shop (Brewhub Athens, Βασίλης Ζιούπας)· η GROW έφτιαξε Christmas creatives (cup, stickers) τον Νοέμβριο 2026.
 
-## Leads (37)
+## Leads (38)
+- [[physiohub|PhysioHub by SP]] · _prospect_ — booking app για φυσικοθεραπεία & Pilates· προσφορά προς έλεγχο Δήμου (16/12).
 - [[elval-colour|Elval Colour (apticon)]] · _prospect_ — περίπτερο HORECA 2027, A13 Hall 3, 5×5,5 μ.· προσφορά 2.700 € + ΦΠΑ (15/12), ισχύει έως 2026-12-21.
 - [[gossip-nails|Gossip Nail Cosmetics]] · _prospect_ — περίπτερο ~20 τ.μ. για Beauty @ MEC Παιανίας (φθινόπωρο 2027)· ζητά ενδεικτικό κόστος (2026-12-01).
 - [[nikolaou-periptero|κ. Νικολάου — περίπτερο]] · _prospect_ — εκθεσιακό περίπτερο, στοιχεία έκθεσης ασαφή· η Μαρίνα έστειλε υλικό 2026-12-02.

@@ -1,38 +1,38 @@
 ---
 type: attention
 title: "Τι απασχολεί τον Δήμο τώρα"
-updated: 2026-12-16
+updated: 2026-12-17
 ---
-# Attention — 2026-12-16
+# Attention — 2026-12-17
 
 > Τα 5 projects που απασχολούν πραγματικά τον Δήμο, από τα email που έστειλε, τα εισερχόμενα και το ημερολόγιο. Το ξαναγράφει η πρωινή ενημέρωση κάθε μέρα.
 
-## 1. [[hotelbrain]] — redirect urbancity, συμφωνητικό Academy
-- **Κατάσταση:** ✓ το συμφωνητικό social υπογράφηκε και από τη GROW, με τιμολόγιο #1375 (15/12). Ο Δήμος ανέλαβε το **redirect** από septembercityliving· go-live δεν επιβεβαιώθηκε. Η Νίκη έστειλε **2η υπενθύμιση για το συμφωνητικό Academy** ([[2026-12-14-hotelbrain-urbancity-gbp-update-2026-12-16]]).
-- **Επόμενο βήμα:** Academy με τις 5 προσθήκες, υπογεγραμμένο · redirect · favicon και «Urban City Living» στο hotelbraingroup.com · Google Business.
+## 1. [[hotelbrain]] — urbancity, σειρά της GROW
+- **Κατάσταση:** η Νίκη άλλαξε το A record χθες 12:12. Ο Δήμος έχει υποσχεθεί HTTPS, ολοκλήρωση μεταφοράς και έλεγχο site/κρατήσεων· go-live δεν φαίνεται. Το **συμφωνητικό Academy** περιμένει 7 ημέρες, με 2 υπενθυμίσεις ([[2026-12-16-hotelbrain-urban-city-a-record]]).
+- **Επόμενο βήμα:** HTTPS και έλεγχος → ενημέρωση Νίκης · Academy υπογεγραμμένο · redirect, favicon, Google Business.
 
-## 2. [[tandem-concept]] — παράπονο για το γύρισμα της 8/12
-- **Κατάσταση:** ο George έγραψε «ripped-off» και «disappointment» για φωτογραφίες/videos 250 €. Απάντησαν ο Δήμος και η Δέσποινα· νέα απάντηση δεν φαίνεται. Τα **48 κουτιά Vanessa Wu** μένουν αναπάντητα από 8/12 ([[2026-12-15-tandem-photos-videos-parapono]]).
-- **Επόμενο βήμα:** απάντηση για τα 48 κουτιά πριν το PR event αύριο 18:30.
+## 2. [[serres-racing-circuit]] — Christmas video, e-shop, γνωριμία με τον Γ.Δ.
+- **Κατάσταση:** το AI Christmas video πήγε στη Βάσια Κ. με «SOS Σήμερα». Ζητούν e-shop και 3 payment links και ο Δήμος έστειλε τι χρειάζεται. Το slot της Τετάρτης για τον Γ.Δ. πέρασε ([[2026-12-11-serres-christmas-src-update-2026-12-17]]).
+- **Επόμενο βήμα:** επιβεβαίωση για αύριο πρωί · παράδοση video · κόστος e-shop.
 
-## 3. [[ekthesiaka-periptera]] — Elval Colour, προσφορά έως 21/12
-- **Κατάσταση:** έφυγε προσφορά **2.700 € + ΦΠΑ** χωρίς την κατασκευή. Προτάθηκε video call σήμερα 11:30, 14:00 ή 15:00 ([[2026-12-14-elval-colour-horeca-apticon-update-2026-12-16]]). Ανοιχτά: [[krimatoglou]], [[greenfence]], [[gossip-nails]], eco-waste.
-- **Επόμενο βήμα:** επιβεβαίωση ώρας · εκτίμηση κόστους κατασκευής.
+## 3. [[tandem-concept]] — PR event σήμερα 18:30
+- **Κατάσταση:** καμία νέα απάντηση μετά το παράπονο για το γύρισμα της 8/12. Τα **48 κουτιά Vanessa Wu** μένουν αναπάντητα 9 ημέρες ([[2026-12-15-tandem-photos-videos-parapono]]).
+- **Επόμενο βήμα:** απάντηση για τα κουτιά πριν το event.
 
 ## 4. [[nikas-coffee-expert]] — ζητά τέλος social & YouTube
-- **Κατάσταση:** το email της 13/12 είναι αναπάντητο 3 ημέρες. Στις 15/12 ενέκρινε το βίντεο Java Jives χωρίς να αναφερθεί σε αυτό ([[2026-12-15-mikra-triti]]). baristacademy.network λήγει **19/12**.
-- **Επόμενο βήμα:** τηλέφωνο/ραντεβού αυτή την εβδομάδα · ανανέωση domain.
+- **Κατάσταση:** το email της 13/12 είναι αναπάντητο 4 ημέρες, ενώ ο Νίκας συνεχίζει να εγκρίνει υλικό ([[2026-12-16-mikra-tetarti]]). baristacademy.network λήγει **19/12**.
+- **Επόμενο βήμα:** τηλέφωνο/ραντεβού ως αύριο · ανανέωση domain.
 
-## 5. Οικονομικά & admin GROW — Δώρα, FASTPATH, Meta, METALEASE
-- **Κατάσταση:** Δώρα Χριστουγέννων **έως 21/12**. FASTPATH #61293 (507,78 €) χωρίς απόδειξη. **Meta GROW AGENCY ακόμα ανεξόφλητο**, καμπάνιες off από 7/12. METALEASE 132,99 € ληξιπρόθεσμα + 139,89 € σήμερα. Workspace στο 94% (14/12) ([[2026-12-16-admin-eidopoiiseis]]).
-- **Επόμενο βήμα:** FASTPATH πρώτα, γιατί είναι προς διακοπή · Meta · METALEASE.
+## 5. Οικονομικά & admin GROW — Δώρα, FASTPATH, METALEASE, Meta
+- **Κατάσταση:** METALEASE **219 € σήμερα** (+ 272,88 € χωρίς απόδειξη). FASTPATH #61293 507,78 € χωρίς απόδειξη. Δώρα **έως 21/12**. **Meta GROW AGENCY ανεξόφλητο**. **eventsgreece.online έληξε 13/12** ([[2026-12-17-admin-eidopoiiseis]]).
+- **Επόμενο βήμα:** FASTPATH πρώτα · METALEASE · απόφαση για το eventsgreece.online.
 
 ## Στο ραντάρ
-- [[global-foods]]: QR Unique ακόμα ανοιχτό · διπλές παραγγελίες app («δεν είναι από εμάς») · ΙΕΚ ΑΚΜΗ.
-- Podcast: No Creatives 450 €/γύρισμα × 10, στάλθηκε σε [[dimitris-georgiadis]] και Ιωάννα ([[2026-12-15-no-creatives-prosfora-podcast]]). Mediterranean College θετικό, από το νέο έτος.
+- [[physiohub]]: προσφορά για check σήμερα. [[elval-colour]]: call ορίστηκε 16/12 11:30, αποτέλεσμα ασαφές, λήξη προσφοράς 21/12.
+- [[global-foods]]: ✓ SHIPMENT στο app · QR Unique ακόμα ανοιχτό · newsletter και ευχές.
+- [[knack-and-snack]]: banner OPEN MATTER σε RGB · mail social/deadlines από 30/11.
+- [[hellenic-heritage-evolution]]: Mastercard αποτέλεσμα ασαφές · METLEN follow-up ✓ · Alpha Bank όχι · HE follow up 22/12.
+- Podcast: No Creatives 450 €/γύρισμα × 10 · Mediterranean College call σήμερα 13:00.
 - [[karampatsos-law]]: η Νάντια περιμένει γνώμη για Ισραήλ, στο γραφείο ως 23/12.
-- [[serres-racing-circuit]]: ώρα για e-γνωριμία με τον Γ.Δ. (💭 σήμερα 13:00 ή Παρ πρωί).
-- [[hellenic-heritage-evolution]]: Mastercard pitch σήμερα 15:30 · METLEN 15/12 14:30, αποτέλεσμα ασαφές · HE follow up 22/12.
-- [[overoll]] street activation 17/12 11:00 · 1η μηνιαία συνάντηση δεν έχει κλειστεί. [[knack-and-snack]]: σχόλια μενού · mail social/deadlines από 30/11.
-- [[booking-app]]: 2 προσφορές σε αναμονή · [[wrapp]] περιμένει απάντηση · Rospy 17/12 13:00.
-- Marianna off 16–18/12 · Pathmonk interview 23/12 16:30.
+- [[overoll]]: street activation σήμερα 11:00 · 1η μηνιαία συνάντηση δεν έχει κλειστεί.
+- Βάσια Κ.: 13 tasks λήγουν σήμερα με τη Μαριάννα σε άδεια ως 18/12.

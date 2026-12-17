@@ -5,7 +5,7 @@ aliases: [Global Foods, globalfoods.gr, app.globalfoods.gr, Globalapp]
 status: ενεργός
 health: 🟡
 health_updated: 2026-12-01
-updated: 2026-12-16
+updated: 2026-12-17
 ---
 # Global Foods
 > Εταιρεία τροφίμων/πρώτων υλών (άλευρα, μαγιά κ.ά.) με B2B εφαρμογή παραγγελιών app.globalfoods.gr («Globalapp, Built by GROW Agency»)· η GROW κάνει app, Google Ads, event content και γραφιστικά.
@@ -21,6 +21,8 @@ updated: 2026-12-16
 - **Ομάδα GROW:** ο Δήμος (app, Ads report, προτάσεις)· [[marina-papanastasiou]] (συντονισμός event)· [[despina-velissariou]] (event, φυλλάδιο, βιντεογράφος) ([[2026-10-02-globalfoods-live-projector-videographer]], [[2026-10-05-globalfoods-fylladio-seminario-detroit]]).
 
 ## Τρέχουσα κατάσταση
+**Στις 2026-12-17:** ✓ έκλεισε το πεδίο **SHIPMENT** του Global App (αίτημα από 2024), επιβεβαίωσε η Ελπίδα ([[2024-07-11-globalfoods-global-app-pedia-update-2026-12-17]]). Newsletter προϊόντων: ο Δήμος έδωσε γραμμή στη Μαρίνα, απάντηση προς Ελπίδα δεν φαίνεται. Ευχές Unique: επέλεξε το άσπρο, «κάτω είναι λίγο άδειο» ([[2026-12-16-mikra-tetarti]]).
+
 **Στις 2026-12-16:** ✓ reel Bazaar εγκρίθηκε· 2 νέα δημιουργικά Πρωτοχρονιάς περιμένουν επιλογή Ελπίδας. Διπλές παραγγελίες #43371 & #43372: ο Δήμος απάντησε ότι το app τις έστειλε μία φορά. **QR Unique: διόρθωση δεν φαίνεται ακόμα** ([[2026-12-15-mikra-triti]]).
 
 **Στις 2026-12-15:** QR app **Global ✓ διορθώθηκε** (14/12, επιβεβαίωσε η Εύη)· **της Unique όχι** — η Εύη ξαναέστειλε το QR 16:37 και περιμένει ([[2026-12-03-globalfoods-qrcode-app-update-2026-12-15]]). Ευχές: εγκρίθηκε το «5», ζητούν Πρωτοχρονιά + όλες τις γλώσσες· reel Bazaar ΟΚ με μικρή διόρθωση στο τέλος ([[2026-12-14-mikra-deftera]]).
@@ -32,6 +34,10 @@ updated: 2026-12-16
 - **App:** ✓ 2026-11-30 λογαριασμοί ΧΑΜΠ/CRUST· Christmas Selection σε Global + Unique app ανοιχτό (sync κατηγοριών Softone κάθε 24 ώρες) ([[2026-11-30-globalfoods-app-logariasmoi-pelaton]], [[2026-11-30-globalfoods-christmas-selection-apps-update-2026-12-04]]).
 
 ## Ανοιχτά & επόμενα βήματα
+- [ ] Global App: BGDOCDATE1 (ημερομηνία αποστολής) — ισχύει ακόμα το αίτημα; — Δήμος/Ελπίδα ([[2024-07-11-globalfoods-global-app-pedia-update-2026-12-17]])
+- [ ] Απάντηση στην Ελπίδα για newsletters προϊόντων (χρειάζεται μηνιαία συνδρομή εργαλείου) — [[marina-papanastasiou]] — από 2026-12-16 ([[2026-12-16-mikra-tetarti]])
+- [ ] Ευχές Unique: άσπρη εκδοχή, γέμισμα στο κάτω μέρος — [[vasia-s]]/[[vassia-kataki]] — από 2026-12-16 ([[2026-12-16-mikra-tetarti]])
+- [ ] Ευχές Global: reference ή νέα πρόταση («κάτι διαφορετικό;») — Ελπίδα/Μαρίνα — από 2026-12-16 ([[2026-12-16-mikra-tetarti]])
 - [ ] Απάντηση στην Ελπίδα: videos «τι κάναμε μέσα στη χρονιά» για να παίζουν στην έκθεση — Δέσποινα/Βάσια Σ. — από 2026-12-15 ([[2026-12-15-mikra-triti]])
 - [ ] Επιλογή δημιουργικού Πρωτοχρονιάς — Ελπίδα· ευχές σε όλες τις γλώσσες — GROW (Asana «Κάρτα ευχών 2027» 2026-12-17) ([[2026-12-15-mikra-triti]])
 - [ ] Ευχές: εκδοχή Πρωτοχρονιάς όπως το «5» + ευχές σε όλες τις γλώσσες για πελάτες/προμηθευτές — [[vasia-s]]/[[vassia-kataki]] — από 2026-12-14 (Asana «Κάρτα ευχών 2027» 2026-12-17) ([[2026-12-14-mikra-deftera]])
@@ -80,7 +86,7 @@ updated: 2026-12-16
 - [ ] Λήψη raw πλάνων Πρεσβείας — Global Foods — έως 2026-12-27 ([[2026-10-27-globalfoods-arxeia-italiki-presveia]]) (παλιό)
 - [ ] Εξόφληση τιμολογίου #1296 (βιντεογράφηση Πρεσβείας) — Global Foods — από 2026-10-26 ([[2026-10-26-globalfoods-timologio-presveia]]) (παλιό)
 - [ ] Πλάνο καμπανιών + στρατηγική (posts, κανάλια, budget) — Δήμος/[[marina-papanastasiou]] — από 2026-10-21, reminder 2026-10-24 ([[2026-10-21-globalfoods-campaigns]], [[2026-10-21-globalfoods-campaigns-update-2026-10-26]]) (παλιό)
-- [ ] Αίτημα Global App της 2024-09-23 (πεδία παραγγελιών, it-support.gr) — Δήμος/developer — ~14 μήνες ([[2024-07-11-globalfoods-global-app-pedia]]) (παλιό)
+- [x] ✓ 2026-12-16 (SHIPMENT· το BGDOCDATE1 μένει ξεχωριστά, [[2024-07-11-globalfoods-global-app-pedia-update-2026-12-17]]) Αίτημα Global App της 2024-09-23 (πεδία παραγγελιών, it-support.gr) — Δήμος/developer — ~14 μήνες ([[2024-07-11-globalfoods-global-app-pedia]]) (παλιό)
 - [ ] Carozzi: περιεχόμενο τυριών/κρασιών — Δήμος — από 2026-10-08 ([[2026-10-08-globalfoods-carozzi]]) (παλιό)
 - [ ] 3 posts/εβδομάδα Global & Unique + επόμενες προτάσεις — Δέσποινα ([[2026-10-21-globalfoods-social-diorthotiki-update-2026-10-26]], [[2026-10-24-unique-goods-social]])· έγκριση posts εβδομάδας Canva — Global Foods ([[2026-11-02-globalfoods-unique-social-posts]])· post SIAL / panettone / feedback νέου στυλ ([[2026-10-21-globalfoods-social]])· αναθεώρηση videos Zeo/Detroit + στρατηγική aftermovies ([[2026-10-20-globalfoods-video-unique-zeo]]) (παλιό)
 - [ ] Call 30' για Google Reviews — Ελπίδα προτείνει ώρα· 6 σημεία από Global Foods (Softone export, πρόσβαση GBP) ([[2026-10-21-globalfoods-google-kritikes-update-2026-10-26]]) (παλιό)
@@ -114,6 +120,7 @@ updated: 2026-12-16
 - Φυλλάδιο χωρίς φωτογραφίες συνταγών, με φωτογραφίες αλεύρων, μαγιάς και Lemady ([[2026-10-05-globalfoods-fylladio-seminario-detroit]]).
 
 ## Χρονολόγιο
+- **2026-12-16** — ✓ SHIPMENT στο Global App ([[2024-07-11-globalfoods-global-app-pedia-update-2026-12-17]])· newsletter, ευχές Unique/Global, tips site ([[2026-12-16-mikra-tetarti]]).
 - **2026-12-15** — Διπλές παραγγελίες στο σύστημα της Global: «δεν είναι από εμάς» (Δήμος, logs)· ✓ reel Bazaar· νέα δημιουργικά Πρωτοχρονιάς ([[2026-12-15-mikra-triti]]).
 - **2026-12-14** — QR app: Global ✓, Unique ακόμα χαλασμένο· Εύη: «Εσείς το έχετε φτιάξει, το έχετε στο αρχείο σας» ([[2026-12-03-globalfoods-qrcode-app-update-2026-12-15]]). Ευχές & reel Bazaar: σχόλια Ελπίδας ([[2026-12-14-mikra-deftera]]).
 - 2026-12-11/12 — ✓ Unique posting plan: αλλαγές + post pretzela, ημερομηνίες στη σελ. 9 (Δέσποινα 11/12)· video Kids Bazaar στάλθηκε (Βάσια Σ.)· **Ελπίδα 12/12: κρατά το «απλό και λιτό» προφίλ για τη Global και ζητά αλλαγή cover και στις 2 εταιρείες** — απάντηση GROW δεν φαίνεται ([[2026-12-14-mikra-savvatokyriako]]).

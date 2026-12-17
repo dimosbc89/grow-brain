@@ -5,7 +5,7 @@ aliases: [HOTELBRAIN S.A., Hotelbrain, Hotel Brain, hotelbrain.com, hotelbraingr
 status: ενεργός
 health: 🟢
 health_updated: 2026-12-01
-updated: 2026-12-16
+updated: 2026-12-17
 ---
 # HotelBrain
 > Η HOTELBRAIN S.A. είναι η πλευρά πελάτη για τα hotel websites που φτιάχνει και υποστηρίζει τεχνικά η GROW ([[mr-mrs-white]], [[anayia]], September City Living, GHH) και τώρα για το νέο corporate site της ίδιας της HotelBrain.
@@ -19,6 +19,8 @@ updated: 2026-12-16
 - **Vendor:** [[webhotelier]], η πηγή των δεδομένων των ξενοδοχείων και το booking engine ([[2026-09-14-hotelbrain-webhotelier-api]]).
 
 ## Τρέχουσα κατάσταση
+**Στις 2026-12-17:** η Νίκη άλλαξε το A record του urbancitylivinghotels.com στις 16/12 12:12. Σειρά του Δήμου: HTTPS, ολοκλήρωση μεταφοράς, έλεγχος site και links κρατήσεων. Go-live δεν φαίνεται ([[2026-12-16-hotelbrain-urban-city-a-record]]).
+
 **Στις 2026-12-16:** ✓ συμφωνητικό social υπογεγραμμένο και από τη GROW + τιμολόγιο #1375 (15/12). Posts Mr & Mrs White και ANAYIA από **2027-01-01**. urbancity: DNS «οκ» από τη Νίκη, go-live δεν επιβεβαιώθηκε· ο Δήμος ανέλαβε το redirect. **Academy συμφωνητικό: 2η υπενθύμιση** ([[2026-12-14-hotelbrain-urbancity-gbp-update-2026-12-16]]).
 
 **Στις 2026-12-15:** ✓ υπεγράφη από την HotelBrain το συμφωνητικό social (14/12)· 1ος μήνας στο 50% της αμοιβής· μένει η υπογραφή της GROW, η αποδοχή Meta και η αλλαγή του Google Business σε primary owner = HotelBrain ([[2026-12-03-hotelbrain-protaseis-symvasi-update-2026-12-15]]). Urbancity: ονόματα ξενοδοχείων ✓, ο Δήμος υποσχέθηκε live «μέχρι το απόγευμα» 14/12 — επιβεβαίωση δεν φαίνεται ([[2026-12-14-hotelbrain-urbancity-gbp]]).
@@ -30,6 +32,7 @@ updated: 2026-12-16
 - ⚠️ COPYTRACK Case 668D3B: οι προθεσμίες 2026-11-28/29 πέρασαν — καμία εξέλιξη στις πηγές ([[2026-11-19-hotelbrain-copytrack-tinos-eikona]]).
 
 ## Ανοιχτά & επόμενα βήματα
+- [ ] **urbancitylivinghotels.com: HTTPS, ολοκλήρωση μεταφοράς, έλεγχος site + links κρατήσεων, ενημέρωση Νίκης** — Δήμος — από 2026-12-16 12:12 ([[2026-12-16-hotelbrain-urban-city-a-record]])
 - [ ] **Redirect septembercityliving → urbancitylivinghotels.com + επιβεβαίωση go-live** — Δήμος («θα κάνουμε εμείς το redirect») — από 2026-12-15 ([[2026-12-14-hotelbrain-urbancity-gbp-update-2026-12-16]])
 - [ ] hotelbraingroup.com: favicon (ήρθε fav.png) + «September City Living» → «Urban City Living» με νέο link — Δήμος — από 2026-12-15 ([[2026-12-14-hotelbrain-urbancity-gbp-update-2026-12-16]])
 - [ ] Προγραμματισμός posts Mr & Mrs White, ANAYIA από 2027-01-01· στήσιμο GHH & Urban City από την αρχή — [[despina-velissariou]]/Μαρίνα ([[2026-12-14-hotelbrain-urbancity-gbp-update-2026-12-16]])
@@ -93,6 +96,7 @@ updated: 2026-12-16
 - 2026-10-27: το go-live του hotelbraingroup.com γίνεται με αλλαγή μόνο των DNS records του site (όχι name servers), από τον διαχειριστή domains της HotelBrain ([[2026-10-12-hotelbrain-corporate-website-update-2026-10-28]]).
 
 ## Χρονολόγιο
+- **2026-12-16** — Δήμος: hosting έτοιμο, ζήτησε αλλαγή A record · Νίκη 12:12: «Είναι οκ» ([[2026-12-16-hotelbrain-urban-city-a-record]]).
 - **2026-12-15** — ✓ υπογραφή GROW στο social + τιμολόγιο #1375 (Μαρίνα 12:31)· urbancity DNS· Νίκη: υπενθύμιση Academy, favicon, posts από 1/1 ([[2026-12-14-hotelbrain-urbancity-gbp-update-2026-12-16]]).
 - **2026-12-14** — Νίκη: υπογεγραμμένο συμφωνητικό social, 1ος μήνας 50%, προσβάσεις → Δήμος forward σε Δέσποινα ([[2026-12-03-hotelbrain-protaseis-symvasi-update-2026-12-15]]). Urbancity: αίτημα σύνδεσης στο νέο domain, ονόματα September Hotel Thessaloniki / September Athens Residences ✓, Δήμος «μέχρι το απόγευμα θα είμαστε live» ([[2026-12-14-hotelbrain-urbancity-gbp]]).
 - **2026-12-11** — Call social με Νίκη (Teams 12:00)· 12:12 Δήμος → Νίκη: λίστα προσβάσεων για το «Social media Takeover Hotel Brain Group» (Meta Business, Google business κ.ά.)· η Νίκη πρόσθεσε τον Δήμο στο Business «HotelBrain Hotels & Resorts» ([[2026-12-11-serres-christmas-src]]).

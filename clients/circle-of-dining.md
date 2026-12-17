@@ -5,7 +5,7 @@ aliases: [The Circle of Dining, The Dining Society, Circle of Dinning, cycle of 
 status: ενεργός
 health: 🟡
 health_updated: 2026-12-01
-updated: 2026-12-14
+updated: 2026-12-17
 ---
 # The Circle of Dining (Δημήτρης Γεωργιάδης)
 > Ο Executive Chef [[dimitris-georgiadis]] (Hilton) — η GROW δουλεύει το προσωπικό του brand (social, media kit, podcast/γυρίσματα) και το redesign + SEO του site The Circle of Dining.
@@ -17,6 +17,8 @@ updated: 2026-12-14
 - **Συνεργάτες πελάτη (logos στο site):** Hilton, Agusta (Κρήτη) ([[2026-10-01-circle-of-dining-redesign]]).
 
 ## Τρέχουσα κατάσταση
+**Στις 2026-12-17:** Mediterranean College: call σήμερα 13:00, χωρίς επιπλέον χρέωση. ΣΚΑΪ ρωτά ξανά για τραπέζια Rodopou στις 24/12, 31/12 και 1/1 ([[2026-12-16-mikra-tetarti]]).
+
 Στις 2026-12-04:
 - **Νέα συνεργασία Rodopou & Beyond:** η Ιωάννα έστειλε 2026-12-01 συμφωνητικό προς υπογραφή στον [[dimitris-georgiadis]]· τρέχει pop-up market (Humanity Greece θετική) και giveaway γευμάτων με ΣΚΑΪ/Cookout.gr — αναμένεται αριθμός γευμάτων ([[2026-12-01-rodopou-beyond-symfonitiko-pop-up]], [[2026-12-02-rodopou-skai-cookout-giveaway]]).
 - **Hospitality Jam:** συμφωνητικό χορηγίας [[global-foods]] στάλθηκε 2026-12-02 για υπογραφή + τιμολόγιο Γεωργιάδη· 2026-12-04 η Ask Office έστειλε ΤΠΥ για το συμφωνητικό GROW–Γεωργιάδη (ποσό ασαφές)· ❌ Domino's κλείστηκε ευγενικά 2026-11-30 ([[2026-12-02-georgiadis-symfonitiko-xorigias-globalfoods]], [[2026-12-04-mikra-apogevma]], [[2026-10-19-hospitality-jam-dominos-update-2026-12-01]]).
@@ -30,7 +32,7 @@ updated: 2026-12-14
 - [ ] Πόσα γεύματα για 2 άτομα δίνει το Rodopou & Beyond στα giveaways ΣΚΑΪ/Cookout.gr (24/12, 31/12, 1/1/2027) — Ιωάννα/Γεωργιάδης → Νάντια Λιάργκοβα — από 2026-12-02 ([[2026-12-02-rodopou-skai-cookout-giveaway]])
 - [ ] Προσφορά neon flex 35–40 cm — Craftware Signs → Ιωάννα — από 2026-11-30 ([[2026-11-30-circle-of-dining-neon-flex-craftware]])
 - [ ] Feedback στις 3 προτάσεις email signature — [[dimitris-georgiadis]] → [[ioanna-chalkiadaki]] — από 2026-11-30 ([[2026-11-19-circle-of-dining-ypografi-email-update-2026-12-01]])
-- [ ] Απάντηση Mediterranean College για χορηγία Hospitality Jam — Gina Chroni — εβδομάδα 2026-11-30 ([[2026-10-20-hospitality-jam-mediterranean-college-update-2026-11-25]])
+- [x] ✓ 2026-12-16 ([[2026-12-16-mikra-tetarti]]) Απάντηση Mediterranean College για χορηγία Hospitality Jam — Gina Chroni — εβδομάδα 2026-11-30 ([[2026-10-20-hospitality-jam-mediterranean-college-update-2026-11-25]])
 - [x] Προσφορά Rodopou & Beyond (option 2, από 2026-11-24) → ✓ έγινε συνεργασία: συμφωνητικό προς υπογραφή 2026-12-01 ([[2026-11-24-georgiadis-rodopou-prosfora-option2]], [[2026-12-01-rodopou-beyond-symfonitiko-pop-up]])
 - [ ] Πληρωμή τιμολογίου Epilogi (95 €) από Γεωργιάδη — ασαφές ([[2026-11-21-circle-of-dining-timologio-ektyposis-menu]])
 - [ ] Εξόφληση #1333 (μοντάζ 3ου επεισοδίου, από 2026-11-16) και #1292 (2ου, από 2026-10-27) + εκκρεμή τιμολόγια Circle/ατομικής (λογιστής Ακριώτης, από 2026-10-19) — πελάτης ([[2026-11-16-timologio-1333-montaz-3ou-epeisodiou]], [[2026-10-27-accounting-timologia-kartelles]], [[2026-10-19-georgiadis-ypoloipo-timologia]])
@@ -71,6 +73,7 @@ updated: 2026-12-14
 - 2026-09/10: αν δεν υπάρχουν videos → AI videos· testimonials και γραπτά ([[2026-10-01-circle-of-dining-redesign]]).
 
 ## Χρονολόγιο
+- **2026-12-16** — Call Mediterranean College κλείστηκε· ΣΚΑΪ: υπενθύμιση για γεύματα ([[2026-12-16-mikra-tetarti]]).
 - 2026-12-11 — ΣΚΑΪ/Cookout: έγινε η ραδιοφωνική κλήρωση για τραπέζι 2 ατόμων στο Rodopou· η νικήτρια καλεί μετά τις 14/12 — να ενημερωθεί το μαγαζί· ΣΚΑΪ ζητά και γεύματα για τις εκπομπές 24/12, 31/12, 1/1 ([[2026-12-14-mikra-savvatokyriako]]). Ιωάννα: αρχεία Aperitivo menu (Rodopou × Hops) στο τυπογραφείο ([[2026-12-14-mikra-savvatokyriako]]).
 - **2026-12-04** — 14:00 Ask Office (λογιστές Γεωργιάδη) → Ιωάννα, Δήμος: ΤΠΥ για το συμφωνητικό GROW–Γεωργιάδη (ποσό/κατεύθυνση ασαφή) ([[2026-12-04-mikra-apogevma]]).
 - **2026-12-03** — Reel The Rooftop Edit (Ιωάννα → Ανδρέας Καρλατήρας, cc Γεωργιάδης) για συνεργατικό post με @humanitygreece· «ξεκινά αυτό το Σάββατο… κάθε Σάββατο του Δεκεμβρίου» ([[2026-12-03-mikra-threads]]).
