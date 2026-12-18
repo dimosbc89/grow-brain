@@ -3,7 +3,7 @@ type: project
 title: "GROW outreach & marketing (δικό μας)"
 aliases: [GROW marketing, cold outreach, ActiveCampaign, ΙΕΚ καμπάνια, @grow.agency.online, GROW social]
 status: ενεργός
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 # GROW outreach & marketing
 > Το marketing της ίδιας της [[grow-agency]]: cold email καμπάνιες μέσω ActiveCampaign (ΙΕΚ/εκπαίδευση, εκθεσιακά περίπτερα), υλικό για τα social και τα flyers της GROW, events και press.
@@ -60,6 +60,7 @@ updated: 2026-12-17
 - 2026-10-27 — Θέση του Δήμου για εξωτερικούς lead-gen providers: πληρωμή μόνο με σαφές κόστος/διαδικασία και αφού φέρουν ≥ 2 πελάτες· «We have payed more than 10 times similar services and never received back something worth mentioning.» ([[2026-10-27-outbound-jkd-lead-gen-pitch]])
 
 ## Χρονολόγιο
+- **2026-12-17** — 18/12 01:04: λίστα 280 iGaming providers / 5.845 επαφών στάλθηκε σε παραλήπτη @n1casino.gr, «όπως ζητήσατε»· το αίτημα δεν βρέθηκε σε email· χρειάζεται έλεγχος GDPR ([[2026-12-17-mikra-pempti]]).
 - **2026-12-16** — Mediterranean College: call για 17/12 13:00 ([[2026-12-16-mikra-tetarti]]).
 - **2026-12-15** — Mediterranean College: «θα μας ενδιέφερε να προχωρήσουμε», από το νέο έτος ([[2026-10-20-hospitality-jam-mediterranean-college-update-2026-12-16]]). Celestino (Heritage Escape): αρνητικό ([[2026-12-15-mikra-triti]]).
 - **2026-12-11** — NEW CULT/Hospitality Jam call 12:00 (Ιωάννα· όχι στο ημερολόγιο, ίδια ώρα με HotelBrain) ([[2026-12-11-weekly-report-data]], [[2026-12-11]]).

@@ -5,7 +5,7 @@ aliases: [Overoll, Overoll Croissanterie A.E., overoll.gr, overoll.us, overoll.s
 status: ενεργός
 health: 🟡
 health_updated: 2026-12-01
-updated: 2026-12-15
+updated: 2026-12-18
 ---
 # Overoll Croissanterie
 > Αλυσίδα croissanterie με franchise· η GROW φτιάχνει τρία νέα websites (B2C, Global, B2B χονδρικής), κάνει γυρίσματα και Google Ads.
@@ -21,6 +21,8 @@ updated: 2026-12-15
 - **Ομάδα GROW:** ο Δήμος (sites, domains)· [[vassiliki-giannopoulou]] και [[marina-papanastasiou]] σε cc ([[2026-10-14-overoll-websites-domains]]).
 
 ## Τρέχουσα κατάσταση
+**Στις 2026-12-18:** street activation ήταν στο ημερολόγιο 17/12 11:00· στάλθηκε τιμολόγιο #1376. **Υπόλοιπο καρτέλας 4.247,20 €** ([[2026-12-17-mikra-pempti]]).
+
 **Στις 2026-12-15:** η street activation μεταφέρθηκε σε **Πέμπτη 2026-12-17 11:00** ([[2026-12-15_2026-12-22]]). Η Βάσω ρωτά για το Google προφίλ του Αεροδρομίου (κριτική πήγε σε λάθος κατάστημα) και προτείνει carousel απολογισμού — και τα δύο αναπάντητα ([[2026-12-14-mikra-deftera]]).
 
 Στις 2026-12-10: ο Δήμος απάντησε (2026-12-09 14:34) στο «Social Media Audit» που προώθησε η Βάσω (2026-12-08, πτώση απόδοσης σε reports «από την Αμερική», «μας έπιασαν εξαπίνης»): audit «outdated, τουλάχιστον δύο χρόνια πίσω… κυρίως με χρήση AI»· πρότεινε κοινά KPIs, μηνιαίο report, **μηνιαία συνάντηση** και reporting πωλήσεων ανά σημείο — απάντηση Overoll δεν φαίνεται ως 2026-12-11 ([[2026-12-08-overoll-reports-ptosi-apodosis]], [[2026-12-08-overoll-reports-ptosi-apodosis-update-2026-12-10]]).
@@ -85,6 +87,7 @@ updated: 2026-12-15
 - Η πρόταση ακινήτου στην Ξάνθη προωθήθηκε στην Overoll χωρίς σύσταση από τον Δήμο (2026-07-23) ([[2026-07-23-overoll-akinito-xanthi]]).
 
 ## Χρονολόγιο
+- **2026-12-17** — Τιμολόγιο #1376 (street activation), υπόλοιπο **4.247,20 €** (ήταν 2.312,80 € στις 2026-11-19) ([[2026-12-17-mikra-pempti]]).
 - **2026-12-14** — ΟΚ για κριτικές 2 εβδομάδων· ερώτηση για Google προφίλ Αεροδρομίου· ιδέα Year Recap· street activation → 17/12 ([[2026-12-14-mikra-deftera]]).
 - **2026-12-10** — Asana ✓ ταμπελάκια αεροδρομίου, ✓ νέα καρτελάκια, ✓ OATS label 3· Βάσια Σ.: αρνητικές κριτικές καταστημάτων 30/11–6/12· Βασιλική: τιμολόγιο 2ου μοντέλου x-mas shooting ([[2026-12-11-mikra-paraskevi]]). Απάντηση στην πρόταση μηνιαίας συνάντησης: δεν φαίνεται.
 - **2026-12-09** — Google Ads Νοεμβρίου (Moulinos): Overoll 198,02 €, 2.262 clicks ([[2026-12-09-admin-eidopoiiseis]]).

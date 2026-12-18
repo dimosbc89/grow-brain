@@ -5,7 +5,7 @@ aliases: [Global Foods, globalfoods.gr, app.globalfoods.gr, Globalapp]
 status: ενεργός
 health: 🟡
 health_updated: 2026-12-01
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 # Global Foods
 > Εταιρεία τροφίμων/πρώτων υλών (άλευρα, μαγιά κ.ά.) με B2B εφαρμογή παραγγελιών app.globalfoods.gr («Globalapp, Built by GROW Agency»)· η GROW κάνει app, Google Ads, event content και γραφιστικά.
@@ -21,6 +21,8 @@ updated: 2026-12-17
 - **Ομάδα GROW:** ο Δήμος (app, Ads report, προτάσεις)· [[marina-papanastasiou]] (συντονισμός event)· [[despina-velissariou]] (event, φυλλάδιο, βιντεογράφος) ([[2026-10-02-globalfoods-live-projector-videographer]], [[2026-10-05-globalfoods-fylladio-seminario-detroit]]).
 
 ## Τρέχουσα κατάσταση
+**Στις 2026-12-18:** Masdeu Tartlets: η Ελπίδα ξαναζητά μόνο ταρτάκια, σουδάκια, εκλέρ και «όχι απότομο κλείσιμο» **σε όλα τα βίντεο**. Ευχές Unique σχεδόν ΟΚ, θέλουν μεγαλύτερο λογότυπο. Κείμενο Bella atmosfera ✓ ([[2026-12-17-mikra-pempti]]).
+
 **Στις 2026-12-17:** ✓ έκλεισε το πεδίο **SHIPMENT** του Global App (αίτημα από 2024), επιβεβαίωσε η Ελπίδα ([[2024-07-11-globalfoods-global-app-pedia-update-2026-12-17]]). Newsletter προϊόντων: ο Δήμος έδωσε γραμμή στη Μαρίνα, απάντηση προς Ελπίδα δεν φαίνεται. Ευχές Unique: επέλεξε το άσπρο, «κάτω είναι λίγο άδειο» ([[2026-12-16-mikra-tetarti]]).
 
 **Στις 2026-12-16:** ✓ reel Bazaar εγκρίθηκε· 2 νέα δημιουργικά Πρωτοχρονιάς περιμένουν επιλογή Ελπίδας. Διπλές παραγγελίες #43371 & #43372: ο Δήμος απάντησε ότι το app τις έστειλε μία φορά. **QR Unique: διόρθωση δεν φαίνεται ακόμα** ([[2026-12-15-mikra-triti]]).
@@ -34,9 +36,11 @@ updated: 2026-12-17
 - **App:** ✓ 2026-11-30 λογαριασμοί ΧΑΜΠ/CRUST· Christmas Selection σε Global + Unique app ανοιχτό (sync κατηγοριών Softone κάθε 24 ώρες) ([[2026-11-30-globalfoods-app-logariasmoi-pelaton]], [[2026-11-30-globalfoods-christmas-selection-apps-update-2026-12-04]]).
 
 ## Ανοιχτά & επόμενα βήματα
+- [ ] Masdeu reel: μόνο ταρτάκια/σουδάκια/εκλέρ, ομαλό τέλος, προσθήκη ταρτακιών που λείπουν — [[vasia-s]] — από 2026-12-17 ([[2026-12-17-mikra-pempti]])
+- [ ] Ευχές Unique: μεγαλύτερο λογότυπο — [[vasia-s]] — από 2026-12-17 ([[2026-12-17-mikra-pempti]])
 - [ ] Global App: BGDOCDATE1 (ημερομηνία αποστολής) — ισχύει ακόμα το αίτημα; — Δήμος/Ελπίδα ([[2024-07-11-globalfoods-global-app-pedia-update-2026-12-17]])
 - [ ] Απάντηση στην Ελπίδα για newsletters προϊόντων (χρειάζεται μηνιαία συνδρομή εργαλείου) — [[marina-papanastasiou]] — από 2026-12-16 ([[2026-12-16-mikra-tetarti]])
-- [ ] Ευχές Unique: άσπρη εκδοχή, γέμισμα στο κάτω μέρος — [[vasia-s]]/[[vassia-kataki]] — από 2026-12-16 ([[2026-12-16-mikra-tetarti]])
+- [x] ✓ 2026-12-17 ([[2026-12-17-mikra-pempti]]) Ευχές Unique: άσπρη εκδοχή, γέμισμα στο κάτω μέρος — [[vasia-s]]/[[vassia-kataki]] — από 2026-12-16 ([[2026-12-16-mikra-tetarti]])
 - [ ] Ευχές Global: reference ή νέα πρόταση («κάτι διαφορετικό;») — Ελπίδα/Μαρίνα — από 2026-12-16 ([[2026-12-16-mikra-tetarti]])
 - [ ] Απάντηση στην Ελπίδα: videos «τι κάναμε μέσα στη χρονιά» για να παίζουν στην έκθεση — Δέσποινα/Βάσια Σ. — από 2026-12-15 ([[2026-12-15-mikra-triti]])
 - [ ] Επιλογή δημιουργικού Πρωτοχρονιάς — Ελπίδα· ευχές σε όλες τις γλώσσες — GROW (Asana «Κάρτα ευχών 2027» 2026-12-17) ([[2026-12-15-mikra-triti]])
@@ -120,6 +124,7 @@ updated: 2026-12-17
 - Φυλλάδιο χωρίς φωτογραφίες συνταγών, με φωτογραφίες αλεύρων, μαγιάς και Lemady ([[2026-10-05-globalfoods-fylladio-seminario-detroit]]).
 
 ## Χρονολόγιο
+- **2026-12-17** — Σχόλια Ελπίδας για Masdeu reel και ευχές Unique· Bella atmosfera ΟΚ ([[2026-12-17-mikra-pempti]]).
 - **2026-12-16** — ✓ SHIPMENT στο Global App ([[2024-07-11-globalfoods-global-app-pedia-update-2026-12-17]])· newsletter, ευχές Unique/Global, tips site ([[2026-12-16-mikra-tetarti]]).
 - **2026-12-15** — Διπλές παραγγελίες στο σύστημα της Global: «δεν είναι από εμάς» (Δήμος, logs)· ✓ reel Bazaar· νέα δημιουργικά Πρωτοχρονιάς ([[2026-12-15-mikra-triti]]).
 - **2026-12-14** — QR app: Global ✓, Unique ακόμα χαλασμένο· Εύη: «Εσείς το έχετε φτιάξει, το έχετε στο αρχείο σας» ([[2026-12-03-globalfoods-qrcode-app-update-2026-12-15]]). Ευχές & reel Bazaar: σχόλια Ελπίδας ([[2026-12-14-mikra-deftera]]).

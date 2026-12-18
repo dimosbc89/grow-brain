@@ -5,7 +5,7 @@ aliases: [Knack, Knack and Snack, Knack & Snack, @knackandsnack, knackandsnack@g
 status: ενεργός
 health: 🟡
 health_updated: 2026-12-01
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 # Knack & Snack
 > Πελάτης εστίασης της GROW για σχεδόν έναν χρόνο (στις 2026-08): Google Ads, social media management και γυρίσματα· από εδώ βγήκε ο κανόνας του Δήμου για τα κείμενα διαφημίσεων.
@@ -17,6 +17,8 @@ updated: 2026-12-17
 - **IG:** @knackandsnack ([[2026-10-20-prohgoumenes-synomilies-claude]]).
 
 ## Τρέχουσα κατάσταση
+**Στις 2026-12-18:** το banner OPEN MATTER ξαναστάλθηκε 17/12 10:03 μετά το αίτημα για RGB. Επιβεβαίωση του Μέσου δεν φαίνεται ([[2026-12-17-mikra-pempti]]).
+
 **Στις 2026-12-17:** ⚠️ το banner OPEN MATTER **απορρίφθηκε ξανά**: CMYK αντί για RGB. Το ανανεωμένο μενού στάλθηκε 16/12 και περιμένει ΟΚ ([[2026-12-16-mikra-tetarti]]).
 
 **Στις 2026-12-16:** ✓ banner OPEN MATTER παραδόθηκε. Google Business: εγκρίθηκε το όνομα «KNACK» (όχι «KNACK Athens»). **Μενού: νέα σχόλια** — τίτλοι όπως πριν, κενό πάνω για το κλιπ ([[2026-12-15-mikra-triti]]).
@@ -30,7 +32,8 @@ updated: 2026-12-17
 - Υπόλοιπο καρτέλας 1.436,00 € (2026-11-11)· MyVenue 210 € + ΦΠΑ/έτος σε αναμονή· στο Asana «menu updates» (Βασιλική) εκπρόθεσμο από 2026-12-08 ([[2026-11-11-knack-snack-kartela]], [[asana-board]]).
 
 ## Ανοιχτά & επόμενα βήματα
-- [ ] **Banner OPEN MATTER σε RGB** — [[vassiliki-giannopoulou]]/[[vassia-kataki]] — άμεσα, από 2026-12-16 16:08 ([[2026-12-16-mikra-tetarti]])
+- [ ] Επιβεβαίωση Μέσου για το banner OPEN MATTER — Βίκυ — από 2026-12-17 ([[2026-12-17-mikra-pempti]])
+- [x] ✓ 2026-12-17 ([[2026-12-17-mikra-pempti]]) **Banner OPEN MATTER σε RGB** — [[vassiliki-giannopoulou]]/[[vassia-kataki]] — άμεσα, από 2026-12-16 16:08 ([[2026-12-16-mikra-tetarti]])
 - [ ] ΟΚ στο ανανεωμένο μενού — Knack — από 2026-12-16 ([[2026-12-16-mikra-tetarti]])
 - [x] ✓ 2026-12-16 ([[2026-12-16-mikra-tetarti]]) Μενού: επαναφορά τίτλων όπως στο προηγούμενο (πεζά μόνο στις περιγραφές) + κενό στην αρχή για το κλιπ — [[vassiliki-giannopoulou]] — από 2026-12-15 ([[2026-12-15-mikra-triti]])
 - [x] ✓ 2026-12-15 15:00 ([[2026-12-15-mikra-triti]]) **Διόρθωση banner OPEN MATTER: 300×250 px, έως 400 kb** — [[vassiliki-giannopoulou]] — άμεσα, από 2026-12-14 19:29 ([[2026-12-14-mikra-deftera]])
@@ -89,6 +92,7 @@ updated: 2026-12-17
 - Προτεινόμενη δομή παραδοτέων (2026-08-06, αναμένει αποδοχή): Meta 3–4 posts/εβδ. + 7 Stories/εβδ.· TikTok 3–4 posts/εβδ.· 1–2 επαγγελματικά γυρίσματα/μήνα με τη Σήλια (14–16 προϊοντικά βίντεο + 20–25 φωτογραφίες ανά γύρισμα)· 1–2 γυρίσματα Reels/TikTok/μήνα από GROW ([[2026-08-06-knack-snack-organosi-synergasias]]).
 
 ## Χρονολόγιο
+- **2026-12-17** — Νέο banner OPEN MATTER στη Βίκυ ([[2026-12-17-mikra-pempti]])· Meta απόδειξη 109,00 € ([[2026-12-18-admin-eidopoiiseis]]).
 - **2026-12-16** — Ανανεωμένο μενού ΕΛ/EN· banner ζητήθηκε σε RGB ([[2026-12-16-mikra-tetarti]]).
 - **2026-12-15** — ✓ OPEN MATTER 300×250 · ✓ εκτυπωτικό αλλεργιογόνων · GBP «KNACK» εγκρίθηκε· για «KNACK Athens» χρειάζεται επίσημο έγγραφο ([[2026-12-15-mikra-triti]]).
 - **2026-12-14** — Τελικές αλλαγές μενού & επιλογή αλλεργιογόνων· λογότυπο KNACK Athens σε όλες τις εκδοχές ✓· newsletter «Get together over art & pizza» ✓· πρόβλημα με το banner της 24media ([[2026-12-14-mikra-deftera]]).

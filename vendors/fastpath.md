@@ -3,7 +3,7 @@ type: vendor
 title: "FASTPATH ΙΚΕ"
 aliases: [Fastpath, fastpath.gr, FASTPATH IKE]
 status: ενεργός
-updated: 2026-12-14
+updated: 2026-12-18
 ---
 # FASTPATH ΙΚΕ
 > Ο hosting provider της GROW. Φιλοξενεί τον managed server cloud.growagency.online (Plesk), όπου τρέχουν sites και email πελατών. Στις 2026-10-20 απειλεί διακοπή για ανεξόφλητο τιμολόγιο.
@@ -28,6 +28,7 @@ updated: 2026-12-14
 - Ο Δήμος απάντησε: «Καλησπέρα σας θα ταχτοποιηθεί μέχρι Παρασκευή» ([[2026-10-20-fastpath-diakopi-ypiresion-ofeiles]]).
 
 ## Ανοιχτά & επόμενα βήματα
+- [ ] #64094 507,78 € (Ιανουάριος 2027) — λήξη **2027-01-01** ([[2026-12-18-admin-eidopoiiseis]])
 **Νέα στις 2026-11-27**
 - [ ] **Πληρωμή χρέωσης #62689 · 507,78 € — λήξη 2026-12-01** — Βασιλική/Δήμος ([[2026-11-26-admin-eidopoiiseis]])
 
@@ -42,6 +43,7 @@ updated: 2026-12-14
 - —
 
 ## Χρονολόγιο
+- **2026-12-17** — 18/12: νέο προτιμολόγιο #64094 507,78 €. Απόδειξη για #61293 δεν φαίνεται ([[2026-12-18-admin-eidopoiiseis]]).
 - 2026-12-11 — Ticket 676680 «Διακοπή υπηρεσιών λόγω οφειλών»: #61293 (Νοέμβριος) 507,78 € εκκρεμεί, cloud.growagency.online προς απενεργοποίηση, 7 ημ. διατήρηση δεδομένων ([[2026-12-14-admin-eidopoiiseis]]).
 - **2026-11-27** — Υπενθύμιση πληρωμής #62689 507,78 €, λήξη 2026-12-01 ([[2026-11-26-admin-eidopoiiseis]]).
 - **2026-11-23 09:02** — Malware scan cloud.growagency.online: web shell στο chefmanousakis.gr, backdoor στο wordpress-backups/ του globalfoods.gr ([[2026-11-23-fastpath-malware-hosting]]).

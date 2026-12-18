@@ -1,7 +1,7 @@
 ---
 type: knowledge
 title: "Μνήμη τιμών"
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 # Μνήμη τιμών
 > Τι προσφέραμε, τι έγινε δεκτό, τι χρεώνουν οι vendors. Μόνο αριθμοί από πηγές. Γράφεται από την εβδομαδιαία σύνθεση.
@@ -23,7 +23,7 @@ _Min–max από τις γραμμές του [[prices]] ως 2026-11-30 (μη�
 | Ημ/νία | Πελάτης | Υπηρεσία | Τιμή | Αποτέλεσμα | Πηγή |
 |---|---|---|---|---|---|
 | 2026-12-16 | [[physiohub]] ([[booking-app]]) | App κρατήσεων με online πληρωμές: εφάπαξ · ετήσια, απεριόριστα μέλη | **300 € + ΦΠΑ** · **490 €** | προς έλεγχο Δήμου, δεν στάλθηκε | [[2026-12-16-mikra-tetarti]] |
-| 2026-12-15 | [[elval-colour]] (apticon, HORECA 2027, 5×5,5 μ.) | Agency fee περιπτέρου: μελέτη, 3D, συντονισμός, marketing, merch (χωρίς κατασκευή) · rejection fee | **2.700 € + ΦΠΑ** · 1.000 € + ΦΠΑ | αναμονή, έως 21/12 | [[2026-12-14-elval-colour-horeca-apticon-update-2026-12-16]] |
+| 2026-12-15 | [[elval-colour]] (apticon, HORECA 2027, 5×5,5 μ.) | Agency fee περιπτέρου: μελέτη, 3D, συντονισμός, marketing, merch (χωρίς κατασκευή) · rejection fee | **2.700 € + ΦΠΑ** · 1.000 € + ΦΠΑ | ✗ απορρίφθηκε 17/12 ([[2026-12-17-mikra-pempti]]) | [[2026-12-14-elval-colour-horeca-apticon-update-2026-12-16]] |
 | 2026-12-14 | [[booking-app]] — κ. Κόκκαλης (MV Fitness Boutique) | Εφάπαξ χωρίς/με online πληρωμή · Starter / Pro / Studio+ ανά μήνα | **180 / 250 €** · **49 / 75 / από 125 €** + ΦΠΑ (έτος 490 / 750 / από 1.250 €) | αναμονή | [[2026-12-14-booking-app-prosfores-kourou-kokkalis]] |
 | 2026-12-14 | [[booking-app]] — Κούρου (Σώμα & Φως) | Προσφορά app (τιμές μόνο στο pptx) · extra ένταξης επιπλέον προγραμμάτων | extra **70–90 € + ΦΠΑ** | αναμονή | [[2026-12-14-booking-app-prosfores-kourou-kokkalis]] |
 | 2026-12-14 | [[hotelbrain]] social 4 brands | 1ος μήνας μειωμένος λόγω μεταβατικού χρόνου | **50%** της αμοιβής (ποσό μόνο στο PDF) | ✓ υπογραφή HotelBrain 2026-12-14 | [[2026-12-03-hotelbrain-protaseis-symvasi-update-2026-12-15]] |
@@ -144,3 +144,6 @@ _Min–max από τις γραμμές του [[prices]] ως 2026-11-30 (μη�
 | 2026-11 | [[overoll]] | Google Ads | 198,02 € (2.262 clicks) | report 9/12 | [[2026-12-09-admin-eidopoiiseis]] |
 | 7–8/12 | [[tandem-concept]] | Meta | 23,00 € | 1ες μέρες καμπάνιας Δεκ. (budget 500 €) | [[2026-12-09-admin-eidopoiiseis]] |
 | 28–29/11 | [[overoll]] | Meta | 59,35 € | απόδειξη | [[2026-12-01-admin-eidopoiiseis]] |
+| 9/12→ | [[greenmart-antemisaris]] | Meta | 350,52 € | απόδειξη 18/12 | [[2026-12-18-admin-eidopoiiseis]] |
+| 13/12→ | [[nomud]] | Meta | 62,00 € | απόδειξη 18/12 | [[2026-12-18-admin-eidopoiiseis]] |
+| 12/2026 | [[knack-and-snack]] | Meta | 109,00 € | απόδειξη 18/12, περίοδος ασαφής | [[2026-12-18-admin-eidopoiiseis]] |

@@ -5,7 +5,7 @@ aliases: [The Circle of Dining, The Dining Society, Circle of Dinning, cycle of 
 status: ενεργός
 health: 🟡
 health_updated: 2026-12-01
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 # The Circle of Dining (Δημήτρης Γεωργιάδης)
 > Ο Executive Chef [[dimitris-georgiadis]] (Hilton) — η GROW δουλεύει το προσωπικό του brand (social, media kit, podcast/γυρίσματα) και το redesign + SEO του site The Circle of Dining.
@@ -17,6 +17,8 @@ updated: 2026-12-17
 - **Συνεργάτες πελάτη (logos στο site):** Hilton, Agusta (Κρήτη) ([[2026-10-01-circle-of-dining-redesign]]).
 
 ## Τρέχουσα κατάσταση
+**Στις 2026-12-18:** ΣΚΑΪ ✓: δύο ακόμη γεύματα Rodopou (24/12, 1/1). Η Ιωάννα έστειλε το πρόγραμμα γιορτών Αθήνας, Ηρακλείου, Χανίων. ⚠️ Ο λογαριασμός Meta «Rodop and Beyond» είναι σε **περίοδο χάριτος** για πληρωμή ([[2026-12-17-mikra-pempti]], [[2026-12-18-admin-eidopoiiseis]]). Αποτέλεσμα call Mediterranean College: δεν φαίνεται.
+
 **Στις 2026-12-17:** Mediterranean College: call σήμερα 13:00, χωρίς επιπλέον χρέωση. ΣΚΑΪ ρωτά ξανά για τραπέζια Rodopou στις 24/12, 31/12 και 1/1 ([[2026-12-16-mikra-tetarti]]).
 
 Στις 2026-12-04:
@@ -26,10 +28,12 @@ updated: 2026-12-17
 - Ανοιχτά τιμολόγια GROW #1292 και #1333 (μοντάζ) — εξόφληση δεν φαίνεται ([[2026-10-27-accounting-timologia-kartelles]], [[2026-11-16-timologio-1333-montaz-3ou-epeisodiou]]).
 
 ## Ανοιχτά & επόμενα βήματα
+- [ ] Πληρωμή Meta «Rodop and Beyond» (grace period) — ποιος πληρώνει: ασαφές — άμεσα ([[2026-12-18-admin-eidopoiiseis]])
+- [ ] Υπογεγραμμένο συμφωνητικό Variegata για το pop-up market — Variegata → Ιωάννα — από 2026-12-17 ([[2026-12-17-mikra-pempti]])
 **Τρέχοντα (στις 2026-12-04)**
 - [ ] Υπογραφή συμφωνητικού Rodopou & Beyond x GROW — [[dimitris-georgiadis]] — από 2026-12-01 ([[2026-12-01-rodopou-beyond-symfonitiko-pop-up]])
 - [ ] Υπογεγραμμένο συμφωνητικό χορηγίας Global Foods + τιμολόγιο Γεωργιάδη — [[dimitris-georgiadis]] — από 2026-12-02· ΤΠΥ από Ask Office 2026-12-04 (κατεύθυνση/ποσό ασαφή) ([[2026-12-02-georgiadis-symfonitiko-xorigias-globalfoods]], [[2026-12-04-mikra-apogevma]])
-- [ ] Πόσα γεύματα για 2 άτομα δίνει το Rodopou & Beyond στα giveaways ΣΚΑΪ/Cookout.gr (24/12, 31/12, 1/1/2027) — Ιωάννα/Γεωργιάδης → Νάντια Λιάργκοβα — από 2026-12-02 ([[2026-12-02-rodopou-skai-cookout-giveaway]])
+- [x] ✓ 2026-12-17 ([[2026-12-17-mikra-pempti]]) Πόσα γεύματα για 2 άτομα δίνει το Rodopou & Beyond στα giveaways ΣΚΑΪ/Cookout.gr (24/12, 31/12, 1/1/2027) — Ιωάννα/Γεωργιάδης → Νάντια Λιάργκοβα — από 2026-12-02 ([[2026-12-02-rodopou-skai-cookout-giveaway]])
 - [ ] Προσφορά neon flex 35–40 cm — Craftware Signs → Ιωάννα — από 2026-11-30 ([[2026-11-30-circle-of-dining-neon-flex-craftware]])
 - [ ] Feedback στις 3 προτάσεις email signature — [[dimitris-georgiadis]] → [[ioanna-chalkiadaki]] — από 2026-11-30 ([[2026-11-19-circle-of-dining-ypografi-email-update-2026-12-01]])
 - [x] ✓ 2026-12-16 ([[2026-12-16-mikra-tetarti]]) Απάντηση Mediterranean College για χορηγία Hospitality Jam — Gina Chroni — εβδομάδα 2026-11-30 ([[2026-10-20-hospitality-jam-mediterranean-college-update-2026-11-25]])
@@ -73,6 +77,7 @@ updated: 2026-12-17
 - 2026-09/10: αν δεν υπάρχουν videos → AI videos· testimonials και γραπτά ([[2026-10-01-circle-of-dining-redesign]]).
 
 ## Χρονολόγιο
+- **2026-12-17** — ΣΚΑΪ: 2 γεύματα ακόμη· πρόγραμμα γιορτών Rodopou· συμφωνητικό Variegata ([[2026-12-17-mikra-pempti]]).
 - **2026-12-16** — Call Mediterranean College κλείστηκε· ΣΚΑΪ: υπενθύμιση για γεύματα ([[2026-12-16-mikra-tetarti]]).
 - 2026-12-11 — ΣΚΑΪ/Cookout: έγινε η ραδιοφωνική κλήρωση για τραπέζι 2 ατόμων στο Rodopou· η νικήτρια καλεί μετά τις 14/12 — να ενημερωθεί το μαγαζί· ΣΚΑΪ ζητά και γεύματα για τις εκπομπές 24/12, 31/12, 1/1 ([[2026-12-14-mikra-savvatokyriako]]). Ιωάννα: αρχεία Aperitivo menu (Rodopou × Hops) στο τυπογραφείο ([[2026-12-14-mikra-savvatokyriako]]).
 - **2026-12-04** — 14:00 Ask Office (λογιστές Γεωργιάδη) → Ιωάννα, Δήμος: ΤΠΥ για το συμφωνητικό GROW–Γεωργιάδη (ποσό/κατεύθυνση ασαφή) ([[2026-12-04-mikra-apogevma]]).

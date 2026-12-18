@@ -5,7 +5,7 @@ aliases: [TANDEM, Tandem, TANDEM CONCEPT Ι.Κ.Ε., Tandem Boutique, tandemconce
 status: ενεργός
 health: 🟡
 health_updated: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-18
 ---
 # Tandem Concept
 > Μπουτίκ στο Κολωνάκι (Vanessa Wu, Christian Villa, SU κ.ά.) των [[caroline-hafouri]] και [[george-chalhoub]]. Η GROW στήνει το WooCommerce e-shop tandemconcept.gr με όλες τις διασυνδέσεις (Viva, Epsilon, BIZ Courier, BOX NOW) και ετοιμάζει video content με τους ιδρυτές.
@@ -22,6 +22,8 @@ updated: 2026-12-16
 - **Ομάδα GROW:** ο Δήμος (integrations, Epsilon, προϊόντα, κύρια επικοινωνία)· [[despina-velissariou]] και [[vassia-kataki]] (review design/περιεχομένου με τον developer) ([[2026-10-08-tandem-review-eshop-developer]])· η [[despina-velissariou]] έχει και τον οδηγό της συνέντευξης ([[2026-10-19-tandem-interview-questions]])· [[vassiliki-giannopoulou]] σε cc ([[2026-10-08-tandem-review-eshop-developer]]).
 
 ## Τρέχουσα κατάσταση
+**Στις 2026-12-18:** **Pop-up −10% (WELCOME10) live** ΕΛ/EN και **Google Shopping τρέχει** από τη νύχτα της 16→17/12. Τα 48 κουτιά απαντήθηκαν: ο George βλέπει πλέον BIZ product IDs, το plugin της BIZ ξαναδουλεύει. Μένει να επανέλθει η ένδειξη ποσοτήτων BIZ στη σελίδα Products ([[2026-12-17-tandem-biz-popup-shopping]]).
+
 **Στις 2026-12-16:** ⚠️ **Παράπονο George (15/12)** για φωτογραφίες/videos της 8/12: «ripped-off», «disappointment». Απάντησαν Δήμος και Δέσποινα (raw υλικό, στάλθηκε μονταρισμένο video)· νέα απάντηση δεν φαίνεται. **2η υπενθύμιση για τα 48 κουτιά Vanessa Wu** ([[2026-12-15-tandem-photos-videos-parapono]]).
 
 Στις 2026-12-11: ο George έστειλε αποδεικτικό πληρωμής τιμολογίου GROW (ποσό ασαφές) και ευχαρίστησε τη Σοφία για την επίσκεψη της Τρίτης 2026-12-08, ημέρα του «Tandem opening» 19:00 στο GROW Agency Calendar ([[2026-12-11-mikra-paraskevi]], [[2026-12-07_2026-12-14]]).
@@ -31,13 +33,16 @@ updated: 2026-12-16
 - **Site:** ανοιχτά 3 σχόλια Caroline (2026-11-27) + 4 διορθώσεις (2026-11-19)· BOX NOW / BIZ LiNK auto-sync ακόμα ανοιχτά ([[2026-11-20-tandem-vanessa-wu-winter-2026-update-2026-11-30]], [[2026-11-19-tandem-last-corrections-website]]).
 
 ## Ανοιχτά & επόμενα βήματα
+- [ ] Επαναφορά ένδειξης ποσοτήτων αποθήκης BIZ στη σελίδα Products του WooCommerce — Δήμος — από 2026-12-17 ([[2026-12-17-tandem-biz-popup-shopping]])
+- [ ] Έλεγχος Free Listings στο Merchant Center («Needs attention») — Δήμος — μετά τη 2026-12-20 ([[2026-12-17-tandem-biz-popup-shopping]])
+- [ ] Σύνδεση εγγραφών pop-up με ActiveCampaign ή Brevo — Δήμος — «μετά τα Χριστούγεννα» ([[2026-12-17-tandem-biz-popup-shopping]])
 - [ ] **Παρακολούθηση του παραπόνου George/Caroline** (αντίδραση στο μονταρισμένο video) — [[despina-velissariou]] / Δήμος — πριν το PR event 2026-12-17 18:30 ([[2026-12-15-tandem-photos-videos-parapono]])
 **Ανοιχτά — τρέχουσα εβδομάδα**
-- [ ] ⚠️ (2η υπενθύμιση 2026-12-15, [[2026-12-15-tandem-photos-videos-parapono]]) Απάντηση στον George για τα 48 κουτιά Vanessa Wu «missing» στο WooCommerce (έλεγχος sync BIZ ↔ WooCommerce) — Δήμος — από 2026-12-08 ([[2026-12-08-mikra-triti]])
+- [x] ✓ 2026-12-17 ([[2026-12-17-tandem-biz-popup-shopping]]) ⚠️ (2η υπενθύμιση 2026-12-15, [[2026-12-15-tandem-photos-videos-parapono]]) Απάντηση στον George για τα 48 κουτιά Vanessa Wu «missing» στο WooCommerce (έλεγχος sync BIZ ↔ WooCommerce) — Δήμος — από 2026-12-08 ([[2026-12-08-mikra-triti]])
 - [ ] Απάντηση George: personas, κοινότητα Κυπρίων, Influencer Mom, apparel των brands σε AI model — Δήμος — «ASAP», από 2026-12-05 (✓ 2026-12-07 απαντήθηκαν έναρξη Meta + apparel μόνο για το κατάστημα) ([[2026-12-05-tandem-campaign-feedback]], [[2026-12-05-tandem-campaign-feedback-update-2026-12-08]])
 - [ ] Apparel υλικό για ads: η Tandem να στείλει links lookbooks + κωδικούς/ονόματα προϊόντων (όχι screenshots)· ήρθαν lookbook Whyci (screenshots) και boutique video «tandem-reel 2.MP4» 2026-12-07 → GROW να τα αξιολογήσει ([[2026-12-07-tandem-ads-budget-apparel]])
-- [ ] Google Shopping launch μετά το verification, μέσα στο budget 500 € Δεκ. (Meta+Google) — Δήμος ([[2026-12-07-tandem-ads-budget-apparel]])
-- [ ] Pop-up −10% στην πρώτη αγορά (πρόταση Caroline): «not for now as a pop up we will check how to put it» — Δήμος — από 2026-12-07 ([[2026-12-07-tandem-ads-budget-apparel]])
+- [x] ✓ 2026-12-17 ([[2026-12-17-tandem-biz-popup-shopping]]) Google Shopping launch μετά το verification, μέσα στο budget 500 € Δεκ. (Meta+Google) — Δήμος ([[2026-12-07-tandem-ads-budget-apparel]])
+- [x] ✓ 2026-12-17 ([[2026-12-17-tandem-biz-popup-shopping]]) Pop-up −10% στην πρώτη αγορά (πρόταση Caroline): «not for now as a pop up we will check how to put it» — Δήμος — από 2026-12-07 ([[2026-12-07-tandem-ads-budget-apparel]])
 - [ ] Asana: Opening reel — [[vassia-kataki]] — λήξη 2026-12-11· «Tandem» και «Tandem story» — Βάσια Κ. — εκπρόθεσμα από 2026-12-07· George video Tandem — [[fotini]] — εκπρόθεσμο από 2026-11-20· Photos change — Δήμος — εκπρόθεσμο από 2026-11-27 ([[asana-board]])
 - [ ] Screenshots/βίντεο προβλημάτων plugin BIZ → BIZ support — Δήμος — από 2026-12-03 ([[2026-12-02-tandem-biz-booking-810028142-update-2026-12-04]])
 - [ ] Νέα ροή παραλαβών (κατάστημα → έλεγχος → BIZ) συγχρονισμένη με WooCommerce/Epsilon/3PL — Δήμος + George — συζητήθηκε στα calls 2026-12-03/04, αποτέλεσμα ασαφές ([[2026-12-02-tandem-biz-booking-810028142]], [[2026-12-04-tandem-plan]])
@@ -113,6 +118,7 @@ updated: 2026-12-16
 - Ο Δήμος διαφώνησε με την προσθήκη «KLK» σε διπλά SKU (διαφορετικοί κωδικοί για το ίδιο προϊόν μπορεί να φέρουν προβλήματα)· η Caroline το είχε ήδη κάνει ([[2026-10-16-tandem-eshop-bags-epsilon]]).
 
 ## Χρονολόγιο
+- **2026-12-17** — ✓ Google Shopping εγκρίθηκε και τρέχει· ✓ pop-up WELCOME10 live (00:20 της 18/12)· BIZ: plugin σε λειτουργία, δοκιμαστική κράτηση ακυρώθηκε, George: «we now have BIZ products ID», θέλει οριστική λύση από τη BIZ ([[2026-12-17-tandem-biz-popup-shopping]]). PR event 18:30 στο ημερολόγιο, αποτέλεσμα δεν φαίνεται.
 - **2026-12-15** — ⚠️ Παράπονο για το γύρισμα της 8/12 (250 €)· εξηγήσεις Δήμου & Δέσποινας· υπενθύμιση για τα 48 κουτιά ([[2026-12-15-tandem-photos-videos-parapono]]).
 - 2026-12-11/13 — Δέσποινα: intra-community invoices Νοεμβρίου προς George/Caroline· ✓ Opening reel (Φωτεινή, Asana 11/12)· Meta receipt 38 € (10–13/12)· **Tandem PR event Πέμπτη 17/12 18:30** στο GROW Agency Calendar ([[2026-12-14-mikra-savvatokyriako]], [[2026-12-14_2026-12-21]]).
 - **2026-12-11** — Google Merchant Center case 3-6877000042151: ο Δήμος ενεργοποίησε τα Shopping ads ως marketing method στο MC, «Pending initial review» — 💭 Υπόθεση: αφορά την Tandem (Merchant Center μέσω CSS 2026-12-07)· η πηγή δεν το λέει ([[2026-12-11-serres-christmas-src]]).

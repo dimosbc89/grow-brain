@@ -3,7 +3,7 @@ type: admin
 title: "Hosting, servers & domains"
 aliases: [hosting, servers, domains, cloud.growagency.online, Plesk, Fastpath, Cretaforce, Papaki, Enartia]
 status: ενεργός
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 # Hosting, servers & domains
 > Οι servers της GROW (Plesk στη [[fastpath]]) και οι registrars ([[papaki]]/[[enartia]], [[cretaforce]]) όπου η GROW κρατά τα domains των πελατών. Κάθε ανανέωση domain ξανατιμολογείται στον πελάτη.
@@ -99,6 +99,7 @@ updated: 2026-12-17
 - Κάθε ανανέωση domain πελάτη ξανατιμολογείται στον πελάτη (π.χ. «Τιμολόγιο Πανόπουλος», «25 + fpa to kathena») ([[2026-09-07-cretaforce-pharmacypan-domain-renewal]], [[2026-09-10-invoice-nikas-barista-domains]]).
 
 ## Χρονολόγιο
+- **2026-12-17** — FASTPATH #64094 507,78 €, λήξη 2027-01-01· logaraslaw.com: Smash Balloon θέλει ενημέρωση· baristacademy.gr: απέτυχαν plugins· baristacademy.network λήγει 2026-12-19 ([[2026-12-18-admin-eidopoiiseis]]).
 - **2026-12-16** — Papaki: eventsgreece.online έληξε· Wordfence σε 7 sites ([[2026-12-17-admin-eidopoiiseis]]).
 - **2026-12-15** — ✓ Ανανέωση finders.com.cy· Wordfence σε 7 sites ([[2026-12-16-admin-eidopoiiseis]]).
 - **2026-12-11/14** — ⚠️ **FASTPATH Ticket 676680: #61293 (Νοέμβριος, 507,78 €) ακόμα ανεξόφλητο — cloud.growagency.online «προγραμματισμένο προς απενεργοποίηση»**, δεδομένα κρατιούνται 7 ημ. μετά τη διακοπή· Papaki: **jerryvasiliki.online έληξε 1/12**, agapeathens.online 11/1, ekthesiakaperiptera.online 11/3· baristacademy.network 19/12· sk-office nightly backup failed (13/12)· Wordfence Popup Maker PSA· Tagora Danaos/LeatherBrands ([[2026-12-14-admin-eidopoiiseis]]).
