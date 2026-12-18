@@ -19,6 +19,8 @@ updated: 2026-12-18
 - **Σχετικά:** lead [[avek]] (συνάντηση «P. Nikas X AVEK» 2026-10-19)· 2box (kimon@2box.gr, «P. Nikas X 2box» 2026-08-05) ([[2026-07-20_2026-11-03]]).
 
 ## Τρέχουσα κατάσταση
+**Στις 2026-12-18 (απόγευμα):** η Μαρίνα ετοίμασε απάντηση και προσφορά **μόνο hosting + υποστήριξη** και την έστειλε στον Δήμο σε 3 εκδοχές (τελευταία 15:02)· αποστολή στον Νίκα δεν φαίνεται. Η μηνιαία συνεργασία ισχύει ως **2026-12-31** ([[2026-12-18-mikra-paraskevi-apogevma]]).
+
 **Στις 2026-12-18:** το «Update» της 13/12 μένει αναπάντητο **5 ημέρες**. **baristacademy.network λήγει αύριο 19/12**. Στο baristacademy.gr απέτυχε ενημέρωση plugins ([[2026-12-18-admin-eidopoiiseis]]).
 
 **Στις 2026-12-17:** ενέκρινε 2 posts Coffee Industry Awards (16/12). Το «Update» για τέλος social/YouTube μένει αναπάντητο 4 ημέρες ([[2026-12-16-mikra-tetarti]]). baristacademy.network λήγει 2026-12-19 ([[2026-12-17-admin-eidopoiiseis]]).
@@ -33,6 +35,8 @@ updated: 2026-12-18
 - Οικονομικά: ο Νίκας περιμένει διορθωμένη καρτέλα από 2026-11-02 (961,00 € πληρωμή vs 1.829,00 € υπόλοιπο) ([[2026-11-02-nikas-kartela-pliromi-15-10]]).
 
 ## Ανοιχτά & επόμενα βήματα
+- [ ] **ΟΚ Δήμου στην απάντηση/προσφορά της Μαρίνας → αποστολή στον Νίκα** — Δήμος/[[marina-papanastasiou]] — από 2026-12-18 ([[2026-12-18-mikra-paraskevi-apogevma]])
+- [ ] Συνάντηση από κοντά με το νέο έτος — Μαρίνα ([[2026-12-18-mikra-paraskevi-apogevma]])
 - [x] ✓ 2026-12-15 — ολοκληρώθηκε και εγκρίθηκε από τον Νίκα ([[2026-12-15-mikra-triti]]) ⚠️ Asana «java jives video» (project NIKAS· [[fotini]] 2026-12-14, [[vassiliki-giannopoulou]] 2026-12-16): να συνεχιστεί ή να σταματήσει, αφού ο πελάτης ζήτησε τέλος social/YouTube — Δήμος ([[asana-board]], [[2026-12-13-nikas-update-dysaresketa]])
 **Ανοιχτά**
 - [ ] **Απάντηση στο «Update» του Νίκα (13/12): συνάντηση από κοντά + προσφορά μόνο hosting/υποστήριξη· τέλος social & YouTube** — Δήμος — άμεσα ([[2026-12-13-nikas-update-dysaresketa]])
@@ -75,6 +79,7 @@ updated: 2026-12-18
 - Όλα τα «copyright/DMCA» και «Microsoft 365» emails χαρακτηρίστηκαν spam/phishing — καμία ενέργεια ([[2026-08-21-ninja-tune-copyright-spam-nikas]], [[2026-08-31-nikas-copyright-phishing-scam]], [[2026-09-01-coffeexpert-m365-phishing-check]], [[2026-09-15-barista-academy-copyright-spam]], [[2026-10-19-panagiotisnikas-copyright-spam]]).
 
 ## Χρονολόγιο
+- **2026-12-18** — Draft απάντησης Μαρίνας: τέλος social/YouTube δεκτό, προσφορά hosting + υποστήριξη ([[2026-12-18-mikra-paraskevi-apogevma]]).
 - **2026-12-17** — Lead Lucaffe από τη φόρμα του site (καφετέρια Νέα Ιωνία, ραντεβού δοκιμής) ([[2026-12-17-mikra-pempti]])· baristacademy.gr: αποτυχία ενημέρωσης plugins ([[2026-12-18-admin-eidopoiiseis]]).
 - **2026-12-16** — «ΟΚ και στα δυο» posts Coffee Industry Awards ([[2026-12-16-mikra-tetarti]]).
 - **2026-12-15** — ✓ Έγκριση βίντεο Java Jives + caption ([[2026-12-15-mikra-triti]]).

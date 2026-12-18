@@ -21,6 +21,8 @@ updated: 2026-12-18
 - **Ομάδα GROW:** ο Δήμος (app, Ads report, προτάσεις)· [[marina-papanastasiou]] (συντονισμός event)· [[despina-velissariou]] (event, φυλλάδιο, βιντεογράφος) ([[2026-10-02-globalfoods-live-projector-videographer]], [[2026-10-05-globalfoods-fylladio-seminario-detroit]]).
 
 ## Τρέχουσα κατάσταση
+**Στις 2026-12-18 (απόγευμα):** ✓ εγκρίθηκαν Masdeu reel και ευχές Unique. Η Ελπίδα έστειλε συγκεντρωτική λίστα εκκρεμοτήτων για τα 2 apps και νέο αίτημα: **πληρωμή υπολοίπου με κάρτα** ([[2026-12-18-mikra-paraskevi-apogevma]]).
+
 **Στις 2026-12-18:** Masdeu Tartlets: η Ελπίδα ξαναζητά μόνο ταρτάκια, σουδάκια, εκλέρ και «όχι απότομο κλείσιμο» **σε όλα τα βίντεο**. Ευχές Unique σχεδόν ΟΚ, θέλουν μεγαλύτερο λογότυπο. Κείμενο Bella atmosfera ✓ ([[2026-12-17-mikra-pempti]]).
 
 **Στις 2026-12-17:** ✓ έκλεισε το πεδίο **SHIPMENT** του Global App (αίτημα από 2024), επιβεβαίωσε η Ελπίδα ([[2024-07-11-globalfoods-global-app-pedia-update-2026-12-17]]). Newsletter προϊόντων: ο Δήμος έδωσε γραμμή στη Μαρίνα, απάντηση προς Ελπίδα δεν φαίνεται. Ευχές Unique: επέλεξε το άσπρο, «κάτω είναι λίγο άδειο» ([[2026-12-16-mikra-tetarti]]).
@@ -36,8 +38,10 @@ updated: 2026-12-18
 - **App:** ✓ 2026-11-30 λογαριασμοί ΧΑΜΠ/CRUST· Christmas Selection σε Global + Unique app ανοιχτό (sync κατηγοριών Softone κάθε 24 ώρες) ([[2026-11-30-globalfoods-app-logariasmoi-pelaton]], [[2026-11-30-globalfoods-christmas-selection-apps-update-2026-12-04]]).
 
 ## Ανοιχτά & επόμενα βήματα
-- [ ] Masdeu reel: μόνο ταρτάκια/σουδάκια/εκλέρ, ομαλό τέλος, προσθήκη ταρτακιών που λείπουν — [[vasia-s]] — από 2026-12-17 ([[2026-12-17-mikra-pempti]])
-- [ ] Ευχές Unique: μεγαλύτερο λογότυπο — [[vasia-s]] — από 2026-12-17 ([[2026-12-17-mikra-pempti]])
+- [ ] **Λίστα εκκρεμοτήτων app Ελπίδας** (pop-up, καρτέλα πελάτη, εικόνα χωρίς φωτό, στατιστικά, chats, εγχειρίδιο, αναζήτηση greeklish, brands, «Νέα», συνταγές): τι γίνεται, πότε, τι κοστίζει — Δήμος/Μαρίνα — από 2026-12-18 ([[2026-12-18-mikra-paraskevi-apogevma]])
+- [ ] Πληρωμή υπολοίπου με κάρτα στο app: γίνεται; κόστος; — Δήμος — από 2026-12-18 ([[2026-12-18-mikra-paraskevi-apogevma]])
+- [x] ✓ 2026-12-18 ([[2026-12-18-mikra-paraskevi-apogevma]]) Masdeu reel: μόνο ταρτάκια/σουδάκια/εκλέρ, ομαλό τέλος, προσθήκη ταρτακιών που λείπουν — [[vasia-s]] — από 2026-12-17 ([[2026-12-17-mikra-pempti]])
+- [x] ✓ 2026-12-18 ([[2026-12-18-mikra-paraskevi-apogevma]]) Ευχές Unique: μεγαλύτερο λογότυπο — [[vasia-s]] — από 2026-12-17 ([[2026-12-17-mikra-pempti]])
 - [ ] Global App: BGDOCDATE1 (ημερομηνία αποστολής) — ισχύει ακόμα το αίτημα; — Δήμος/Ελπίδα ([[2024-07-11-globalfoods-global-app-pedia-update-2026-12-17]])
 - [ ] Απάντηση στην Ελπίδα για newsletters προϊόντων (χρειάζεται μηνιαία συνδρομή εργαλείου) — [[marina-papanastasiou]] — από 2026-12-16 ([[2026-12-16-mikra-tetarti]])
 - [x] ✓ 2026-12-17 ([[2026-12-17-mikra-pempti]]) Ευχές Unique: άσπρη εκδοχή, γέμισμα στο κάτω μέρος — [[vasia-s]]/[[vassia-kataki]] — από 2026-12-16 ([[2026-12-16-mikra-tetarti]])
@@ -124,6 +128,7 @@ updated: 2026-12-18
 - Φυλλάδιο χωρίς φωτογραφίες συνταγών, με φωτογραφίες αλεύρων, μαγιάς και Lemady ([[2026-10-05-globalfoods-fylladio-seminario-detroit]]).
 
 ## Χρονολόγιο
+- **2026-12-18** — Λίστα app από Ελπίδα + πληρωμή με κάρτα· ✓ Masdeu reel, ✓ ευχές Unique ([[2026-12-18-mikra-paraskevi-apogevma]]).
 - **2026-12-17** — Σχόλια Ελπίδας για Masdeu reel και ευχές Unique· Bella atmosfera ΟΚ ([[2026-12-17-mikra-pempti]]).
 - **2026-12-16** — ✓ SHIPMENT στο Global App ([[2024-07-11-globalfoods-global-app-pedia-update-2026-12-17]])· newsletter, ευχές Unique/Global, tips site ([[2026-12-16-mikra-tetarti]]).
 - **2026-12-15** — Διπλές παραγγελίες στο σύστημα της Global: «δεν είναι από εμάς» (Δήμος, logs)· ✓ reel Bazaar· νέα δημιουργικά Πρωτοχρονιάς ([[2026-12-15-mikra-triti]]).

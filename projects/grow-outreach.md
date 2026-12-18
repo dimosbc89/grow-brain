@@ -19,6 +19,8 @@ updated: 2026-12-18
 - **Ομάδα:** ο Δήμος (καμπάνιες, κείμενα). Forwards των απαντήσεων πάνε στη [[marina-papanastasiou]] και τη [[vassiliki-giannopoulou]] ([[2026-09-24-primowear-periptero-ekthesi-d16]]).
 
 ## Τρέχουσα κατάσταση
+**Στις 2026-12-18:** Mediterranean College προχωρά με **3 υποτροφίες** και ζητά πλάνο διαγωνισμού ([[2026-12-18-mikra-paraskevi-apogevma]]). Meta GROW AGENCY ακόμα UNSETTLED. Εβδομάδα 14–18/12: 1 νέος prospect ([[elval-colour]], χάθηκε), 3 προτάσεις, 1 συμφωνία ([[2026-12-18-weekly-report-data]]).
+
 **Στις 2026-12-17:** Mediterranean College: απαντήθηκε «καμία επιπλέον επιβάρυνση», call 2026-12-17 13:00 ([[2026-12-16-mikra-tetarti]]).
 
 Στις 2026-12-11:
@@ -28,7 +30,8 @@ updated: 2026-12-18
 - **DaFit/GDPR:** αφαίρεση + re-indexing ακόμα χωρίς ενέργεια (από 17/11, 24 ημέρες)· TikTok LIVE (από 2026-11-02) και Mediterranean College (από 2026-11-13) χωρίς νέα ([[2026-11-17-booking-app-outreach-dafit-unsubscribe]], [[2026-12-11]]).
 
 ## Ανοιχτά & επόμενα βήματα
-- [ ] Mediterranean College: έγκριση εμπορικού για 4 υποτροφίες + πλάνο Ιανουαρίου — Gina Chroni/Ιωάννα ([[2026-12-16-mikra-tetarti]])
+- [ ] **Πλάνο διαγωνισμού (3 υποτροφίες) + χρονοδιάγραμμα YouTube/social → Gina Chroni** — [[ioanna-chalkiadaki]] — από 2026-12-18 ([[2026-12-18-mikra-paraskevi-apogevma]])
+- [x] ✓ 2026-12-18, 3 αντί 4 ([[2026-12-18-mikra-paraskevi-apogevma]]) Mediterranean College: έγκριση εμπορικού για 4 υποτροφίες + πλάνο Ιανουαρίου — Gina Chroni/Ιωάννα ([[2026-12-16-mikra-tetarti]])
 - [x] ✓ 2026-12-16 ([[2026-12-16-mikra-tetarti]]) **Mediterranean College (The Hospitality Jam): θετικοί** — απάντηση στο αν υπάρχει επιπλέον κόστος + πλάνο για αρχές 2027 — [[ioanna-chalkiadaki]] — από 2026-12-15 ([[2026-10-20-hospitality-jam-mediterranean-college-update-2026-12-16]])
 - [ ] **Αφαίρεση DaFit από τη λίστα ActiveCampaign + απάντηση για «re-indexing»** — Δήμος/Μαρίνα — άμεσα, από 2026-11-17· ακόμα ανοιχτό 2026-12-11 ([[2026-11-17-booking-app-outreach-dafit-unsubscribe]], [[2026-12-11]])
 - [ ] Meta λογαριασμός GROW AGENCY: πίστωση/πληρωμή (`account_needs_credit`) ή απόφαση να μείνει off — Δήμος — από 2026-12-07 ([[2026-12-11-weekly-report-data]])

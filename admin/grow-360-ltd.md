@@ -3,7 +3,7 @@ type: admin
 title: "GROW 360 LTD (UK εταιρεία)"
 aliases: [GROW 360, GROW 360 LTD, UK εταιρεία, UK company, βρετανική εταιρεία]
 status: ενεργός
-updated: 2026-12-09
+updated: 2026-12-18
 ---
 # GROW 360 LTD
 > Η βρετανική εταιρεία του Δήμου (μοναδικός director/shareholder, κάτοικος Ελλάδας). Τον Οκτώβριο 2026 πέρασε σε νέο λογιστή, την [[the-accountancy-partnership]], και τον Νοέμβριο 2026 έχει τις πρώτες προθεσμίες της στην Companies House.
@@ -18,6 +18,8 @@ updated: 2026-12-09
 - **Φορολογική κατοικία / μόνιμη εγκατάσταση στην Ελλάδα:** κατά τη DMP είναι εκτός πακέτου UK λογιστή και θέλει Έλληνα φοροτεχνικό ([[2026-10-19-dmp-accountants-grow360-quote]]). Σχετικά: [[forologika-asfalistika]].
 
 ## Τρέχουσα κατάσταση
+- **Στις 2026-12-18:** η Μαρίνα ζήτησε ενημέρωση από τον Jamie για τα λάθη και το επόμενο βήμα· απάντηση δεν φαίνεται ([[2026-12-18-mikra-paraskevi-apogevma]]).
+
 - **Στις 2026-12-04:** η Your Company Formations έχει **Statutory Letter** για τη GROW 360 LTD αλλά δεν το προωθεί (πρόβλημα λογαριασμού)· **κρατά το πρωτότυπο 14 ημέρες** (≈ ως 2026-12-18) και μετά το καταστρέφει. Η Μαρίνα ρώτησε τον Jamie πώς να προχωρήσουν ([[2026-12-04-grow360-statutory-letter]]).
 - **Στις 2026-12-04:** η Μαρίνα έγραψε στον Jamie (3/12) ότι «Our accountant here said that there is no need to be taxed in Greece» και **επιβεβαίωσε** ότι όλος ο εταιρικός φόρος περνά από UK tax return «as a standard UK company». Ο λογαριασμός Pandle στήθηκε «outside of the UK» → Jamie + Pandle support το διορθώνουν ([[2026-12-02-grow360-pandle-forologia-update-2026-12-04]]). ⚠️ Αντίφαση: ο Jamie (2/12) «I would suspect this tax will occur in Greece» vs Μαρίνα (3/12) «no need to be taxed in Greece» κατά Έλληνα λογιστή — γραπτή γνώμη ποιου λογιστή ισχύει; ([[2026-12-02-grow360-pandle-forologia]])
 - **Στις 2026-12-03:** ο λογιστής (Jamie, 2/12): η φορολόγηση «would be a strict selection… **I would suspect this tax will occur in Greece**» — αντίθετο με τον λόγο ίδρυσης (Μαρίνα: θέλουμε φορολόγηση στο UK). Pandle λογαριασμός ✓ (Μαρίνα συμπληρώνει business info → Pro) ([[2026-12-02-grow360-pandle-forologia]]). **Your Company Formations: ανανέωση απέτυχε (κάρτα 10/11), υπηρεσίες σε αναστολή — £304,80** ([[2026-12-03-admin-eidopoiiseis]]). Revolut: τιμολόγιο GRGL-2 750 € εξοφλήθηκε 2/12.
