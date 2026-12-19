@@ -5,7 +5,7 @@ aliases: [NOMUD, Nomud O.E., nomud.de]
 status: ενεργός
 health: 🟢
 health_updated: 2026-12-01
-updated: 2026-12-17
+updated: 2026-12-19
 ---
 # Nomud
 > Πελάτης με video shootings και Google Ads· η GROW χρειάζεται τον λογαριασμό Viva και τους κωδικούς του για κάποια ρύθμιση πληρωμών (σκοπός ασαφής).
@@ -15,29 +15,36 @@ updated: 2026-12-17
 - **Επαφή:** Eleni Korakianitou (ek@nomud.de) — Greece coordinator, Nomud O.E. ([[2026-08-07-nomud-logariasmos-viva]]).
 - **Ομάδα GROW:** [[vassiliki-giannopoulou]]· ο Δήμος· [[nikos-moulinos]] (Google Ads) ([[2026-08-07-nomud-logariasmos-viva]], [[2026-10-05-google-ads-freelancer-moulinos]]).
 
-## Τρέχουσα κατάσταση (στις 2026-11-13)
-**Στις 2026-12-17:** η Βασιλική ξαναρώτησε την Ελένη για την εταιρική παρουσίαση που στάλθηκε 2026-12-09 ([[2026-12-16-mikra-tetarti]]).
-
-- **Εταιρική παρουσίαση:** η [[vassiliki-giannopoulou]] την έστειλε 2026-11-13 15:58 στην Ελένη Κορακιανίτου για σχόλια — απάντηση: δεν φαίνεται ([[2026-11-13-nomud-etairiki-parousiasi]]).
-- **Google Ads:** ο [[nikos-moulinos]] περιμένει το brief από 2026-10-21 (υπενθυμίσεις 10-30, 11-03, 11-13) ([[2026-10-30-nikos-moulinos-timologio-a1014-update-2026-11-16]]).
-- **Tagora:** αίτηση μέσω plugin 2026-11-04 με 0 προϊόντα ([[2026-11-03-tagora-launch-update-2026-11-06]]). Site / Google shop / promo: εκπρόθεσμα στο Asana (2026-10-21) ([[2026-10-21-asana-snapshot]]).
+## Τρέχουσα κατάσταση
+**Στις 2026-12-18:**
+- **Εταιρική παρουσίαση:** πρώτη αποστολή 13/11, ανανεωμένη 9/12, υπενθύμιση Βασιλικής 16/12· απάντηση από την Ελένη δεν φαίνεται ([[2026-11-13-nomud-etairiki-parousiasi]], [[2026-12-16-mikra-tetarti]]).
+- **Meta ads τρέχουν:** απόδειξη 62,00 € (από 13/12) ([[2026-12-18-admin-eidopoiiseis]]).
+- **Asana:** video «santa barista» ανοιχτό (Φωτεινή 17/12, Βασιλική 18/12)· ✓ post/story 17/12 ([[asana-board]]).
+- **Google Ads:** ο [[nikos-moulinos]] περιμένει brief από 21/10, τελευταία υπενθύμιση 13/11 ([[2026-10-30-nikos-moulinos-timologio-a1014-update-2026-11-16]]).
+- **Site, Google shop, Tagora (0 προϊόντα):** καμία νεότερη πηγή από 4/11 ([[2026-10-21-asana-snapshot]], [[2026-11-03-tagora-launch-update-2026-11-06]]).
 
 ## Ανοιχτά & επόμενα βήματα
-- [ ] Feedback στην εταιρική παρουσίαση — Ελένη (Nomud) — από 2026-11-13 ([[2026-11-13-nomud-etairiki-parousiasi]])
+- [ ] Feedback στην εταιρική παρουσίαση — Ελένη (Nomud) — από 2026-11-13· ανανεωμένη έκδοση 2026-12-09, υπενθύμιση 2026-12-16 ([[2026-11-13-nomud-etairiki-parousiasi]], [[2026-12-16-mikra-tetarti]])
+- [ ] AI video «santa barista» — [[fotini]] (λήξη 2026-12-17) / [[vassiliki-giannopoulou]] (2026-12-18) — ⚠️ εκπρόθεσμο ([[asana-board]])
 - [ ] Brief Google Ads για τον [[nikos-moulinos]] — Δήμος — υπόσχεση για 2026-10-21 ([[2026-10-05-google-ads-freelancer-moulinos-update-2026-10-22]]) — ⚠️ εκπρόθεσμο· 3η υπενθύμιση Νίκου 2026-11-13 ([[2026-10-30-nikos-moulinos-timologio-a1014-update-2026-11-16]])
 **Από Asana (στις 2026-10-21)**
 - [ ] «δημιουργία google shop» — Δήμος (ανάθεση από Βασιλική 2026-09-08) — ⚠️ εκπρόθεσμο από 2026-09-16 ([[2026-10-21-asana-snapshot]])
 - [ ] Site (+ «δίκτυο συνεργατών») — [[vassiliki-giannopoulou]] — ⚠️ εκπρόθεσμο από 2026-09-24 / 2026-09-30 ([[2026-10-21-asana-snapshot]])
 - [ ] «promo για νέo site» — Βασιλική — ⚠️ εκπρόθεσμο από 2026-09-14 ([[2026-10-21-asana-snapshot]])
-- [x] «νεα εκτυπωτικα φυλλάδια» — [[vassia-kataki]] — due 2026-10-20 ([[2026-10-21-asana-snapshot]], [[2026-10-20-nomud-a5-fylladia]]) — ✓ 2026-10-22 στάλθηκαν για επιβεβαίωση και δόθηκε εντολή εκτύπωσης στην Epilogi ([[2026-10-22-nomud-fylladia-egkrisi]], [[2026-10-20-nomud-a5-fylladia-update-2026-10-23]])
 - [ ] «4+1 πράγματα» — Βασιλική / Vassia — έως 2026-10-21/22 ([[2026-10-21-asana-snapshot]])
 - [ ] Να ζητηθούν από τη Nomud και οι κωδικοί Viva — [[vassiliki-giannopoulou]] — από 2026-08-07, ασαφές αν έγινε ([[2026-08-07-nomud-logariasmos-viva]])
+
+**Κλεισμένα**
+- [x] «νεα εκτυπωτικα φυλλάδια» — [[vassia-kataki]] — due 2026-10-20 ([[2026-10-21-asana-snapshot]], [[2026-10-20-nomud-a5-fylladia]]) — ✓ 2026-10-22 στάλθηκαν για επιβεβαίωση και δόθηκε εντολή εκτύπωσης στην Epilogi ([[2026-10-22-nomud-fylladia-egkrisi]], [[2026-10-20-nomud-a5-fylladia-update-2026-10-23]])
 
 ## Αποφάσεις
 - 2026-08-07: χρειάζονται και οι κωδικοί Viva (ο Δήμος: «nai») ([[2026-08-07-nomud-logariasmos-viva]]).
 
 ## Χρονολόγιο
+- 2026-12-18 — Meta: απόδειξη 62,00 € (από 13/12) ([[2026-12-18-admin-eidopoiiseis]]).
+- 2026-12-17 — Asana ✓ Nomud post/story (Φωτεινή) ([[asana-board]]).
 - **2026-12-16** — Υπενθύμιση Βασιλικής προς Ελένη ([[2026-12-16-mikra-tetarti]]).
+- 2026-12-09 — Στάλθηκε στην Ελένη η ανανεωμένη εταιρική παρουσίαση ([[2026-12-16-mikra-tetarti]]).
 - 2026-11-13 — 15:58 στάλθηκε η εταιρική παρουσίαση (PDF) στην Ελένη (ek@nomud.de / ek@nomud.gr) για σχόλια· 3η υπενθύμιση Μουλινού για brief ([[2026-11-13-nomud-etairiki-parousiasi]], [[2026-10-30-nikos-moulinos-timologio-a1014-update-2026-11-16]]).
 - 2026-11-04 — Αίτηση στο Tagora μέσω plugin, 0 προϊόντα ([[2026-11-03-tagora-launch-update-2026-11-06]]).
 - 2026-11-03 — Ο Νίκος Μουλίνος ξαναζητά το brief ([[2026-10-30-nikos-moulinos-timologio-a1014-update-2026-11-04]]).
@@ -55,6 +62,7 @@ updated: 2026-12-17
 - 2026-08-07 — Η Nomud στέλνει PDF με τον λογαριασμό Viva ([στοιχείο παραλείφθηκε]) ([[2026-08-07-nomud-logariasmos-viva]]).
 
 ## Οικονομικά
+- 2026-12-18 — Meta ad spend: 62,00 € (από 13/12) ([[2026-12-18-admin-eidopoiiseis]]).
 - 2026-10-22 — Φυλλάδια Α5, 1000+1000 τεμ., Epilogi: 190 € + ΦΠΑ (ίδια με την προηγούμενη τιμή) ([[2026-10-20-nomud-a5-fylladia]], [[2026-10-20-nomud-a5-fylladia-update-2026-10-23]]).
 - Αμοιβή GROW: ασαφές.
 

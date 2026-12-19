@@ -5,7 +5,7 @@ aliases: [The Circle of Dining, The Dining Society, Circle of Dinning, cycle of 
 status: ενεργός
 health: 🟡
 health_updated: 2026-12-01
-updated: 2026-12-18
+updated: 2026-12-19
 ---
 # The Circle of Dining (Δημήτρης Γεωργιάδης)
 > Ο Executive Chef [[dimitris-georgiadis]] (Hilton) — η GROW δουλεύει το προσωπικό του brand (social, media kit, podcast/γυρίσματα) και το redesign + SEO του site The Circle of Dining.
@@ -17,30 +17,27 @@ updated: 2026-12-18
 - **Συνεργάτες πελάτη (logos στο site):** Hilton, Agusta (Κρήτη) ([[2026-10-01-circle-of-dining-redesign]]).
 
 ## Τρέχουσα κατάσταση
-**Στις 2026-12-18:** ΣΚΑΪ ✓: δύο ακόμη γεύματα Rodopou (24/12, 1/1). Η Ιωάννα έστειλε το πρόγραμμα γιορτών Αθήνας, Ηρακλείου, Χανίων. ⚠️ Ο λογαριασμός Meta «Rodop and Beyond» είναι σε **περίοδο χάριτος** για πληρωμή ([[2026-12-17-mikra-pempti]], [[2026-12-18-admin-eidopoiiseis]]). Αποτέλεσμα call Mediterranean College: δεν φαίνεται.
-
-**Στις 2026-12-17:** Mediterranean College: call σήμερα 13:00, χωρίς επιπλέον χρέωση. ΣΚΑΪ ρωτά ξανά για τραπέζια Rodopou στις 24/12, 31/12 και 1/1 ([[2026-12-16-mikra-tetarti]]).
-
-Στις 2026-12-04:
-- **Νέα συνεργασία Rodopou & Beyond:** η Ιωάννα έστειλε 2026-12-01 συμφωνητικό προς υπογραφή στον [[dimitris-georgiadis]]· τρέχει pop-up market (Humanity Greece θετική) και giveaway γευμάτων με ΣΚΑΪ/Cookout.gr — αναμένεται αριθμός γευμάτων ([[2026-12-01-rodopou-beyond-symfonitiko-pop-up]], [[2026-12-02-rodopou-skai-cookout-giveaway]]).
-- **Hospitality Jam:** συμφωνητικό χορηγίας [[global-foods]] στάλθηκε 2026-12-02 για υπογραφή + τιμολόγιο Γεωργιάδη· 2026-12-04 η Ask Office έστειλε ΤΠΥ για το συμφωνητικό GROW–Γεωργιάδη (ποσό ασαφές)· ❌ Domino's κλείστηκε ευγενικά 2026-11-30 ([[2026-12-02-georgiadis-symfonitiko-xorigias-globalfoods]], [[2026-12-04-mikra-apogevma]], [[2026-10-19-hospitality-jam-dominos-update-2026-12-01]]).
-- Email signature: 3 προτάσεις στάλθηκαν 2026-11-30, αναμονή feedback· neon flex 35–40 cm: αίτημα προσφοράς σε Craftware Signs 2026-11-30 (💭 για Circle of Dining) ([[2026-11-19-circle-of-dining-ypografi-email-update-2026-12-01]], [[2026-11-30-circle-of-dining-neon-flex-craftware]]).
-- Ανοιχτά τιμολόγια GROW #1292 και #1333 (μοντάζ) — εξόφληση δεν φαίνεται ([[2026-10-27-accounting-timologia-kartelles]], [[2026-11-16-timologio-1333-montaz-3ou-epeisodiou]]).
+**Στις 2026-12-18:**
+- **Rodopou & Beyond:** πρόγραμμα γιορτών σε Αθήνα, Ηράκλειο (tapas brunch από 20/12, 22 €/άτομο), Χανιά· ✓ 2 ακόμη γεύματα στον ΣΚΑΪ (24/12, 1/1) ([[2026-12-17-mikra-pempti]]).
+- ⚠️ **Meta «Rodop and Beyond»** σε περίοδο χάριτος, πάνω στα events των γιορτών ([[2026-12-18-admin-eidopoiiseis]]).
+- **Hospitality Jam:** το Mediterranean College προχωρά με 3 υποτροφίες, χωρίς χρέωση, και ζητά το πλάνο του διαγωνισμού από εμάς ([[2026-12-18-mikra-paraskevi-apogevma]]).
+- **Υπογραφές που δεν φαίνονται:** Rodopou x GROW (1/12), χορηγία [[global-foods]] (2/12), Variegata (17/12) ([[2026-12-01-rodopou-beyond-symfonitiko-pop-up]], [[2026-12-02-georgiadis-symfonitiko-xorigias-globalfoods]], [[2026-12-17-mikra-pempti]]).
+- **Τιμολόγια μοντάζ χωρίς εξόφληση στις πηγές:** #1292, #1333, #1372 ([[2026-10-27-accounting-timologia-kartelles]], [[2026-11-16-timologio-1333-montaz-3ou-epeisodiou]], [[2026-12-14-mikra-savvatokyriako]]).
 
 ## Ανοιχτά & επόμενα βήματα
+- [ ] **Πλάνο διαγωνισμού υποτροφιών** προς Mediterranean College + απάντηση για 3 ενέργειες σε 3 περιόδους — [[ioanna-chalkiadaki]] — από 2026-12-18 ([[2026-12-18-mikra-paraskevi-apogevma]])
+- [ ] Απόφαση για την προσφορά podcast No Creatives (450 €/γύρισμα, 10 επεισόδια) + call που ζητά ο Κωστόπουλος — Δήμος — από 2026-12-15 (💭 Υπόθεση: για το Hospitality Jam) ([[2026-12-15-no-creatives-prosfora-podcast]])
+- [ ] NEW CULT × Hospitality Jam: παρουσίαση + αν έγινε το call της 11/12 (η κα Κανατά δεν είχε λάβει link) — Ιωάννα — ⚠️ εκπρόθεσμο από 2026-12-15 ([[2026-12-14-mikra-savvatokyriako]], [[asana-board]])
+- [ ] Asana: αποστολή private dining — Δήμος (⚠️ από 2026-12-15) / Ιωάννα (2026-12-18) · pop-up poster — Ιωάννα (2026-12-16) · poster tapas brunch Ηρακλείου — Ιωάννα (2026-12-18, το event ξεκινά 2026-12-20) · website — Δήμος (⚠️ από 2026-11-20) ([[asana-board]], [[2026-11-10-asana-omada-mikra]], [[2026-11-25]])
+- [ ] Εξόφληση τιμολογίων μοντάζ #1292 (2ο επεισόδιο, 2026-10-27), #1333 (3ο, 2026-11-16), #1372 (4ο, 2026-12-11) + εκκρεμή Circle/ατομικής (λογιστής Ακριώτης, από 2026-10-19) — πελάτης ([[2026-10-27-accounting-timologia-kartelles]], [[2026-11-16-timologio-1333-montaz-3ou-epeisodiou]], [[2026-12-14-mikra-savvatokyriako]], [[2026-10-19-georgiadis-ypoloipo-timologia]])
 - [ ] Πληρωμή Meta «Rodop and Beyond» (grace period) — ποιος πληρώνει: ασαφές — άμεσα ([[2026-12-18-admin-eidopoiiseis]])
 - [ ] Υπογεγραμμένο συμφωνητικό Variegata για το pop-up market — Variegata → Ιωάννα — από 2026-12-17 ([[2026-12-17-mikra-pempti]])
 **Τρέχοντα (στις 2026-12-04)**
 - [ ] Υπογραφή συμφωνητικού Rodopou & Beyond x GROW — [[dimitris-georgiadis]] — από 2026-12-01 ([[2026-12-01-rodopou-beyond-symfonitiko-pop-up]])
 - [ ] Υπογεγραμμένο συμφωνητικό χορηγίας Global Foods + τιμολόγιο Γεωργιάδη — [[dimitris-georgiadis]] — από 2026-12-02· ΤΠΥ από Ask Office 2026-12-04 (κατεύθυνση/ποσό ασαφή) ([[2026-12-02-georgiadis-symfonitiko-xorigias-globalfoods]], [[2026-12-04-mikra-apogevma]])
-- [x] ✓ 2026-12-17 ([[2026-12-17-mikra-pempti]]) Πόσα γεύματα για 2 άτομα δίνει το Rodopou & Beyond στα giveaways ΣΚΑΪ/Cookout.gr (24/12, 31/12, 1/1/2027) — Ιωάννα/Γεωργιάδης → Νάντια Λιάργκοβα — από 2026-12-02 ([[2026-12-02-rodopou-skai-cookout-giveaway]])
 - [ ] Προσφορά neon flex 35–40 cm — Craftware Signs → Ιωάννα — από 2026-11-30 ([[2026-11-30-circle-of-dining-neon-flex-craftware]])
 - [ ] Feedback στις 3 προτάσεις email signature — [[dimitris-georgiadis]] → [[ioanna-chalkiadaki]] — από 2026-11-30 ([[2026-11-19-circle-of-dining-ypografi-email-update-2026-12-01]])
-- [x] ✓ 2026-12-16 ([[2026-12-16-mikra-tetarti]]) Απάντηση Mediterranean College για χορηγία Hospitality Jam — Gina Chroni — εβδομάδα 2026-11-30 ([[2026-10-20-hospitality-jam-mediterranean-college-update-2026-11-25]])
-- [x] Προσφορά Rodopou & Beyond (option 2, από 2026-11-24) → ✓ έγινε συνεργασία: συμφωνητικό προς υπογραφή 2026-12-01 ([[2026-11-24-georgiadis-rodopou-prosfora-option2]], [[2026-12-01-rodopou-beyond-symfonitiko-pop-up]])
 - [ ] Πληρωμή τιμολογίου Epilogi (95 €) από Γεωργιάδη — ασαφές ([[2026-11-21-circle-of-dining-timologio-ektyposis-menu]])
-- [ ] Εξόφληση #1333 (μοντάζ 3ου επεισοδίου, από 2026-11-16) και #1292 (2ου, από 2026-10-27) + εκκρεμή τιμολόγια Circle/ατομικής (λογιστής Ακριώτης, από 2026-10-19) — πελάτης ([[2026-11-16-timologio-1333-montaz-3ou-epeisodiou]], [[2026-10-27-accounting-timologia-kartelles]], [[2026-10-19-georgiadis-ypoloipo-timologia]])
-- [ ] Asana «website» (Δήμος, λήξη 2026-11-20) — ⚠️ εκπρόθεσμο στα briefs 2026-11-23 → 25 ([[2026-11-10-asana-omada-mikra]], [[2026-11-25]])
 - [ ] Follow-up καλεσμένων dinner (concierge / yachts / βίλες) μετά το dinner — ασαφές αν ορίστηκε ([[2026-11-18-circle-of-dining-contact-report-proteraiotites]])
 
 **Παλαιότερα ανοιχτά**
@@ -54,7 +51,10 @@ updated: 2026-12-18
 - [ ] Πελάτης: πρόσβαση Meta Business thecircleofdining (dimos@, ioanna@), email για verification Instagram, LinkedIn, φωτό + βιογραφικό media kit — από 2026-07-25/27, ασαφές ([[2026-07-27-georgiadis-prosvaseis-dg]])
 - [ ] Asana (snapshot 2026-10-21): Ad account · «cod video 2 αλλαγές» · «meet the circle carousel 1» / «6 αποφάσεις» · Georgiadis chef: Podcast2 Edit, podcast soundtrack, καρμπονάρα video, what the chef carousel, αρχισυνταξία Κίκιρας, vidcast general → ταμπέλα/craftware — Ιωάννα/[[fotini]]/[[vassia-kataki]] ([[2026-10-21-asana-snapshot]])
 
-**Έκλεισαν την εβδομάδα 2026-11-30**
+**Έκλεισαν από 2026-11-30**
+- [x] ✓ 2026-12-17 ([[2026-12-17-mikra-pempti]]) Πόσα γεύματα για 2 άτομα δίνει το Rodopou & Beyond στα giveaways ΣΚΑΪ/Cookout.gr (24/12, 31/12, 1/1/2027) — Ιωάννα/Γεωργιάδης → Νάντια Λιάργκοβα — από 2026-12-02 ([[2026-12-02-rodopou-skai-cookout-giveaway]])
+- [x] ✓ 2026-12-16 ([[2026-12-16-mikra-tetarti]]) Απάντηση Mediterranean College για χορηγία Hospitality Jam — Gina Chroni — εβδομάδα 2026-11-30 ([[2026-10-20-hospitality-jam-mediterranean-college-update-2026-11-25]])
+- [x] Προσφορά Rodopou & Beyond (option 2, από 2026-11-24) → ✓ έγινε συνεργασία: συμφωνητικό προς υπογραφή 2026-12-01 ([[2026-11-24-georgiadis-rodopou-prosfora-option2]], [[2026-12-01-rodopou-beyond-symfonitiko-pop-up]])
 - [x] ✓ 2026-11-30 Προτάσεις email signature στάλθηκαν (3) — Ιωάννα ([[2026-11-19-circle-of-dining-ypografi-email-update-2026-12-01]])
 - [x] ✗ 2026-11-30 Domino's: η Ιωάννα κλείνει με «για οτιδήποτε προκύψει στο μέλλον» ([[2026-10-19-hospitality-jam-dominos-update-2026-12-01]])
 
@@ -77,9 +77,12 @@ updated: 2026-12-18
 - 2026-09/10: αν δεν υπάρχουν videos → AI videos· testimonials και γραπτά ([[2026-10-01-circle-of-dining-redesign]]).
 
 ## Χρονολόγιο
+- **2026-12-18** — Mediterranean College: προχωρούν με 3 υποτροφίες αντί 4, ζητούν πλάνο διαγωνισμού ([[2026-12-18-mikra-paraskevi-apogevma]]). Meta «Rodop and Beyond» σε περίοδο χάριτος ([[2026-12-18-admin-eidopoiiseis]]).
 - **2026-12-17** — ΣΚΑΪ: 2 γεύματα ακόμη· πρόγραμμα γιορτών Rodopou· συμφωνητικό Variegata ([[2026-12-17-mikra-pempti]]).
 - **2026-12-16** — Call Mediterranean College κλείστηκε· ΣΚΑΪ: υπενθύμιση για γεύματα ([[2026-12-16-mikra-tetarti]]).
-- 2026-12-11 — ΣΚΑΪ/Cookout: έγινε η ραδιοφωνική κλήρωση για τραπέζι 2 ατόμων στο Rodopou· η νικήτρια καλεί μετά τις 14/12 — να ενημερωθεί το μαγαζί· ΣΚΑΪ ζητά και γεύματα για τις εκπομπές 24/12, 31/12, 1/1 ([[2026-12-14-mikra-savvatokyriako]]). Ιωάννα: αρχεία Aperitivo menu (Rodopou × Hops) στο τυπογραφείο ([[2026-12-14-mikra-savvatokyriako]]).
+- 2026-12-15 — No Creatives: προσφορά podcast 450 €/γύρισμα· ο Δήμος την προώθησε σε Γεωργιάδη και Ιωάννα ([[2026-12-15-no-creatives-prosfora-podcast]]). Mediterranean College: θετικοί, για το νέο έτος ([[2026-10-20-hospitality-jam-mediterranean-college-update-2026-12-16]]).
+- 2026-12-14 — Το Rodopou ενημερώθηκε για τη νικήτρια του ΣΚΑΪ ([[2026-12-14-mikra-deftera]]).
+- 2026-12-11 — Τιμολόγιο #1372, μοντάζ 4ου επεισοδίου· NEW CULT χωρίς link την ώρα του call ([[2026-12-14-mikra-savvatokyriako]]). · ΣΚΑΪ/Cookout: έγινε η ραδιοφωνική κλήρωση για τραπέζι 2 ατόμων στο Rodopou· η νικήτρια καλεί μετά τις 14/12 — να ενημερωθεί το μαγαζί· ΣΚΑΪ ζητά και γεύματα για τις εκπομπές 24/12, 31/12, 1/1 ([[2026-12-14-mikra-savvatokyriako]]). Ιωάννα: αρχεία Aperitivo menu (Rodopou × Hops) στο τυπογραφείο ([[2026-12-14-mikra-savvatokyriako]]).
 - **2026-12-04** — 14:00 Ask Office (λογιστές Γεωργιάδη) → Ιωάννα, Δήμος: ΤΠΥ για το συμφωνητικό GROW–Γεωργιάδη (ποσό/κατεύθυνση ασαφή) ([[2026-12-04-mikra-apogevma]]).
 - **2026-12-03** — Reel The Rooftop Edit (Ιωάννα → Ανδρέας Καρλατήρας, cc Γεωργιάδης) για συνεργατικό post με @humanitygreece· «ξεκινά αυτό το Σάββατο… κάθε Σάββατο του Δεκεμβρίου» ([[2026-12-03-mikra-threads]]).
 - **2026-12-02** — 11:08 συμφωνητικό χορηγίας Global Foods στον Γεωργιάδη («όπως είπαμε χθες»)· 12:29/14:28 ΣΚΑΪ/Cookout.gr (Νάντια Λιάργκοβα) ζητά γεύματα Rodopou & Beyond για giveaways ([[2026-12-02-georgiadis-symfonitiko-xorigias-globalfoods]], [[2026-12-02-rodopou-skai-cookout-giveaway]]).
@@ -93,19 +96,17 @@ updated: 2026-12-18
 - **2026-11-20** — Epilogi παρέδωσε 30 μενού (ιριδίζον) + 25 καρτελάκια με ονόματα ([[2026-11-19-circle-of-dining-menu-kartelakia-epilogi-update-2026-11-23]])· η Ιωάννα πρότεινε 1 general + ατομικές υπογραφές email ([[2026-11-19-circle-of-dining-ypografi-email-update-2026-11-23]]).
 - 2026-11-19 — 13:13–13:38 μενού + καρτελάκια dinner: Epilogi 95 € → 16:51 «προχωράμε», αρχεία 20/11 πρωί · 13:42 αίτημα διακόσμησης στη NEDA Decorations · 17:48 ο Γεωργιάδης ζητά email signature · Hospitality Jam: η Global Foods παίρνει συμφωνητικό 8+1 επεισοδίων για υπογραφή ([[2026-11-19-circle-of-dining-menu-kartelakia-epilogi]], [[2026-11-19-circle-of-dining-diakosmisi-dinner-rodopou]], [[2026-11-19-circle-of-dining-ypografi-email]], [[2026-11-10-globalfoods-podcast-georgiadis-protasi-update-2026-11-20]]).
 - 2026-11-18 — Contact report προσκλήσεων dinner· προτεραιότητα concierge/yachts/βίλες (Δήμος)· προσκλήσεις Δέσποινας σε Variety Cruises και Istion ([[2026-11-18-circle-of-dining-contact-report-proteraiotites]], [[2026-11-18-circle-of-dining-prosklisi-variety-cruises]], [[2026-11-18-circle-of-dining-prosklisi-istion]]).
-- 2026-11-16 — Asana «google ads»: η Ιωάννα υπενθυμίζει ξανά στον Δήμο (task εκπρόθεσμο από 9/11) ([[2026-11-16-asana-circle-of-dining-google-ads-reminder]]).
-- 2026-11-16 — Τιμολόγιο #1333 (μοντάζ 3ου επεισοδίου) προς finance.askoffice@ ([[2026-11-16-timologio-1333-montaz-3ou-epeisodiou]]). Hospitality Jam: επόμενα γυρίσματα 2026-11-25 (Άρης Σκλαβενίτης), 2026-12-01 (Μανώλης Μούτσος/Momentum), 2026-12-05 (Παναγιώτης Νίκας) ([[2026-11-10-globalfoods-podcast-georgiadis-protasi-update-2026-11-16]]).
+- 2026-11-16 — Asana «google ads»: η Ιωάννα υπενθυμίζει ξανά στον Δήμο (task εκπρόθεσμο από 9/11) ([[2026-11-16-asana-circle-of-dining-google-ads-reminder]]). · Τιμολόγιο #1333 (μοντάζ 3ου επεισοδίου) προς finance.askoffice@ ([[2026-11-16-timologio-1333-montaz-3ou-epeisodiou]]). Hospitality Jam: επόμενα γυρίσματα 2026-11-25 (Άρης Σκλαβενίτης), 2026-12-01 (Μανώλης Μούτσος/Momentum), 2026-12-05 (Παναγιώτης Νίκας) ([[2026-11-10-globalfoods-podcast-georgiadis-protasi-update-2026-11-16]]).
 - 2026-11-13 — 19:37 TEST πρόσκλησης XENIA dinner (22/11 19:30, Rodopou & Beyond) στον Δήμο ([[2026-11-13-circle-of-dining-dinner-test-prosklisi]]).
 - 2026-11-12 — Asana «xenia dinner»: η Ιωάννα ρωτά τον Δήμο αν στάλθηκαν οι προσκλήσεις· προτεινόμενο κείμενο με τον Γεωργιάδη ως έναν από τους τρεις chefs ([[2026-11-12-asana-xenia-dinner-proskliseis]]).
 - 2026-11-10 — Asana: task «website» ανατέθηκε στον Δήμο (λήξη 2026-11-20)· podcast3 (Chef Γεωργιάδης 💭): η Ιωάννα ζητά από τον Δήμο να δει first cut και cover (λήξη 18/11) ([[2026-11-10-asana-omada-mikra]]).
 - 2026-11-02 — Meta receipt **The Dining Society 40,00 €** (από 2026-11-01, χρέωση 22:05) — 💭 Υπόθεση: η πληρωμή του ad account λειτουργεί ξανά μετά τα declined 30–31/10. Τιμολόγια Νοεμβρίου (Circle of Dining + Γεωργιάδης) από το λογιστήριο ([[2026-11-03-admin-eidopoiiseis]]).
 - 2026-10-30/31 — Meta: απορρίφθηκε η πληρωμή του ad account «The Dining Society» — λογαριασμός disabled, ads σε παύση (💭 Υπόθεση: είναι ο λογαριασμός του Circle of Dining) ([[2026-11-02-admin-eidopoiiseis]]).
 - 2026-10-27 — Τιμολόγιο #1292 για το μοντάζ του δεύτερου επεισοδίου ([[2026-10-27-accounting-timologia-kartelles]]).
-- 2026-10-21 — Η Ιωάννα πέρασε τις αλλαγές στην αρχισυνταξία του γυρίσματος και ζητά check από τον Δήμο (Asana). Γύρισμα 2026-10-22 13:00 ([[2026-10-21-asana-mentions]], [[2026-10-22_2026-10-29]]).
-- 2026-10-19 — Ο λογιστής του Γεωργιάδη ζητά καρτέλες για «άμεση πληρωμή»· το λογιστήριο GROW στέλνει τιμολόγιο Οκτωβρίου (μισό ποσό, 2ο μισό του μήνα), καρτέλα ατομικής και 2 εκκρεμή τιμολόγια ([[2026-10-19-georgiadis-ypoloipo-timologia]]).
-- 2026-10-21 — Asana: δύο projects. «The circle of dining» (νέο, δημιουργήθηκε 2026-10-14): 11 ανοιχτά, 7 ολοκληρωμένα (circle presentation ✓ 10-06, cod posting plan ✓ 10-07, cod video 1 αλλαγές & cover ✓ 10-16, cod video 2 cover ✓ 10-20)· ανοιχτά carousels, cod video 2, xenia dinner (έως 2026-11-23). «Georgiadis chef» (από 2026-07-22): 10 ανοιχτά, 30 ολοκληρωμένα — podcast 1 (intro, cover, edit, promo, teasers, Apple/YouTube covers), podcasts Παύλος Κυριάκης & Κυρίτσης/Μπάκουλης, tesla video ✓ 10-13, αρνί video, myway interview ✓ 10-15, ads/tik tok ads/teaser ad (Δήμος ✓ 09-30), media kit ([[2026-10-21-asana-snapshot]]).
-- 2026-10-20 — Asana: η Ιωάννα ζητά από τον Δήμο σχόλια στην αρχισυνταξία του γυρίσματος 22/10 και απόφαση για βιντεογράφο· στο «cod video 2 αλλαγές» περιμένει συγκεκριμένο feedback μετά το «mallon ok» ([[2026-10-20-asana-circle-of-dining-mentions]]).
 - 2026-10-22 — «The Circle of Dining γύρισμα» 13:00 (προγραμματισμένο) ([[2026-07-20_2026-11-03]]).
+- 2026-10-21 — Η Ιωάννα πέρασε τις αλλαγές στην αρχισυνταξία του γυρίσματος και ζητά check από τον Δήμο (Asana). Γύρισμα 2026-10-22 13:00 ([[2026-10-21-asana-mentions]], [[2026-10-22_2026-10-29]]). · Asana: δύο projects. «The circle of dining» (νέο, δημιουργήθηκε 2026-10-14): 11 ανοιχτά, 7 ολοκληρωμένα (circle presentation ✓ 10-06, cod posting plan ✓ 10-07, cod video 1 αλλαγές & cover ✓ 10-16, cod video 2 cover ✓ 10-20)· ανοιχτά carousels, cod video 2, xenia dinner (έως 2026-11-23). «Georgiadis chef» (από 2026-07-22): 10 ανοιχτά, 30 ολοκληρωμένα — podcast 1 (intro, cover, edit, promo, teasers, Apple/YouTube covers), podcasts Παύλος Κυριάκης & Κυρίτσης/Μπάκουλης, tesla video ✓ 10-13, αρνί video, myway interview ✓ 10-15, ads/tik tok ads/teaser ad (Δήμος ✓ 09-30), media kit ([[2026-10-21-asana-snapshot]]).
+- 2026-10-20 — Asana: η Ιωάννα ζητά από τον Δήμο σχόλια στην αρχισυνταξία του γυρίσματος 22/10 και απόφαση για βιντεογράφο· στο «cod video 2 αλλαγές» περιμένει συγκεκριμένο feedback μετά το «mallon ok» ([[2026-10-20-asana-circle-of-dining-mentions]]).
+- 2026-10-19 — Ο λογιστής του Γεωργιάδη ζητά καρτέλες για «άμεση πληρωμή»· το λογιστήριο GROW στέλνει τιμολόγιο Οκτωβρίου (μισό ποσό, 2ο μισό του μήνα), καρτέλα ατομικής και 2 εκκρεμή τιμολόγια ([[2026-10-19-georgiadis-ypoloipo-timologia]]).
 - 2026-10-13 — «Georgiadis chef - podcast» 18:30 ([[2026-07-20_2026-11-03]]).
 - 2026-10-07 — Content calendar GR στην Ιωάννα ([[2026-10-07-circle-of-dining-content-calendar]]).
 - 2026-10 (01–02) — 02/10: «Chef για Tesla» 10:00 (💭 Υπόθεση: Γεωργιάδης + [[tesla-glyfada]]) ([[2026-07-20_2026-11-03]]) · 01/10: ο Δήμος προωθεί το υλικό του σεφ στην Ιωάννα ([[2026-10-01-circle-of-dining-redesign]]).
@@ -114,6 +115,8 @@ updated: 2026-12-18
 - 2026-07 — 30/07: Λίστα καλεσμένων (Λίστα_Καλεσμένων.docx) προς Ιωάννα· ο Δήμος την προωθεί στη Βασιλική ([[2026-07-30-lista-kalesmenon-georgiadis]]) · 24–27/07: Προσβάσεις social/site/Plesk/Cloudflare [διαπιστευτήρια παραλείφθηκαν]· αίτημα Meta Business ([[2026-07-27-georgiadis-prosvaseis-dg]]) · 20/07 14:00 & 22/07 10:00: «Γεωργιάδης σεφ εδώ» ([[2026-07-20_2026-11-03]]).
 
 ## Οικονομικά
+- #1372 (2026-12-11): μοντάζ 4ου επεισοδίου — ποσό δεν αναγράφεται ([[2026-12-14-mikra-savvatokyriako]]).
+- Κόστος vendor (προσφορά): No Creatives, γύρισμα podcast 450 € (ΦΠΑ δεν αναφέρεται) ([[2026-12-15-no-creatives-prosfora-podcast]]).
 - 2026-11-19: έντυπα dinner (30 μενού 15×25 + 25 καρτελάκια) — Epilogi **95 € όλα μαζί** (ΦΠΑ δεν αναφέρεται), τιμολόγηση απευθείας στον Γεωργιάδη· αν η GROW χρεώνει κάτι: ασαφές ([[2026-11-19-circle-of-dining-menu-kartelakia-epilogi]]).
 - #1292 (2026-10-27): μοντάζ δεύτερου επεισοδίου — ποσό μόνο στο PDF ([[2026-10-27-accounting-timologia-kartelles]]).
 - The Circle of Dining — full πακέτο: 450€ (αποδοχή 2026-08-11) ([[2026-08-11-offer-circle-of-dining-georgiadis]]). Αν περιλαμβάνει ΦΠΑ / τι ακριβώς καλύπτει: ασαφές (μόνο στο PDF).

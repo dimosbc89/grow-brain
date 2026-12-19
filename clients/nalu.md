@@ -3,7 +3,7 @@ type: client
 title: "Nalu"
 aliases: [NALU]
 status: ενεργός
-updated: 2026-12-18
+updated: 2026-12-19
 ---
 # Nalu
 > Πελάτης της GROW με επαφή την Ιωάννα Λαμπριανίδου (ίδια επαφή με το [[serres-racing-circuit]])· ζητά newsletter προς concierge και hospitality. Τι ακριβώς είναι η επιχείρηση: ασαφές.
@@ -13,13 +13,13 @@ updated: 2026-12-18
 - **Ομάδα GROW:** Δήμος.
 
 ## Τρέχουσα κατάσταση
-**Στις 2026-12-18:** η πλευρά Feedel έστειλε **νέα εταιρικά και τραπεζικά στοιχεία** (17/12). Επιβεβαίωση με τηλέφωνο πριν από κάθε αλλαγή ([[2026-12-17-mikra-pempti]]).
-
-Στις 2026-12-14: ζητά reusable HTML newsletter (αγγλικά) για το segment «NALU – Concierge & Hospitality Network», με UTM και μέτρηση clicks/unsubscribes ([[2026-12-14-nalu-campaign-newsletter]]).
+**Στις 2026-12-18:**
+- **Newsletter concierge:** ζητήθηκε 14/12 reusable HTML στα αγγλικά για το segment «NALU – Concierge & Hospitality Network», με UTM και μέτρηση clicks/unsubscribes· απάντηση δεν φαίνεται ([[2026-12-14-nalu-campaign-newsletter]]).
+- **Feedel:** ήρθαν 17/12 νέα εταιρικά και τραπεζικά στοιχεία. Επιβεβαίωση με τηλέφωνο σε γνωστό αριθμό πριν από κάθε αλλαγή ([[2026-12-17-mikra-pempti]]).
 
 ## Ανοιχτά & επόμενα βήματα
 - [ ] Αλλαγή στοιχείων Feedel μετά από τηλεφωνική επιβεβαίωση, ενημέρωση Μ. Ελευθερίου — Σοφία — από 2026-12-17 ([[2026-12-17-mikra-pempti]])
-- [ ] Απάντηση: γίνεται η μορφή newsletter; + ιδέα για το «feedel»/event Πέμπτης — Δήμος — από 2026-12-14 ([[2026-12-14-nalu-campaign-newsletter]])
+- [ ] Απάντηση: γίνεται η μορφή newsletter; + ιδέα για το «feedel»/event Πέμπτης (💭 2026-12-17, πέρασε) — Δήμος — από 2026-12-14 ([[2026-12-14-nalu-campaign-newsletter]])
 
 ## Αποφάσεις
 - —

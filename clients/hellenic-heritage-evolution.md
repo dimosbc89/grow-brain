@@ -5,7 +5,7 @@ aliases: [HHE, ΗΗΕ, Hellenic Heritage Evolution, Heritage Escape, Τσικλ�
 status: ενεργός
 health: 🟢
 health_updated: 2026-12-01
-updated: 2026-12-17
+updated: 2026-12-19
 ---
 # Hellenic Heritage Evolution (HHE): Heritage Escape / Τσικλητήρεια
 > Πελάτης της ομάδας της Δέσποινας με events. Το Heritage Escape ήταν τριήμερο στο Costa Navarino, 18–20/9/2026, και τα Τσικλητήρεια είναι αγώνας με εγγραφές. Η GROW κάνει Meta Ads, αναζήτηση sponsors και συναντήσεις follow-up κάθε 1–2 εβδομάδες. Βασική επαφή είναι ο Δημήτρης Καραμπάτσος.
@@ -24,26 +24,24 @@ updated: 2026-12-17
   ([[2026-07-20_2026-11-03]])
 - **Ομάδα GROW:** [[despina-velissariou]] (lead), [[ioanna-chalkiadaki]], ο Δήμος ([[2026-07-20_2026-11-03]]).
 - **Σχετικά:** [[karampatsos-law]], με ασαφή σχέση. Βλ. Σημειώσεις.
+- **Access Fashion:** [[giannis-lekkas]], in-kind χορηγία Heritage Escape 2027 ([[2026-11-13-heritage-escape-2027-access-fashion-update-2026-11-20]]).
 
 ## Τρέχουσα κατάσταση
-**Στις 2026-12-17:** METLEN: έγινε το call, στάλθηκε follow-up. **Alpha Bank: αρνητικό.** Pitch Mastercard (16/12 15:30): αποτέλεσμα ασαφές ([[2026-12-16-mikra-tetarti]]).
-
-- Στις 2026-12-09: το outreach χορηγών **Heritage Escape 2027 (Costa Navarino 16–18/4/2027)** συνεχίζει. Νέα pitches: 2026-12-04 σε Mastercard, Alpha Bank CSR και ΕΤΕ CSR, 2026-12-08 στη Mastercard (Σταματία Τζώρτζη), 2026-12-09 σε Vando και στη Θωμαΐς Μουσίδου, που είναι θετική («θα επανέλθω») ([[2026-12-07-mikra-savvatokyriako]], [[2026-12-08-mikra-triti]], [[2026-12-09-mikra-tetarti]]).
-- Κλεισμένα ραντεβού: **METLEN** online 2026-12-15 13:00 («Metlen x Grow Agency») και **Pitch Mastercard** 2026-12-16 10:00 (Δέσποινα) ([[2026-12-11_2026-12-18]], [[2026-12-09_2026-12-16]]).
-- Ζεστά leads χωρίς νέα αυτή την εβδομάδα: Kafea Terra, L'Oréal (tennis), Arma Beauty, Avance (το συμφωνητικό δεν έχει επιστραφεί υπογεγραμμένο). Αρνήσεις ως τώρα: Optima, Vodafone, LactaFilms, Coffee Island ([[2026-12-01-heritage-escape-kafea-terra-update-2026-12-03]], [[2026-11-30-heritage-escape-loreal-matellas-update-2026-12-02]], [[2026-12-02-heritage-escape-coffee-island-arnisi]]).
-- «ΗΗΕ follow up» 2026-12-08. Ο πελάτης ζήτησε τις λίστες πριν από τη συνάντηση και η Δέσποινα υποσχέθηκε να τις στείλει «μέσα στην ημέρα ή αύριο». Αποστολή δεν φαίνεται ως 2026-12-11 ([[2026-12-08-mikra-triti]], [[2026-12-07_2026-12-14]]).
-- Τσικλητήρεια: το αποδεικτικό πληρωμής του τιμολογίου Print Kong εκκρεμεί από 2026-11-11. Ξαναζητήθηκε 2026-12-09 ([[2026-12-09-mikra-tetarti]]).
+**Στις 2026-12-18:**
+- **Χορηγοί Heritage Escape 2027 (16–18/4/2027):** METLEN — έγινε το call (15/12) και στάλθηκε follow-up 16/12, περιμένουμε απάντηση. Pitch Mastercard 16/12 15:30: αποτέλεσμα ασαφές. Νέα «όχι»: Alpha Bank, Celestino (ναι για την επόμενη) ([[2026-12-16-mikra-tetarti]], [[2026-12-15-mikra-triti]]).
+- **Ζεστά χωρίς νέα:** Θωμαΐς Μουσίδου, Vando, ΕΤΕ, Kafea Terra, L'Oréal (tennis), Arma Beauty, Avance (συμφωνητικό ανυπόγραφο) ([[2026-12-09-mikra-tetarti]], [[2026-12-01-heritage-escape-kafea-terra-update-2026-12-03]]).
+- **Ομιλητές:** κοινό Google Sheet από 14/12, η GROW προσθέτει ονόματα ([[2026-12-14-mikra-deftera]]).
+- **Επόμενο:** «HE follow up» 2026-12-22 13:00 (Meet) ([[2026-12-18_2026-12-25]]).
+- **Τσικλητήρεια:** το αποδεικτικό πληρωμής Print Kong εκκρεμεί από 2026-11-11 ([[2026-12-09-mikra-tetarti]]).
 
 ## Ανοιχτά & επόμενα βήματα
-- [ ] Αποτέλεσμα pitch Mastercard — Δέσποινα — από 2026-12-16 ([[2026-12-16-mikra-tetarti]])
+- [ ] Απάντηση METLEN (Μπούνταλη) στο follow-up — Δέσποινα — από 2026-12-16 ([[2026-12-16-mikra-tetarti]])
 - [ ] Απάντηση ΕΤΕ CSR (outreach 2026-12-04) — Βασιλική ([[2026-12-16-mikra-tetarti]])
-- [ ] Αποτέλεσμα συνάντησης METLEN (15/12 14:30) και pitch Mastercard (16/12 15:30) — [[despina-velissariou]] ([[2026-12-15-mikra-triti]], [[2026-12-16_2026-12-23]])
+- [ ] Ονόματα/κατηγορίες ομιλητών στο Google Sheet — GROW — από 2026-12-14 ([[2026-12-14-mikra-deftera]])
 **Heritage Escape 2027 — ανοιχτά**
 - [ ] Λίστες προς ΗΗΕ (υπόσχεση 2026-12-08 «μέσα στην ημέρα ή αύριο») — Δέσποινα — δεν φαίνεται ως 2026-12-11 ([[2026-12-08-mikra-triti]])
-- [ ] Online meeting METLEN (Boudali) 2026-12-15 13:00 — Μαρίνα — η πρόσκληση είναι πλέον στο ημερολόγιο ([[2026-11-20-heritage-escape-outreach-energy-corporates-update-2026-12-01]], [[2026-12-08_2026-12-15]])
-- [ ] Pitch Mastercard 2026-12-16 10:00 — Δέσποινα· στο Asana «Mastercard UK Heritage» με λήξη 2026-12-11 ([[2026-12-08-mikra-triti]], [[2026-12-09_2026-12-16]], [[asana-board]])
+- [ ] Αποτέλεσμα pitch Mastercard (2026-12-16 15:30, αρχικά 10:00) — [[despina-velissariou]] — ασαφές· η παρουσίαση έκλεισε στο Asana 16/12 17:38 ([[2026-12-16-mikra-tetarti]], [[2026-12-16_2026-12-23]], [[2026-12-08-mikra-triti]], [[2026-12-09_2026-12-16]], [[asana-board]])
 - [ ] Follow up στη Θωμαΐς Μουσίδου («θα με ενδιέφερε η συμμετοχή») και απάντηση Vando (Γκολώνη/Καπράλου) — Δέσποινα ([[2026-12-09-mikra-tetarti]])
-- [x] ✓ 2026-12-16 (Alpha Bank αρνητικό, [[2026-12-16-mikra-tetarti]]· η ΕΤΕ μένει ξεχωριστά) Απαντήσεις Alpha Bank CSR και ΕΤΕ CSR (outreach 2026-12-04) — Βασιλική ([[2026-12-07-mikra-savvatokyriako]])
 - [ ] Απάντηση Kafea Terra για πακέτο χορηγίας — Φιλιώ Χατζηδάκη ([[2026-12-01-heritage-escape-kafea-terra-update-2026-12-03]])
 - [ ] Απάντηση Arma Beauty (κ. Στεφανής) — follow up μετά 7/12 — Δέσποινα ([[2026-12-02-heritage-escape-arma-beauty]])
 - [ ] Πρόταση tennis για L'Oréal (La Roche-Posay/CeraVe) — ποιος: ασαφές (Δέσποινα;) ([[2026-11-30-heritage-escape-loreal-matellas-update-2026-12-02]])
@@ -52,7 +50,7 @@ updated: 2026-12-17
 - [ ] Νέα συμφωνητικά confirmed partners (νέες ημερομηνίες) · πακέτα στο booking site — Δέσποινα ([[2026-11-23-heritage-escape-follow-up-call]])
 - [ ] Επαφή από marketing Coffee Lab — Coffee Lab — από 2026-11-25 ([[2026-11-25-heritage-escape-coffee-lab]])
 - [ ] Απαντήσεις στα 16 cold emails ενέργειας/ναυτιλίας — από 2026-11-20 (μόνο η METLEN απάντησε) ([[2026-11-20-heritage-escape-outreach-energy-corporates]])
-- [ ] Αποστολή mail χορηγών golf — Δέσποινα / ομάδα — σε εξέλιξη· Asana «Heritage mail to send» ⚠️ εκπρόθεσμο από 2026-11-25 ([[2026-11-19-heritage-escape-costa-navarino-golf-mail]], [[2026-11-26]])
+- [ ] Αποστολή mail χορηγών golf — Δέσποινα / ομάδα — σε εξέλιξη· Asana «Heritage mail to send» (λήξη 2026-11-25) δεν φαίνεται πια στα εκπρόθεσμα στις 2026-12-19, αν έκλεισε ή άλλαξε ημερομηνία: ασαφές ([[2026-11-19-heritage-escape-costa-navarino-golf-mail]], [[2026-11-26]])
 - [ ] Τελική επιβεβαίωση σχεδίων/τεμαχίων τσαντών-μαντηλιών (ή updated σχέδιο) — Access Fashion (Giannis Lekkas) — «το επόμενο διάστημα» ([[2026-11-13-heritage-escape-2027-access-fashion-update-2026-11-20]])
 - [ ] Asana: «Follow Up phones Heritage» — Δέσποινα — ⚠️ εκπρόθεσμο από 2026-12-02 · «New contacts Heritage» — Δήμος — ⚠️ εκπρόθεσμο από 2026-11-27 · «Mail Karampatsos generic» — Δήμος — ⚠️ εκπρόθεσμο από 2026-11-10 ([[asana-board]])
 
@@ -71,6 +69,8 @@ updated: 2026-12-17
 - [ ] Asana (snapshot 2026-10-21, παλιό): «Landing HE 2027» — Δήμος — έως 2026-10-26 · «Αλλαγές στα πακέτα & τη δομή» — [[despina-velissariou]] — ⚠️ από 2026-10-14 · «Παρουσίαση Heritage Escape 2027» — [[vassia-kataki]] — ⚠️ από 2026-10-15 (💭 Υπόθεση: καλύφθηκε από τις παρουσιάσεις GR/EN της 2026-11-23, [[2026-11-23-heritage-escape-presentations-thesmikon]]) · «Next Steps ΗΗΕ» (+ FU) — Δέσποινα — ⚠️ από 2026-10-14 · «🟢Site Video» Heritage Escape — [[fotini]] — ⚠️ από 2026-06-22 · Τσικλητήρεια «carousel on off» — [[ioanna-chalkiadaki]] — ⚠️ από 2026-10-19 · «Κάθετο video Tsiklitiria» — Φωτεινή — χωρίς due · subtask «Αφίσα Τσικλητήρεια» (Ιωάννα, due 2026-08-25) ανοιχτό ενώ το parent είναι ✓ 2026-09-10 (💭 πιθανώς ξεχασμένο) ([[2026-10-21-asana-snapshot]])
 
 **Κλεισμένα**
+- [x] ✓ 2026-12-15 14:30 (αρχικά 13:00) Online meeting METLEN (Μπούνταλη) — follow-up 16/12 ([[2026-12-15-mikra-triti]], [[2026-12-16-mikra-tetarti]], [[2026-11-20-heritage-escape-outreach-energy-corporates-update-2026-12-01]], [[2026-12-08_2026-12-15]])
+- [x] ✓ 2026-12-16 (Alpha Bank αρνητικό, [[2026-12-16-mikra-tetarti]]· η ΕΤΕ μένει ξεχωριστά) Απαντήσεις Alpha Bank CSR και ΕΤΕ CSR (outreach 2026-12-04) — Βασιλική ([[2026-12-07-mikra-savvatokyriako]])
 - [x] ✓ 2026-12-04 11:50–12:02 Outreach Costa Navarino σε Mastercard (νέο contact), csr@alpha.gr και csr@nbg.gr — Βασιλική, μετά το «Στείλε» της Μαρίνας ([[2026-12-07-mikra-savvatokyriako]])
 - [x] ✓ 2026-12-02 11:42 Follow-up μετά το meeting Kafea Terra (metrics WGD 2025 + λίστα brands) — Δέσποινα ([[2026-12-01-heritage-escape-kafea-terra-update-2026-12-03]], [[2026-12-01-heritage-escape-kafea-terra]])
 - [x] ✓ 2026-12-01 16:08 Απάντηση L'Oréal για moment Τένις 2027 (WGD 2025 Insights + ιδέα γηπέδων tennis / cruises) — Δέσποινα. Η L'Oréal απάντησε 18:36: όχι γκολφ, ναι σε συζήτηση για tennis ([[2026-11-30-heritage-escape-loreal-matellas]], [[2026-11-30-heritage-escape-loreal-matellas-update-2026-12-02]])
@@ -89,6 +89,7 @@ updated: 2026-12-17
 - **2026-12-16** — METLEN follow-up· Alpha Bank CSR αρνητικό ([[2026-12-16-mikra-tetarti]]).
 - **2026-12-15** — METLEN μεταφέρθηκε στις 14:30· Celestino: όχι φέτος, ναι για την επόμενη· νέο «HE follow up» 2026-12-22 13:00 ([[2026-12-15-mikra-triti]], [[2026-12-16_2026-12-23]]).
 - **2026-12-14** — Δέσποινα: λίστα ομιλητών σε κοινό Google Sheet, η GROW θα προσθέσει ονόματα/κατηγορίες ([[2026-12-14-mikra-deftera]]).
+- 2026-12-11 — Κατάσταση: ραντεβού METLEN 15/12 13:00 και Pitch Mastercard 16/12 10:00 στο ημερολόγιο (μετά άλλαξαν ώρα). Αρνήσεις ως τότε: Optima, Vodafone, LactaFilms, Coffee Island. Οι λίστες προς ΗΗΕ δεν φαίνονται σταλμένες ([[2026-12-11_2026-12-18]], [[2026-12-09_2026-12-16]], [[2026-12-08-mikra-triti]]).
 - 2026-12-09 — Δέσποινα: Heritage Escape σε Vando (Γκολώνη/Καπράλου) και Θωμαΐς Μουσίδου (θετική, «θα επανέλθω»)· ξαναζητά αποδεικτικό πληρωμής Print Kong Τσικλητήρεια (από 11/11) ([[2026-12-09-mikra-tetarti]]).
 - 2026-12-08 — ΗΗΕ ζήτησε αλλαγή ώρας 11:00 + λίστες· Δέσποινα πρότεινε 11:30, λίστες «μέσα στην ημέρα ή αύριο» ([[2026-12-08-mikra-triti]]). Στο ημερολόγιο «ΗΗΕ follow up» 12:00–13:00 (Δέσποινα, Ιωάννα, HHE, Καραμπάτσου, Κοντογόνη) ([[2026-12-07_2026-12-14]]). 11:56 Δέσποινα → Σταματία Τζώρτζη (Mastercard): πληροφορίες χορηγίας Heritage Escape 2027· νέο event «Pitch Mastercard (Despina)» 2026-12-16 10:00 ([[2026-12-08-mikra-triti]], [[2026-12-09_2026-12-16]]).
 - 2026-12-04 — Βασιλική: outreach Costa Navarino σε Mastercard (νέο contact), Alpha Bank CSR, ΕΤΕ CSR (Μαρίνα «Στείλε») ([[2026-12-07-mikra-savvatokyriako]]).
@@ -161,3 +162,5 @@ updated: 2026-12-17
 - **Ποιος εγκρίνει την αποστολή outreach (ρητά, 2026-12-04):** η Βασιλική ρωτά αν το κείμενο είναι σωστό, ο Δήμος ρωτά «πού θέλει να σταλεί αυτό;» και η Μαρίνα δίνει το «Στείλε Βασιλική, εννοείται». Οι νέες επαφές CSR βρέθηκαν με «τον codex» ([[2026-12-07-mikra-savvatokyriako]]).
 - **Ο ΗΗΕ αργεί με τα αποδεικτικά πληρωμής.** Για το Print Kong η GROW ζήτησε αποδεικτικό 2026-11-11 και ξανά 2026-12-09, χωρίς απάντηση (28 ημέρες). Πριν από τις συναντήσεις ο πελάτης ζητά υλικό, π.χ. τις λίστες στις 2026-12-08, και αλλάζει την ώρα την ίδια μέρα ([[2026-11-11-hhe-timologia-tsiklitiria-printkong]], [[2026-12-09-mikra-tetarti]], [[2026-12-08-mikra-triti]]).
 - ⚠️ Αντίφαση (ώρα follow up 2026-12-08): το email του ΗΗΕ ζητά μεταφορά «του 11:00» και η Δέσποινα προτείνει 11:30, ενώ το ημερολόγιο έχει «ΗΗΕ follow up» 12:00–13:00. Ασαφές αν πρόκειται για την ίδια συνάντηση και τι ώρα έγινε ([[2026-12-08-mikra-triti]], [[2026-12-07_2026-12-14]]).
+- **Χορηγοί: τα «όχι» είναι 6 (Optima, Vodafone, LactaFilms, Coffee Island, Alpha Bank, Celestino).** Μετά από κάθε άρνηση η Δέσποινα στέλνει ευχαριστήριο και εταιρική παρουσίαση. Η Celestino είναι θετική για την επόμενη χρονιά ([[2026-12-15-mikra-triti]], [[2026-12-16-mikra-tetarti]]).
+- Για την Tesla (βλ. αντίφαση Tesla/Avance): στο follow-up προς METLEN (16/12) η Δέσποινα γράφει ως επίσημα brands μ artisan water, Tesla, Avance, Access Fashion, Blu Energy Drink, MAD. Υπογεγραμμένα συμφωνητικά δεν φαίνονται ([[2026-12-16-mikra-tetarti]]).

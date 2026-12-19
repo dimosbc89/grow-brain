@@ -5,7 +5,7 @@ aliases: [Academicals, Fox Academy, FoxAcademy, academicals.gr, ΠΑΠΑΠΕΤΡ
 status: ενεργός
 health: 🟢
 health_updated: 2026-12-01
-updated: 2026-12-16
+updated: 2026-12-19
 ---
 # Academicals / Fox Academy
 > Δύο brands, Academicals και Fox Academy, με κοινή πλευρά πελάτη (Όμηρος, Αλεξ). Η GROW τρέχει Google Ads και για τα δύο και φιλοξενεί τα websites και τα email τους, που έχουν ξεπεράσει κατά πολύ το πακέτο.
@@ -28,26 +28,22 @@ updated: 2026-12-16
   ([[2026-07-21-academicals-report-feb-2026]], [[2026-07-21-academicals-report-jan-2026]], [[2026-09-01-academicals-foxacademy-email-storage]])
 - **Hosting:** academicals.gr στη [[fastpath]] ([[2026-09-28-fastpath-ticket-ssh-academicals]]).
 
-## Τρέχουσα κατάσταση (στις 2026-11-12)
-- **Οικονομικά:** 2026-11-11 το λογιστήριο έστειλε στον Όμηρο (cc Αλεξ) καρτέλα πελάτη με **υπόλοιπο 1.116,00 €** — νομική οντότητα «ΠΑΠΑΠΕΤΡΟΥ ΟΜΗΡΟΣ ΚΑΙ ΣΙΑ Ο.Ε. / ΠΑΠΑΠΕΤΡΟΥ EDUCATIONAL SOLUTIONS Ο.Ε.» ([[2026-11-11-academicals-kartela]]).
-
-*Από 2026-10-20:*
-- **Email storage:**
-  - Από 2026-09-01 περιμένουμε την επιλογή του πελάτη για το storage. Τα email φτάνουν περίπου 166 GB, ενώ το πακέτο είναι 25 GB/site, δηλαδή 50 GB για τα 2 domains.
-  - Η GROW προτείνει Microsoft Exchange Online Plan 2 ή αρχειοθέτηση. Δεν προτείνει επέκταση στους δικούς της servers ([[2026-09-01-academicals-foxacademy-email-storage]]).
-  - Στις 2026-09-28 ο Δήμος άνοιξε ticket στη Fastpath, γιατί δεν μπορούσε να συνδεθεί με SSH στα mailboxes για backup και διαγραφή παλιών email. Απάντηση δεν φαίνεται ([[2026-09-28-fastpath-ticket-ssh-academicals]]).
-- **Google Ads:**
-  - Οι λογαριασμοί academicals και Fox academy είναι στη λίστα που έστειλε ο Δήμος στον Nikos στις 2026-09-25 ([[2026-10-05-google-ads-freelancer-moulinos]]).
-  - Στις 2026-09-01 ο Nikos έκλεισε μια καμπάνια και έφτιαξε νέα. Δεν είναι σαφές σε ποιον λογαριασμό· πιθανότατα Academicals. Θα έβλεπε την απόδοση από 2026-09-02 ([[2026-09-01-global-ads-payment-issue]]).
-- Στις 2026-07-21 ο Δήμος προώθησε στον πελάτη μαζεμένα τα reports από Αύγουστο 2025 έως Μάιο 2026. Reports για Ιούνιο 2026 και μετά δεν υπάρχουν στις πηγές ([[2026-07-21-academicals-report-jan-2026]], [[2026-07-21-fox-academy-report-aug-2025]]).
+## Τρέχουσα κατάσταση
+**Στις 2026-12-18:**
+- **Οφειλή 1.488 €** (από 1.116 € στις 11/11). Η Μαρίνα ρώτησε τον Όμηρο στις 15/12 για κατάθεση πριν το τέλος του έτους, απάντηση δεν φαίνεται ([[2026-12-15-mikra-triti]], [[2026-11-11-academicals-kartela]]).
+- **Meta:** ο λογαριασμός Academicals φαίνεται ανεξόφλητος (UNSETTLED) από 16/12 τουλάχιστον ([[2026-12-18-admin-eidopoiiseis]], [[2026-12-16-admin-eidopoiiseis]]).
+- **Email storage:** από 2026-09-01 περιμένουμε επιλογή πελάτη (~166 GB σε πακέτο 50 GB) ([[2026-09-01-academicals-foxacademy-email-storage]]).
+- **Google Ads:** reports Νοεμβρίου ήρθαν από τον [[nikos-moulinos]] 9/12· αποστολή στον πελάτη δεν φαίνεται ([[2026-12-10-admin-eidopoiiseis]]).
+- **foxacademy.gr:** επαναλαμβανόμενα ευρήματα Wordfence ως 17/12 ([[2026-12-18-admin-eidopoiiseis]]).
 
 ## Ανοιχτά & επόμενα βήματα
-- [ ] Εξόφληση υπολοίπου **1.488 €** ([[2026-12-15-mikra-triti]]· ήταν 1.116,00 €) — πελάτης (Όμηρος) — από 2026-11-11 ([[2026-11-11-academicals-kartela]])
+- [ ] Εξόφληση υπολοίπου **1.488 €** (ήταν 1.116,00 €) — πελάτης (Όμηρος) — από 2026-11-11, υπενθύμιση 2026-12-15 ([[2026-12-15-mikra-triti]], [[2026-11-11-academicals-kartela]])
+- [ ] Ανεξόφλητος λογαριασμός Meta Academicals: ποια κάρτα, ποιος πληρώνει — Δήμος/πελάτης — από 2026-12-16 ([[2026-12-16-admin-eidopoiiseis]])
 - [ ] Επιλογή λύσης για τα email (διαγραφή, τοπική αρχειοθέτηση, Exchange Online Plan 2 ή Google Workspace) — πελάτης — από 2026-09-01 ([[2026-09-01-academicals-foxacademy-email-storage]])
 - [ ] Υλοποίηση της λύσης που θα επιλεγεί, πιθανόν και τοπική αρχειοθέτηση από τη GROW — Δήμος — μετά την επιλογή του πελάτη ([[2026-09-01-academicals-foxacademy-email-storage]])
 - [ ] Πρόσβαση SSH στα mailboxes του academicals.gr — [[fastpath]] — ticket από 2026-09-28 ([[2026-09-28-fastpath-ticket-ssh-academicals]])
 - [ ] Παρακολούθηση της νέας καμπάνιας — [[nikos-moulinos]] — από 2026-09-02 ([[2026-09-01-global-ads-payment-issue]])
-- [ ] Reports Ιουνίου 2026 και μετά — GROW — ασαφές αν στάλθηκαν
+- [ ] Reports Ιουνίου 2026 και μετά — GROW — ασαφές αν στάλθηκαν· του Νοεμβρίου είναι στον Δήμο από 2026-12-09 ([[2026-12-10-admin-eidopoiiseis]])
 - [ ] foxacademy.gr: update plugin «Really Simple Security» 9.6.0 → 9.8.4 (ευπάθεια High 8.8/10) + 18 παλιά Wordfence issues — Δήμος — από 2026-10-27 ([[2026-10-26-admin-eidopoiiseis]]). 💭 Υπόθεση: μάλλον έκλεισε, αφού στο alert της 2026-10-28 τα υπάρχοντα issues έμειναν 18. Θέλει επιβεβαίωση στο Wordfence Scan ([[2026-10-28-admin-eidopoiiseis]])
 - [ ] foxacademy.gr: update «The Plus Addons for Elementor» 6.4.16 → 6.6.0 (security, 6.4/10 Medium) — Δήμος — από 2026-10-28 ([[2026-10-28-admin-eidopoiiseis]])
 
@@ -56,12 +52,13 @@ updated: 2026-12-16
 
 ## Χρονολόγιο
 - **2026-12-15** — Μαρίνα → Όμηρος: υπόλοιπο **1.488 €**, ερώτηση για κατάθεση πριν το τέλος του έτους ([[2026-12-15-mikra-triti]]).
-- 2026-11-11 — Λογιστήριο GROW: καρτέλα πελάτη, υπόλοιπο 1.116,00 € ([[2026-11-11-academicals-kartela]]).
+- 2026-12-09 — Google Ads reports Νοεμβρίου από τον Μουλίνο, μαζί Fox και Academicals ([[2026-12-10-admin-eidopoiiseis]]).
+- 2026-11-11 — Λογιστήριο GROW → Όμηρος (cc Αλεξ): καρτέλα πελάτη «ΠΑΠΑΠΕΤΡΟΥ ΟΜΗΡΟΣ ΚΑΙ ΣΙΑ Ο.Ε. / ΠΑΠΑΠΕΤΡΟΥ EDUCATIONAL SOLUTIONS Ο.Ε.», υπόλοιπο 1.116,00 € ([[2026-11-11-academicals-kartela]]).
 - 2026-10-28 — Wordfence foxacademy.gr: critical, «The Plus Addons for Elementor» θέλει update (6.4/10)· 18 υπάρχοντα issues ([[2026-10-28-admin-eidopoiiseis]]).
 - 2026-10-27 — Wordfence foxacademy.gr: critical problem, «Really Simple Security» χρειάζεται update (security fixes, 8.8/10)· 18 υπάρχοντα issues βρέθηκαν ξανά ([[2026-10-26-admin-eidopoiiseis]]).
-- 2026-09-28 — Ticket 004632 στη Fastpath για SSH στα mailboxes του academicals.gr ([[2026-09-28-fastpath-ticket-ssh-academicals]]).
+- 2026-09-28 — Ticket 004632 στη Fastpath για SSH στα mailboxes του academicals.gr: δεν δούλευε η σύνδεση για backup και διαγραφή παλιών email ([[2026-09-28-fastpath-ticket-ssh-academicals]]).
 - 2026-09-25 — Ο Δήμος στέλνει στον Nikos τη λίστα λογαριασμών Google Ads, όπου είναι και τα academicals και Fox academy ([[2026-10-05-google-ads-freelancer-moulinos]]).
-- 2026-09-01 — Email του Δήμου στους Όμηρο και Αλεξ για τη χρήση χώρου, με 4 επιλογές ([[2026-09-01-academicals-foxacademy-email-storage]]). Την ίδια μέρα, νέα καμπάνια από τον Nikos ([[2026-09-01-global-ads-payment-issue]]).
+- 2026-09-01 — Email του Δήμου στους Όμηρο και Αλεξ για τη χρήση χώρου, με 4 επιλογές· η GROW προτείνει Exchange Online Plan 2 ή αρχειοθέτηση, όχι επέκταση στους servers της (όριο 25 GB/site) ([[2026-09-01-academicals-foxacademy-email-storage]]). Την ίδια μέρα ο Nikos έκλεισε μια καμπάνια και έφτιαξε νέα (λογαριασμός ασαφής, πιθανότατα Academicals) ([[2026-09-01-global-ads-payment-issue]]).
 - 2026-08-06 16:30 — Call με τον Όμηρο από το Fox academy ([[2026-07-20_2026-11-03]]).
 - 2026-07-21 — Ο Δήμος προωθεί στον πελάτη όλα τα reports Academicals (Ιαν–Μάι 2026) και Fox Academy (Αύγ 2025, Δεκ 2025, Μαρ–Μάι 2026) ([[2026-07-21-academicals-report-may-2026]], [[2026-07-21-fox-academy-report-may-2026]]).
 - 2026-06-04 — Reports Μαΐου 2026 ([[2026-07-21-academicals-report-may-2026]], [[2026-07-21-fox-academy-report-may-2026]]).
@@ -101,7 +98,7 @@ updated: 2026-12-16
 
 Η αμοιβή management της GROW είναι ασαφής: δεν υπάρχει στις πηγές.
 
-- Υπόλοιπο καρτέλας 2026-11-11: **1.116,00 €** ([[2026-11-11-academicals-kartela]]).
+- Υπόλοιπο καρτέλας 2026-12-15: **1.488 €** ([[2026-12-15-mikra-triti]]) · 2026-11-11: **1.116,00 €** ([[2026-11-11-academicals-kartela]]).
 
 ## Σημειώσεις
 - 💭 Υπόθεση: στο Academicals, Απρίλιο και Μάιο 2026, τα κλικ σχεδόν τετραπλασιάζονται, το CPC πέφτει στα 0,04–0,05 € και το CR στο 1,65–2,38%. Αυτό μοιάζει με αλλαγή στο μείγμα καμπανιών ή στον ορισμό των conversions. Καλό είναι να το δει ο Nikos πριν μπει σε σύγκριση με τους προηγούμενους μήνες.

@@ -5,7 +5,7 @@ aliases: [Panagiotis Nikas, Νίκας, P. Nikas, Coffee Expert, CoffeeXpert, Κ
 status: ενεργός
 health: 🔴
 health_updated: 2026-12-14
-updated: 2026-12-18
+updated: 2026-12-19
 ---
 # Panagiotis Nikas / CoffeeXpert / Barista Academy
 > Ο [[panagiotis-nikas]] και οι επιχειρήσεις του (CoffeeXpert, Barista Academy, προσωπικό brand): η GROW τρέχει Meta Ads, κρατά τα sites/domains και λειτουργεί στην πράξη ως το IT/security help desk του — πολλά «copyright» phishing.
@@ -19,39 +19,27 @@ updated: 2026-12-18
 - **Σχετικά:** lead [[avek]] (συνάντηση «P. Nikas X AVEK» 2026-10-19)· 2box (kimon@2box.gr, «P. Nikas X 2box» 2026-08-05) ([[2026-07-20_2026-11-03]]).
 
 ## Τρέχουσα κατάσταση
-**Στις 2026-12-18 (απόγευμα):** η Μαρίνα ετοίμασε απάντηση και προσφορά **μόνο hosting + υποστήριξη** και την έστειλε στον Δήμο σε 3 εκδοχές (τελευταία 15:02)· αποστολή στον Νίκα δεν φαίνεται. Η μηνιαία συνεργασία ισχύει ως **2026-12-31** ([[2026-12-18-mikra-paraskevi-apogevma]]).
-
-**Στις 2026-12-18:** το «Update» της 13/12 μένει αναπάντητο **5 ημέρες**. **baristacademy.network λήγει αύριο 19/12**. Στο baristacademy.gr απέτυχε ενημέρωση plugins ([[2026-12-18-admin-eidopoiiseis]]).
-
-**Στις 2026-12-17:** ενέκρινε 2 posts Coffee Industry Awards (16/12). Το «Update» για τέλος social/YouTube μένει αναπάντητο 4 ημέρες ([[2026-12-16-mikra-tetarti]]). baristacademy.network λήγει 2026-12-19 ([[2026-12-17-admin-eidopoiiseis]]).
-
-**Στις 2026-12-16:** ο Νίκας ενέκρινε το 1ο βίντεο Java Jives (15/12, «Είναι οκ»). Το «Update» του για τέλος social/YouTube μένει αναπάντητο, 3 ημέρες ([[2026-12-15-mikra-triti]]).
-
-- **Στις 2026-12-14: κίνδυνος απώλειας social/YouTube.** Ο Νίκας (13/12) ζητά να σταματήσει η GROW τα social και το YouTube και να κρατήσει μόνο φιλοξενία σελίδων + υποστήριξη· εκφράζει δυσαρέσκεια για «χαμηλή υποστήριξη των τελευταίων μηνών» ([[2026-12-13-nikas-update-dysaresketa]]).
-- Στις 2026-12-11: για το **Nikas Podcast** οι ερωτήσεις δεν φαίνεται να δόθηκαν ακόμα στη Βασιλική. Η υπόσχεση του Δήμου «θα τις πάρεις Δευτέρα πρωί» (2026-12-07) πέρασε: είναι η 4η αναβολή (3/12, 4/12, 5/12, 7/12), και η Βασιλική ξαναρώτησε 2026-12-07 ([[2026-10-31-nikas-podcast-update-2026-12-07]], [[2026-12-08-updates-palion-threads]], [[2026-12-11]]).
-- Το «The Hospitality Jam γύρισμα» 2026-12-07 17:00 (Ιωάννα) υπάρχει στο ημερολόγιο. Αν έγινε και αν είναι το γύρισμα με τον Νίκα: ασαφές ([[2026-12-04_2026-12-11]]).
-- **baristacademy.gr:** Wordfence alerts κάθε μέρα από 2026-12-06 έως 2026-12-11 (αποτυχία ενημέρωσης plugins, 1 ληγμένη σύνδεση). Το κενό ασφαλείας μένει ανοιχτό από 2026-10-09 ([[2026-12-07-admin-eidopoiiseis]], [[2026-12-08-admin-eidopoiiseis]], [[2026-12-10-admin-eidopoiiseis]], [[2026-12-11-admin-eidopoiiseis]]).
-- Νέα της εβδομάδας: φόρμα Barista Academy (Barista LEVEL 1, 2026-12-04) και ενημερωτικό για τη HORECA 2027 που προώθησε η coffeexpert (2026-12-10) ([[2026-12-07-mikra-savvatokyriako]], [[2026-12-11-mikra-paraskevi]]).
-- Οικονομικά: ο Νίκας περιμένει διορθωμένη καρτέλα από 2026-11-02 (961,00 € πληρωμή vs 1.829,00 € υπόλοιπο) ([[2026-11-02-nikas-kartela-pliromi-15-10]]).
+**Στις 2026-12-18:** 🔴 ο πελάτης κόβει social και YouTube.
+- Το «Update» της 13/12 ζητά μόνο φιλοξενία + υποστήριξη και συνάντηση από κοντά· μένει **αναπάντητο 5 ημέρες** ([[2026-12-13-nikas-update-dysaresketa]]).
+- Η Μαρίνα έστειλε στον Δήμο έτοιμη απάντηση και προσφορά (3 εκδοχές, τελευταία 15:02)· μηνιαία συνεργασία ως **2026-12-31**. Περιμένει το ΟΚ του ([[2026-12-18-mikra-paraskevi-apogevma]]).
+- **baristacademy.network λήγει 2026-12-19 15:05**, ανανέωση δεν φαίνεται ([[2026-12-14-mikra-savvatokyriako]], [[2026-12-18-admin-eidopoiiseis]]).
+- baristacademy.gr: αποτυχία ενημέρωσης plugins και Wordfence alerts από 6/12 ([[2026-12-18-admin-eidopoiiseis]], [[2026-12-17-admin-eidopoiiseis]]).
+- Εκκρεμεί διορθωμένη καρτέλα από 2026-11-02 (961,00 € vs 1.829,00 €) ([[2026-11-02-nikas-kartela-pliromi-15-10]]).
 
 ## Ανοιχτά & επόμενα βήματα
-- [ ] **ΟΚ Δήμου στην απάντηση/προσφορά της Μαρίνας → αποστολή στον Νίκα** — Δήμος/[[marina-papanastasiou]] — από 2026-12-18 ([[2026-12-18-mikra-paraskevi-apogevma]])
-- [ ] Συνάντηση από κοντά με το νέο έτος — Μαρίνα ([[2026-12-18-mikra-paraskevi-apogevma]])
-- [x] ✓ 2026-12-15 — ολοκληρώθηκε και εγκρίθηκε από τον Νίκα ([[2026-12-15-mikra-triti]]) ⚠️ Asana «java jives video» (project NIKAS· [[fotini]] 2026-12-14, [[vassiliki-giannopoulou]] 2026-12-16): να συνεχιστεί ή να σταματήσει, αφού ο πελάτης ζήτησε τέλος social/YouTube — Δήμος ([[asana-board]], [[2026-12-13-nikas-update-dysaresketa]])
 **Ανοιχτά**
-- [ ] **Απάντηση στο «Update» του Νίκα (13/12): συνάντηση από κοντά + προσφορά μόνο hosting/υποστήριξη· τέλος social & YouTube** — Δήμος — άμεσα ([[2026-12-13-nikas-update-dysaresketa]])
-- [ ] Ανανέωση **baristacademy.network** πριν τη λήξη **2026-12-19** — Δήμος ([[2026-12-14-mikra-savvatokyriako]])
-- [ ] **Feedback Δήμου στις ερωτήσεις του podcast** (Google Doc της Βασιλικής 2026-12-02, νέο doc 2026-12-04) → αποστολή στον Νίκα — Δήμος → Βασιλική — υπόσχεση «Δευτέρα πρωί» = 2026-12-07, δεν φαίνεται ως 2026-12-11 (4η αναβολή) ([[2026-10-31-nikas-podcast-update-2026-12-03]], [[2026-10-31-nikas-podcast-update-2026-12-07]], [[2026-12-08-updates-palion-threads]])
-- [ ] Στοιχεία/διαδικασία καλεσμένου για το Nikas Podcast — Βασιλική («γράψτα» του Δήμου 2026-11-26) ([[2026-10-31-nikas-podcast-update-2026-11-27]])
+- [ ] **Απάντηση στο «Update» του Νίκα (13/12): ΟΚ Δήμου στο draft/προσφορά της Μαρίνας (μόνο hosting + υποστήριξη, τέλος social & YouTube) → αποστολή στον Νίκα** — Δήμος/[[marina-papanastasiou]] — άμεσα, από 2026-12-13 ([[2026-12-13-nikas-update-dysaresketa]], [[2026-12-18-mikra-paraskevi-apogevma]])
+- [ ] Συνάντηση από κοντά (τη ζήτησε ο Νίκας 13/12· το draft της Μαρίνας λέει «με το νέο έτος») — Δήμος/Μαρίνα ([[2026-12-13-nikas-update-dysaresketa]], [[2026-12-18-mikra-paraskevi-apogevma]])
+- [ ] Ανανέωση **baristacademy.network** πριν τη λήξη **2026-12-19 15:05** — Δήμος — δεν φαίνεται ως 18/12 ([[2026-12-14-mikra-savvatokyriako]], [[2026-12-18-admin-eidopoiiseis]])
+- [ ] **Nikas Podcast: αποφασίζεται αν συνεχίζεται** μετά το «Update» της 13/12. Ανοιχτά από πριν: feedback Δήμου στις ερωτήσεις της Βασιλικής (docs 2/12 και 4/12, 4 αναβολές, τελευταία υπόσχεση 2026-12-07) → αποστολή στον Νίκα· στοιχεία/διαδικασία καλεσμένου («γράψτα» του Δήμου 2026-11-26)· απάντηση στην Ιωάννα πότε το βλέπουμε (από 2026-11-04) — Δήμος → Βασιλική ([[2026-12-13-nikas-update-dysaresketa]], [[2026-10-31-nikas-podcast-update-2026-12-03]], [[2026-10-31-nikas-podcast-update-2026-12-07]], [[2026-12-08-updates-palion-threads]], [[2026-12-11]], [[2026-10-31-nikas-podcast-update-2026-11-27]], [[2026-11-04-dianoma-pelates-mikra]])
 - [ ] Επιβεβαίωση ότι έγινε το γύρισμα «The Hospitality Jam» 2026-12-07 17:00 και ότι αφορά τον Νίκα — Ιωάννα ([[2026-12-04_2026-12-11]])
-- [ ] Απάντηση στην Ιωάννα: πότε βλέπουμε το Nikas Podcast — Δήμος — μερικώς: 2026-11-26 «γράψτα» στη Βασιλική ([[2026-11-04-dianoma-pelates-mikra]], [[2026-10-31-nikas-podcast-update-2026-11-27]])
 - [ ] **Έλεγχος πίστωσης 961,00 € (2026-10-15) και επαναποστολή διορθωμένης καρτέλας** — [[sofia-konstantopoulou]] / Δήμος — ο Νίκας περιμένει από 2026-11-02 13:09 ([[2026-11-02-nikas-kartela-pliromi-15-10]])
 - [ ] Ανέβασμα freddo YT video με tag Kalko (+ πιθανό colab) — [[vassiliki-giannopoulou]] — εγκρίθηκε 2026-11-13 ([[2026-11-13-nikas-review-yt-video-freddo]])
-- [ ] Βίντεο Java Jives — ανεβαίνει **2026-11-16** — επιβεβαίωση ότι ανέβηκε — Βασιλική ([[2026-11-13-nikas-review-yt-video-freddo]])
+- [ ] Βίντεο Java Jives — είχε κλειδώσει για 2026-11-16· το 1ο βίντεο + caption εγκρίθηκε 2026-12-15 — επιβεβαίωση ότι ανέβηκε — Βασιλική ([[2026-11-13-nikas-review-yt-video-freddo]], [[2026-12-15-mikra-triti]])
 - [ ] Ανέβασμα video LattoGo S (μετά 2026-11-02 16:00, hashtags #OutInLattoGoS κ.ά.) — [[vassiliki-giannopoulou]] — ασαφές αν έγινε (παλιό, από 2026-11-02) ([[2026-11-02-nikas-outin-lattogo-s]])
 
 **Υποσχέσεις του Δήμου**
-- [ ] Κλείσιμο κενών ασφαλείας στη φόρμα/site baristacademy.gr και επιβεβαίωση ότι σταμάτησαν τα spam — Δήμος — σε εξέλιξη από 2026-10-09. Νέα Wordfence alerts κάθε μέρα 2026-12-06 → 11 (αποτυχία ενημέρωσης plugins, ληγμένη σύνδεση) (παλιό, από 2026-10-09) ([[2026-10-09-baristacademy-spam-forma-hacking]], [[2026-10-26-admin-eidopoiiseis]], [[2026-12-08-admin-eidopoiiseis]], [[2026-12-11-admin-eidopoiiseis]])
+- [ ] Κλείσιμο κενών ασφαλείας στη φόρμα/site baristacademy.gr και επιβεβαίωση ότι σταμάτησαν τα spam — Δήμος — σε εξέλιξη από 2026-10-09. Νέα Wordfence alerts 2026-12-06 → 18 (αποτυχία ενημέρωσης plugins, ληγμένη σύνδεση) (παλιό, από 2026-10-09) ([[2026-10-09-baristacademy-spam-forma-hacking]], [[2026-10-26-admin-eidopoiiseis]], [[2026-12-08-admin-eidopoiiseis]], [[2026-12-11-admin-eidopoiiseis]])
 - [ ] Διόρθωση/εξήγηση συνόλου σεμιναρίου (500€ αντί 600€) — Δήμος/GROW — υπόσχεση έως 2026-10-11, εκπρόθεσμο αν δεν έγινε (παλιό, από 2026-10-10) ([[2026-10-10-seminario-timi-600-500]])
 - [ ] Έλεγχος απόκλισης ~25€ στις χρεώσεις FACEBK — Δήμος — απάντηση δεν φαίνεται (παλιό, από 2026-08-16) ([[2026-08-16-coffeexpert-viva-card-meta-charges]])
 - [ ] Έλεγχος ποιο περιεχόμενο «χτυπάει» και licensing μουσικής στα ads (γραφιστικό τμήμα) — Δήμος — ολοκλήρωση δεν φαίνεται (παλιό, από 2026-08-17) ([[2026-08-19-concord-copyright-spam-nikas]])
@@ -69,6 +57,8 @@ updated: 2026-12-18
 - [ ] «Θέματα με το Office» της συζύγου — δεν εξετάστηκαν, ασαφές αν χρειάζεται υποστήριξη (παλιό, από 2026-09-01) ([[2026-09-01-coffeexpert-m365-phishing-check]])
 
 **Κλεισμένα**
+- [x] ✓ 2026-12-16 Έγκριση 2 posts Coffee Industry Awards — Νίκας ([[2026-12-16-mikra-tetarti]])
+- [x] ✓ 2026-12-15 — ολοκληρώθηκε και εγκρίθηκε από τον Νίκα ([[2026-12-15-mikra-triti]]) ⚠️ Asana «java jives video» (project NIKAS· [[fotini]] 2026-12-14, [[vassiliki-giannopoulou]] 2026-12-16): να συνεχιστεί ή να σταματήσει, αφού ο πελάτης ζήτησε τέλος social/YouTube — Δήμος ([[asana-board]], [[2026-12-13-nikas-update-dysaresketa]])
 - [x] ✓ 2026-12-04 Asana «follow up mail» + «νέες επαφές» [NIKAS] — Δήμος (ανάθεση Βασιλικής 2026-11-23· ήταν εκπρόθεσμο από 2026-11-24) ([[2026-12-07]], [[2026-11-24]])
 - [x] ✓ 2026-11-25 Ανανέωση lucaffe.gr (papaki) — Δήμος (έληξε 2026-11-24) ([[2026-11-25-lucaffe-domain-ligmeno-update-2026-11-26]], [[2026-11-25-lucaffe-domain-ligmeno]])
 - [x] Ξεπεράστηκε: «Nikas Podcast» — ανάγνωση Βασιλική + Ιωάννα + Δήμος 2026-11-02 (αν έγινε: ασαφές· η δουλειά συνεχίζεται 2026-11-26) ([[2026-11-02-admin-eidopoiiseis]])
@@ -110,14 +100,13 @@ updated: 2026-12-18
 - 2026-10-23 — Draft πρότασης AVEK × Νίκας για έλεγχο από τον Δήμο ([[avek]], [[2026-10-23-avek-nikas-prosfora-check]]). Νέα συνάντηση «P. Nikas X R. Vilanov» 2026-10-29 13:00 (Βασιλική) ([[2026-10-23_2026-10-30]]).
 - 2026-10-22 — Asana «ενημερώσεις site» (NIKAS) ✓ από Δήμο ([[2026-10-23-weekly-report-data]]).
 - 2026-10-21 — Asana: project «NIKAS» με 14 ανοιχτά (3 του Δήμου, όλα εκπρόθεσμα: ενημερώσεις site, πιστοποιήσεις, δράσεις gr-eng) και 16 ολοκληρωμένα από 2026-07-01: did you know series ✓ 10-19, IRM video ✓ 10-16, εύρεση νέων επαφών (Δήμος) ✓ 10-15, media kit english & review video ✓ 10-08, coffee expert posts ✓ 10-06, outin nano 2 review & coffee myths ✓ 09-25, Athens Coffee Festival ✓ 09-23, σεμινάριο Σεπτεμβρίου (Δήμος) ✓ 09-21, kenya courses ✓ 09-08 κ.ά. ([[2026-10-21-asana-snapshot]]).
-- 2026-10-19 — Phishing «Jackson Walker LLP» → «spam» ([[2026-10-19-panagiotisnikas-copyright-spam]])· «P. Nikas X AVEK» 12:00 ([[2026-07-20_2026-11-03]]).
-- 2026-10-10 — Λάθος σύνολο σεμιναρίου (500€ αντί 600€)· «σκέφτομαι μήπως έσπασε κάτι από χθες» ([[2026-10-10-seminario-timi-600-500]]).
-- 2026-10-09 — Spam στη φόρμα baristacademy.gr = απόπειρα hacking ([[2026-10-09-baristacademy-spam-forma-hacking]]).
+- 2026-10 (01–19) — 19/10: Phishing «Jackson Walker LLP» → «spam» ([[2026-10-19-panagiotisnikas-copyright-spam]])· «P. Nikas X AVEK» 12:00 ([[2026-07-20_2026-11-03]]) · 10/10: Λάθος σύνολο σεμιναρίου (500€ αντί 600€)· «σκέφτομαι μήπως έσπασε κάτι από χθες» ([[2026-10-10-seminario-timi-600-500]]) · 09/10: Spam στη φόρμα baristacademy.gr = απόπειρα hacking ([[2026-10-09-baristacademy-spam-forma-hacking]]).
 - 2026-09 — 15/09: Phishing «SKP, Πολωνία» στη Barista Academy → «spam» ([[2026-09-15-barista-academy-copyright-spam]]) · 11/09: Link πληρωμής Kenya eTA· ο Δήμος συμβουλεύει έλεγχο των προηγούμενων βημάτων της αίτησης (πλαίσιο ασαφές) ([[2026-09-11-kenya-eta-panagiotisnikas]]) · 10/09: Εσωτερικό σημείωμα τιμολόγησης domains προς Μαρίνα ([[2026-09-10-invoice-nikas-barista-domains]]) · 01/09: Ψεύτικο «Microsoft 365» → «scam» ([[2026-09-01-coffeexpert-m365-phishing-check]]).
 - 2026-08 — 31/08: Phishing «Cravath, Swaine & Moore» → «Scam» ([[2026-08-31-nikas-copyright-phishing-scam]]) · 27/08: Ειδοποίηση λήξης baristacademy.gr ([[2026-08-27-baristacademy-domain-expiration]]) · 21/08: Phishing «Ninja Tune» → «spam» ([[2026-08-21-ninja-tune-copyright-spam-nikas]]) · 19/08: «Νίκας εκεί» 10:00 ([[2026-07-20_2026-11-03]]) · 17/08: Phishing «Concord Music Group»· ο πελάτης: «Γιατί έχουμε τόσα θέματα με την μουσική;» ([[2026-08-19-concord-copyright-spam-nikas]]) · 16/08: Η Viva κλειδώνει την κάρτα για χρεώσεις FACEBK ([[2026-08-16-coffeexpert-viva-card-meta-charges]]) · 05/08: «P. Nikas X 2box» 12:00 (Βασιλική, kimon@2box.gr) ([[2026-07-20_2026-11-03]]).
 - 2026-07 — 31/07: «Νίκας εκεί» 10:00 ([[2026-07-20_2026-11-03]]).
 
 ## Οικονομικά
+- **Προσφορά 2026-12-18 (draft προς Δήμο, δεν φαίνεται σταλμένη):** hosting 4 × 120 € + ΦΠΑ/έτος (baristacademy.gr, baristacademy.network, coffeexpert.gr & shop, panagiotisnikas.com)· τεχνική υποστήριξη 500 € + ΦΠΑ/έτος από 2027-01-01· hosting σε ισχύ ως 2027-05-31· ανανεώσεις domain εκτός ([[2026-12-18-mikra-paraskevi-apogevma]]).
 - Καρτέλα 2026-11-02: υπόλοιπο 1.829,00 € κατά GROW· ο πελάτης λέει ότι πλήρωσε 961,00 € 2026-10-15 για δύο τιμολόγια. ⚠️ Ασαφές: το ίδιο ποσό 1.829,00 € είχε η καρτέλα του [[pharmacypan]] 2026-10-27 — 💭 Υπόθεση: λάθος καρτέλα/ποσό ([[2026-11-02-nikas-kartela-pliromi-15-10]]).
 - Domains: 25€ + ΦΠΑ × 3 (baristaexpert.gr, baristacademy.gr, barista-academy.gr) ([[2026-09-10-invoice-nikas-barista-domains]]).
 - Χρεώσεις Meta (κάρτα πελάτη): 31,24€ (2026-08-16), 58,57€ (2026-08-07), 55,00€ (2026-04-16)· απόκλιση ~25€ υπό έλεγχο ([[2026-08-16-coffeexpert-viva-card-meta-charges]]).
@@ -125,6 +114,8 @@ updated: 2026-12-18
 - Fee GROW: ασαφές.
 
 ## Σημειώσεις
+- **Τι τον ενοχλεί (2026-12-13, με δικά του λόγια):** «δεν είσαι ενήμερος για τον λογαριασμό μου», «χαμηλή υποστήριξη των τελευταίων μηνών». Το είχε πει και τηλεφωνικά στον Δήμο. Τα σοβαρά θέλει να τα πει από κοντά ([[2026-12-13-nikas-update-dysaresketa]]).
+- Εγκρίνει περιεχόμενο αυθημερόν και μονολεκτικά ακόμα και ενώ ζητά διακοπή («Είναι οκ» 15/12, «ΟΚ και στα δυο» 16/12)· δεν σημαίνει ότι άλλαξε γνώμη ([[2026-12-15-mikra-triti]], [[2026-12-16-mikra-tetarti]]).
 - **Domains:** ο πελάτης θεωρεί ότι τις ανανεώσεις τις κάνει η GROW («Αυτό δεν το ανανεώσαμε;», 2026-11-25) — οι ειδοποιήσεις FORTH για lucaffe.gr έρχονταν από 2026-10-25 και η ανανέωση έγινε μετά τη λήξη ([[2026-11-25-lucaffe-domain-ligmeno-update-2026-11-26]], [[2026-10-24-admin-eidopoiiseis]]).
 - Μοτίβο: ο πελάτης προωθεί κάθε ύποπτο email· ο Δήμος απαντά μονολεκτικά μέσα σε λεπτά («spam», «Scam», «scam»). Τα phishing έχουν κοινά: αποστολέας gmail, link σε sites.google.com, προθεσμία 48 ωρών–7 ημερών ([[2026-08-21-ninja-tune-copyright-spam-nikas]], [[2026-09-15-barista-academy-copyright-spam]], [[2026-10-19-panagiotisnikas-copyright-spam]]).
 - 💭 Υπόθεση: αξίζει μια σύντομη οδηγία προς τον πελάτη για αναγνώριση phishing ώστε να μειωθούν τα forwards.

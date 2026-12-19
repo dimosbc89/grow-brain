@@ -1,7 +1,7 @@
 ---
 type: knowledge
 title: "Μνήμη τιμών"
-updated: 2026-12-18
+updated: 2026-12-19
 ---
 # Μνήμη τιμών
 > Τι προσφέραμε, τι έγινε δεκτό, τι χρεώνουν οι vendors. Μόνο αριθμοί από πηγές. Γράφεται από την εβδομαδιαία σύνθεση.
@@ -17,6 +17,8 @@ _Min–max από τις γραμμές του [[prices]] ως 2026-11-30 (μη�
 - **Εκτυπωτικά (μεταπώληση):** περιθώριο GROW +16–20% πάνω στο κόστος ([[enoteca]] — ⚠️ οι τελικές τιμές στάλθηκαν στο κόστος)· εταιρική παρουσίαση 2.900–7.900 € (1.000–5.000 τμχ), τρίπτυχο 400–490 € + ΦΠΑ ([[greenmart-antemisaris]]).
 - **Event / opening (catering, photo, μεταπώληση):** catering 280–500 € + ΦΠΑ · photo+video 3ω 260 € ([[tandem-concept]]).
 - **Media buying (έντυπη καταχώριση):** 20.984 € + ΦΠΑ (Καθημερινή, [[greenmart-antemisaris]]).
+- **Agency fee περιπτέρου (χωρίς κατασκευή):** 2.700 € + ΦΠΑ, 5×5,5 μ. ([[elval-colour]], ✗ απορρίφθηκε 17/12).
+- ⚠️ **Booking App, ετήσια 490 €:** ως 150 ενεργοί πελάτες (Κόκκαλης 14/12) ή απεριόριστα μέλη ([[physiohub]] 16/12, χωρίς «+ ΦΠΑ»). Χρειάζεται ένας τιμοκατάλογος.
 - **Promotion (Tandem Fun Promotion):** 813,44 € ([[tandem-concept]]).
 
 ## Προσφορές GROW
@@ -118,6 +120,7 @@ _Min–max από τις γραμμές του [[prices]] ως 2026-11-30 (μη�
 | 2026-11-19 | COPYTRACK (αξίωση) | Φωτό Tinos σε [[mr-mrs-white]]: άδεια ή αποζημίωση | 481,50 € ή 350,00 € | [[hotelbrain]] | [[2026-11-19-hotelbrain-copytrack-tinos-eikona]] |
 | 2026-11-26 | Print Kong | 3 plexiglass Α6 με γυριστή βάση | 105,00 € + ΦΠΑ | Elena (πελάτης ασαφής) | [[2026-11-26-team-misc-timologia-logo-kartela]] |
 | 2026-12-15 | No Creatives Agency | Podcast: γύρισμα ~2 ώρες, 3 κάμερες + φώτα, raw (πακέτο 10 επεισοδίων) | 450 €/γύρισμα (ΦΠΑ ασαφές) | [[dimitris-georgiadis]] | [[2026-12-15-no-creatives-prosfora-podcast]] |
+| 2026-11-26 | [[epilogin]] · Print Kong | 3 plexiglass Α6 | **90 €** (επιλέχθηκε, ΦΠΑ ασαφής) · 105 € + ΦΠΑ | πελάτης ασαφής | [[2026-12-15-mikra-triti]], [[2026-11-26-team-misc-timologia-logo-kartela]] |
 | 2026-12-15 | Pointer | Semi Dedicated Platinum finders.com.cy, ανανέωση | 38,32 € | finders.com.cy | [[2026-12-16-admin-eidopoiiseis]] |
 | 2026-11-27 | [[fastpath]] | Χρέωση #62689 (λήξη 2026-12-01) | 507,78 € | GROW | [[2026-11-26-admin-eidopoiiseis]] |
 
@@ -138,12 +141,14 @@ _Min–max από τις γραμμές του [[prices]] ως 2026-11-30 (μη�
 | 16–20/11 | Booking Apps GR (paused) | 45,49 € | 5 | 9,10 | [[2026-11-20-weekly-report-data]] |
 
 ## Ad spend πελατών (από reports/αποδείξεις)
+- 2026-12-15 — [[karampatsos-law]]: ο πελάτης σκέφτεται **~500 €/μήνα** συνολικά (45–50% Ισραήλ, 20% Λίβανος, υπόλοιπο ΗΠΑ) ([[2026-12-15-karampatsos-israel-golden-visa]]).
 - 2026-12-11 — [[tsu-pies]]: προτεινόμενο media budget **300 € / κάρτα** (Μαρίνα → Κώστας) ([[2026-12-14-mikra-savvatokyriako]]).
 | Περίοδος | Πελάτης | Κανάλι | Δαπάνη | Σημείωση | Πηγή |
 |---|---|---|---|---|---|
 | 2026-11 | [[danaos]] | Google Ads | 1.825,31 € | report [[nikos-moulinos]] προς Δήμο 9/12 | [[2026-12-09-admin-eidopoiiseis]] |
 | 2026-11 | [[overoll]] | Google Ads | 198,02 € (2.262 clicks) | report 9/12 | [[2026-12-09-admin-eidopoiiseis]] |
 | 7–8/12 | [[tandem-concept]] | Meta | 23,00 € | 1ες μέρες καμπάνιας Δεκ. (budget 500 €) | [[2026-12-09-admin-eidopoiiseis]] |
+| 10–13/12 | [[tandem-concept]] | Meta | 38,00 € | απόδειξη 13/12 | [[2026-12-14-admin-eidopoiiseis]] |
 | 28–29/11 | [[overoll]] | Meta | 59,35 € | απόδειξη | [[2026-12-01-admin-eidopoiiseis]] |
 | 9/12→ | [[greenmart-antemisaris]] | Meta | 350,52 € | απόδειξη 18/12 | [[2026-12-18-admin-eidopoiiseis]] |
 | 13/12→ | [[nomud]] | Meta | 62,00 € | απόδειξη 18/12 | [[2026-12-18-admin-eidopoiiseis]] |

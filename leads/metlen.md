@@ -3,10 +3,10 @@ type: lead
 title: "METLEN Energy & Metals"
 aliases: [METLEN, Metlen, metlen.com]
 status: prospect
-updated: 2026-12-17
+updated: 2026-12-19
 ---
 # METLEN Energy & Metals
-> Μεγάλος όμιλος που απάντησε στην outreach της GROW για περίπτερα· έγινε Teams meeting με την ομάδα της κας Γεράκη στις 2026-09-18 και δεν ξέρουμε τι βγήκε.
+> Μεγάλος όμιλος με δύο θέματα: χορηγία Heritage Escape 2027 (call 2026-12-15, σε αναμονή απάντησης) και εκθεσιακό περίπτερο (Teams με την ομάδα της κας Γεράκη 2026-09-18, χωρίς γνωστό αποτέλεσμα).
 
 ## Σε μια ματιά
 - **Θέμα:** εκθεσιακό περίπτερο, από απάντηση στο email «Σχετικά με το περίπτερό σας 📐 GROW Agency» ([[2026-09-09-metlen-booth-teams-meeting]]) → [[ekthesiaka-periptera]].
@@ -14,18 +14,16 @@ updated: 2026-12-17
 - **Ομάδα GROW:** ο Δήμος· [[marina-papanastasiou]] (cc και meeting) ([[2026-09-09-metlen-booth-teams-meeting]], [[2026-07-20_2026-11-03]]).
 
 ## Τρέχουσα κατάσταση
-**Στις 2026-12-17:** έγινε το call της 15/12 και η Δέσποινα έστειλε follow-up με insights και brands στις 16/12 ([[2026-12-16-mikra-tetarti]]).
-
-**Στις 2026-12-16:** η συνάντηση για το Heritage Escape μεταφέρθηκε από 13:00 σε **14:30** στις 15/12· αποτέλεσμα ασαφές ([[2026-12-15-mikra-triti]]).
-
-Στις 2026-11-30:
-- **Heritage Escape 2027 (χορηγία, [[hellenic-heritage-evolution]]):** η Polytimi Boudali (Senior CSR Officer, Chief of Staff Central Functions) απάντησε στο outreach της 2026-11-20 και ζήτησε online συνάντηση → κλείστηκε **2026-12-15 13:00** με τη Μαρίνα· πρόσκληση ημερολογίου δεν φαίνεται ακόμα ([[2026-11-20-heritage-escape-outreach-energy-corporates-update-2026-12-01]]).
-- Περίπτερο: τίποτα μετά το Teams meeting της 2026-09-18 — αποτέλεσμα ασαφές ([[2026-07-20_2026-11-03]]).
+**Στις 2026-12-18:**
+- **Heritage Escape 2027** ([[hellenic-heritage-evolution]]): έγινε το call 15/12 14:30 με την Polytimi Boudali (Senior CSR Officer, Chief of Staff Central Functions)· η Δέσποινα έστειλε follow-up με insights και brands 16/12. Απάντηση δεν φαίνεται ([[2026-12-16-mikra-tetarti]], [[2026-12-15-mikra-triti]]).
+- **Περίπτερο:** τίποτα μετά το Teams της 2026-09-18, αποτέλεσμα ασαφές ([[2026-07-20_2026-11-03]]).
 
 ## Ανοιχτά & επόμενα βήματα
 - [ ] Απάντηση METLEN στο follow-up Heritage Escape — Boudali — από 2026-12-16 ([[2026-12-16-mikra-tetarti]])
-- [x] ✓ 2026-12-16 ([[2026-12-16-mikra-tetarti]]) Online meeting Heritage Escape με Boudali — 2026-12-15 13:00 — Μαρίνα (να σταλεί/φανεί invitation) ([[2026-11-20-heritage-escape-outreach-energy-corporates-update-2026-12-01]])
 - [ ] Follow-up μετά το meeting της 2026-09-18 (πρόταση ή επόμενο βήμα) — Δήμος — ασαφές (καμία πηγή για >2 μήνες)
+
+**Κλεισμένα**
+- [x] ✓ 2026-12-16 ([[2026-12-16-mikra-tetarti]]) Online meeting Heritage Escape με Boudali — 2026-12-15 14:30 (ήταν 13:00) — Δέσποινα/Μαρίνα ([[2026-11-20-heritage-escape-outreach-energy-corporates-update-2026-12-01]])
 - [x] ✓ 2026-11-30 Απάντηση στο outreach χορηγίας Heritage Escape 2027 — Boudali (θετική, ζητά meeting)· Kyriakidi: καμία απάντηση ([[2026-11-20-heritage-escape-outreach-energy-corporates-update-2026-12-01]])
 - [x] Ο Δήμος παρουσιάζει αναλυτικότερα τις δυνατότητες συνεργασίας στην ομάδα της κας Γεράκη — Δήμος — 2026-09-18 ([[2026-09-09-metlen-booth-teams-meeting]], [[2026-07-20_2026-11-03]])
 - [x] Invitation για 2026-09-18 14:00 — Καροπούλου — υπάρχει στο ημερολόγιο ([[2026-07-20_2026-11-03]])
