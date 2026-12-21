@@ -5,7 +5,7 @@ aliases: [CHAONIC, Gatita Maldita, gatitamaldita2026@gmail.com]
 status: ενεργός
 health: 🟡
 health_updated: 2026-12-01
-updated: 2026-12-05
+updated: 2026-12-21
 ---
 # Chaonic
 > Νέο fashion/street brand· η GROW σχεδίασε το λογότυπο και το visual identity με concept «CHAOS, BUT ICONIC.».
@@ -23,6 +23,7 @@ updated: 2026-12-05
 - Το @chaonic.design είναι tagged στο reel του The Rooftop Edit ([[dimitris-georgiadis]], 2026-12-03) ([[2026-12-03-mikra-threads]]).
 
 ## Ανοιχτά & επόμενα βήματα
+- [ ] Επιλογή 1 από τις 2 προτάσεις site — πελάτισσα — από 2026-12-19 ([[2026-12-21-mikra-savvatokyriako]])
 - [ ] Φωτογράφιση — Ιωάννα — 2026-12-10 13:00 ([[2026-12-04_2026-12-11]])
 - [ ] Ανέβασμα νέων κοστολογίων στο e-shop + σύνδεση ACS — Δήμος (💭) — από 2026-11-24, χωρίς γραπτή απάντηση ως 2026-12-04 (συναντήθηκαν 2026-12-03 — αν λύθηκε εκεί: ασαφές) ([[2026-11-24-gatita-maldita-kostologia-acs]], [[2026-12-04]])
 - [ ] 💭 Πρόταση στην πελάτισσα να αλλάξει τα στοιχεία πρόσβασης ACS Connect, που προωθήθηκαν σε απλό email ([[2026-11-25]])
@@ -39,6 +40,7 @@ updated: 2026-12-05
 - 2026-08-13 (brief): δυνατό wordmark χωρίς icon· minimal, bold, fashion/street, premium, «ελεγχόμενο χάος»· όχι graffiti/gaming/heavy metal/generic streetwear· references Daily Paper, Dua Lipa, Kendrick Lamar (για στάση, όχι αντιγραφή)· «Don't over-design it.»· πρώτη παρουσίαση με 3 πραγματικά διαφορετικά routes, το καθένα με primary wordmark, secondary version, typography, color direction, rationale και mockups (signage, bag/packaging, clothing/tag, Instagram) ([[2026-08-13-chaonic-logo-brief]]).
 
 ## Χρονολόγιο
+- 2026-12-19 — 01:11 ο Δήμος έστειλε «website choose 1 of 2» (2 προτάσεις site, χωρίς κείμενο) ([[2026-12-21-mikra-savvatokyriako]]).
 - 2026-12-03 — Reel The Rooftop Edit (Ιωάννα → Καρλατήρας) κάνει tag @chaonic.design ([[2026-12-03-mikra-threads]]).
 - 2026-12-03 — 13:00 «Chaonic εδώ» (Μαρίνα)· κλείστηκε **φωτογράφιση 2026-12-10 13:00** (Ιωάννα)· Asana αρχισυνταξία storytelling campaign (λήξη 7/12) ([[2026-12-04_2026-12-11]]).
 - 2026-11-24 — 17:28 νέα κοστολόγια (WooCommerce_Product_Input (2).xlsm, χωρίς το τελευταίο σετ) · 17:36 forward «ΕΝΑΡΞΗ ΣΥΝΕΡΓΑΣΙΑΣ ΜΕ ΤΗΝ ACS» (16:01: η ACS έλαβε το υπογεγραμμένο συμβόλαιο, δημιούργησε κωδικό πελάτη· στοιχεία πρόσβασης [στοιχείο παραλείφθηκε]) ([[2026-11-24-gatita-maldita-kostologia-acs]]).

@@ -1,42 +1,38 @@
 ---
 type: attention
 title: "Τι απασχολεί τον Δήμο τώρα"
-updated: 2026-12-18
+updated: 2026-12-21
 ---
-# Attention — 2026-12-18
+# Attention — 2026-12-21
 
 > Τα 5 projects που απασχολούν πραγματικά τον Δήμο, από τα email που έστειλε, τα εισερχόμενα και το ημερολόγιο. Το ξαναγράφει η πρωινή ενημέρωση κάθε μέρα.
 
-## 1. [[serres-racing-circuit]] — Christmas video, δελτίο τύπου, γνωριμία με τον Γ.Δ.
-- **Κατάσταση:** 7 αλλαγές στο video, που τους άρεσε ως βάση. Η Βάσια Κ. έστειλε εκδοχές Άγιου Βασίλη και περιμένει. Για το δελτίο τύπου η Ιωάννα έγραψε «σήμερα να δούμε αυτό!!!!» ([[2026-12-11-serres-christmas-src-update-2026-12-18]]).
-- **Επόμενο βήμα:** έγινε το Meet με τον Γ.Δ. 16/12 13:15; ([[2026-12-18-weekly-report-data]]) · επιλογή Άγιου Βασίλη · απάντηση στο δελτίο τύπου · κόστος e-shop.
+## 1. [[nikas-coffee-expert]] — από πλήρη συνεργασία σε hosting + support
+- **Κατάσταση:** 18/12 ο Δήμος έστειλε προσφορά (hosting ως 2027-05-31, support 2027)· **20/12 ο Νίκας την αποδέχτηκε**. Social & YouTube τελειώνουν 2026-12-31. Παράπονο για 3/5 YouTube βίντεο που δεν ανέβηκαν ([[2026-12-20-nikas-apodoxi-prosforas-yt-videos]]).
+- **Επόμενο βήμα:** ανάθεση των 3 βίντεο (υπόσχεση «με τη νέα χρονιά») · τιμολόγηση νέου σχήματος · συνάντηση από κοντά τον Ιανουάριο · baristacademy.network (έληγε 19/12, ανανέωση ασαφής).
 
-## 2. [[hotelbrain]] — urbancity, σειρά της GROW
-- **Κατάσταση:** το A record άλλαξε 16/12 και από τότε δεν φαίνεται νέο email. Το **συμφωνητικό Academy** περιμένει 8 ημέρες ([[2026-12-16-hotelbrain-urban-city-a-record]]).
-- **Απόγευμα 18/12:** η Νίκη έστειλε 7 αλλαγές στο Academy site· favicon και «Urban» δηλώθηκαν έτοιμα, η Νίκη έβλεπε ακόμα τα παλιά και από incognito ([[2026-12-18-hotelbrain-academy-allages-urban]]).
-- **Επόμενο βήμα:** αλλαγές Academy · HTTPS, έλεγχος site και κρατήσεων → ενημέρωση Νίκης · Academy υπογεγραμμένο.
+## 2. [[hotelbrain]] — Academy, urbancity, Search Console
+- **Κατάσταση:** 7 αλλαγές της Νίκης στο Academy site (18/12)· urbancity μετά το A record της 16/12· **συμφωνητικό Academy 11 ημέρες χωρίς υπογραφή**· 20/12 το Search Console βλέπει «Blocked by robots.txt» στο hotelbrain.com ([[2026-12-18-hotelbrain-academy-allages-urban]], [[2026-12-21-mikra-savvatokyriako]]).
+- **Επόμενο βήμα:** αλλαγές Academy · HTTPS και κρατήσεις urbancity → ενημέρωση Νίκης · έλεγχος robots.txt.
 
-## 3. [[tandem-concept]] — σε καλύτερη πορεία
-- **Κατάσταση:** ✓ pop-up −10% live, ✓ Google Shopping τρέχει, ✓ απάντηση για τα 48 κουτιά ([[2026-12-17-tandem-biz-popup-shopping]]). Ο George θέλει οριστική λύση από τη BIZ.
-- **Επόμενο βήμα:** επαναφορά ποσοτήτων BIZ στη σελίδα Products · personas (από 5/12).
+## 3. [[serres-racing-circuit]] — Christmas video & δελτίο τύπου
+- **Κατάσταση:** 7 αλλαγές στο video, εκδοχές Άγιου Βασίλη από τη Βάσια Κ. περιμένουν επιλογή· δελτίο τύπου F1 in Schools ανοιχτό. Νέο από Παρασκευή δεν φαίνεται ([[2026-12-11-serres-christmas-src-update-2026-12-18]]).
+- **Επόμενο βήμα:** επιλογή Άγιου Βασίλη και τελικό video πριν τα Χριστούγεννα · απάντηση στο δελτίο τύπου.
 
-## 4. [[nikas-coffee-expert]] — ζητά τέλος social & YouTube
-- **Κατάσταση:** το email της 13/12 είναι αναπάντητο 5 ημέρες. **baristacademy.network λήγει αύριο** ([[2026-12-18-admin-eidopoiiseis]]).
-- **Απόγευμα 18/12:** η Μαρίνα σου έστειλε έτοιμη απάντηση και προσφορά hosting + υποστήριξη ([[2026-12-18-mikra-paraskevi-apogevma]]).
-- **Επόμενο βήμα:** ΟΚ στη Μαρίνα · ανανέωση domain σήμερα.
+## 4. [[global-foods]] — The Hospitality Jam βγαίνει 29/12
+- **Κατάσταση:** 3 επεισόδια γυρισμένα· 1ο στις 2026-12-29· γύρισμα Τσάτση 11–22/1· **συμφωνητικό ακόμα χωρίς υπογραφή**. Λίστα εκκρεμοτήτων app της Ελπίδας (18/12) ([[2026-12-18-hospitality-jam-tsatsis-gyrisma]], [[2026-12-18-mikra-paraskevi-apogevma]]).
+- **Επόμενο βήμα:** υπογραφή συμφωνητικού πριν το launch · app εκκρεμότητες · QR Unique.
 
-## 5. Οικονομικά & admin GROW — Δώρα, FASTPATH, METALEASE, Meta
-- **Κατάσταση:** Δώρα **έως Δευτέρα 21/12**. FASTPATH #61293 507,78 € χωρίς απόδειξη και νέο #64094 507,78 € έως 1/1. METALEASE 219 € (17/12) και 272,88 € χωρίς απόδειξη. **Meta GROW AGENCY ανεξόφλητο**, Rodop and Beyond σε περίοδο χάριτος ([[2026-12-18-admin-eidopoiiseis]]).
-- **Επόμενο βήμα:** Δώρα και FASTPATH πρώτα · Meta · απόφαση για το eventsgreece.online.
+## 5. Οικονομικά & admin GROW — Δώρα σήμερα, FASTPATH, Meta
+- **Κατάσταση:** **Δώρα Χριστουγέννων λήγουν σήμερα 21/12**. FASTPATH #61293 χωρίς απόδειξη και #64094 507,78 € έως 1/1. Meta GROW AGENCY ανεξόφλητο· **Nael Saloon ® απενεργοποιήθηκε 20/12** (απορρίφθηκε πληρωμή) ([[2026-12-18-admin-eidopoiiseis]], [[2026-12-21-mikra-savvatokyriako]]).
+- **Επόμενο βήμα:** Δώρα σήμερα · FASTPATH · ποιος έχει τον λογαριασμό Nael Saloon.
 
 ## Στο ραντάρ
-- [[pharmacypan]]: landing Πανόπουλος Ακουστικά λήγει σήμερα.
-- [[physiohub]]: το check της προσφοράς εκκρεμεί από 16/12.
-- Περίπτερα: [[elval-colour]] ✗ όχι · [[krimatoglou]] χωρίς απάντηση από 7/12.
-- [[greenmart-antemisaris]]: υπογραφή εντολής Καθημερινής, από 3/12.
-- [[global-foods]]: ✓ Masdeu reel · λίστα εκκρεμοτήτων app + πληρωμή με κάρτα ([[2026-12-18-mikra-paraskevi-apogevma]]) · QR Unique ανοιχτό.
-- [[equipman]]: 5.675,13 €, ζητήθηκε πρόγραμμα πληρωμών ([[2026-12-18-mikra-paraskevi-apogevma]]).
-- [[circle-of-dining]]: γιορτές Rodopou σε 3 πόλεις, tapas brunch Ηρακλείου από 20/12.
-- [[overoll]]: υπόλοιπο 4.247,20 € · 1η μηνιαία συνάντηση δεν έχει κλειστεί.
-- [[karampatsos-law]]: η Νάντια περιμένει γνώμη για Ισραήλ, στο γραφείο ως 23/12.
-- Βάσια Κ.: 16 εκπρόθεσμα + 5 σήμερα + video Σερρών. Η Μαριάννα λείπει και σήμερα.
+- [[greenmart-antemisaris]]: ανακεφαλαίωση Ιωάννας 18/12, περιμένουμε απαντήσεις και ημερομηνία γυρίσματος B2B · εντολή Καθημερινής από 3/12 ([[2026-12-18-antemisaris-anakefalaiosi-projects]]).
+- [[kolokytha-eshop]]: epay αλλάζει IP 11/1, επιβεβαίωση έως 8/1 ([[2026-12-19-kolokytha-epay-allagi-ip]]).
+- [[tandem-concept]]: ποσότητες BIZ στη σελίδα Products · personas (από 5/12).
+- [[chaonic]]: 2 προτάσεις site, αναμονή επιλογής.
+- [[equipman]]: 5.675,13 €, περιμένουμε πρόγραμμα πληρωμών.
+- [[karampatsos-law]] / [[hellenic-heritage-evolution]]: HE follow up 22/12 13:00· η Νάντια στο γραφείο ως 23/12.
+- Pathmonk Presents interview 23/12 16:30.
+- [[tagora]]: Danaos + LeatherBrands χωρίς sync.

@@ -5,7 +5,7 @@ aliases: [Antemisaris, Αντεμισάρης, Greenmart, greenmart.gr, antemisa
 status: ενεργός
 health: 🟡
 health_updated: 2026-12-01
-updated: 2026-12-19
+updated: 2026-12-21
 ---
 # Greenmart / Antemisaris
 > Η εταιρεία Antemisaris με το e-shop Greenmart (κήπος/φυτά/εργαλεία, π.χ. βολβοί, Stihl)· η GROW κάνει social posts, γυρίσματα, υποστήριξη σε εκθέσεις (XENIA 2026, Olympic Yacht Show) και τοποθέτηση προϊόντων στο Κορωπί.
@@ -26,6 +26,7 @@ updated: 2026-12-19
 
 ## Ανοιχτά & επόμενα βήματα
 **Ανοιχτά — τρέχοντα**
+- [ ] Απαντήσεις πελάτη στην ανακεφαλαίωση 18/12: χλοοτάπητες 3 ή 4, πάνελ, φωτό αγκύρωσης + video demo, αρχείο προϊόντων καταλόγου, διαθεσιμότητα γυρίσματος B2B, SEO report — Ζάχος/Λευτέρης ([[2026-12-18-antemisaris-anakefalaiosi-projects]])
 - [ ] ⚠️ **Υπογραφή/σφραγίδα εντολής δημοσίευσης Γαστρονόμου** (Δεκ., δωρεάν 0,01 €, Χριστίνα Τάτση) → Καθημερινή — Ιωάννα/Antemisaris — από 2026-12-03, 2 υπενθυμίσεις 17/12 (η Ιωάννα απάντησε μόνο για το link) ([[2026-10-20-antemisaris-kathimerini-entoli-update-2026-12-04]], [[2026-10-20-antemisaris-kathimerini-entoli-update-2026-11-24]], [[2026-12-17-mikra-pempti]])
 - [ ] Harmony showroom Κορωπί: συνάντηση 2026-12-14 14:00 (αποτέλεσμα δεν φαίνεται) + επεξεργασία Harmony Showroom.pptx (Ζάχος 2026-12-03) — Ιωάννα/Δήμος· Asana «ekthesi harmony design» — [[vassia-kataki]] — νέα λήξη 2026-12-21 ([[2026-12-03-antemisaris-harmony-showroom]], [[2026-12-10_2026-12-17]], [[asana-board]])· σχετικά παλιά: «2026 Selection - FINAL Range Grow.xlsx» + logo Harmony (ερώτηση Δήμου 2026-08-13 χωρίς απάντηση) ([[2026-08-13-antemisaris-koropi-range-harmony]])
 - [ ] Σημάνσεις HQ/καταστημάτων/φυτωρίου + κατάλογος χονδρικής (θέματα συνάντησης 2026-12-10) — Ιωάννα (Asana «simanseis project» εκπρόθεσμο από 2026-12-11)· [[marianna-vourna]] «σημάνσεις γραφεία/φυτώριο» εκπρόθεσμο από 2026-12-09 ([[2026-12-08-antemisaris-recap-epomena-vimata]], [[asana-board]])
@@ -97,6 +98,7 @@ updated: 2026-12-19
 - 2026-09-18: εγκρίθηκε το carousel post για τους φθινοπωρινούς βολβούς ([[2026-09-18-greenmart-posts-volvoi-stihl]]).
 
 ## Χρονολόγιο
+- 2026-12-18 — 17:58 η Ιωάννα στέλνει ανακεφαλαίωση: Harmony Showroom (επιβεβαίωση χλοοταπήτων/πάνελ), κατάλογος χονδρικής (αλλαγές, περιμένει αρχείο προϊόντων), σημάνσεις γραφείου/φυτωρίου, εκκρεμότητες πελάτη, B2B αρχισυνταξία — περιμένει διαθεσιμότητα γυρίσματος ([[2026-12-18-antemisaris-anakefalaiosi-projects]]).
 - **2026-12-18** — ✓ Live το άρθρο 2 στον Γαστρονόμο και το post στο Facebook· υπογεγραμμένη εντολή δεν φαίνεται ([[2026-12-18-mikra-paraskevi-apogevma]]).
 - **2026-12-17** — Υπενθύμιση Τάτση για την υπογεγραμμένη εντολή (η Ιωάννα είχε απαντήσει μόνο για το link) ([[2026-12-17-mikra-pempti]])· Meta απόδειξη 350,52 € ([[2026-12-18-admin-eidopoiiseis]]).
 - **2026-12-16** — ✓ ΟΚ στην Καθημερινή για το advertorial gastronomos.gr ([[2026-12-16-mikra-tetarti]]).

@@ -5,7 +5,7 @@ aliases: [Global Foods, globalfoods.gr, app.globalfoods.gr, Globalapp]
 status: ενεργός
 health: 🟡
 health_updated: 2026-12-01
-updated: 2026-12-19
+updated: 2026-12-21
 ---
 # Global Foods
 > Εταιρεία τροφίμων/πρώτων υλών (άλευρα, μαγιά κ.ά.) με B2B εφαρμογή παραγγελιών app.globalfoods.gr («Globalapp, Built by GROW Agency»)· η GROW κάνει app, Google Ads, event content και γραφιστικά.
@@ -29,6 +29,7 @@ updated: 2026-12-19
 - **Τεχνικά:** καθαρισμός backdoor globalfoods.gr από 2026-11-23 δεν φαίνεται ([[2026-11-23-fastpath-malware-hosting]])· Meta ad account ανεξόφλητο ([[2026-12-18-admin-eidopoiiseis]]).
 
 ## Ανοιχτά & επόμενα βήματα
+- [ ] The Hospitality Jam: διαθεσιμότητα Τσάτση 11–22/1 + **υπογεγραμμένο συμφωνητικό** · launch 1ου επεισοδίου 2026-12-29 — Ιωάννα ([[2026-12-18-hospitality-jam-tsatsis-gyrisma]])
 - [ ] **Λίστα εκκρεμοτήτων app Ελπίδας** (pop-up, καρτέλα πελάτη, εικόνα χωρίς φωτό, στατιστικά, chats, εγχειρίδιο, αναζήτηση greeklish, brands, «Νέα», συνταγές): τι γίνεται, πότε, τι κοστίζει — Δήμος/Μαρίνα — από 2026-12-18 ([[2026-12-18-mikra-paraskevi-apogevma]])
 - [ ] Πληρωμή υπολοίπου με κάρτα στο app: γίνεται; κόστος; — Δήμος — από 2026-12-18 ([[2026-12-18-mikra-paraskevi-apogevma]])
 - [ ] Νέα cover Facebook/προφίλ και στις 2 εταιρείες, ύφος «απλό και λιτό» — Δέσποινα — από 2026-12-12 ([[2026-12-14-mikra-savvatokyriako]])
@@ -119,6 +120,7 @@ updated: 2026-12-19
 - Φυλλάδιο χωρίς φωτογραφίες συνταγών, με φωτογραφίες αλεύρων, μαγιάς και Lemady ([[2026-10-05-globalfoods-fylladio-seminario-detroit]]).
 
 ## Χρονολόγιο
+- 2026-12-19 — The Hospitality Jam: η Ιωάννα ζητά από τον Θ. Τσάτση διαθεσιμότητα 11–22/1 για γύρισμα (προβολή Φεβρουάριο, πριν τη HORECA)· **1ο επεισόδιο 2026-12-29**· 8+1 sponsored ως τέλος Ιουνίου· **συμφωνητικό ακόμα μη υπογεγραμμένο**. Η 1η αποστολή (18/12) πήγε σε λάθος domain ([[2026-12-18-hospitality-jam-tsatsis-gyrisma]]).
 - **2026-12-18** — Λίστα app από Ελπίδα + πληρωμή με κάρτα· ✓ Masdeu reel, ✓ ευχές Unique ([[2026-12-18-mikra-paraskevi-apogevma]]).
 - **2026-12-17** — Σχόλια Ελπίδας: Masdeu μόνο ταρτάκια/σουδάκια/εκλέρ, όχι απότομο κλείσιμο σε κανένα βίντεο· ευχές Unique μεγαλύτερο λογότυπο· Bella atmosfera ΟΚ ([[2026-12-17-mikra-pempti]]).
 - **2026-12-16** — ✓ SHIPMENT στο Global App ([[2024-07-11-globalfoods-global-app-pedia-update-2026-12-17]])(#42533, #42534)· newsletter: ο Δήμος έδωσε γραμμή στη Μαρίνα, ευχές Unique/Global, tips site ([[2026-12-16-mikra-tetarti]]).
