@@ -5,7 +5,7 @@ aliases: [HOTELBRAIN S.A., Hotelbrain, Hotel Brain, hotelbrain.com, hotelbraingr
 status: ενεργός
 health: 🟢
 health_updated: 2026-12-01
-updated: 2026-12-19
+updated: 2026-12-22
 ---
 # HotelBrain
 > Η HOTELBRAIN S.A. είναι η πλευρά πελάτη για τα hotel websites που φτιάχνει και υποστηρίζει τεχνικά η GROW ([[mr-mrs-white]], [[anayia]], September City Living, GHH) και τώρα για το νέο corporate site της ίδιας της HotelBrain.
@@ -88,6 +88,7 @@ updated: 2026-12-19
 - 2026-10-27: το go-live του hotelbraingroup.com γίνεται με αλλαγή μόνο των DNS records του site (όχι name servers), από τον διαχειριστή domains της HotelBrain ([[2026-10-12-hotelbrain-corporate-website-update-2026-10-28]]).
 
 ## Χρονολόγιο
+- **2026-12-21** — Μαρίνα αποδέχτηκε πρόσβαση στο Google Business (πρόσκληση Kyra)· Νίκη: **να ανοίξουμε IG/TikTok για Urban city living & GHH**, πρόσβαση Anayia από το νέο έτος ([[2026-12-03-hotelbrain-protaseis-symvasi-update-2026-12-21]]).
 - **2026-12-18** — Academy site για έλεγχο (13:59, 10 στοιχεία + DNS ζητήθηκαν) → αλλαγές Νίκης (15:35)· ANAYIA: εκτός Kids Playground, νέες ώρες snacks ✓· Μαρίνα: ✓ Meta, δεν έχουμε κανένα Google Business ([[2026-12-18-hotelbrain-academy-allages-urban]]).
 - **2026-12-16** — Δήμος: hosting έτοιμο, ζήτησε αλλαγή A record · Νίκη 12:12: «Είναι οκ» ([[2026-12-16-hotelbrain-urban-city-a-record]]).
 - **2026-12-15** — ✓ υπογραφή GROW στο social + τιμολόγιο #1375 (Μαρίνα 12:31)· urbancity DNS, ο Δήμος αναλαμβάνει το redirect από septembercityliving· Νίκη: υπενθύμιση Academy, favicon, posts από 1/1 ([[2026-12-14-hotelbrain-urbancity-gbp-update-2026-12-16]]).

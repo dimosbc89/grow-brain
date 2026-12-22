@@ -5,7 +5,7 @@ aliases: [TANDEM, Tandem, TANDEM CONCEPT Ι.Κ.Ε., Tandem Boutique, tandemconce
 status: ενεργός
 health: 🟡
 health_updated: 2026-12-16
-updated: 2026-12-19
+updated: 2026-12-22
 ---
 # Tandem Concept
 > Μπουτίκ στο Κολωνάκι (Vanessa Wu, Christian Villa, SU κ.ά.) των [[caroline-hafouri]] και [[george-chalhoub]]. Η GROW στήνει το WooCommerce e-shop tandemconcept.gr με όλες τις διασυνδέσεις (Viva, Epsilon, BIZ Courier, BOX NOW) και ετοιμάζει video content με τους ιδρυτές.
@@ -113,6 +113,7 @@ updated: 2026-12-19
 - Ο Δήμος διαφώνησε με την προσθήκη «KLK» σε διπλά SKU (διαφορετικοί κωδικοί για το ίδιο προϊόν μπορεί να φέρουν προβλήματα)· η Caroline το είχε ήδη κάνει ([[2026-10-16-tandem-eshop-bags-epsilon]]).
 
 ## Χρονολόγιο
+- **2026-12-21** — Παραγγελία #2255 (Cate Medium Burgundy, απόθεμα 2)· η BIZ δεν έβρισκε την αποστολή → ο Δήμος έδωσε το SWS voucher στη BIZ και στον George· Caroline ρωτά για tracking πελάτη — BIZ: Track It + ACS voucher ([[2026-12-22-mikra-deftera-triti]]).
 - **2026-12-17** — ✓ Google Shopping εγκρίθηκε και τρέχει· ✓ pop-up WELCOME10 live (00:20 της 18/12)· BIZ: plugin σε λειτουργία, δοκιμαστική κράτηση ακυρώθηκε, George: «we now have BIZ products ID», θέλει οριστική λύση από τη BIZ ([[2026-12-17-tandem-biz-popup-shopping]]). PR event 18:30 στο ημερολόγιο, αποτέλεσμα δεν φαίνεται.
 - **2026-12-15** — ⚠️ Παράπονο για το γύρισμα της 8/12 (250 €)· εξηγήσεις Δήμου & Δέσποινας· υπενθύμιση για τα 48 κουτιά ([[2026-12-15-tandem-photos-videos-parapono]]).
 - 2026-12-11/13 — Δέσποινα: intra-community invoices Νοεμβρίου προς George/Caroline· ✓ Opening reel (Φωτεινή, Asana 11/12)· Meta receipt 38 € (10–13/12)· **Tandem PR event Πέμπτη 17/12 18:30** στο GROW Agency Calendar ([[2026-12-14-mikra-savvatokyriako]], [[2026-12-14_2026-12-21]]).

@@ -5,7 +5,7 @@ aliases: [PharmacyPan, pharmacypan.gr, Φαρμακείο Πανόπουλος, 
 status: ενεργός
 health: 🟡
 health_updated: 2026-12-01
-updated: 2026-12-12
+updated: 2026-12-22
 ---
 # Φαρμακείο Πανόπουλος Αχαρνές (pharmacypan.gr)
 > Φαρμακείο στις Αχαρνές του [[paris-panopoulos]]· η GROW κρατά domain/email του pharmacypan.gr, γράφει άρθρα για το site και κάνει γυρίσματα.
@@ -46,6 +46,7 @@ updated: 2026-12-12
 - 2026-08-07 — Το email «Webmail Revalidation» για το axarnes@pharmacypan.gr είναι phishing/spam· καμία ενέργεια ([[2026-08-07-pharmacypan-phishing-spam]]).
 
 ## Χρονολόγιο
+- **2026-12-21** — Βασιλική: συνάντηση «Πανόπουλος εδώ» **2027-01-12 14:00–15:00** στο GROW Calendar ([[2026-12-22-mikra-deftera-triti]]).
 - 2026-12-07 → 2026-12-11 — Τα πρωινά briefs σημειώνουν κάθε μέρα ως ανοιχτή την ερώτηση του Πάρη για τα leads (33 → 37 ημέρες). Asana: «τύποι κολλαγόνου» (Βάσια Σ., λήξη 2026-12-09) και «Vicky event 22–23/12» (Βάσια Κ., λήξη 2026-12-10) εκπρόθεσμα ([[2026-12-07]], [[2026-12-11]], [[asana-board]]).
 - **2026-12-07** — 10:34 ο Γιώργος Ανδρίτσος (george@gandritsos.com) ρωτά τη Βασιλική αν υπάρχει εκκρεμότητα με Divino/PharmacyPan ([[2026-12-07-mikra-deftera]]).
 - 2026-11-19 — Η Βασιλική στέλνει στον Πάρη τα ιδιωτικά συμφωνητικά (performance + landing page) Ακουστικών για υπογραφή ([[2026-11-19-pharmacypan-idiotika-symfonitika-akoustika]]).

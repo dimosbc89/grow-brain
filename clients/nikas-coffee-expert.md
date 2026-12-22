@@ -5,7 +5,7 @@ aliases: [Panagiotis Nikas, Νίκας, P. Nikas, Coffee Expert, CoffeeXpert, Κ
 status: ενεργός
 health: 🔴
 health_updated: 2026-12-14
-updated: 2026-12-21
+updated: 2026-12-22
 ---
 # Panagiotis Nikas / CoffeeXpert / Barista Academy
 > Ο [[panagiotis-nikas]] και οι επιχειρήσεις του (CoffeeXpert, Barista Academy, προσωπικό brand): η GROW τρέχει Meta Ads, κρατά τα sites/domains και λειτουργεί στην πράξη ως το IT/security help desk του — πολλά «copyright» phishing.
@@ -73,6 +73,7 @@ updated: 2026-12-21
 - Όλα τα «copyright/DMCA» και «Microsoft 365» emails χαρακτηρίστηκαν spam/phishing — καμία ενέργεια ([[2026-08-21-ninja-tune-copyright-spam-nikas]], [[2026-08-31-nikas-copyright-phishing-scam]], [[2026-09-01-coffeexpert-m365-phishing-check]], [[2026-09-15-barista-academy-copyright-spam]], [[2026-10-19-panagiotisnikas-copyright-spam]]).
 
 ## Χρονολόγιο
+- 2026-12-21 — Το λογιστήριο προώθησε στον Δήμο την απάντηση του Νίκα (2026-11-02): τα 2 τιμολόγια πληρώθηκαν 2026-10-15, να διορθωθεί η καρτέλα ([[2026-12-22-mikra-deftera-triti]]).
 - 2026-12-20 — Ο Νίκας **αποδέχεται** την προσφορά hosting/support· παράπονο για 3/5 YouTube βίντεο που δεν ανέβηκαν. Ο Δήμος: τα ολοκληρώνουμε εμείς, παράδοση με τη νέα χρονιά ([[2026-12-20-nikas-apodoxi-prosforas-yt-videos]]).
 - 2026-12-18 — 16:10 ο Δήμος στέλνει προσφορά hosting (ως 31/5/27) + support 2027· 17:55 ο Νίκας: OK τα δημιουργικά Coffee Industry Awards, «αρκετές δράσεις πριν δεν έχουν αναρτηθεί» ([[2026-12-13-nikas-update-dysaresketa-update-2026-12-18]], [[2026-12-21-mikra-savvatokyriako]]).
 - **2026-12-18** — Draft απάντησης Μαρίνας: τέλος social/YouTube δεκτό, προσφορά hosting + υποστήριξη ([[2026-12-18-mikra-paraskevi-apogevma]]).

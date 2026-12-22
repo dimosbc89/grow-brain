@@ -5,7 +5,7 @@ aliases: [Global Foods, globalfoods.gr, app.globalfoods.gr, Globalapp]
 status: ενεργός
 health: 🟡
 health_updated: 2026-12-01
-updated: 2026-12-21
+updated: 2026-12-22
 ---
 # Global Foods
 > Εταιρεία τροφίμων/πρώτων υλών (άλευρα, μαγιά κ.ά.) με B2B εφαρμογή παραγγελιών app.globalfoods.gr («Globalapp, Built by GROW Agency»)· η GROW κάνει app, Google Ads, event content και γραφιστικά.
@@ -23,13 +23,13 @@ updated: 2026-12-21
 
 ## Τρέχουσα κατάσταση
 **Στις 2026-12-18:**
-- **Apps:** ✓ SHIPMENT στο Global App (16/12)· **το QR της Unique δεν δουλεύει από 2026-12-03** ([[2024-07-11-globalfoods-global-app-pedia-update-2026-12-17]], [[2026-12-03-globalfoods-qrcode-app-update-2026-12-15]]). Νέα συγκεντρωτική λίστα Ελπίδας + αίτημα πληρωμής υπολοίπου με κάρτα ([[2026-12-18-mikra-paraskevi-apogevma]]).
+- **Apps:** ✓ SHIPMENT στο Global App (16/12)· ✓ το QR της Unique δουλεύει ξανά (2026-12-21, [[2026-12-03-globalfoods-qrcode-app-update-2026-12-21]]) ([[2024-07-11-globalfoods-global-app-pedia-update-2026-12-17]], [[2026-12-03-globalfoods-qrcode-app-update-2026-12-15]]). Νέα συγκεντρωτική λίστα Ελπίδας + αίτημα πληρωμής υπολοίπου με κάρτα ([[2026-12-18-mikra-paraskevi-apogevma]]).
 - **Content:** ✓ Masdeu reel, ✓ ευχές Unique, ✓ reel Bazaar· ανοιχτές οι ευχές Global/Πρωτοχρονιάς και τα νέα covers ([[2026-12-18-mikra-paraskevi-apogevma]], [[2026-12-15-mikra-triti]]).
 - **Αναπάντητα σε εκείνους:** Επιμελητήριο (23/11), UniqueApp (26/11), Christmas Selection (4/12), ΙΕΚ ΑΚΜΗ (10/12), newsletters (16/12) ([[2026-11-23-globalfoods-italoelliniko-epimelitirio]], [[2026-11-26-globalfoods-uniqueapp-techniko-zitima]], [[2026-11-30-globalfoods-christmas-selection-apps-update-2026-12-07]], [[2026-12-11-mikra-paraskevi]], [[2026-12-16-mikra-tetarti]]).
 - **Τεχνικά:** καθαρισμός backdoor globalfoods.gr από 2026-11-23 δεν φαίνεται ([[2026-11-23-fastpath-malware-hosting]])· Meta ad account ανεξόφλητο ([[2026-12-18-admin-eidopoiiseis]]).
 
 ## Ανοιχτά & επόμενα βήματα
-- [ ] The Hospitality Jam: διαθεσιμότητα Τσάτση 11–22/1 + **υπογεγραμμένο συμφωνητικό** · launch 1ου επεισοδίου 2026-12-29 — Ιωάννα ([[2026-12-18-hospitality-jam-tsatsis-gyrisma]])
+- [ ] The Hospitality Jam: διαθεσιμότητα Τσάτση 11–22/1 (ξαναζητήθηκε 2026-12-21) + ✓ υπογεγραμμένο συμφωνητικό (2026-12-21) · launch 1ου επεισοδίου 2026-12-29 — Ιωάννα ([[2026-12-18-hospitality-jam-tsatsis-gyrisma]])
 - [ ] **Λίστα εκκρεμοτήτων app Ελπίδας** (pop-up, καρτέλα πελάτη, εικόνα χωρίς φωτό, στατιστικά, chats, εγχειρίδιο, αναζήτηση greeklish, brands, «Νέα», συνταγές): τι γίνεται, πότε, τι κοστίζει — Δήμος/Μαρίνα — από 2026-12-18 ([[2026-12-18-mikra-paraskevi-apogevma]])
 - [ ] Πληρωμή υπολοίπου με κάρτα στο app: γίνεται; κόστος; — Δήμος — από 2026-12-18 ([[2026-12-18-mikra-paraskevi-apogevma]])
 - [ ] Νέα cover Facebook/προφίλ και στις 2 εταιρείες, ύφος «απλό και λιτό» — Δέσποινα — από 2026-12-12 ([[2026-12-14-mikra-savvatokyriako]])
@@ -39,7 +39,7 @@ updated: 2026-12-21
 - [ ] Απάντηση στην Ελπίδα: videos «τι κάναμε μέσα στη χρονιά» για να παίζουν στην έκθεση — Δέσποινα/Βάσια Σ. — από 2026-12-15 ([[2026-12-15-mikra-triti]])
 - [ ] Ευχές Global + Πρωτοχρονιά: επιλογή από τα 2 δημιουργικά (Ελπίδα, 2026-12-16 «κάτι διαφορετικό;», 2026-12-17 «τα είπαμε τηλ») και εκδοχές σε όλες τις γλώσσες — [[vasia-s]]/[[vassia-kataki]]/Μαρίνα — από 2026-12-14 (Asana «Κάρτα ευχών 2027», Φωτεινή, εκπρόθεσμο από 2026-12-17) ([[2026-12-14-mikra-deftera]], [[2026-12-15-mikra-triti]], [[2026-12-16-mikra-tetarti]], [[2026-12-17-mikra-pempti]])
 **Ανοιχτά — τρέχοντα**
-- [ ] **QR code app Unique δεν λειτουργεί** (Global ✓ 2026-12-14, [[2026-12-03-globalfoods-qrcode-app-update-2026-12-15]]) → έλεγχος + απάντηση στην Εύη — Δήμος/Μαρίνα — από 2026-12-03, ξανά 2026-12-10 και 2026-12-14 (έστειλε και το QR)· δεν φαίνεται απάντηση ως 2026-12-18 ([[2026-12-03-globalfoods-qrcode-app]], [[2026-12-03-globalfoods-qrcode-app-update-2026-12-11]])
+- [x] ✓ 2026-12-21 11:40 ([[2026-12-03-globalfoods-qrcode-app-update-2026-12-21]]) **QR code app Unique δεν λειτουργεί** (Global ✓ 2026-12-14, [[2026-12-03-globalfoods-qrcode-app-update-2026-12-15]]) → έλεγχος + απάντηση στην Εύη — Δήμος/Μαρίνα — από 2026-12-03, ξανά 2026-12-10 και 2026-12-14 (έστειλε και το QR)· δεν φαίνεται απάντηση ως 2026-12-18 ([[2026-12-03-globalfoods-qrcode-app]], [[2026-12-03-globalfoods-qrcode-app-update-2026-12-11]])
 - [ ] Christmas Selection στα apps Global + Unique: αφαίρεση κωδικών που έβγαλε η Global (ακόμα ορατοί 2026-12-04, «από την Τετάρτη») + απάντηση· upload νέων/αντικατάστασης φωτό (Μαρίνα, από 2026-12-03)· εικονίδιο κατηγορίας (Βάσια Κ.) — Δήμος/Μαρίνα ([[2026-11-30-globalfoods-christmas-selection-apps-update-2026-12-07]], [[2026-11-30-globalfoods-christmas-selection-apps-update-2026-12-04]], [[2026-11-30-globalfoods-christmas-selection-apps]])
 - [ ] Revision Fisan reel (export manager με το όνομά του, όχι «master jamonero»· χωρίς «εβδομάδα»· πιο σύντομο· κάτι για την οικογένεια Fisan) — Μαρίνα — v4 στάλθηκε 2026-12-08, έγκριση δεν φαίνεται ([[2026-12-07-globalfoods-masdeu-fisan-meatwise]], [[2026-12-08-mikra-triti]])
 - [ ] Απάντηση στην Εύη: χρειάζεται επιπλέον προβολή στη χορηγία ΙΕΚ ΑΚΜΗ (Άρθρο 4: signage, partner posts, activations); — Δέσποινα/Δήμος/Μαρίνα — από 2026-12-10 ([[2026-12-11-mikra-paraskevi]])
@@ -52,7 +52,7 @@ updated: 2026-12-21
 - [ ] **Απάντηση στην Εύη για «[UniqueApp] τεχνικό ζήτημα»** — Δήμος — από 2026-11-26 16:09 ([[2026-11-26-globalfoods-uniqueapp-techniko-zitima]])
 - [ ] **Πρόταση προβολής μέσω Ιταλοελληνικού Επιμελητηρίου** (Εύη 2026-11-23 «Έχουμε κάποια εξέλιξη;», Ελπίδα 2026-11-24 «πως θα προβληθούμε») — Δήμος/Δέσποινα — αναπάντητο ([[2026-11-23-globalfoods-italoelliniko-epimelitirio]], [[2026-11-24-globalfoods-italia-gr-epimelitirio-site]])· σχετικό: «SOS» πιο έντονη παρουσίαση στο italia.gr (από 2026-11-09) ([[2026-11-09-globalfoods-sos-italiko-epimelitirio]])
 - [ ] Καθαρισμός backdoor globalfoods.gr (wordpress-backups/) + αλλαγή κωδικών admin/FTP/DB — Δήμος — άμεσα, από 2026-11-23 ([[2026-11-23-fastpath-malware-hosting]])
-- [ ] Υπογραφή/σφραγίδα συμφωνητικού Hospitality Jam (8+1) — [[elpida-plavou]] — από 2026-11-19 (τιμολόγιο χορηγίας podcast στάλθηκε 2026-12-01· υπογραφή δεν φαίνεται) ([[2026-11-10-globalfoods-podcast-georgiadis-protasi-update-2026-11-20]], [[2026-12-01-globalfoods-rummo-profile-timologia]])
+- [x] ✓ 2026-12-21 ([[2026-11-10-globalfoods-podcast-georgiadis-protasi-update-2026-12-21]]) Υπογραφή/σφραγίδα συμφωνητικού Hospitality Jam (8+1) — [[elpida-plavou]] — από 2026-11-19 (τιμολόγιο χορηγίας podcast στάλθηκε 2026-12-01· υπογραφή δεν φαίνεται) ([[2026-11-10-globalfoods-podcast-georgiadis-protasi-update-2026-11-20]], [[2026-12-01-globalfoods-rummo-profile-timologia]])
 - [ ] Σχόλια/προϊόντα ανά επεισόδιο για product placement — Global Foods → Ιωάννα — επόμενο γύρισμα Μούτσος **2026-12-01** (αν έγινε με placement: ασαφές) ([[2026-11-10-globalfoods-podcast-georgiadis-protasi-update-2026-11-24]])
 - [ ] Stories Detroit masterclass Θεσσαλονίκη (2026-11-24) + επιπλέον φωτό στο posting plan Global (2026-11-26) — Δέσποινα ([[2026-11-24-globalfoods-detroit-masterclass-stories]], [[2026-11-24-globalfoods-detroit-masterclass-stories-update-2026-11-27]])
 - [ ] Επόμενο 4σέλιδο — Δέσποινα (το Meatwise ✓ εγκρίθηκε/τυπώνεται 2026-12-07, [[2026-12-07-globalfoods-masdeu-fisan-meatwise]])· 2026-12-04 η Μαρίνα έστειλε στον πελάτη «4σέλιδο Ατζέντα 2027 **Meatwise**» (ενώ το τελικό της 2026-11-26 είχε «Meatmarkt» — νέο έντυπο ή διόρθωση: ασαφές, [[2026-12-04-mikra-apogevma]])· ⚠️ Αντίφαση: 2026-11-18/20 γίνεται λόγος για **Σαντορίνη** (αναμονή κειμένων), 2026-11-25 η Δέσποινα γράφει «να προχωρήσουμε και στης **Θεσσαλονίκης**» — ίδιο ή άλλο έντυπο; Ρώτα Δήμο ([[2026-11-18-globalfoods-4selido-atzenta-2027-update-2026-11-23]], [[2026-11-18-globalfoods-4selido-atzenta-2027-update-2026-11-26]])
@@ -120,6 +120,7 @@ updated: 2026-12-21
 - Φυλλάδιο χωρίς φωτογραφίες συνταγών, με φωτογραφίες αλεύρων, μαγιάς και Lemady ([[2026-10-05-globalfoods-fylladio-seminario-detroit]]).
 
 ## Χρονολόγιο
+- **2026-12-21** — ✓ **Συμφωνητικό The Hospitality Jam υπογεγραμμένο και από τις δύο πλευρές** (Ελπίδα 09:19 → Ιωάννα 10:52) ([[2026-11-10-globalfoods-podcast-georgiadis-protasi-update-2026-12-21]])· ✓ **QR Unique λειτουργεί** («Είναι οκ τώρα», Εύη 11:40, μετά το «Το ελέγξατε ;;;» του Δήμου) ([[2026-12-03-globalfoods-qrcode-app-update-2026-12-21]])· κάρτα ευχών σε 4 γλώσσες + ισπανικά (αυτόματη μετάφραση, να ελεγχθεί από τη Global)· Ιωάννα → Τσάτσης για γύρισμα 11–22/1 ([[2026-12-22-mikra-deftera-triti]]).
 - 2026-12-19 — The Hospitality Jam: η Ιωάννα ζητά από τον Θ. Τσάτση διαθεσιμότητα 11–22/1 για γύρισμα (προβολή Φεβρουάριο, πριν τη HORECA)· **1ο επεισόδιο 2026-12-29**· 8+1 sponsored ως τέλος Ιουνίου· **συμφωνητικό ακόμα μη υπογεγραμμένο**. Η 1η αποστολή (18/12) πήγε σε λάθος domain ([[2026-12-18-hospitality-jam-tsatsis-gyrisma]]).
 - **2026-12-18** — Λίστα app από Ελπίδα + πληρωμή με κάρτα· ✓ Masdeu reel, ✓ ευχές Unique ([[2026-12-18-mikra-paraskevi-apogevma]]).
 - **2026-12-17** — Σχόλια Ελπίδας: Masdeu μόνο ταρτάκια/σουδάκια/εκλέρ, όχι απότομο κλείσιμο σε κανένα βίντεο· ευχές Unique μεγαλύτερο λογότυπο· Bella atmosfera ΟΚ ([[2026-12-17-mikra-pempti]]).
