@@ -5,7 +5,7 @@ aliases: [Oggi]
 status: ενεργός
 health: 🟢
 health_updated: 2026-12-01
-updated: 2026-12-19
+updated: 2026-12-23
 ---
 # Oggi Gelato
 > Πελάτης Google Ads της GROW (παγωτό)· τον Σεπτέμβριο 2026 ετοιμάστηκε lifetime report της καμπάνιας.
@@ -50,6 +50,7 @@ updated: 2026-12-19
 - 2026-12-01: δοκιμαστική παραγγελία 20 T-shirts (option 1) στη Fratelli, τιμολόγηση απευθείας στην Oggi ([[2026-11-17-tshirts-prosfores-fratelli-printkong-update-2026-12-02]]).
 
 ## Χρονολόγιο
+- **2026-12-22** — Fratelli: η παραγγελία T-shirts θα είναι έτοιμη 23/12, ρωτά τρόπο παράδοσης ([[2026-12-23-mikra-triti-tetarti]]).
 - 2026-12-17 — Asana ✓ Oggi highlights (Φωτεινή) ([[asana-board]]).
 - **2026-12-16** — Fratelli: καθυστέρηση courier, έχουν κινηθεί ([[2026-12-16-mikra-tetarti]]).
 - 2026-12-11 — Δέσποινα → Openline: νέα σχέδια stickers tiramisu με νέες γεύσεις, ίδιο μέγεθος ([[2026-12-14-mikra-savvatokyriako]]).

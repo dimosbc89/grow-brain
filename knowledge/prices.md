@@ -154,3 +154,5 @@ _Min–max από τις γραμμές του [[prices]] ως 2026-11-30 (μη�
 | 13/12→ | [[nomud]] | Meta | 62,00 € | απόδειξη 18/12 | [[2026-12-18-admin-eidopoiiseis]] |
 | 12/2026 | [[knack-and-snack]] | Meta | 109,00 € | απόδειξη 18/12, περίοδος ασαφής | [[2026-12-18-admin-eidopoiiseis]] |
 | 2026-12-21 | Print Kong | [[barbaggio]]: 3 plexi stands (45 €/τμχ) + αυτοκόλλητα — σύνολο **185 € μετρητά, χωρίς τιμολόγιο** (Δέσποινα) | 185 € | Barbaggio | [[2026-11-25-barbaggio-plexi-stickers-print-kong-update-2026-12-21]] |
+| 2026-12-22 | The Prosperty → [[hellenic-heritage-evolution]] | χορηγία Heritage Escape 2027, **πακέτο Bronze** (αποδοχή) | 2.500 € | HHE | [[2026-12-22-heritage-escape-prosperty-bronze]] |
+| 2026-12-22 | [[grow-360-ltd]] → GROW | τιμολόγια GRGL-6 & GRGL-7 (Revolut), λήξη 29/12 | 2 × 750 € | admin | [[2026-12-23-mikra-triti-tetarti]] |

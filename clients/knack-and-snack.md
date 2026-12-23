@@ -5,7 +5,7 @@ aliases: [Knack, Knack and Snack, Knack & Snack, @knackandsnack, knackandsnack@g
 status: ενεργός
 health: 🟡
 health_updated: 2026-12-01
-updated: 2026-12-22
+updated: 2026-12-23
 ---
 # Knack & Snack
 > Πελάτης εστίασης της GROW για σχεδόν έναν χρόνο (στις 2026-08): Google Ads, social media management και γυρίσματα· από εδώ βγήκε ο κανόνας του Δήμου για τα κείμενα διαφημίσεων.
@@ -84,6 +84,7 @@ updated: 2026-12-22
 - Προτεινόμενη δομή παραδοτέων (2026-08-06, αναμένει αποδοχή): Meta 3–4 posts/εβδ. + 7 Stories/εβδ.· TikTok 3–4 posts/εβδ.· 1–2 επαγγελματικά γυρίσματα/μήνα με τη Σήλια (14–16 προϊοντικά βίντεο + 20–25 φωτογραφίες ανά γύρισμα)· 1–2 γυρίσματα Reels/TikTok/μήνα από GROW ([[2026-08-06-knack-snack-organosi-synergasias]]).
 
 ## Χρονολόγιο
+- **2026-12-22** — OPEN MATTER banner (News247): το Μέσο λέει για 3η φορά ότι οι διαστάσεις είναι λάθος (μετά τις 14/12 και 16/12 CMYK). Η Βασιλική ζήτησε συγγνώμη και έστειλε διορθωμένο αρχείο ([[2026-12-23-mikra-triti-tetarti]]).
 - **2026-12-21** — Καρτέλα πελάτη από το λογιστήριο: υπόλοιπο **1.188,00 €** · ✓ Asana «menu updates» (Βασιλική) ([[2026-12-22-mikra-deftera-triti]]).
 - **2026-12-17** — Νέο banner OPEN MATTER στη Βίκυ ([[2026-12-17-mikra-pempti]])· Meta απόδειξη 109,00 € ([[2026-12-18-admin-eidopoiiseis]]).
 - **2026-12-16** — Ανανεωμένο μενού ΕΛ/EN· banner ζητήθηκε σε RGB ([[2026-12-16-mikra-tetarti]]).

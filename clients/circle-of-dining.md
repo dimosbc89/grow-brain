@@ -5,7 +5,7 @@ aliases: [The Circle of Dining, The Dining Society, Circle of Dinning, cycle of 
 status: ενεργός
 health: 🟡
 health_updated: 2026-12-01
-updated: 2026-12-19
+updated: 2026-12-23
 ---
 # The Circle of Dining (Δημήτρης Γεωργιάδης)
 > Ο Executive Chef [[dimitris-georgiadis]] (Hilton) — η GROW δουλεύει το προσωπικό του brand (social, media kit, podcast/γυρίσματα) και το redesign + SEO του site The Circle of Dining.
@@ -77,6 +77,7 @@ updated: 2026-12-19
 - 2026-09/10: αν δεν υπάρχουν videos → AI videos· testimonials και γραπτά ([[2026-10-01-circle-of-dining-redesign]]).
 
 ## Χρονολόγιο
+- **2026-12-22** — Mediterranean College / Hospitality Jam: η Ιωάννα απάντησε στην Τζίνα Χρόνη (ζητούσε πλάνο 18/12)· ενέργειες σε 3 διαστήματα, 1 υποτροφία μέσω podcast YouTube ([[2026-12-23-mikra-triti-tetarti]]).
 - **2026-12-18** — Mediterranean College: προχωρούν με 3 υποτροφίες αντί 4, ζητούν πλάνο διαγωνισμού ([[2026-12-18-mikra-paraskevi-apogevma]]). Meta «Rodop and Beyond» σε περίοδο χάριτος ([[2026-12-18-admin-eidopoiiseis]]).
 - **2026-12-17** — ΣΚΑΪ: 2 γεύματα ακόμη· πρόγραμμα γιορτών Rodopou· συμφωνητικό Variegata ([[2026-12-17-mikra-pempti]]).
 - **2026-12-16** — Call Mediterranean College κλείστηκε· ΣΚΑΪ: υπενθύμιση για γεύματα ([[2026-12-16-mikra-tetarti]]).

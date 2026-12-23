@@ -5,7 +5,7 @@ aliases: [HHE, ΗΗΕ, Hellenic Heritage Evolution, Heritage Escape, Τσικλ�
 status: ενεργός
 health: 🟢
 health_updated: 2026-12-01
-updated: 2026-12-22
+updated: 2026-12-23
 ---
 # Hellenic Heritage Evolution (HHE): Heritage Escape / Τσικλητήρεια
 > Πελάτης της ομάδας της Δέσποινας με events. Το Heritage Escape ήταν τριήμερο στο Costa Navarino, 18–20/9/2026, και τα Τσικλητήρεια είναι αγώνας με εγγραφές. Η GROW κάνει Meta Ads, αναζήτηση sponsors και συναντήσεις follow-up κάθε 1–2 εβδομάδες. Βασική επαφή είναι ο Δημήτρης Καραμπάτσος.
@@ -86,6 +86,7 @@ updated: 2026-12-22
 - Ο πελάτης δεν δέχτηκε την custom πλατφόρμα εγγραφών της GROW και χρησιμοποιεί Reventy ([[2026-08-09-tsikliteria-meta-campaigns-report]]).
 
 ## Χρονολόγιο
+- **2026-12-22** — ✓ **Πρώτος χορηγός Heritage Escape 2027: The Prosperty (Alexia Kolla), πακέτο Bronze 2.500 €.** Ζητά συμφωνητικό, όρους πληρωμής, χρονοδιάγραμμα προβολής, υλικά, επιπλέον φυσική προβολή, δήλωση εκπροσώπων/διαμονή. Η Δέσποινα πρότεινε call 23 ή 24/12, 13:30–16:00 ([[2026-12-22-heritage-escape-prosperty-bronze]]).
 - **2026-12-21** — ❌ Kafea Terra (Φ. Χατζηδάκη): η ενέργεια δεν εντάσσεται στις προτεραιότητες των brands τους ([[2026-12-01-heritage-escape-kafea-terra-update-2026-12-21]]).
 - **2026-12-16** — METLEN follow-up· Alpha Bank CSR αρνητικό ([[2026-12-16-mikra-tetarti]]).
 - **2026-12-15** — METLEN μεταφέρθηκε στις 14:30· Celestino: όχι φέτος, ναι για την επόμενη· νέο «HE follow up» 2026-12-22 13:00 ([[2026-12-15-mikra-triti]], [[2026-12-16_2026-12-23]]).

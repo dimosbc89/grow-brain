@@ -3,7 +3,7 @@ type: project
 title: "Εκθεσιακά περίπτερα (booth design & build)"
 aliases: [εκθεσιακά περίπτερα, περίπτερα, booths, expo design & build, expo booths]
 status: ενεργός
-updated: 2026-12-19
+updated: 2026-12-23
 ---
 # Εκθεσιακά περίπτερα
 > Γραμμή υπηρεσιών της GROW για σχεδιασμό και κατασκευή custom εκθεσιακών περιπτέρων, μαζί με περιφερειακές υπηρεσίες. Εδώ συγκεντρώνονται όλοι οι πελάτες και τα leads περιπτέρων.
@@ -98,6 +98,7 @@ updated: 2026-12-19
 - Πρώτα στέλνουμε δημιουργικό πλαίσιο (κάτοψη, φωτορεαλιστικό, activations) και αναλυτική κοστολόγηση μετά το feedback (GameStuff, 2026-09-07) ([[2026-09-07-gamestuff-fantasy-festival-booth]]).
 
 ## Χρονολόγιο
+- **2026-12-22** — Νέο αίτημα: [[stihl]] για περίπτερο D25 στην Agrothessali (Μάρτιος 2027). Call 7/1 ([[2026-12-22-stihl-agrothessali-periptero]]).
 - **2026-12-17** — [[elval-colour]] ✗ δεν προχωρά· [[krimatoglou]] follow-up, καμία απάντηση από 7/12 ([[2026-12-17-mikra-pempti]]).
 - **2026-12-15** — [[elval-colour]]: προσφορά 2.700 € + ΦΠΑ (agency fee) έως 2026-12-21 ([[2026-12-14-elval-colour-horeca-apticon-update-2026-12-16]]).
 - 2026-12-14 — Νέο αίτημα [[elval-colour]] (HORECA 2027, A13 Hall 3, 5×5,5 μ.), ζητούν call για 15/12 ([[2026-12-14-elval-colour-horeca-apticon]]).

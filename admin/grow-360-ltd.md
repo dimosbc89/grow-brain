@@ -3,7 +3,7 @@ type: admin
 title: "GROW 360 LTD (UK εταιρεία)"
 aliases: [GROW 360, GROW 360 LTD, UK εταιρεία, UK company, βρετανική εταιρεία]
 status: ενεργός
-updated: 2026-12-18
+updated: 2026-12-23
 ---
 # GROW 360 LTD
 > Η βρετανική εταιρεία του Δήμου (μοναδικός director/shareholder, κάτοικος Ελλάδας). Τον Οκτώβριο 2026 πέρασε σε νέο λογιστή, την [[the-accountancy-partnership]], και τον Νοέμβριο 2026 έχει τις πρώτες προθεσμίες της στην Companies House.
@@ -115,6 +115,7 @@ updated: 2026-12-18
 - 2026-10-02 — Η Μαρίνα αναλαμβάνει να επιλέξει λογιστή και να ρωτήσει αν ακυρώνονται οι υπηρεσίες YCF ([[2026-10-02-grow360-ycf-renewal-accounting]]).
 
 ## Χρονολόγιο
+- **2026-12-22** — Revolut Business: τιμολόγια GROW 360 LTD **GRGL-6** και **GRGL-7**, 750 € το καθένα, λήξη 29/12/2026. Ο Δήμος τα προώθησε στη Μαρίνα χωρίς κείμενο ([[2026-12-23-mikra-triti-tetarti]]).
 - **2026-12-08** — YCF: έληξαν Director's Service Address, Mail Forwarding, Filing Service· αν η διεύθυνση μείνει σε χρήση θα ζητήσουν αφαίρεση από Companies House (ρίσκο strike off). Freyja (The Accountancy): η διεύθυνση secretary του Δήμου δεν είχε αλλάξει στο γραφείο τους· για το Statutory Letter «I am not able to advise» — απόφαση Δήμου ([[2026-12-04-grow360-statutory-letter-update-2026-12-09]]).
 - **2026-12-07** — YCF: κανένα ενεργό service· δίνουν το Statutory Letter (scan/πρωτότυπο) για **£10 + VAT** μόνο αφού **αφαιρεθεί η διεύθυνσή τους από το Companies House**· Μαρίνα ρώτησε τον Jamie αν να προχωρήσουμε ([[2026-12-04-grow360-statutory-letter-update-2026-12-08]]).
 - 2026-12-04 — YCF: Statutory Letter σε αναμονή 14 ημερών λόγω προβλήματος λογαριασμού· Μαρίνα → Jamie ([[2026-12-04-grow360-statutory-letter]]).

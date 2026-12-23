@@ -75,6 +75,7 @@ updated: 2026-12-18
 
 ## Leads (38)
 - [[physiohub|PhysioHub by SP]] · _prospect_ — booking app για φυσικοθεραπεία & Pilates· προσφορά προς έλεγχο Δήμου (16/12).
+- [[stihl|STIHL Ελλάδας]] · _prospect_ — περίπτερο D25 Agrothessali (Μάρτιος 2027)· call 7/1 (2026-12-22).
 - [[elval-colour|Elval Colour (apticon)]] · _κλειστός_ — περίπτερο HORECA 2027· απάντησαν αρνητικά 17/12 στην προσφορά 2.700 € + ΦΠΑ.
 - [[gossip-nails|Gossip Nail Cosmetics]] · _prospect_ — περίπτερο ~20 τ.μ. για Beauty @ MEC Παιανίας (φθινόπωρο 2027)· ζητά ενδεικτικό κόστος (2026-12-01).
 - [[nikolaou-periptero|κ. Νικολάου — περίπτερο]] · _prospect_ — εκθεσιακό περίπτερο, στοιχεία έκθεσης ασαφή· η Μαρίνα έστειλε υλικό 2026-12-02.
