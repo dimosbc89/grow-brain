@@ -5,7 +5,7 @@ aliases: [Overoll, Overoll Croissanterie A.E., overoll.gr, overoll.us, overoll.s
 status: ενεργός
 health: 🟡
 health_updated: 2026-12-01
-updated: 2026-12-19
+updated: 2026-12-24
 ---
 # Overoll Croissanterie
 > Αλυσίδα croissanterie με franchise· η GROW φτιάχνει τρία νέα websites (B2C, Global, B2B χονδρικής), κάνει γυρίσματα και Google Ads.
@@ -82,6 +82,7 @@ updated: 2026-12-19
 - Η πρόταση ακινήτου στην Ξάνθη προωθήθηκε στην Overoll χωρίς σύσταση από τον Δήμο (2026-07-23) ([[2026-07-23-overoll-akinito-xanthi]]).
 
 ## Χρονολόγιο
+- **2026-12-23** — Τιμολόγιο influencer Βασιλίδη Πετρούλα (christmas products Θεσσαλονίκη) · ΟΚ στις απαντήσεις κριτικών 14–20/12 · ανανεωμένη καρτέλα μετά από κατάθεση + συμψηφισμό ΤΔΑ 1635 (πανετόνε) ([[2026-12-24-mikra-tetarti-pempti]]).
 - **2026-12-17** — Τιμολόγιο #1376 (street activation), υπόλοιπο **4.247,20 €** (ήταν 2.312,80 € στις 2026-11-19) ([[2026-12-17-mikra-pempti]]).
 - **2026-12-14** — ΟΚ για κριτικές 2 εβδομάδων· ερώτηση για Google προφίλ Αεροδρομίου· ιδέα Year Recap· street activation → 17/12 ([[2026-12-14-mikra-deftera]]).
 - **2026-12-10** — Asana ✓ ταμπελάκια αεροδρομίου, ✓ νέα καρτελάκια, ✓ OATS label 3· Βάσια Σ.: αρνητικές κριτικές καταστημάτων 30/11–6/12· Βασιλική: τιμολόγιο 2ου μοντέλου x-mas shooting ([[2026-12-11-mikra-paraskevi]]). Απάντηση στην πρόταση μηνιαίας συνάντησης: δεν φαίνεται.

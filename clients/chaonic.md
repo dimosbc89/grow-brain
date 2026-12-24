@@ -5,7 +5,7 @@ aliases: [CHAONIC, Gatita Maldita, gatitamaldita2026@gmail.com]
 status: ενεργός
 health: 🟡
 health_updated: 2026-12-01
-updated: 2026-12-23
+updated: 2026-12-24
 ---
 # Chaonic
 > Νέο fashion/street brand· η GROW σχεδίασε το λογότυπο και το visual identity με concept «CHAOS, BUT ICONIC.».
@@ -40,6 +40,7 @@ updated: 2026-12-23
 - 2026-08-13 (brief): δυνατό wordmark χωρίς icon· minimal, bold, fashion/street, premium, «ελεγχόμενο χάος»· όχι graffiti/gaming/heavy metal/generic streetwear· references Daily Paper, Dua Lipa, Kendrick Lamar (για στάση, όχι αντιγραφή)· «Don't over-design it.»· πρώτη παρουσίαση με 3 πραγματικά διαφορετικά routes, το καθένα με primary wordmark, secondary version, typography, color direction, rationale και mockups (signage, bag/packaging, clothing/tag, Instagram) ([[2026-08-13-chaonic-logo-brief]]).
 
 ## Χρονολόγιο
+- **2026-12-23** — Gatita Maldita → Δήμος: BOX NOW «Production Credentials Test» + «Κωδικοί ACS» (περιεχόμενο δεν καταγράφεται) — το Production BOX NOW προχωρά ([[2026-12-24-mikra-tetarti-pempti]]).
 - **2026-12-22** — Ο Δήμος έστειλε στη BOX NOW το δοκιμαστικό voucher (WooCommerce plugin, STAGE) και ζήτησε βήματα για Production. Η Gatita Maldita προώθησε email ανάκτησης κωδικού ACS ([[2026-12-23-mikra-triti-tetarti]]).
 - 2026-12-19 — 01:11 ο Δήμος έστειλε «website choose 1 of 2» (2 προτάσεις site, χωρίς κείμενο) ([[2026-12-21-mikra-savvatokyriako]]).
 - 2026-12-03 — Reel The Rooftop Edit (Ιωάννα → Καρλατήρας) κάνει tag @chaonic.design ([[2026-12-03-mikra-threads]]).

@@ -3,7 +3,7 @@ type: admin
 title: "Hosting, servers & domains"
 aliases: [hosting, servers, domains, cloud.growagency.online, Plesk, Fastpath, Cretaforce, Papaki, Enartia]
 status: ενεργός
-updated: 2026-12-18
+updated: 2026-12-24
 ---
 # Hosting, servers & domains
 > Οι servers της GROW (Plesk στη [[fastpath]]) και οι registrars ([[papaki]]/[[enartia]], [[cretaforce]]) όπου η GROW κρατά τα domains των πελατών. Κάθε ανανέωση domain ξανατιμολογείται στον πελάτη.
@@ -99,6 +99,7 @@ updated: 2026-12-18
 - Κάθε ανανέωση domain πελάτη ξανατιμολογείται στον πελάτη (π.χ. «Τιμολόγιο Πανόπουλος», «25 + fpa to kathena») ([[2026-09-07-cretaforce-pharmacypan-domain-renewal]], [[2026-09-10-invoice-nikas-barista-domains]]).
 
 ## Χρονολόγιο
+- **2026-12-24** — Papaki: **eventsgreece.online έληξε πριν 10 ημέρες** (13/12), ακόμα ανανεώνεται · Formidable Forms: security incident (reset password, license, ενημέρωση plugins) — ποια sites: ασαφές · Wordfence σε 9 sites · Tagora Danaos/LeatherBrands ✗ · Cloudflare $5.11 ([[2026-12-24-mikra-tetarti-pempti]]).
 - **2026-12-17** — FASTPATH #64094 507,78 €, λήξη 2027-01-01· logaraslaw.com: Smash Balloon θέλει ενημέρωση· baristacademy.gr: απέτυχαν plugins· baristacademy.network λήγει 2026-12-19 ([[2026-12-18-admin-eidopoiiseis]]).
 - **2026-12-16** — Papaki: eventsgreece.online έληξε· Wordfence σε 7 sites ([[2026-12-17-admin-eidopoiiseis]]).
 - **2026-12-15** — ✓ Ανανέωση finders.com.cy· Wordfence σε 7 sites ([[2026-12-16-admin-eidopoiiseis]]).

@@ -3,7 +3,7 @@ type: admin
 title: "GROW 360 LTD (UK εταιρεία)"
 aliases: [GROW 360, GROW 360 LTD, UK εταιρεία, UK company, βρετανική εταιρεία]
 status: ενεργός
-updated: 2026-12-23
+updated: 2026-12-24
 ---
 # GROW 360 LTD
 > Η βρετανική εταιρεία του Δήμου (μοναδικός director/shareholder, κάτοικος Ελλάδας). Τον Οκτώβριο 2026 πέρασε σε νέο λογιστή, την [[the-accountancy-partnership]], και τον Νοέμβριο 2026 έχει τις πρώτες προθεσμίες της στην Companies House.
@@ -20,6 +20,7 @@ updated: 2026-12-23
 ## Τρέχουσα κατάσταση
 - **Στις 2026-12-18:** η Μαρίνα ζήτησε ενημέρωση από τον Jamie για τα λάθη και το επόμενο βήμα· απάντηση δεν φαίνεται ([[2026-12-18-mikra-paraskevi-apogevma]]).
 
+- **Στις 2026-12-24:** ο Jamie επέστρεψε (23/12) και ζητά ξανά να διορθωθεί από το Pandle support ότι ο λογαριασμός είναι «set up outside of the UK». Από το hello@ στάλθηκαν 2 email στο access@pandle.com· η αυτόματη απάντηση ζητά στοιχεία/screenshots και τον λογιστή σε cc. Τα GRGL-6/7 (2 × 750 €) λήγουν 29/12 ([[2026-12-24-mikra-tetarti-pempti]]).
 - **Στις 2026-12-04:** η Your Company Formations έχει **Statutory Letter** για τη GROW 360 LTD αλλά δεν το προωθεί (πρόβλημα λογαριασμού)· **κρατά το πρωτότυπο 14 ημέρες** (≈ ως 2026-12-18) και μετά το καταστρέφει. Η Μαρίνα ρώτησε τον Jamie πώς να προχωρήσουν ([[2026-12-04-grow360-statutory-letter]]).
 - **Στις 2026-12-04:** η Μαρίνα έγραψε στον Jamie (3/12) ότι «Our accountant here said that there is no need to be taxed in Greece» και **επιβεβαίωσε** ότι όλος ο εταιρικός φόρος περνά από UK tax return «as a standard UK company». Ο λογαριασμός Pandle στήθηκε «outside of the UK» → Jamie + Pandle support το διορθώνουν ([[2026-12-02-grow360-pandle-forologia-update-2026-12-04]]). ⚠️ Αντίφαση: ο Jamie (2/12) «I would suspect this tax will occur in Greece» vs Μαρίνα (3/12) «no need to be taxed in Greece» κατά Έλληνα λογιστή — γραπτή γνώμη ποιου λογιστή ισχύει; ([[2026-12-02-grow360-pandle-forologia]])
 - **Στις 2026-12-03:** ο λογιστής (Jamie, 2/12): η φορολόγηση «would be a strict selection… **I would suspect this tax will occur in Greece**» — αντίθετο με τον λόγο ίδρυσης (Μαρίνα: θέλουμε φορολόγηση στο UK). Pandle λογαριασμός ✓ (Μαρίνα συμπληρώνει business info → Pro) ([[2026-12-02-grow360-pandle-forologia]]). **Your Company Formations: ανανέωση απέτυχε (κάρτα 10/11), υπηρεσίες σε αναστολή — £304,80** ([[2026-12-03-admin-eidopoiiseis]]). Revolut: τιμολόγιο GRGL-2 750 € εξοφλήθηκε 2/12.
@@ -115,6 +116,7 @@ updated: 2026-12-23
 - 2026-10-02 — Η Μαρίνα αναλαμβάνει να επιλέξει λογιστή και να ρωτήσει αν ακυρώνονται οι υπηρεσίες YCF ([[2026-10-02-grow360-ycf-renewal-accounting]]).
 
 ## Χρονολόγιο
+- **2026-12-23** — Jamie (επέστρεψε): ο λογαριασμός Pandle «set up outside of the UK», να επικοινωνήσουμε με Pandle support. Από το hello@ στάλθηκαν 2 email στο access@pandle.com (υπογραφή Δήμου)· αυτόματη απάντηση: email με στοιχεία λογαριασμού, screenshots, λογιστή σε cc ([[2026-12-24-mikra-tetarti-pempti]]).
 - **2026-12-22** — Revolut Business: τιμολόγια GROW 360 LTD **GRGL-6** και **GRGL-7**, 750 € το καθένα, λήξη 29/12/2026. Ο Δήμος τα προώθησε στη Μαρίνα χωρίς κείμενο ([[2026-12-23-mikra-triti-tetarti]]).
 - **2026-12-08** — YCF: έληξαν Director's Service Address, Mail Forwarding, Filing Service· αν η διεύθυνση μείνει σε χρήση θα ζητήσουν αφαίρεση από Companies House (ρίσκο strike off). Freyja (The Accountancy): η διεύθυνση secretary του Δήμου δεν είχε αλλάξει στο γραφείο τους· για το Statutory Letter «I am not able to advise» — απόφαση Δήμου ([[2026-12-04-grow360-statutory-letter-update-2026-12-09]]).
 - **2026-12-07** — YCF: κανένα ενεργό service· δίνουν το Statutory Letter (scan/πρωτότυπο) για **£10 + VAT** μόνο αφού **αφαιρεθεί η διεύθυνσή τους από το Companies House**· Μαρίνα ρώτησε τον Jamie αν να προχωρήσουμε ([[2026-12-04-grow360-statutory-letter-update-2026-12-08]]).

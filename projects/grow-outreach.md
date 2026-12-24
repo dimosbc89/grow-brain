@@ -3,7 +3,7 @@ type: project
 title: "GROW outreach & marketing (δικό μας)"
 aliases: [GROW marketing, cold outreach, ActiveCampaign, ΙΕΚ καμπάνια, @grow.agency.online, GROW social]
 status: ενεργός
-updated: 2026-12-19
+updated: 2026-12-24
 ---
 # GROW outreach & marketing
 > Το marketing της ίδιας της [[grow-agency]]: cold email καμπάνιες μέσω ActiveCampaign (ΙΕΚ/εκπαίδευση, εκθεσιακά περίπτερα), υλικό για τα social και τα flyers της GROW, events και press.
@@ -63,6 +63,7 @@ updated: 2026-12-19
 - 2026-10-27 — Θέση του Δήμου για εξωτερικούς lead-gen providers: πληρωμή μόνο με σαφές κόστος/διαδικασία και αφού φέρουν ≥ 2 πελάτες· «We have payed more than 10 times similar services and never received back something worth mentioning.» ([[2026-10-27-outbound-jkd-lead-gen-pitch]])
 
 ## Χρονολόγιο
+- **2026-12-23** — Pathmonk ακύρωσε το interview της 23/12· νέο **12/1/2027 15:00–15:30**, προωθήθηκε στη Μαρίνα ([[2026-12-24-mikra-tetarti-pempti]]).
 - 2026-12-18 — Mediterranean College προχωρά με 3 υποτροφίες (προπτυχιακό, μεταπτυχιακό, επαγγελματικής εξειδίκευσης) και ζητά πλάνο διαγωνισμού ([[2026-12-18-mikra-paraskevi-apogevma]]).
 - **2026-12-18** — 01:04, από το Gmail του Δήμου: λίστα 280 iGaming providers / 5.845 επαφών στάλθηκε σε παραλήπτη @n1casino.gr, «όπως ζητήσατε»· το αίτημα δεν βρέθηκε σε email· χρειάζεται έλεγχος GDPR ([[2026-12-17-mikra-pempti]]).
 - **2026-12-16** — Mediterranean College: call για 17/12 13:00 ([[2026-12-16-mikra-tetarti]]).

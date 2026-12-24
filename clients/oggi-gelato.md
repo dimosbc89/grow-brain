@@ -5,7 +5,7 @@ aliases: [Oggi]
 status: ενεργός
 health: 🟢
 health_updated: 2026-12-01
-updated: 2026-12-23
+updated: 2026-12-24
 ---
 # Oggi Gelato
 > Πελάτης Google Ads της GROW (παγωτό)· τον Σεπτέμβριο 2026 ετοιμάστηκε lifetime report της καμπάνιας.
@@ -17,14 +17,15 @@ updated: 2026-12-23
 
 ## Τρέχουσα κατάσταση
 **Στις 2026-12-18:**
-- **T-shirts Fratelli (δοκιμή 20 τμχ):** κολλημένα στο κέντρο διαλογής του courier από 11/12· παράδοση δεν φαίνεται ([[2026-12-16-mikra-tetarti]]).
+- **T-shirts Fratelli (δοκιμή 20 τμχ):** ✓ παραδόθηκαν στο κατάστημα 23/12· ⚠️ η Δέσποινα γράφει στη Fratelli ότι «η συνολική εικόνα είναι πολύ μακριά» από mockup/οδηγούς (λεπτομέρεια εκτύπωσης καλή)· αναμένεται γνώμη Oggi ([[2026-12-24-mikra-tetarti-pempti]]).
 - ⚠️ **Τιμή 6,50 € (εντολή) ή 7,50 € (τελευταία προσφορά):** ανοιχτό, βλ. Σημειώσεις ([[2026-11-17-tshirts-prosfores-fratelli-printkong-update-2026-12-02]]).
 - **Stickers tiramisu (Openline):** νέα σχέδια με νέες γεύσεις 11/12· προσφορά και παράδοση δεν φαίνονται ([[2026-12-14-mikra-savvatokyriako]], [[2026-11-30-oggi-stickers-tiramisu-openline]]).
 - **Asana:** ✓ Oggi highlights 17/12 ([[asana-board]])· κουτιά τιραμισού, «GelatΟ videO», «gelato vs παγωτό» χωρίς νεότερη πηγή από 21/10 ([[2026-10-21-asana-snapshot]]).
 
 ## Ανοιχτά & επόμενα βήματα
 **Τρέχοντα**
-- [ ] Παράδοση 20 T-shirts Fratelli (εντολή 2026-12-01, 10–15 εργάσιμες· ⚠️ στον courier από 2026-12-11) + feedback ποιότητας από Oggi πριν τη μεγάλη παραγγελία — Δέσποινα ([[2026-12-16-mikra-tetarti]], [[2026-11-17-tshirts-prosfores-fratelli-printkong-update-2026-12-02]], [[2026-11-17-tshirts-prosfores-fratelli-printkong-update-2026-11-30]])
+- [ ] Feedback Oggi για τα T-shirts (εκτύπωση «μακριά» από mockup κατά Δέσποινα 23/12) → απόφαση για μεγάλη παραγγελία/vendor — Δέσποινα ([[2026-12-24-mikra-tetarti-pempti]])
+- [x] ✓ 2026-12-23 Παράδοση 20 T-shirts Fratelli (εντολή 2026-12-01, 10–15 εργάσιμες· ⚠️ στον courier από 2026-12-11) + feedback ποιότητας από Oggi πριν τη μεγάλη παραγγελία — Δέσποινα ([[2026-12-16-mikra-tetarti]], [[2026-11-17-tshirts-prosfores-fratelli-printkong-update-2026-12-02]], [[2026-11-17-tshirts-prosfores-fratelli-printkong-update-2026-11-30]])
 - [ ] Αυτοκόλλητα tiramisu 3×12 cm: προσφορά/παράδοση Openline — Δέσποινα — από 2026-11-30, νέα σχέδια 2026-12-11 ([[2026-11-30-oggi-stickers-tiramisu-openline]], [[2026-12-14-mikra-savvatokyriako]])
 - [ ] Έλεγχος ποσού στην εντολή Fratelli (6,50 vs 7,50 €/τμχ) — Δέσποινα/Βασιλική ([[2026-11-17-tshirts-prosfores-fratelli-printkong-update-2026-12-02]])
 
@@ -50,6 +51,7 @@ updated: 2026-12-23
 - 2026-12-01: δοκιμαστική παραγγελία 20 T-shirts (option 1) στη Fratelli, τιμολόγηση απευθείας στην Oggi ([[2026-11-17-tshirts-prosfores-fratelli-printkong-update-2026-12-02]]).
 
 ## Χρονολόγιο
+- **2026-12-23** — Fratelli: T-shirts παραδόθηκαν στο κατάστημα (μπροστά «μαζί με τα γράμματα», Αιμιλία). **Δέσποινα → Fratelli: «η συνολική εικόνα είναι πολύ μακριά από… mockup και οδηγούς»**, περιμένει γνώμη πελάτη ([[2026-12-24-mikra-tetarti-pempti]]). «Oggi εκεί» 24/12 10:30 ([[2026-12-24_2026-12-31]]).
 - **2026-12-22** — Fratelli: η παραγγελία T-shirts θα είναι έτοιμη 23/12, ρωτά τρόπο παράδοσης ([[2026-12-23-mikra-triti-tetarti]]).
 - 2026-12-17 — Asana ✓ Oggi highlights (Φωτεινή) ([[asana-board]]).
 - **2026-12-16** — Fratelli: καθυστέρηση courier, έχουν κινηθεί ([[2026-12-16-mikra-tetarti]]).

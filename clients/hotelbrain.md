@@ -5,7 +5,7 @@ aliases: [HOTELBRAIN S.A., Hotelbrain, Hotel Brain, hotelbrain.com, hotelbraingr
 status: ενεργός
 health: 🟢
 health_updated: 2026-12-01
-updated: 2026-12-23
+updated: 2026-12-24
 ---
 # HotelBrain
 > Η HOTELBRAIN S.A. είναι η πλευρά πελάτη για τα hotel websites που φτιάχνει και υποστηρίζει τεχνικά η GROW ([[mr-mrs-white]], [[anayia]], September City Living, GHH) και τώρα για το νέο corporate site της ίδιας της HotelBrain.
@@ -33,6 +33,7 @@ updated: 2026-12-23
 - [ ] Προγραμματισμός posts Mr & Mrs White, ANAYIA από 2027-01-01· στήσιμο GHH & Urban City από την αρχή — [[despina-velissariou]]/Μαρίνα ([[2026-12-14-hotelbrain-urbancity-gbp-update-2026-12-16]])
 - [ ] **Google Business Profile:** primary owner → HotelBrain, GROW manager + τηλέφωνο στη Νίκη — Δήμος — από 2026-12-14 (το έγραψε 2 φορές)· πρόσκληση στον λογαριασμό ads της GROW — Νίκη — από 2026-12-18 ([[2026-12-14-hotelbrain-urbancity-gbp]], [[2026-12-03-hotelbrain-protaseis-symvasi-update-2026-12-15]], [[2026-12-18-hotelbrain-academy-allages-urban]])
 **Ανοιχτά — τρέχοντα**
+- [ ] **Κινητά τηλέφωνα για νέα TikTok GHH & Urban City Living** — HotelBrain (Νίκη) — από 2026-12-23· ✓ τα IG φτιάχτηκαν ([[2026-12-24-mikra-tetarti-pempti]])
 - [ ] **Συμφωνητικό Academy με τις 5 προσθήκες της Νίκης** — ⚠️ 2η υπενθύμιση Νίκης 2026-12-15, το θέλει υπογεγραμμένο για το λογιστήριο ([[2026-12-14-hotelbrain-urbancity-gbp-update-2026-12-16]]) (μελλοντικές αλλαγές, ποιος κάνει τι + κόστος, διορθώσεις πριν την παράδοση, υποστήριξη, πλήρης πρόσβαση/εκπαίδευση) + τυχόν κόστος → για υπογραφή — Δήμος — από 2026-12-10 ([[2026-12-08-mikra-triti-update-2026-12-11]])
 - [ ] 10 στοιχεία για live του Academy site (διευθύνσεις, δίδακτρα/ημερομηνίες, όροι προσφοράς εργασίας, οδηγός σπουδών/AI σεμινάριο, πολιτική απορρήτου → νομικός/DPO, φόρμες, WhatsApp, GTM, ΕΚΕ, άρθρο 2024) + έλεγχος site — Νίκη — από 2026-12-09 ([[2026-12-09-hotelbrain-academy-site-elegxos]])
 - [ ] Μεταφορά Academy site στο κύριο domain μετά τους ελέγχους — Δήμος ([[2026-12-08-mikra-triti]])
@@ -88,6 +89,7 @@ updated: 2026-12-23
 - 2026-10-27: το go-live του hotelbraingroup.com γίνεται με αλλαγή μόνο των DNS records του site (όχι name servers), από τον διαχειριστή domains της HotelBrain ([[2026-10-12-hotelbrain-corporate-website-update-2026-10-28]]).
 
 ## Χρονολόγιο
+- **2026-12-23** — Μαρίνα → Νίκη: ξανά το excel προσβάσεων με τα **νέα IG για GHH & Urban City Living**· για TikTok ζητά κινητά τηλέφωνα που δεν είναι σε άλλο TikTok· ακολουθούν προτάσεις κειμένων/highlights για όλα τα accounts ([[2026-12-24-mikra-tetarti-pempti]]).
 - **2026-12-22** — Ο Δήμος έστειλε στη Νίκη ότι πέρασαν όλες οι αλλαγές της 18/12 στο Academy site (Συνεργάτες, Εταιρική εκπαίδευση, Αίθουσα εκδηλώσεων, count-up, κινήσεις). Κράτησε τη σελίδα «Προσφορά εργασίας» και προτείνει λύση στις διαφημίσεις. Ζητά λίστα συνεργατών, στοιχεία εταιρικής εκπαίδευσης και τα 9 ανοιχτά για το launch ([[2026-12-18-hotelbrain-academy-allages-urban-update-2026-12-23]]).
 - **2026-12-21** — Μαρίνα αποδέχτηκε πρόσβαση στο Google Business (πρόσκληση Kyra)· Νίκη: **να ανοίξουμε IG/TikTok για Urban city living & GHH**, πρόσβαση Anayia από το νέο έτος ([[2026-12-03-hotelbrain-protaseis-symvasi-update-2026-12-21]]).
 - **2026-12-18** — Academy site για έλεγχο (13:59, 10 στοιχεία + DNS ζητήθηκαν) → αλλαγές Νίκης (15:35)· ANAYIA: εκτός Kids Playground, νέες ώρες snacks ✓· Μαρίνα: ✓ Meta, δεν έχουμε κανένα Google Business ([[2026-12-18-hotelbrain-academy-allages-urban]]).

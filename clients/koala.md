@@ -5,7 +5,7 @@ aliases: [koala, Koala, koala ads, koalacoffee.gr]
 status: ενεργός
 health: 🟢
 health_updated: 2026-12-01
-updated: 2026-12-22
+updated: 2026-12-24
 ---
 # Koala
 > Πελάτης (💭 Υπόθεση: καφέ, από τα tasks «coffee day», «coffee AI») για τον οποίο η GROW κάνει social, giveaways, Google Ads και promoters· όλα τα τρέχει η Ιωάννα.
@@ -39,6 +39,7 @@ updated: 2026-12-22
 - 2026-11-26: πρόταση GROW για ονόματα επιπέδων Regular / Local (1.500 π./έτος) / Legend (4.000 π./έτος) αντί Joey/Koala/Eucalyptus — αναμένει επιβεβαίωση πελάτη ([[2026-11-26-koala-club-draft-dora-epipeda]]).
 
 ## Χρονολόγιο
+- **2026-12-23** — Ιωάννα: συμφωνητικό photobooth με ανανεωμένα στοιχεία · X-mas party 24/12 12:00 ([[2026-12-24-mikra-tetarti-pempti]]).
 - **2026-12-21** — Ιωάννα: συμφωνητικό photobooth προς υπογραφή · προσλήψεις για events 24/12 & 31/12 στο λογιστήριο · follow-up ΕΠΙΛΟΓΗ για το menuboard Αργυρούπολης (χωρίς απάντηση από 17/12) · «X-mas party Koala» 24/12 12:00 στο GROW Calendar ([[2026-12-22-mikra-deftera-triti]], [[2026-12-22_2026-12-29]]).
 - **2026-12-17** — Παραγγελία menuboard Αργυρούπολης στην [[epilogin]], τιμολόγιο στο Koala ([[2026-12-17-mikra-pempti]]). Asana ✓ logo παραλλαγή, αλλαγές menuboard ([[asana-board]]).
 - 2026-11-27 — Η Ιωάννα είχε το draft Koala Club για έλεγχο (Asana «koala club δώρα»)· αποστολή δεν φαίνεται ([[2026-11-27]]).
