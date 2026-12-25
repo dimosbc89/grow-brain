@@ -5,7 +5,7 @@ aliases: [Knack, Knack and Snack, Knack & Snack, @knackandsnack, knackandsnack@g
 status: ενεργός
 health: 🟡
 health_updated: 2026-12-01
-updated: 2026-12-23
+updated: 2026-12-25
 ---
 # Knack & Snack
 > Πελάτης εστίασης της GROW για σχεδόν έναν χρόνο (στις 2026-08): Google Ads, social media management και γυρίσματα· από εδώ βγήκε ο κανόνας του Δήμου για τα κείμενα διαφημίσεων.
@@ -25,7 +25,7 @@ updated: 2026-12-23
 - **Χρήματα:** υπόλοιπο 1.436,00 € (11/11)· MyVenue 210 € + ΦΠΑ/έτος σε αναμονή ([[2026-11-11-knack-snack-kartela]]).
 
 ## Ανοιχτά & επόμενα βήματα
-- [ ] ΟΚ στο ανανεωμένο μενού — Knack — από 2026-12-16 → κλείσιμο Asana «menu updates» — [[vassiliki-giannopoulou]] — ⚠️ εκπρόθεσμο από 2026-12-08 ([[2026-12-16-mikra-tetarti]], [[asana-board]])
+- [ ] ΟΚ στο ανανεωμένο μενού (✓ ανέβηκε στο knack.gr 24/12, [[2026-12-25-mikra-pempti-paraskevi]]) — Knack — από 2026-12-16 → κλείσιμο Asana «menu updates» — [[vassiliki-giannopoulou]] — ⚠️ εκπρόθεσμο από 2026-12-08 ([[2026-12-16-mikra-tetarti]], [[asana-board]])
 - [ ] Google Business: ένσταση για «KNACK Athens» με επίσημο έγγραφο ή μένει «KNACK»; — Knack — από 2026-12-15 ([[2026-12-15-mikra-triti]])
 - [ ] Επιβεβαίωση Μέσου για το banner OPEN MATTER — Βίκυ — από 2026-12-17 ([[2026-12-17-mikra-pempti]])
 - [ ] **Mail Δήμου στη Knack: social media + deadlines** (υπόσχεση Βασιλικής 2026-11-30) — Δήμος — ⚠️ δεν φαίνεται ως 2026-12-18, 18 ημέρες ([[2026-12-18]], [[2026-11-17-knack-follow-up-next-steps-update-2026-12-01]], [[2026-11-17-knack-follow-up-next-steps-update-2026-12-04]], [[2026-12-11]])
@@ -84,6 +84,7 @@ updated: 2026-12-23
 - Προτεινόμενη δομή παραδοτέων (2026-08-06, αναμένει αποδοχή): Meta 3–4 posts/εβδ. + 7 Stories/εβδ.· TikTok 3–4 posts/εβδ.· 1–2 επαγγελματικά γυρίσματα/μήνα με τη Σήλια (14–16 προϊοντικά βίντεο + 20–25 φωτογραφίες ανά γύρισμα)· 1–2 γυρίσματα Reels/TikTok/μήνα από GROW ([[2026-08-06-knack-snack-organosi-synergasias]]).
 
 ## Χρονολόγιο
+- **2026-12-24** — Βασιλική: report newsletter 14/12 · ✓ αλλαγές μενού στο knack.gr ολοκληρώθηκαν, αναμένεται έλεγχος πελάτη ([[2026-12-25-mikra-pempti-paraskevi]]).
 - **2026-12-22** — OPEN MATTER banner (News247): το Μέσο λέει για 3η φορά ότι οι διαστάσεις είναι λάθος (μετά τις 14/12 και 16/12 CMYK). Η Βασιλική ζήτησε συγγνώμη και έστειλε διορθωμένο αρχείο ([[2026-12-23-mikra-triti-tetarti]]).
 - **2026-12-21** — Καρτέλα πελάτη από το λογιστήριο: υπόλοιπο **1.188,00 €** · ✓ Asana «menu updates» (Βασιλική) ([[2026-12-22-mikra-deftera-triti]]).
 - **2026-12-17** — Νέο banner OPEN MATTER στη Βίκυ ([[2026-12-17-mikra-pempti]])· Meta απόδειξη 109,00 € ([[2026-12-18-admin-eidopoiiseis]]).

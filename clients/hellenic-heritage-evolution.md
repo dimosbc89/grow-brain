@@ -5,7 +5,7 @@ aliases: [HHE, ΗΗΕ, Hellenic Heritage Evolution, Heritage Escape, Τσικλ�
 status: ενεργός
 health: 🟢
 health_updated: 2026-12-01
-updated: 2026-12-23
+updated: 2026-12-25
 ---
 # Hellenic Heritage Evolution (HHE): Heritage Escape / Τσικλητήρεια
 > Πελάτης της ομάδας της Δέσποινας με events. Το Heritage Escape ήταν τριήμερο στο Costa Navarino, 18–20/9/2026, και τα Τσικλητήρεια είναι αγώνας με εγγραφές. Η GROW κάνει Meta Ads, αναζήτηση sponsors και συναντήσεις follow-up κάθε 1–2 εβδομάδες. Βασική επαφή είναι ο Δημήτρης Καραμπάτσος.
@@ -48,6 +48,7 @@ updated: 2026-12-23
 - [ ] Απαντήσεις στα 4 outreach της 2026-12-03 (Mitropolitiko, EY Greece, CITY College York, NYC Thessaloniki) και στην «Κατερίνα» (2026-11-30) — Βάσια Σ. / Δέσποινα ([[2026-12-03-heritage-escape-costa-navarino-outreach]], [[2026-11-30-heritage-escape-katerina-outreach]])
 - [ ] Υπογεγραμμένο συμφωνητικό + κατεύθυνση activation (πέρα από κύβους/beach flags) — Avance — ζητήθηκε ξανά 2026-11-25 ([[2026-11-13-heritage-escape-2027-avance-update-2026-11-26]])
 - [ ] Νέα συμφωνητικά confirmed partners (νέες ημερομηνίες) · πακέτα στο booking site — Δέσποινα ([[2026-11-23-heritage-escape-follow-up-call]])
+- [ ] Συνάντηση The Prosperty 7 ή 8/1 12:00–16:00 (εκείνοι πρότειναν 5/1) — επιβεβαίωση ώρας από Prosperty · συμφωνητικό/όροι πληρωμής Bronze 2.500 € — Δέσποινα (+ σύμφωνη γνώμη Δήμου) ([[2026-12-25-mikra-pempti-paraskevi]])
 - [ ] Επαφή από marketing Coffee Lab — Coffee Lab — από 2026-11-25 ([[2026-11-25-heritage-escape-coffee-lab]])
 - [ ] Απαντήσεις στα 16 cold emails ενέργειας/ναυτιλίας — από 2026-11-20 (μόνο η METLEN απάντησε) ([[2026-11-20-heritage-escape-outreach-energy-corporates]])
 - [ ] Αποστολή mail χορηγών golf — Δέσποινα / ομάδα — σε εξέλιξη· Asana «Heritage mail to send» (λήξη 2026-11-25) δεν φαίνεται πια στα εκπρόθεσμα στις 2026-12-19, αν έκλεισε ή άλλαξε ημερομηνία: ασαφές ([[2026-11-19-heritage-escape-costa-navarino-golf-mail]], [[2026-11-26]])
@@ -86,6 +87,7 @@ updated: 2026-12-23
 - Ο πελάτης δεν δέχτηκε την custom πλατφόρμα εγγραφών της GROW και χρησιμοποιεί Reventy ([[2026-08-09-tsikliteria-meta-campaigns-report]]).
 
 ## Χρονολόγιο
+- **2026-12-24** — The Prosperty: συνάντηση μετά τις γιορτές· πρότειναν 5/1, η Δέσποινα αντιπρότεινε **7 ή 8/1, 12:00–16:00** (εκκρεμεί ώρα) · Δέσποινα → HHE/Karampatsos: πακέτο ανταποδοτικών Bronze ([[2026-12-25-mikra-pempti-paraskevi]]).
 - **2026-12-22** — ✓ **Πρώτος χορηγός Heritage Escape 2027: The Prosperty (Alexia Kolla), πακέτο Bronze 2.500 €.** Ζητά συμφωνητικό, όρους πληρωμής, χρονοδιάγραμμα προβολής, υλικά, επιπλέον φυσική προβολή, δήλωση εκπροσώπων/διαμονή. Η Δέσποινα πρότεινε call 23 ή 24/12, 13:30–16:00 ([[2026-12-22-heritage-escape-prosperty-bronze]]).
 - **2026-12-21** — ❌ Kafea Terra (Φ. Χατζηδάκη): η ενέργεια δεν εντάσσεται στις προτεραιότητες των brands τους ([[2026-12-01-heritage-escape-kafea-terra-update-2026-12-21]]).
 - **2026-12-16** — METLEN follow-up· Alpha Bank CSR αρνητικό ([[2026-12-16-mikra-tetarti]]).

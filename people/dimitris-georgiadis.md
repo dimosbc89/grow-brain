@@ -3,7 +3,7 @@ type: person
 title: "Δημήτρης Γεωργιάδης"
 aliases: [Dimitris Georgiadis, Georgiadis chef, Hilton σεφ, Dimitris.Georgiadis@hilton.com]
 status: ενεργός
-updated: 2026-12-24
+updated: 2026-12-25
 ---
 # Δημήτρης Γεωργιάδης
 > Executive Chef στα Hilton Garden Inn Athens Syggrou / Chania City και ÉRA Hotel Heraklion· πελάτης της GROW για το προσωπικό του brand και το [[circle-of-dining]].
@@ -24,6 +24,7 @@ updated: 2026-12-24
 
 ## Ανοιχτά & επόμενα βήματα
 - [ ] Απόφαση για την προσφορά No Creatives (podcast, 450 €/γύρισμα × 10) — Δήμος/Γεωργιάδης/Ιωάννα — από 2026-12-15 ([[2026-12-15-no-creatives-prosfora-podcast]])
+- [ ] Πληροφορίες για posting μετά τις γιορτές: guest sommelier Ηράκλειο 8/1 · dj/guest bartender event hops Χανιά 9/1 — Γεωργιάδης → Ιωάννα — πριν 31/12 ([[2026-12-25-mikra-pempti-paraskevi]])
 - [ ] Υπογεγραμμένο συμφωνητικό χορηγίας Global Foods + τιμολόγιο — Γεωργιάδης — στάλθηκε 2/12 ([[2026-12-02-georgiadis-symfonitiko-xorigias-globalfoods]])
 - [ ] Πόσα γεύματα 2 ατόμων δίνει το Rodopou & Beyond στα giveaways ΣΚΑΪ/Cookout (Παρ. 16:30, 24/12, 31/12, 1/1) — Ιωάννα/Γεωργιάδης ([[2026-12-02-rodopou-skai-cookout-giveaway]])
 - [ ] Υπογεγραμμένο συμφωνητικό Rodopou & Beyond — Γεωργιάδης ([[2026-12-01-rodopou-beyond-symfonitiko-pop-up]])
@@ -36,6 +37,7 @@ updated: 2026-12-24
 - Βλ. [[circle-of-dining]], [[2026-08-11-circle-of-dining-apodoxi-450]].
 
 ## Χρονολόγιο
+- **2026-12-24** — Ιωάννα: κλειστά 31/12–6/1, εκκρεμότητες posting (Ηράκλειο 8/1 guest sommelier, Χανιά 9/1 event με hops) και αίτημα τα γραφιστικά να έρχονται νωρίτερα/μαζεμένα. **Γεωργιάδης: «Συμφωνώ απόλυτα»**, cc όλους τους συνεργάτες, κανόνας «τουλάχιστον ένα post μπροστά» · ορθές επαναλήψεις γιορτινών & kid's menu ([[2026-12-25-mikra-pempti-paraskevi]]).
 - **2026-12-23** — Ιωάννα: γιορτινά menu Αθήνας & Κρήτης (ΕΛ/ΑΓΓ, A5) και ανανεωμένο Aperitivo menu για εκτύπωση ([[2026-12-24-mikra-tetarti-pempti]]).
 - **2026-12-22** — Ιωάννα: εκτυπωτικό Sunday tapas brunch menu II (A5)· Mediterranean College: η Ιωάννα απάντησε για 3 υποτροφίες σε 3 διαστήματα ([[2026-12-23-mikra-triti-tetarti]]).
 - 2026-12-19 — Ο Δήμος στέλνει στην Ιωάννα 3 test reels («ena kathe mera kai se mia evdomada pes mou nouera») για τα posts του Γεωργιάδη ([[2026-12-21-mikra-savvatokyriako]]).
