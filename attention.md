@@ -30,6 +30,7 @@ updated: 2026-12-25
 - **Επόμενο βήμα:** πληρωμές πριν τις γιορτές · Pandle support με τον Jamie σε cc · απόφαση eventsgreece.
 
 ## Στο ραντάρ
+- **Νέο 25/12:** Meta **vrachimis main** disabled (απορρίφθηκε πληρωμή) — τρίτος λογαριασμός μετά τα PIU VERDE και Nael Saloon ® ([[2026-12-25-meta-vrachimis-main-disabled]]). Αναφορά εβδομάδας: [[jobs/reports/2026-12-25|2026-12-25]].
 - **Σήμερα 25/12:** καμία συνάντηση. Δευτέρα 28/12 12:00 Despina x Marion (Erasmus, [[laurine-erasmus]]).
 - [[dimitris-georgiadis]]: ο Γεωργιάδης συμφώνησε (24/12) τα αιτήματα γραφιστικών να έρχονται νωρίτερα, «ένα post μπροστά»· εκκρεμούν infos για 8/1 και 9/1.
 - [[barbaggio]]: έκπτωση ~15% σε συγκεκριμένους πελάτες μέσω POS (Δέσποινα → com-net) · plexi stands Print Kong χωρίς ημερομηνία.
