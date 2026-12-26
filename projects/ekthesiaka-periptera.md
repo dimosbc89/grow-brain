@@ -3,7 +3,7 @@ type: project
 title: "Εκθεσιακά περίπτερα (booth design & build)"
 aliases: [εκθεσιακά περίπτερα, περίπτερα, booths, expo design & build, expo booths]
 status: ενεργός
-updated: 2026-12-23
+updated: 2026-12-26
 ---
 # Εκθεσιακά περίπτερα
 > Γραμμή υπηρεσιών της GROW για σχεδιασμό και κατασκευή custom εκθεσιακών περιπτέρων, μαζί με περιφερειακές υπηρεσίες. Εδώ συγκεντρώνονται όλοι οι πελάτες και τα leads περιπτέρων.
@@ -47,14 +47,14 @@ updated: 2026-12-23
 Από παλαιότερες συνομιλίες: ιδέες περιπτέρου για την Kouvelas S.A. ([[2026-10-20-prohgoumenes-synomilies-claude]]).
 
 ## Τρέχουσα κατάσταση
-**Στις 2026-12-18:**
-- **[[elval-colour]] χάθηκε** σε 3 ημέρες: αίτημα 14/12, προσφορά 2.700 € + ΦΠΑ 15/12, call 16/12, «όχι» 17/12 χωρίς λόγο ([[2026-12-17-mikra-pempti]], [[2026-12-14-elval-colour-horeca-apticon-update-2026-12-16]]).
-- **[[krimatoglou]]:** καμία απάντηση από 7/12 παρά το follow-up 17/12· λείπει και η προσφορά [[expopiece]] ([[2026-12-17-mikra-pempti]], [[2026-12-07-mikra-deftera]]).
-- **0 υπογραφές από νέα leads.** 9 προσφορές/παρουσιάσεις Νοεμβρίου χωρίς νέα· eco-waste (15/12): αποτέλεσμα ασαφές ([[2026-12-18-weekly-report-data]]).
-- **Meta «Expo Stands GR»** σταματημένη από 7/12, λογαριασμός ανεξόφλητος ([[2026-12-18-weekly-report-data]]).
-- **XENIA ([[greenmart-antemisaris]]):** εξόφληση #1335 και υπόλοιπο [[expopiece]] 6.785,80 € χωρίς νέα πηγή από 26/11 ([[2026-11-23-xenia-timologia-exoflisis]], [[2026-11-25-expopiece-xenia-ypoloipo]]).
+Στις 2026-12-23:
+- **Νέο lead [[stihl]]:** περίπτερο D25 στην Agrothessali (Μάρτιος 2027). Το call κλείστηκε για 2027-01-07 11:00 και η προσφορά θα ακολουθήσει μετά ([[2026-12-22-stihl-agrothessali-periptero]], [[2026-12-24-mikra-tetarti-pempti]]).
+- **[[krimatoglou]]:** σιωπή από 7/12 παρά το follow-up της 17/12, και η προσφορά [[expopiece]] λείπει ακόμα. Τίποτα νέο αυτή την εβδομάδα ([[2026-12-17-mikra-pempti]]).
+- **0 υπογραφές από νέα leads:** [[elval-colour]] χάθηκε 17/12 και οι 9 προσφορές του Νοεμβρίου είναι χωρίς νέα. Η Meta «Expo Stands GR» είναι off από 7/12 με ανεξόφλητο λογαριασμό (τελευταία μέτρηση 2026-12-18) ([[2026-12-18-weekly-report-data]]).
+- **XENIA ([[greenmart-antemisaris]]):** video XENIA και εταιρική παρουσίαση παραδόθηκαν 2026-12-22. Για την εξόφληση #1335 και το υπόλοιπο [[expopiece]] 6.785,80 € δεν υπάρχει νέα πηγή από 26/11 ([[2026-12-23-mikra-triti-tetarti]], [[2026-11-25-expopiece-xenia-ypoloipo]]).
 
 ## Ανοιχτά & επόμενα βήματα
+- [ ] [[stihl]]: call 2027-01-07 11:00 → πρόταση + οικονομική προσφορά D25 (Agrothessali 2027) — Μαρίνα/Δήμος ([[2026-12-22-stihl-agrothessali-periptero]], [[2026-12-24-mikra-tetarti-pempti]])
 - [ ] [[gossip-nails]]: ενδεικτικό εύρος κόστους (~20 τ.μ., με/χωρίς ΦΠΑ) μετά την κλήση 2026-12-07 — Δήμος ([[2026-12-01-gossip-nails-periptero-beauty-mec]], [[2026-12-11-weekly-report-data]])
 - [ ] [[greenfence]]: follow-up μετά την παρουσίαση της 2026-12-08 (έκθεση/τ.μ./budget ακόμα ασαφή) — Μαρίνα ([[2026-12-08-mikra-triti]])
 - [ ] eco-waste (κ. Ραφτόπουλος): αποτέλεσμα Expo Booth meeting 2026-12-15 11:00 και επόμενο βήμα — Μαρίνα ([[2026-12-11_2026-12-18]], [[2026-12-18-weekly-report-data]])
@@ -98,7 +98,9 @@ updated: 2026-12-23
 - Πρώτα στέλνουμε δημιουργικό πλαίσιο (κάτοψη, φωτορεαλιστικό, activations) και αναλυτική κοστολόγηση μετά το feedback (GameStuff, 2026-09-07) ([[2026-09-07-gamestuff-fantasy-festival-booth]]).
 
 ## Χρονολόγιο
-- **2026-12-22** — Νέο αίτημα: [[stihl]] για περίπτερο D25 στην Agrothessali (Μάρτιος 2027). Call 7/1 ([[2026-12-22-stihl-agrothessali-periptero]]).
+- **2026-12-23** — [[stihl]]: ✓ η Μαρίνα επιβεβαίωσε το call 2027-01-07 11:00 (Google Meet) ([[2026-12-24-mikra-tetarti-pempti]]).
+- **2026-12-22** — Νέο αίτημα: [[stihl]] για περίπτερο D25 στην Agrothessali (Μάρτιος 2027). Call 7/1 ([[2026-12-22-stihl-agrothessali-periptero]]). Την ίδια μέρα η Ιωάννα έστειλε στον Λ. Αντεμισάρη video XENIA και εταιρική παρουσίαση ([[2026-12-23-mikra-triti-tetarti]]).
+- 2026-12-18 — Η Meta «Expo Stands GR» είναι ακόμα off (ανεξόφλητο)· 0 υπογραφές από νέα leads· eco-waste (15/12): αποτέλεσμα ασαφές ([[2026-12-18-weekly-report-data]]).
 - **2026-12-17** — [[elval-colour]] ✗ δεν προχωρά· [[krimatoglou]] follow-up, καμία απάντηση από 7/12 ([[2026-12-17-mikra-pempti]]).
 - **2026-12-15** — [[elval-colour]]: προσφορά 2.700 € + ΦΠΑ (agency fee) έως 2026-12-21 ([[2026-12-14-elval-colour-horeca-apticon-update-2026-12-16]]).
 - 2026-12-14 — Νέο αίτημα [[elval-colour]] (HORECA 2027, A13 Hall 3, 5×5,5 μ.), ζητούν call για 15/12 ([[2026-12-14-elval-colour-horeca-apticon]]).
@@ -131,12 +133,7 @@ updated: 2026-12-23
 - 2026-10-30 — XENIA ([[greenmart-antemisaris]]): θετικά σχόλια Antemisaris στην κάτοψη/προσφορά· γκαζόν απλή καμπύλη, τοίχος με λογότυπα στην πλάτη ([[2026-10-23-antemisaris-xenia-periptero-protaseis-update-2026-11-02]]).
 - 2026-10-29 — XENIA/Antemisaris: προσφορά Expopiece, αναμένει υπογραφή + προκαταβολή. Η Μαρίνα δοκίμασε τη φόρμα «Εκθεσιακό περίπτερο» του site (auto-reply) ([[2026-10-23-antemisaris-xenia-expopiece-update-2026-10-30]], [[2026-10-30-admin-eidopoiiseis]]).
 - 2026-10-27 — Plastica: πληρώθηκε η προκαταβολή #1297. XENIA: Option 2 (square presentation) από τον Ζάχο· κάτοψη 8,5 × 11 και αίτημα κατασκευής πίσω από το video wall προς Expopiece· αίτημα kW προς Audio-tech ([[2026-10-26-plastica-offer-kataskevastika-update-2026-10-28]], [[2026-10-23-antemisaris-xenia-periptero-protaseis-update-2026-10-28]], [[2026-10-23-antemisaris-xenia-expopiece-update-2026-10-28]], [[2026-10-16-audiotech-led-xenia-update-2026-10-28]]).
-- 2026-10-26 — Plastica: εγκρίθηκαν τα κατασκευαστικά, προκαταβολή #1297, οθόνη 75 450 €. XENIA: νησίδα 93,5 τ.μ. Hall 2 για Antemisaris, LED wall Audio-tech, ερωτήσεις/απαντήσεις με Expopiece. Η Qorect πουλά app Leads Manager σε εκθέτες Xenia (240 € + ΦΠΑ) — ιδέες για το δικό μας lead follow-up ([[2026-10-26-plastica-offer-kataskevastika]], [[2026-10-20-enoikiasi-othonon-botsaris-update-2026-10-27]], [[2026-10-26-antemisaris-xenia-katopsi-forum]], [[2026-10-16-audiotech-led-xenia]], [[2026-10-23-antemisaris-xenia-expopiece-update-2026-10-27]], [[2026-10-26-xenia-leads-manager-qorect]]).
-- 2026-10-22 — Plastica/[[argyroplastics]]: η [[epilogin]] αποσύρθηκε από την κατασκευή· ανοιχτή μόνο η [[expopiece]] ([[2026-10-20-plastica-prosfora-kataskevasti-update-2026-10-23]]).
-- 2026-10-21 — Asana (project «Grow»): «Περίπτερο Deturbo» — [[vassia-kataki]] — due 2026-10-23. Η προθεσμία μετατίθεται σχεδόν καθημερινά (τελευταία 2026-10-19 → 2026-10-23), χωρίς σχόλια. «Περίπτερο Agroma»: subtask του «To do in Subtasks» (Δήμος), χωρίς ανάθεση και due, από 2026-07-30. Ολοκληρώθηκαν: «Game Stuff Booth - Fantasy Festival» (Βάσια, 2026-09-11), «Offer Argyroplastics» (Δήμος, 2026-09-17), «Primowear | Syskevasia 2026» (Βάσια, 2026-10-07) ([[2026-10-21-asana-snapshot]]).
-- 2026-10-20 — Plastica/[[argyroplastics]]: κατασκευή 8.950 € + ΦΠΑ, οθόνες 500 €, deadline αναρτήσεων Expowork 2026-10-23· Xenia (21–23/11): οθόνη 65'' 400 € / 75'' 450 € ([[2026-10-20-plastica-prosfora-kataskevasti]], [[2026-10-20-enoikiasi-othonon-botsaris]], [[2026-10-20-expowork-argyroplastics-d17]]).
-- 2026-10-20 — Argyroplastics: ερωτήσεις της Μαρίνας και meeting 14:30· μοναδικό υπογεγραμμένο project περιπτέρου στις πηγές τότε· [[deturbo]], [[primowear]], [[metlen]] χωρίς καταγεγραμμένο επόμενο βήμα μετά τον Σεπτέμβριο ([[2026-10-20-argyroplastics-plastica-2026]], [[2026-07-20_2026-11-03]]).
-- **2026-10 (σύνοψη ως 19/10)** — 10-07 Argyroplastics υπογραφή συμφωνητικού · 10-16 Argyroplastics video call ([[2026-10-20-argyroplastics-plastica-2026]]).
+- **2026-10 (σύνοψη ως 26/10)** — 10-07 Argyroplastics υπογραφή συμφωνητικού · 10-16 Argyroplastics video call · 10-20 [[argyroplastics]] meeting 14:30 + προσφορά κατασκευής 8.950 € + ΦΠΑ, οθόνες 500 €, deadline Expowork 23/10· Botsaris οθόνες Xenia 65'' 400 € / 75'' 450 €· [[deturbo]]/[[primowear]]/[[metlen]] χωρίς επόμενο βήμα · 10-21 Asana: «Περίπτερο Deturbo» ([[vassia-kataki]], due 23/10, μετατίθεται συνεχώς), «Περίπτερο Agroma» χωρίς ανάθεση· ✓ GameStuff (11/9), Offer Argyroplastics (17/9), Primowear Syskevasia (7/10) · 10-22 η [[epilogin]] αποσύρθηκε από την κατασκευή Plastica, μένει η [[expopiece]] · 10-26 Plastica κατασκευαστικά εγκρίθηκαν, προκαταβολή #1297, οθόνη 75'' 450 €· XENIA νησίδα 93,5 τ.μ. Hall 2 για Antemisaris, LED wall Audio-tech· Qorect Leads Manager (240 € + ΦΠΑ) ως ιδέα για lead follow-up ([[2026-10-26-plastica-offer-kataskevastika]], [[2026-10-20-enoikiasi-othonon-botsaris-update-2026-10-27]], [[2026-10-26-antemisaris-xenia-katopsi-forum]], [[2026-10-16-audiotech-led-xenia]], [[2026-10-23-antemisaris-xenia-expopiece-update-2026-10-27]], [[2026-10-26-xenia-leads-manager-qorect]], [[2026-10-20-plastica-prosfora-kataskevasti-update-2026-10-23]], [[2026-10-21-asana-snapshot]], [[2026-10-20-plastica-prosfora-kataskevasti]], [[2026-10-20-enoikiasi-othonon-botsaris]], [[2026-10-20-expowork-argyroplastics-d17]], [[2026-10-20-argyroplastics-plastica-2026]], [[2026-07-20_2026-11-03]]).
 - **2026-09 (σύνοψη)** — 09-30 Primowear meeting · 09-01 εσωτερικό brief GameStuff · 09-07 GameStuff πρόταση, COCO-MAT απόρριψη · 09-16 Argyroplastics πρώτο meeting Plastica '26 · 09-17 Argyroplastics προσφορά · 09-18 METLEN Teams meeting, DETURBO RFQ · 09-19 Primowear ζητά προσφορά · 09-24 Primowear forward σε Μαρίνα/Βασιλική ([[2026-09-01-gamestuff-expo-brief]], [[2026-09-07-gamestuff-fantasy-festival-booth]], [[2026-09-07-cocomat-xenia-booth-offer]], [[2026-10-20-argyroplastics-plastica-2026]], [[2026-07-20_2026-11-03]], [[2026-09-22-deturbo-defea-2027-periptero]], [[2026-09-24-primowear-periptero-ekthesi-d16]]).
 - **2026-08 (σύνοψη)** — 08-27 GameStuff πρώτο meeting ([[2026-08-27-gamestuff-booth-next-steps]]).
 - **2026-07 (σύνοψη)** — 07-15 αρχή thread METLEN · 07-16 COCO-MAT αίτημα προσφοράς · 07-21 Antemisaris FYI για πρόταση Expowork Xenia 2026 · 07-31 COCO-MAT προσφορά, METLEN ακύρωση call ([[2026-09-09-metlen-booth-teams-meeting]], [[2026-09-07-cocomat-xenia-booth-offer]], [[2026-07-21-antemisaris-expowork-xenia-2026]]).
@@ -151,7 +148,7 @@ updated: 2026-12-23
 - Οι προσφορές της 2026-11-11 χρησιμοποιούν κοινό πρότυπο: PDF «Grow_Agency_Offer_<πελάτης>_<έκθεση>», WeTransfer με παρουσίαση + δείγματα και διευκρίνιση ότι το XENIA 2026 δείχνεται με φωτορεαλιστικά 3D, όχι φωτογραφίες κατασκευής. Η τιμολόγηση εμφανίζεται ως «Agency Fee» (Cryo, Tsianakas) ([[2026-11-11-cryo-prosfora-periptero]], [[2026-11-11-tsianakas-prosfora-periptero]]).
 - 💭 Υπόθεση/μάθημα XENIA 2026: οι υπεργολάβοι αυτοκόλλητων (τοποθέτηση) να κλείνονται με περιθώριο **μετά** την ολοκλήρωση της κατασκευής· στις 2026-11-19 το περίπτερο δεν ήταν έτοιμο και η τοποθέτηση χάθηκε ([[2026-11-17-neonarrow-prosfora-koptika-lefka-update-2026-11-20]]). Το κλαρκ μαζέματος κλείνεται ξεχωριστά από το κλαρκ στησίματος ([[2026-11-19-xenia-paraggelia-klark-expowork]]).
 - Μοτίβο (2026-11-19/20): οι prospects ζητούν **σχέδιο πριν αναθέσουν** — η Κριματόγλου προσχέδιο πριν τη συνάντηση, η Divino πλήρη πρόταση· απάντηση GROW: rejection fee 1.000 € + ΦΠΑ που συμψηφίζεται με το agency fee ([[2026-11-12-krimatoglou-horeca-2027-fotografies-update-2026-11-20]], [[2026-11-11-divino-horeca-2027-prosfora-periptero-update-2026-11-20]]).
-- Inbound περιπτέρων 2026-12-01/02: η Μαρίνα απαντά αυθημερόν ή την επόμενη μέρα με παρουσίαση + δείγματα + ερωτηματολόγιο (έκθεση, κάτοψη, budget, στόχοι) ή ζητά τηλέφωνο για τον Δήμο· οι prospects ρωτούν από την αρχή **εύρος κόστους** και τι περιλαμβάνει (Gossip Nails) ([[2026-12-02-periptero-nikolaou-lead]], [[2026-12-01-gossip-nails-periptero-beauty-mec]]).
+- Inbound περιπτέρων 2026-12-01/02 (ξανά 2026-12-22 με τη [[stihl]]: πρόταση για call μέσα σε 1 ώρα, κλείσιμο call σε 1 εργάσιμη): η Μαρίνα απαντά αυθημερόν ή την επόμενη μέρα με παρουσίαση + δείγματα + ερωτηματολόγιο (έκθεση, κάτοψη, budget, στόχοι) ή ζητά τηλέφωνο για τον Δήμο· οι prospects ρωτούν από την αρχή **εύρος κόστους** και τι περιλαμβάνει (Gossip Nails) ([[2026-12-02-periptero-nikolaou-lead]], [[2026-12-01-gossip-nails-periptero-beauty-mec]]).
 - Inbound/leads περιπτέρων (ξανά 2026-12-08): μετά το πρώτο call η Μαρίνα στέλνει εταιρική παρουσίαση την ίδια μέρα (GreenFence ~2,5 ώρες μετά)· οι prospects απαντούν γενικά («Θα είμαστε σε επικοινωνία») χωρίς budget — το budget/τ.μ. δεν καταγράφεται σε email μετά το call ([[2026-12-08-mikra-triti]]).
 - Η XENIA «τρώει» το capacity: η Μαρίνα μετέθεσε το προσχέδιο Κριματόγλου λόγω της έκθεσης ([[2026-11-12-krimatoglou-horeca-2027-fotografies-update-2026-11-20]]).
 - Μοτίβο (ξανά 2026-11-27): η [[krimatoglou]] θέλει το σχέδιο πριν τη συνάντηση και κυνηγά την προθεσμία μέσω γραμματείας την ίδια μέρα ([[2026-11-12-krimatoglou-horeca-2027-fotografies-update-2026-11-27]]).

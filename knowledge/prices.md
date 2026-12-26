@@ -1,7 +1,7 @@
 ---
 type: knowledge
 title: "Μνήμη τιμών"
-updated: 2026-12-19
+updated: 2026-12-26
 ---
 # Μνήμη τιμών
 > Τι προσφέραμε, τι έγινε δεκτό, τι χρεώνουν οι vendors. Μόνο αριθμοί από πηγές. Γράφεται από την εβδομαδιαία σύνθεση.
@@ -12,6 +12,7 @@ _Min–max από τις γραμμές του [[prices]] ως 2026-11-30 (μη�
 - **Εκθεσιακό περίπτερο (σχεδιασμός + κατασκευή):** 8.950 € + ΦΠΑ ([[argyroplastics]] Plastica, κατασκευή) – 19.000 € ([[greenmart-antemisaris]] XENIA 2026 με Video Wall· 2025: 10.400 €). Rejection fee σχεδιαστικής πρότασης: 1.000 € + ΦΠΑ ([[divino]]).
 - **Εταιρικό video / video content:** 250 € ([[interoptics]]) – 300–350 €/βίντεο ([[avek]], draft).
 - **Χορηγία σειράς περιεχομένου (Hospitality Jam 8+1):** 8.000 € ([[global-foods]]).
+- **Χορηγία event πελάτη (Heritage Escape 2027, Bronze):** 2.500 € ([[hellenic-heritage-evolution]], ✓ Prosperty 22/12).
 - **Booking App (SaaS):** από 49 €/μήνα + ΦΠΑ, setup από 180 € ([[booking-app]]).
 - **Συνδρομητική υποστήριξη (property care):** 249 €/μήνα + ΦΠΑ + onboarding 100 € ([[estia-crm]]).
 - **Εκτυπωτικά (μεταπώληση):** περιθώριο GROW +16–20% πάνω στο κόστος ([[enoteca]] — ⚠️ οι τελικές τιμές στάλθηκαν στο κόστος)· εταιρική παρουσίαση 2.900–7.900 € (1.000–5.000 τμχ), τρίπτυχο 400–490 € + ΦΠΑ ([[greenmart-antemisaris]]).
@@ -24,7 +25,8 @@ _Min–max από τις γραμμές του [[prices]] ως 2026-11-30 (μη�
 ## Προσφορές GROW
 | Ημ/νία | Πελάτης | Υπηρεσία | Τιμή | Αποτέλεσμα | Πηγή |
 |---|---|---|---|---|---|
-| 2026-12-18 | [[nikas-coffee-expert]] | Hosting 4 sites · ετήσια τεχνική υποστήριξη (χωρίς ανανεώσεις domain) | **120 € + ΦΠΑ/έτος ανά site** · **500 € + ΦΠΑ/έτος** | draft προς Δήμο, αποστολή δεν φαίνεται | [[2026-12-18-mikra-paraskevi-apogevma]] |
+| 2026-12-22 | [[hellenic-heritage-evolution]] ← The Prosperty | Χορηγία Heritage Escape 2027, πακέτο **Bronze** (πώληση GROW για τον πελάτη) | **2.500 €** | ✓ αποδοχή 22/12· συμφωνητικό/όροι εκκρεμούν | [[2026-12-22-heritage-escape-prosperty-bronze]] |
+| 2026-12-18 | [[nikas-coffee-expert]] | Hosting 4 sites · ετήσια τεχνική υποστήριξη (χωρίς ανανεώσεις domain) | **120 € + ΦΠΑ/έτος ανά site** · **500 € + ΦΠΑ/έτος** | στάλθηκε 18/12 · ✓ αποδοχή 20/12 (hosting ως 31/5/27 + support 2027· ποσά τελικής προσφοράς στο PDF) ([[2026-12-20-nikas-apodoxi-prosforas-yt-videos]]) | [[2026-12-18-mikra-paraskevi-apogevma]] |
 | 2026-12-16 | [[physiohub]] ([[booking-app]]) | App κρατήσεων με online πληρωμές: εφάπαξ · ετήσια, απεριόριστα μέλη | **300 € + ΦΠΑ** · **490 €** | προς έλεγχο Δήμου, δεν στάλθηκε | [[2026-12-16-mikra-tetarti]] |
 | 2026-12-15 | [[elval-colour]] (apticon, HORECA 2027, 5×5,5 μ.) | Agency fee περιπτέρου: μελέτη, 3D, συντονισμός, marketing, merch (χωρίς κατασκευή) · rejection fee | **2.700 € + ΦΠΑ** · 1.000 € + ΦΠΑ | ✗ απορρίφθηκε 17/12 ([[2026-12-17-mikra-pempti]]) | [[2026-12-14-elval-colour-horeca-apticon-update-2026-12-16]] |
 | 2026-12-14 | [[booking-app]] — κ. Κόκκαλης (MV Fitness Boutique) | Εφάπαξ χωρίς/με online πληρωμή · Starter / Pro / Studio+ ανά μήνα | **180 / 250 €** · **49 / 75 / από 125 €** + ΦΠΑ (έτος 490 / 750 / από 1.250 €) | αναμονή | [[2026-12-14-booking-app-prosfores-kourou-kokkalis]] |
@@ -122,6 +124,9 @@ _Min–max από τις γραμμές του [[prices]] ως 2026-11-30 (μη�
 | 2026-12-15 | No Creatives Agency | Podcast: γύρισμα ~2 ώρες, 3 κάμερες + φώτα, raw (πακέτο 10 επεισοδίων) | 450 €/γύρισμα (ΦΠΑ ασαφές) | [[dimitris-georgiadis]] | [[2026-12-15-no-creatives-prosfora-podcast]] |
 | 2026-11-26 | [[epilogin]] · Print Kong | 3 plexiglass Α6 | **90 €** (επιλέχθηκε, ΦΠΑ ασαφής) · 105 € + ΦΠΑ | πελάτης ασαφής | [[2026-12-15-mikra-triti]], [[2026-11-26-team-misc-timologia-logo-kartela]] |
 | 2026-12-15 | Pointer | Semi Dedicated Platinum finders.com.cy, ανανέωση | 38,32 € | finders.com.cy | [[2026-12-16-admin-eidopoiiseis]] |
+| 2026-12-21 | Print Kong | [[barbaggio]]: 3 plexi stands (45 €/τμχ) + αυτοκόλλητα — σύνολο **185 € μετρητά, χωρίς τιμολόγιο** (Δέσποινα) | 185 € | Barbaggio | [[2026-11-25-barbaggio-plexi-stickers-print-kong-update-2026-12-21]] |
+| 2026-12-22 | [[grow-360-ltd]] → GROW | τιμολόγια GRGL-6 & GRGL-7 (Revolut), λήξη 29/12 | 2 × 750 € | admin — 💭 Υπόθεση: ενδοομιλική χρέωση, βλ. ⚠️ φόρος UK/Ελλάδα | [[2026-12-23-mikra-triti-tetarti]] |
+| 2026-12-23 | [[metalease]] | 5ο μίσθωμα Σ2748 · Σ2744 (λήξη 16–17/12), υπενθύμιση | 139,89 € · 219,00 € | GROW | [[2026-12-23-mikra-triti-tetarti]] |
 | 2026-11-27 | [[fastpath]] | Χρέωση #62689 (λήξη 2026-12-01) | 507,78 € | GROW | [[2026-11-26-admin-eidopoiiseis]] |
 
 
@@ -153,6 +158,6 @@ _Min–max από τις γραμμές του [[prices]] ως 2026-11-30 (μη�
 | 9/12→ | [[greenmart-antemisaris]] | Meta | 350,52 € | απόδειξη 18/12 | [[2026-12-18-admin-eidopoiiseis]] |
 | 13/12→ | [[nomud]] | Meta | 62,00 € | απόδειξη 18/12 | [[2026-12-18-admin-eidopoiiseis]] |
 | 12/2026 | [[knack-and-snack]] | Meta | 109,00 € | απόδειξη 18/12, περίοδος ασαφής | [[2026-12-18-admin-eidopoiiseis]] |
-| 2026-12-21 | Print Kong | [[barbaggio]]: 3 plexi stands (45 €/τμχ) + αυτοκόλλητα — σύνολο **185 € μετρητά, χωρίς τιμολόγιο** (Δέσποινα) | 185 € | Barbaggio | [[2026-11-25-barbaggio-plexi-stickers-print-kong-update-2026-12-21]] |
-| 2026-12-22 | The Prosperty → [[hellenic-heritage-evolution]] | χορηγία Heritage Escape 2027, **πακέτο Bronze** (αποδοχή) | 2.500 € | HHE | [[2026-12-22-heritage-escape-prosperty-bronze]] |
-| 2026-12-22 | [[grow-360-ltd]] → GROW | τιμολόγια GRGL-6 & GRGL-7 (Revolut), λήξη 29/12 | 2 × 750 € | admin | [[2026-12-23-mikra-triti-tetarti]] |
+| 2026-12-21 | [[circle-of-dining]] (Rodopou Irakleio) | Meta | 92,00 € | απόδειξη | [[2026-12-21-mikra-savvatokyriako]] |
+| ~22/12 | [[tandem-concept]] · [[nomud]] · [[barbaggio]] · Voodoo Group Main · [[dimitris-georgiadis]] | Meta | 63 € · 62 € · 39 € · 505,17 € · 8,52 € | αποδείξεις, περίοδος ασαφής | [[2026-12-23-mikra-triti-tetarti]] |
+| 23/12 | PIU VERDE | Meta | 28,13 € (split) | πληρωμή απορρίφθηκε, account disabled· χωρίς σελίδα πελάτη | [[2026-12-23-mikra-triti-tetarti]] |

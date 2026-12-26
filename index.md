@@ -286,7 +286,7 @@ updated: 2026-12-18
 - [[patterns|Μοτίβα]] — Τι επαναλαμβάνεται: υποσχέσεις, αναμονές, ομάδα, τι φέρνει πελάτες.
 - [[prices|Μνήμη τιμών]] — Προσφορές GROW, αποδοχές, κόστη vendors, εύρη ανά υπηρεσία.
 - [[lessons|Μαθήματα]] — Διορθώσεις του Δήμου και λάθη του εγκεφάλου.
-- [[ekthesi-periptero|Playbook: εκθεσιακό περίπτερο]] · [[website-launch|Playbook: launch website]] · [[booking-app-demo|Playbook: demo Booking App]]
+- [[ekthesi-periptero|Playbook: εκθεσιακό περίπτερο]] · [[website-launch|Playbook: launch website]] · [[booking-app-demo|Playbook: demo Booking App]] · [[xorigies-event|Playbook: χορηγοί για event]]
 - [[weekly-synthesis|Εβδομαδιαία σύνθεση]] (Σάββατο) · [[monthly-review|Μηνιαία ανασκόπηση]] (1η του μήνα)
 - `playbooks/` — Πώς τρέχει κάθε είδος project. · `reviews/` — Μηνιαίες ανασκοπήσεις.
 - [[2026-11|Ανασκόπηση Νοεμβρίου 2026]] — 119 Meta leads, ≥23 προτάσεις, 4 συμφωνίες (όλες από υπάρχοντες πελάτες)· υγεία πελατών 26 🟢 / 15 🟡 / 19 🔵.

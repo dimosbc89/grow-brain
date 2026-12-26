@@ -5,3 +5,4 @@
 - [[ekthesi-periptero]] — εκθεσιακό περίπτερο (από XENIA 2026, [[greenmart-antemisaris]]).
 - [[website-launch]] — από demo σε live (από hotelbraingroup.com, [[hotelbrain]]).
 - [[booking-app-demo]] — demo Booking App για studio + κύκλος call → προσφορά (από Pilates by Anastasia, [[booking-app]]).
+- [[xorigies-event]] — αναζήτηση χορηγών για event πελάτη (από Heritage Escape 2027, [[hellenic-heritage-evolution]]).

@@ -5,7 +5,7 @@ aliases: [TSU, TSU Pies, TSUPIES, TSU Pies BV, TSU Pies SARL, Grandpas SARL-s, t
 status: ενεργός
 health: 🟡
 health_updated: 2026-12-01
-updated: 2026-12-25
+updated: 2026-12-26
 ---
 # TSU Greek Pies and Coffee
 > Αλυσίδα ελληνικής πίτας και καφέ με 3 καταστήματα στο Λουξεμβούργο· ήρθε ως lead τον Αύγουστο 2026 και από τον Σεπτέμβριο έχει τακτικές συναντήσεις με τη GROW, μαζί και «Kick-off call».
@@ -17,15 +17,15 @@ updated: 2026-12-25
 - **Υπηρεσίες:** ασαφές — ο Δήμος πρότεινε briefing για «στόχους και επόμενο στάδιο ανάπτυξης» ([[2026-08-10-tsu-pies-briefing-call]]). Από το Asana: social content (posts, reels, giveaway), Google Business Profile, έντυπα (poster, roll-up) ([[2026-10-21-asana-snapshot]]).
 
 ## Τρέχουσα κατάσταση
-**Στις 2026-12-18:**
-- **Ετικέτα PL καφέ:** εκτυπωτικό στάλθηκε 15/12· ο συσκευαστής (Scarlet's) ζητά αλλαγές 18/12: 1 kg, 90/10 Arabica/Robusta, στοιχεία εταιρείας, διατήρηση, θέση παρτίδας/ημερομηνίας, offset σε ρολά 90×200 mm ([[2026-12-15-mikra-triti]], [[2026-12-18-mikra-paraskevi-apogevma]]).
-- **Content:** ✓ reel κουραμπιέδες στο Asana (17/12)· δημοσίευση του post με προπαραγγελία δεν φαίνεται ([[asana-board]], [[2026-12-14-mikra-deftera]]).
-- **Πληρωμές:** ο Κώστας δήλωσε 1η πληρωμή 2026-12-02 και 2η «μέσα στις επόμενες μέρες»· καμία επιβεβαίωση ως 18/12 ([[2026-12-01-tsupies-plano-apopliromis-update-2026-12-03]]).
-- **Ads:** πρόταση 300 €/κάρτα (11/12) χωρίς ορατή απάντηση· Meta account disabled από 2026-11-02 ([[2026-12-14-mikra-savvatokyriako]], [[2026-11-02-admin-eidopoiiseis]]).
+**Στις 2026-12-24:** **ετικέτα PL καφέ** — μετά τα σχόλια Scarlet's (18/12) η Μαρίνα έστειλε 3 στησίματα (23/12) και το αρχείο εκτύπωσης (24/12)· έγκριση Βίκυ/Scarlet's δεν φαίνεται ([[2026-12-24-mikra-tetarti-pempti]], [[2026-12-25-mikra-pempti-paraskevi]]).
+- **Content:** 23/12 η Βίκυ έστειλε «Υλικό grandpas» (βίντεο .mov) ([[2026-12-24-mikra-tetarti-pempti]]).
+- **Πληρωμές:** 1η πληρωμή δηλώθηκε 2026-12-02 (ανεπιβεβαίωτη), η 2η «μέσα στις επόμενες μέρες» δεν φαίνεται ως 2026-12-25 ([[2026-12-01-tsupies-plano-apopliromis-update-2026-12-03]]).
+- **Ads:** πρόταση 300 €/κάρτα (11/12) αναπάντητη· Meta account disabled από 2026-11-02 ([[2026-12-14-mikra-savvatokyriako]], [[2026-11-02-admin-eidopoiiseis]]).
 - **Αναμονή feedback:** χαρτοσακούλα (27/11), Logo Reveal (26/11) ([[2026-11-27-tsu-paper-bag-proposals]], [[2026-11-26-team-misc-timologia-logo-kartela]]).
 
 ## Ανοιχτά & επόμενα βήματα
-- [ ] Διορθώσεις ετικέτας PL κατά Scarlet's → ξανά για τεχνικό έλεγχο — [[marina-papanastasiou]] — από 2026-12-18 ([[2026-12-18-mikra-paraskevi-apogevma]])
+- [ ] Επιλογή στησίματος (1 από 3) + τεχνικός έλεγχος Scarlet's στο νέο αρχείο εκτύπωσης ετικέτας PL — Βίκυ/Scarlet's — από 2026-12-24 ([[2026-12-24-mikra-tetarti-pempti]], [[2026-12-25-mikra-pempti-paraskevi]])
+- [ ] Αξιοποίηση «Υλικού grandpas» (βίντεο .mov, 23/12) — Μαρίνα ([[2026-12-24-mikra-tetarti-pempti]])
 - [ ] Post μελομακάρονα/κουραμπιέδες με προπαραγγελία (μήνυμα ή τηλέφωνο) — Μαρίνα («Τέλεια εννοείται!») — από 2026-12-14· υλικό ήρθε 2026-12-15, reel κουραμπιέδες ✓ Asana 2026-12-17, δημοσίευση δεν φαίνεται ([[2026-12-15-mikra-triti]], [[asana-board]], [[2026-12-14-mikra-deftera]])
 **Ανοιχτά**
 - [ ] Επιβεβαίωση είσπραξης της 1ης πληρωμής (ποια τιμολόγια, ποσά) — Βασιλική/λογιστήριο. Ο Κώστας είπε 2026-12-02 ότι πλήρωσε 1 τιμολόγιο ανά εταιρεία· η υπόσχεση «πολύ άμεσα» ήταν από 2026-11-10 ([[2026-12-01-tsupies-plano-apopliromis-update-2026-12-03]], [[2026-11-10-tsu-grandpas-moodboards]])
@@ -51,6 +51,7 @@ updated: 2026-12-25
 - [ ] Αποτέλεσμα της συνάντησης 2026-10-20 12:15 — GROW (Μαρίνα) (παλιό) ([[2026-07-20_2026-11-03]])
 
 **Κλεισμένα**
+- [x] ✓ 2026-12-24 Διορθώσεις ετικέτας PL κατά Scarlet's (3 στησίματα 23/12 → αρχείο εκτύπωσης 24/12) — [[marina-papanastasiou]] — από 2026-12-18 ([[2026-12-18-mikra-paraskevi-apogevma]], [[2026-12-24-mikra-tetarti-pempti]], [[2026-12-25-mikra-pempti-paraskevi]])
 - [x] ✓ 2026-12-15 Επιλογή ετικέτας PL (06 ή 01) → εκτυπωτικό αρχείο στη Βίκη — Μαρίνα· ποια επιλέχθηκε: ασαφές ([[2026-12-11-mikra-paraskevi]], [[2026-11-20-tsu-private-label-kafe-etiketa]], [[2026-12-15-mikra-triti]])
 - [x] ✓ 2026-12-10 Ανανεωμένες προτάσεις ετικέτας PL σακούλας καφέ — Μαρίνα → η Βίκη απάντησε ίδια μέρα: 06/01 ([[2026-12-11-mikra-paraskevi]])
 - [x] ✓ 2026-12-10 Asana «Kids Menu & Menu Xmas Grandpa's» — [[vassia-kataki]] ([[asana-board]])
@@ -90,16 +91,7 @@ updated: 2026-12-25
 - 2026-10-30 — Looxi: ενεργοποιήθηκε το Refer a friend (8 σφραγίδες στον referrer με την πρώτη αγορά του φίλου) ([[2026-10-23-tsu-pies-looxi-refer-birthday-update-2026-11-02]]).
 - 2026-10-30 — Call «Tsupies X Grow» 11:00–12:00 (GROW Agency Calendar, η Βίκη accepted)· 15:05 η Μαρίνα επιβεβαιώνει στη Looxi το refer a friend (8 σφραγίδες, ενεργοποίηση με την 1η αγορά του φίλου) ([[2026-10-30-weekly-report-data]]).
 - 2026-10-27 — Η Βίκη συστήνει τη GROW στους Rahma Addeh και Yousef Ghiami (κατάστημα Leiden, νέο στο Amstelveen) ([[2026-10-27-tsu-pies-intro-leiden-amstelveen]]).
-- 2026-10-26 — 09:00 ο Βασίλης (Looxi) εξηγεί refer a friend (8 σφραγίδες, επιλογή Α/Β) και birthday push. 12:32 το accounting ζητά εξόφληση Invoice_2/3. 13:57 η Μαρίνα στέλνει Halloween reel και προτείνει επιλογή Β· 14:46 η Βίκη εγκρίνει, ζητά poster, «με τον Βασίλη προχωράμε», call λογοτύπου Πέμπτη/Παρασκευή (ο Κώστας στην Ολλανδία έως Τετάρτη), αποδεικτικό πληρωμής σύντομα. 14:50 poster preview, 16:04 σωστό A3 για εκτύπωση ([[2026-10-23-tsu-pies-looxi-refer-birthday-update-2026-10-27]], [[2026-10-26-tsu-pies-timologia-accounting]], [[2026-10-26-tsu-pies-halloween-looxi-logo]], [[2026-10-26-grandpas-halloween-poster]]).
-- 2026-10-23 — Η Μαρίνα ζήτησε από τη Looxi refer-a-friend (δωρεάν καφές ανά εγγραφή) και birthday push (τσουρέκι + καφές) ([[2026-10-23-tsu-pies-looxi-refer-birthday]]).
-- 2026-10-22 — Η Vicky έστειλε υλικό από την παιδική γωνιά του Greek Alley και Halloween 2025· η Μαρίνα ρωτά αν το Halloween θα είναι 31/10 ή 1/11 και ζήτησε υλικό ίδια μέρα για posts ΣΚ ([[2026-10-22-tsu-pies-halloween-paidiki-gonia]]).
-- 2026-10-21 — Ο Δήμος επιβεβαίωσε ότι η TSU είναι πελάτης· η σελίδα μεταφέρθηκε από leads/ σε clients/.
-- 2026-10-21 — Asana: project «TSU Pies» (δημιουργήθηκε 2026-09-29) με 8 ανοιχτά και 8 ολοκληρωμένα: Give Away ✓ 10-18, Generic Post ✓ 10-15, GMB & Greek Coffee Educational posts ✓ 10-09, International Coffee Day after movie ✓ 10-07, «Which Greek pie are you today» reel ✓ 10-06, poster + reel «Dance when you enter» και creative με post-it ✓ 09-30. Ανοιχτά: roll-up catering, reel δρομέα ([[2026-10-21-asana-snapshot]]).
-- 2026-10-20 — Roll-up 84x200 cm: το Mister Copy (Λουξεμβούργο) προτείνει παράδοση 2026-10-27, 225 € TTC ([[2026-10-20-tsu-pies-roll-up]]).
-- 2026-10-20 — «Tsu X Grow» 12:15 (Βίκη, Μαρίνα) ([[2026-07-20_2026-11-03]]).
-- 2026-10-19 — Recap Μαρίνας: Looxi (push χωρίς όριο, push <100 μ., γενέθλια, Spin Wheel), κριτικές TSU, νέο TikTok account, «META & Google ads Tsu & Grandpa's ξεκινούν» ([[2026-10-19-tsu-pies-recap-ekkremotites]]).
-- 2026-10-07 — «TSU pies X Grow Meeting» 11:00 (Κώστας, Βίκη, Δήμος, Μαρίνα) ([[2026-07-20_2026-11-03]]).
-- 2026-10-01 — «TSU X Grow» 10:45 (Βίκη) ([[2026-07-20_2026-11-03]]).
+- 2026-10 (01–26) — 26/10: Looxi refer a friend (επιλογή Β εγκρίθηκε από Βίκη) + birthday push· accounting ζητά εξόφληση Invoice_2/3· Halloween reel + poster A3 ([[2026-10-23-tsu-pies-looxi-refer-birthday-update-2026-10-27]], [[2026-10-26-tsu-pies-timologia-accounting]], [[2026-10-26-tsu-pies-halloween-looxi-logo]], [[2026-10-26-grandpas-halloween-poster]]) · 23/10: αίτημα Μαρίνας στη Looxi για refer-a-friend και birthday push ([[2026-10-23-tsu-pies-looxi-refer-birthday]]) · 22/10: υλικό παιδικής γωνιάς Greek Alley, ερώτηση Halloween 31/10 ή 1/11 ([[2026-10-22-tsu-pies-halloween-paidiki-gonia]]) · 21/10: ο Δήμος επιβεβαιώνει ότι η TSU είναι πελάτης (leads/ → clients/)· Asana «TSU Pies» 8 ανοιχτά / 8 ολοκληρωμένα ([[2026-10-21-asana-snapshot]]) · 20/10: roll-up 84×200 Mister Copy, 225 € TTC, παράδοση 27/10· «Tsu X Grow» 12:15 ([[2026-10-20-tsu-pies-roll-up]], [[2026-07-20_2026-11-03]]) · 19/10: recap Μαρίνας (Looxi, κριτικές, TikTok, Meta & Google Ads) ([[2026-10-19-tsu-pies-recap-ekkremotites]]) · 07/10 & 01/10: meetings TSU × GROW ([[2026-07-20_2026-11-03]]).
 - 2026-09 — 09-21 «TSUPIES x Grow Kick-off call» 12:30 και 09-17 «TSUPIES x Grow Agency» 14:30 (Κώστας, Βίκη, Ιωάννα, Δήμος, Μαρίνα) ([[2026-07-20_2026-11-03]]).
 - 2026-08 — 08-11 briefing call «TSU x Grow Agency» 16:00 (το αρχικό της 08-06 15:00 μετατέθηκε από τον Κώστα)· 08-03 πρώτη επαφή, ο Δήμος συστήνεται ως Founder & Managing Director ([[2026-07-20_2026-11-03]], [[2026-08-10-tsu-pies-briefing-call]]).
 
