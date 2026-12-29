@@ -5,7 +5,7 @@ aliases: [CHAONIC, Gatita Maldita, gatitamaldita2026@gmail.com]
 status: ενεργός
 health: 🟡
 health_updated: 2026-12-01
-updated: 2026-12-26
+updated: 2026-12-29
 ---
 # Chaonic
 > Νέο fashion/street brand· η GROW σχεδίασε το λογότυπο και το visual identity με concept «CHAOS, BUT ICONIC.».
@@ -16,6 +16,8 @@ updated: 2026-12-26
 - **Ομάδα GROW:** ο Δήμος (brief, παρουσίαση)· [[vassia-kataki]] (παραλήπτρια του brief) ([[2026-08-13-chaonic-logo-brief]])· [[marianna-vourna]] (αναθεωρήσεις, τελικά PDF) ([[2026-08-24-chaonic-logo-presentation]], [[2026-09-21-chaonic-logo-pdf]]).
 
 ## Τρέχουσα κατάσταση
+Στις 2026-12-29: **BOX NOW:** στις 2026-12-28 ο Δήμος έστειλε το δοκιμαστικό voucher **Production** στο ict@boxnow.gr, ζήτησε επιβεβαίωση έναρξης αποστολών (ερώτηση για βάρος 0,00 kg) και απενεργοποίηση της αντικαταβολής «PAY ON THE GO!». **ACS:** το e-shop συνδέθηκε με ACS Web Services στον test server· στάλθηκαν τεστ voucher + λίστα παραλαβής, ζητήθηκε ενεργοποίηση στον live server. Αναμένονται απαντήσεις BOX NOW/ACS ([[2026-12-29-mikra-deftera-triti]])
+
 Στις 2026-12-23:
 - **BOX NOW:** ✓ το δοκιμαστικό voucher (STAGE) στάλθηκε 2026-12-22 και ζητήθηκαν τα βήματα για Production. Στις 2026-12-23 η πελάτισσα προώθησε τα Production credentials ([[2026-12-23-mikra-triti-tetarti]], [[2026-12-24-mikra-tetarti-pempti]]).
 - **ACS:** η πελάτισσα προώθησε email ανάκτησης κωδικού (2026-12-22) και «Κωδικοί ACS» (2026-12-23). Η σύνδεση στο e-shop μένει ανοιχτή ([[2026-12-23-mikra-triti-tetarti]], [[2026-12-24-mikra-tetarti-pempti]], [[2026-12-23]]).
@@ -23,7 +25,8 @@ updated: 2026-12-26
 - Τα κοστολόγια της 2026-11-24 είναι ακόμα αναπάντητα στις 2026-12-25 (31 ημ.). Στο Asana της Ιωάννας, storytelling Chaonic (7/12) και studio shooting (9/12) είναι εκπρόθεσμα ([[2026-12-25]], [[2026-12-24]]).
 
 ## Ανοιχτά & επόμενα βήματα
-- [ ] Ενεργοποίηση BOX NOW Production στο e-shop με τα credentials που προωθήθηκαν 2026-12-23 — Δήμος — από 2026-12-23 ([[2026-12-24-mikra-tetarti-pempti]])
+- [ ] Ενεργοποίηση BOX NOW Production στο e-shop με τα credentials που προωθήθηκαν 2026-12-23 — Δήμος — από 2026-12-23 ([[2026-12-24-mikra-tetarti-pempti]]) — 2026-12-28: Production voucher στάλθηκε, αναμένεται επιβεβαίωση BOX NOW ([[2026-12-29-mikra-deftera-triti]])
+- [ ] ACS live: ενεργοποίηση κωδικών στον live server — ACS (Μπουκίδης) — ζητήθηκε 2026-12-28 ([[2026-12-29-mikra-deftera-triti]])
 - [ ] Επιλογή 1 από τις 2 προτάσεις site — πελάτισσα — από 2026-12-19 ([[2026-12-21-mikra-savvatokyriako]])
 - [ ] Φωτογράφιση — Ιωάννα — 2026-12-10 13:00 ([[2026-12-04_2026-12-11]]) — αν έγινε: ασαφές· το «studio shooting (9/12)» είναι ακόμα ανοιχτό στο Asana στις 2026-12-24 ([[2026-12-24]])
 - [ ] Ανέβασμα νέων κοστολογίων στο e-shop + σύνδεση ACS — Δήμος (💭) — από 2026-11-24, χωρίς γραπτή απάντηση ως 2026-12-04 (συναντήθηκαν 2026-12-03 — αν λύθηκε εκεί: ασαφές) ([[2026-11-24-gatita-maldita-kostologia-acs]], [[2026-12-04]])
@@ -41,6 +44,7 @@ updated: 2026-12-26
 - 2026-08-13 (brief): δυνατό wordmark χωρίς icon· minimal, bold, fashion/street, premium, «ελεγχόμενο χάος»· όχι graffiti/gaming/heavy metal/generic streetwear· references Daily Paper, Dua Lipa, Kendrick Lamar (για στάση, όχι αντιγραφή)· «Don't over-design it.»· πρώτη παρουσίαση με 3 πραγματικά διαφορετικά routes, το καθένα με primary wordmark, secondary version, typography, color direction, rationale και mockups (signage, bag/packaging, clothing/tag, Instagram) ([[2026-08-13-chaonic-logo-brief]]).
 
 ## Χρονολόγιο
+- 2026-12-28 — BOX NOW Production voucher + αίτημα απενεργοποίησης αντικαταβολής· ACS test voucher/λίστα παραλαβής, αίτημα live (Δήμος) ([[2026-12-29-mikra-deftera-triti]])
 - **2026-12-23** — Gatita Maldita → Δήμος: BOX NOW «Production Credentials Test» + «Κωδικοί ACS» (περιεχόμενο δεν καταγράφεται) — το Production BOX NOW προχωρά ([[2026-12-24-mikra-tetarti-pempti]]).
 - **2026-12-22** — Ο Δήμος έστειλε στη BOX NOW το δοκιμαστικό voucher (WooCommerce plugin, STAGE) και ζήτησε βήματα για Production. Η Gatita Maldita προώθησε email ανάκτησης κωδικού ACS ([[2026-12-23-mikra-triti-tetarti]]).
 - 2026-12-19 — 01:11 ο Δήμος έστειλε «website choose 1 of 2» (2 προτάσεις site, χωρίς κείμενο) ([[2026-12-21-mikra-savvatokyriako]]).

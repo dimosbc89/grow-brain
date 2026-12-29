@@ -1,15 +1,15 @@
 ---
 type: attention
 title: "Τι απασχολεί τον Δήμο τώρα"
-updated: 2026-12-28
+updated: 2026-12-29
 ---
-# Attention — 2026-12-28
+# Attention — 2026-12-29
 
 > Τα 5 projects που απασχολούν πραγματικά τον Δήμο, από τα email που έστειλε, τα εισερχόμενα και το ημερολόγιο. Το ξαναγράφει η πρωινή ενημέρωση κάθε μέρα.
 
 ## 1. [[hotelbrain]]: Academy site σε τελική ευθεία, social από 1/1
 - **Κατάσταση:** οι αλλαγές της 18/12 στάλθηκαν 22/12. Στις 23/12 η Μαρίνα έφτιαξε τα **νέα IG για GHH & Urban City Living** και ζητά κινητά τηλέφωνα για τα TikTok. Ακολουθούν προτάσεις κειμένων/highlights. Για το launch μένουν 9 στοιχεία από τον πελάτη. Ανοιχτά από εσένα: συμφωνητικό Academy (από 10/12), urbancity HTTPS, robots.txt ([[2026-12-24-mikra-tetarti-pempti]], [[2026-12-18-hotelbrain-academy-allages-urban-update-2026-12-23]]).
-- **Στις 2026-12-28:** τίποτα νέο 25–28/12. Συμφωνητικό Academy αναπάντητο 18 ημέρες.
+- **Στις 2026-12-29:** τίποτα νέο 28/12. Συμφωνητικό Academy αναπάντητο **19 ημέρες**· αύριο 30/12 τελευταία εργάσιμη πριν το All off.
 - **Επόμενο βήμα:** συμφωνητικό Academy · απάντηση Νίκης (Προσφορά εργασίας, υλικά, κινητά TikTok) · πρώτα posts 1/1 — να είναι προγραμματισμένα πριν το All off 31/12.
 
 ## 2. [[hellenic-heritage-evolution]]: πρώτος χορηγός Heritage Escape 2027
@@ -21,23 +21,28 @@ updated: 2026-12-28
 - **Κατάσταση:** η Εύη ξαναρώτησε 23/12 για τις παροχές προβολής του **ΙΕΚ ΑΚΜΗ** (αναπάντητο από 10/12). Ζήτησε επίσης **4η εκδοχή της κάρτας ευχών** (μπάλες με λογότυπα). Μήνυμα LinkedIn στη σελίδα Global Foods Greece περιμένει από 22/12 ([[2026-12-24-mikra-tetarti-pempti]]).
 - **Στις 2026-12-24:** ✓ η Δέσποινα απάντησε για το ΙΕΚ ΑΚΜΗ με ερωτήσεις πλαισίου (προϊόντα; πέρσι; τι άλλαξε;) — η μπάλα στην Εύη. Κάρτα ευχών ξαναστάλθηκε με μικρή διόρθωση ([[2026-12-25-mikra-pempti-paraskevi]]).
 - **Στις 2026-12-28:** τίποτα νέο 25–28/12 (μόνο φόρμα Chef στο site του πελάτη 27/12).
-- **Επόμενο βήμα:** launch 1ου επεισοδίου **αύριο 29/12** · εκκρεμότητες app της Ελπίδας · LinkedIn μήνυμα (22/12).
+- **Στις 2026-12-29:** η Δέσποινα έστειλε (28/12) τα καρουζέλ ευχών Πρωτοχρονιάς Global & Unique για έγκριση ([[2026-12-29-mikra-deftera-triti]]).
+- **Επόμενο βήμα:** launch 1ου επεισοδίου **σήμερα 29/12** · έγκριση ευχών πριν το 31/12 · εκκρεμότητες app της Ελπίδας · LinkedIn μήνυμα (22/12).
 
-## 4. [[nikas-coffee-expert]]: hosting + support από 2027
-- **Κατάσταση:** η προσφορά έγινε δεκτή 20/12. Ο Νίκας ενέκρινε τα Christmas posts 23/12. Social και YouTube λήγουν 31/12. Υποσχέθηκες 3 YouTube βίντεο «με τη νέα χρονιά». Η καρτέλα του θέλει διόρθωση (πλήρωσε 2 τιμολόγια 15/10) ([[2026-12-20-nikas-apodoxi-prosforas-yt-videos]]).
-- **Επόμενο βήμα:** ανάθεση 3 βίντεο · τιμολόγηση νέου σχήματος · καρτέλα.
+## 4. [[chaonic]]: e-shop κοντά στις αποστολές (BOX NOW + ACS)
+- **Κατάσταση:** στις 2026-12-28 έστειλες στο BOX NOW το δοκιμαστικό voucher **Production** και ζήτησες απενεργοποίηση της αντικαταβολής· στην ACS τεστ voucher + λίστα παραλαβής από τον test server και ζήτησες ενεργοποίηση live ([[2026-12-29-mikra-deftera-triti]]).
+- **Ανοιχτά:** επιλογή πρότασης site (από 19/12) · κοστολόγια (από 24/11) · ερώτηση βάρους 0,00 kg στο BOX NOW.
+- **Επόμενο βήμα:** επιβεβαίωση BOX NOW/ACS → πρώτες αποστολές · 💭 να αλλάξει η πελάτισσα κωδικούς ACS/BOX NOW που πέρασαν με email.
+- [[nikas-coffee-expert]] (ήταν #4): hosting + support από 2027, 3 YouTube βίντεο «με τη νέα χρονιά» χωρίς ανάθεση· social/YouTube λήγουν 31/12.
 
 ## 5. Οικονομικά & admin GROW: GROW 360/Pandle, FASTPATH, domains, Meta
 - **Κατάσταση:** GROW 360 LTD: τιμολόγια GRGL-6/7 (2 × 750 €), λήξη **29/12**. Ο Jamie ζητά ξανά να διορθωθεί ο λογαριασμός Pandle («set up outside of the UK»). Από το hello@ στάλθηκαν 2 email στο Pandle 23/12. FASTPATH #64094 507,78 € έως 1/1. **eventsgreece.online ληγμένο 10 ημέρες.** Meta: PIU VERDE και Nael Saloon ® disabled. Evolluto trial λήγει 31/12 ([[2026-12-24-mikra-tetarti-pempti]], [[grow-360-ltd]], [[hosting-domains]]).
 - **Στις 2026-12-28:** FASTPATH ξανά υπενθύμιση (λήξη 1/1). Αποτυχημένες χρεώσεις κάρτας: Anthropic 105,20 € (26/12), Midjourney 10 $ (27/12). Revolut: έξοδα GROW 360 χωρίς αποδείξεις. Viva.com: «συμφωνία υπογράφηκε» 27/12 (ποια: ασαφές) ([[2026-12-28-mikra-paraskevi-deftera]]).
-- **Επόμενο βήμα:** GRGL-6/7 **αύριο 29/12** · FASTPATH έως 1/1 · κάρτα (Anthropic/Midjourney) · Pandle support με τον Jamie σε cc · απόφαση eventsgreece.
+- **Στις 2026-12-29:** ⚠️ FASTPATH εντόπισε **κακόβουλο κώδικα στο exodikastikos.info** (2 αρχεία, 28/12) · νέα υπενθύμιση FASTPATH #64094 · SK Advisors: εισφορές ΕΦΚΑ Νοεμβρίου και κατάσταση ΚΕΑΟ (απάντησες 28/12) ([[2026-12-29-mikra-deftera-triti]], [[exodikastikos]]).
+- **Επόμενο βήμα:** GRGL-6/7 **σήμερα 29/12** · καθάρισμα exodikastikos.info · FASTPATH έως 1/1 · κάρτα (Anthropic/Midjourney) · Pandle support με τον Jamie σε cc · απόφαση eventsgreece.
 
 ## Στο ραντάρ
-- **Νέο 27/12:** [[krapsites]] έστειλαν τα «Κάλαντα στον ΠτΔ 24/12» για το site (WeTransfer λήγει) · εφαρμογή **«Workeria Scan»** (GROW AGENCY) πήρε IARC rating στο Google Play — δεν υπάρχει σελίδα στον εγκέφαλο ([[2026-12-28-mikra-paraskevi-deftera]]).
-- **Σήμερα 28/12:** 12:00 Despina x Marion (Erasmus, [[laurine-erasmus]]) · αύριο 18:00 Barbaggio εκεί.
-- **Νέο 25/12:** Meta **vrachimis main** disabled (απορρίφθηκε πληρωμή) — τρίτος λογαριασμός μετά τα PIU VERDE και Nael Saloon ® ([[2026-12-25-meta-vrachimis-main-disabled]]). Αναφορά εβδομάδας: [[jobs/reports/2026-12-25|2026-12-25]].
-- [[dimitris-georgiadis]]: ο Γεωργιάδης συμφώνησε (24/12) τα αιτήματα γραφιστικών να έρχονται νωρίτερα, «ένα post μπροστά»· εκκρεμούν infos για 8/1 και 9/1.
-- [[barbaggio]]: έκπτωση ~15% σε συγκεκριμένους πελάτες μέσω POS (Δέσποινα → com-net) · plexi stands Print Kong χωρίς ημερομηνία.
-- [[oggi-gelato]]: τα T-shirts Fratelli «πολύ μακριά» από το mockup (Δέσποινα)· η Fratelli το αποδίδει σε φόρτο (24/12). Αναμένεται γνώμη πελάτη.
-- [[stihl]]: ✓ call 7/1 11:00 επιβεβαιώθηκε. Pathmonk interview μετακινήθηκε στις **12/1 15:00** (ίδια μέρα με [[pharmacypan]] 14:00).
-- [[krapsites]] πίτα 1/1 · [[kolokytha-eshop]] epay έως 8/1 · Barbaggio εκεί 29/12 18:00 · **GROW: All off 31/12–6/1** (GROW Calendar).
+- **Σήμερα 29/12:** 18:00 Barbaggio εκεί ([[barbaggio]]) — com-net περιμένει από τον πελάτη πότε ενεργοποιείται η έκπτωση 15% στο POS · 1ο επεισόδιο Hospitality Jam · GRGL-6/7 · Asana performance [[pharmacypan]].
+- **[[physiohub]]:** η Μαρίνα ρωτά (28/12) «Θα μας πει εδώ;» — η προσφορά περιμένει τον έλεγχό σου από 16/12.
+- **[[greenmart-antemisaris]]:** ο Ζάχος έστειλε τα προϊόντα του Harmony Showroom (28/12)· αγκυρώσεις ~29/12· τα υπόλοιπα της ανακεφαλαίωσης 18/12 χωρίς απάντηση.
+- **[[krapsites]]:** + φωτογραφίες «Τζαμάλα» 22/02/2025 που δεν ανέβηκαν ποτέ (28/12), μαζί με «Κάλαντα στον ΠτΔ» (27/12). Πίτα 1/1.
+- **Workeria Scan** (GROW AGENCY, Google Play) και Viva.com «συμφωνία υπογράφηκε» (27/12) — χωρίς σελίδα ακόμα.
+- **Meta:** PIU VERDE, Nael Saloon ®, vrachimis main disabled (23–25/12).
+- [[dimitris-georgiadis]]: menu Πρωτοχρονιάς Χανιά/Ηράκλειο + tapas brunch III & IV στάλθηκαν για εκτύπωση (28/12)· εκκρεμούν infos για 8/1 και 9/1.
+- [[oggi-gelato]]: αυτοκόλλητα βασιλόπιτας στην Openline (28/12)· T-shirts Fratelli αναμένουν γνώμη πελάτη.
+- [[stihl]] call 7/1 11:00 · Prosperty 7 ή 8/1 · [[kolokytha-eshop]] epay έως 8/1 · Πανόπουλος 12/1 14:00, Pathmonk 15:00 · **GROW: All off 31/12–6/1**.

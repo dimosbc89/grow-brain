@@ -5,7 +5,7 @@ aliases: [Academicals, Fox Academy, FoxAcademy, academicals.gr, ΠΑΠΑΠΕΤΡ
 status: ενεργός
 health: 🟢
 health_updated: 2026-12-01
-updated: 2026-12-19
+updated: 2026-12-29
 ---
 # Academicals / Fox Academy
 > Δύο brands, Academicals και Fox Academy, με κοινή πλευρά πελάτη (Όμηρος, Αλεξ). Η GROW τρέχει Google Ads και για τα δύο και φιλοξενεί τα websites και τα email τους, που έχουν ξεπεράσει κατά πολύ το πακέτο.
@@ -51,6 +51,7 @@ updated: 2026-12-19
 - 2026-09-01: η GROW δεν επεκτείνει storage στους servers της (περίπου 100 €/μήνα επιπλέον) και συστήνει Microsoft ως οικονομικότερη λύση για 2 accounts. Βλ. [[2026-09-01-academicals-email-storage]] ([[2026-09-01-academicals-foxacademy-email-storage]]).
 
 ## Χρονολόγιο
+- 2026-12-28 — accounting@: ανανεωμένη καρτέλα πελάτη μετά από κατάθεση ([[2026-12-29-mikra-deftera-triti]])
 - **2026-12-15** — Μαρίνα → Όμηρος: υπόλοιπο **1.488 €**, ερώτηση για κατάθεση πριν το τέλος του έτους ([[2026-12-15-mikra-triti]]).
 - 2026-12-09 — Google Ads reports Νοεμβρίου από τον Μουλίνο, μαζί Fox και Academicals ([[2026-12-10-admin-eidopoiiseis]]).
 - 2026-11-11 — Λογιστήριο GROW → Όμηρος (cc Αλεξ): καρτέλα πελάτη «ΠΑΠΑΠΕΤΡΟΥ ΟΜΗΡΟΣ ΚΑΙ ΣΙΑ Ο.Ε. / ΠΑΠΑΠΕΤΡΟΥ EDUCATIONAL SOLUTIONS Ο.Ε.», υπόλοιπο 1.116,00 € ([[2026-11-11-academicals-kartela]]).

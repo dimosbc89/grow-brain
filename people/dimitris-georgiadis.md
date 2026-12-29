@@ -3,7 +3,7 @@ type: person
 title: "Δημήτρης Γεωργιάδης"
 aliases: [Dimitris Georgiadis, Georgiadis chef, Hilton σεφ, Dimitris.Georgiadis@hilton.com]
 status: ενεργός
-updated: 2026-12-25
+updated: 2026-12-29
 ---
 # Δημήτρης Γεωργιάδης
 > Executive Chef στα Hilton Garden Inn Athens Syggrou / Chania City και ÉRA Hotel Heraklion· πελάτης της GROW για το προσωπικό του brand και το [[circle-of-dining]].
@@ -37,6 +37,7 @@ updated: 2026-12-25
 - Βλ. [[circle-of-dining]], [[2026-08-11-circle-of-dining-apodoxi-450]].
 
 ## Χρονολόγιο
+- 2026-12-28 — Ιωάννα: εκτυπωτικά Sunday tapas brunch menu III & IV + πρωτοχρονιάτικα menu Χανίων & Ηρακλείου ([[2026-12-29-mikra-deftera-triti]])
 - **2026-12-24** — Ιωάννα: κλειστά 31/12–6/1, εκκρεμότητες posting (Ηράκλειο 8/1 guest sommelier, Χανιά 9/1 event με hops) και αίτημα τα γραφιστικά να έρχονται νωρίτερα/μαζεμένα. **Γεωργιάδης: «Συμφωνώ απόλυτα»**, cc όλους τους συνεργάτες, κανόνας «τουλάχιστον ένα post μπροστά» · ορθές επαναλήψεις γιορτινών & kid's menu ([[2026-12-25-mikra-pempti-paraskevi]]).
 - **2026-12-23** — Ιωάννα: γιορτινά menu Αθήνας & Κρήτης (ΕΛ/ΑΓΓ, A5) και ανανεωμένο Aperitivo menu για εκτύπωση ([[2026-12-24-mikra-tetarti-pempti]]).
 - **2026-12-22** — Ιωάννα: εκτυπωτικό Sunday tapas brunch menu II (A5)· Mediterranean College: η Ιωάννα απάντησε για 3 υποτροφίες σε 3 διαστήματα ([[2026-12-23-mikra-triti-tetarti]]).
