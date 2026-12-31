@@ -5,7 +5,7 @@ aliases: [Exodikastikos, exodikastikos.info, Εξωδικαστικός]
 status: σε αναμονή
 health: 🟢
 health_updated: 2026-12-01
-updated: 2026-12-29
+updated: 2026-12-31
 ---
 # Exodikastikos.info
 > Πελάτης της GROW για SEO: η GROW έκανε SEO audit, 90ήμερο πλάνο και μετάβαση του site από WordPress σε Astro.
@@ -33,6 +33,7 @@ updated: 2026-12-29
 - Μετάβαση από WordPress σε Astro ([[2026-10-20-prohgoumenes-synomilies-claude]]).
 
 ## Χρονολόγιο
+- **2026-12-31** — Wordfence «Problems found» ξανά· (30/12 FASTPATH βρήκε νέο malware και στο fix24.gr) ([[2026-12-31-mikra-triti-pempti]]).
 - 2026-12-28 — FASTPATH/Imunify: κακόβουλος κώδικας, 2 αρχεία ([[2026-12-29-mikra-deftera-triti]])
 - 2026-12-13 — νέο lead φόρμας (ρύθμιση οφειλών, φυσικό πρόσωπο) προς τον πελάτη ([[2026-12-14-mikra-savvatokyriako]]).
 - 2026-12-04 — 15:43 νέο «Exodikastikos Lead» από τη φόρμα ([[2026-12-04-mikra-apogevma]]).

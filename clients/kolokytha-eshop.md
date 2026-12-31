@@ -5,7 +5,7 @@ aliases: [Κολοκυθά, Sotiria Kolokytha, sotiria7kl@gmail.com, Susurrous, 
 status: ενεργός
 health: 🔵
 health_updated: 2026-12-01
-updated: 2026-12-26
+updated: 2026-12-31
 ---
 # E-shop ρούχων Σωτηρίας Κολοκυθά
 > E-shop ρούχων (Susurrous) της [[sotiria-kolokytha]]· η GROW (ο Δήμος) υποστηρίζει τεχνικά το site — τώρα ζητείται διαγωνισμός με κλήρωση στο e-shop.
@@ -32,6 +32,7 @@ updated: 2026-12-26
 - 2026-10-20: το pre order μπαίνει μόνο σε επιλεγμένα προϊόντα, όχι σε όλα ([[2026-10-20-pre-order-tag-eshop]]).
 
 ## Χρονολόγιο
+- **2026-12-29** — Η Σωτηρία ρώτησε για ειδοποίηση αλλαγής password ΔΙΑΣ portal· Δήμος: «δεν έχω ιδέα τι είναι» ([[2026-12-31-mikra-triti-pempti]]).
 - 2026-12-22/24 — susurrousclothing.com: Wordfence alerts (22–23/12) και ειδοποιήσεις Wordfence για admin login (23/12 και 24/12) ([[2026-12-23-mikra-triti-tetarti]], [[2026-12-24-mikra-tetarti-pempti]], [[2026-12-25-mikra-pempti-paraskevi]]).
 - 2026-12-19 — Η Σωτηρία προώθησε χωρίς σχόλιο το email της epay για υποχρεωτική αλλαγή IP (προθεσμία επιβεβαίωσης 8/1/2027) ([[2026-12-19-kolokytha-epay-allagi-ip]]).
 - **2026-12-09** — 13:01 Σωτηρία (cc Ασιδέρη) → Δήμος: θέλει **διαγωνισμό στο e-shop** (email → κλήρωση δωροεπιταγής/ρούχου) με banner στην αρχική (εικόνα συνημμένη)· αναπάντητο ([[2026-12-09-mikra-tetarti]]).

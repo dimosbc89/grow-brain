@@ -3,7 +3,7 @@ type: person
 title: "Δημήτρης Γεωργιάδης"
 aliases: [Dimitris Georgiadis, Georgiadis chef, Hilton σεφ, Dimitris.Georgiadis@hilton.com]
 status: ενεργός
-updated: 2026-12-29
+updated: 2026-12-31
 ---
 # Δημήτρης Γεωργιάδης
 > Executive Chef στα Hilton Garden Inn Athens Syggrou / Chania City και ÉRA Hotel Heraklion· πελάτης της GROW για το προσωπικό του brand και το [[circle-of-dining]].
@@ -37,6 +37,7 @@ updated: 2026-12-29
 - Βλ. [[circle-of-dining]], [[2026-08-11-circle-of-dining-apodoxi-450]].
 
 ## Χρονολόγιο
+- **2026-12-29** — Πρόταση **media budget 2027** Rodopou & Beyond (Αθήνα, Χανιά, Ηράκλειο): 21.600 €/έτος (Meta 11.880 €, Google 9.720 €), 500–700 €/μήνα ανά εστιατόριο· ετοίμασε ο Δήμος, έστειλε η Ιωάννα ([[2026-12-31-mikra-triti-pempti]]).
 - 2026-12-28 — Ιωάννα: εκτυπωτικά Sunday tapas brunch menu III & IV + πρωτοχρονιάτικα menu Χανίων & Ηρακλείου ([[2026-12-29-mikra-deftera-triti]])
 - **2026-12-24** — Ιωάννα: κλειστά 31/12–6/1, εκκρεμότητες posting (Ηράκλειο 8/1 guest sommelier, Χανιά 9/1 event με hops) και αίτημα τα γραφιστικά να έρχονται νωρίτερα/μαζεμένα. **Γεωργιάδης: «Συμφωνώ απόλυτα»**, cc όλους τους συνεργάτες, κανόνας «τουλάχιστον ένα post μπροστά» · ορθές επαναλήψεις γιορτινών & kid's menu ([[2026-12-25-mikra-pempti-paraskevi]]).
 - **2026-12-23** — Ιωάννα: γιορτινά menu Αθήνας & Κρήτης (ΕΛ/ΑΓΓ, A5) και ανανεωμένο Aperitivo menu για εκτύπωση ([[2026-12-24-mikra-tetarti-pempti]]).

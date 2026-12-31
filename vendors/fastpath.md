@@ -3,7 +3,7 @@ type: vendor
 title: "FASTPATH ΙΚΕ"
 aliases: [Fastpath, fastpath.gr, FASTPATH IKE]
 status: ενεργός
-updated: 2026-12-22
+updated: 2026-12-31
 ---
 # FASTPATH ΙΚΕ
 > Ο hosting provider της GROW. Φιλοξενεί τον managed server cloud.growagency.online (Plesk), όπου τρέχουν sites και email πελατών. Στις 2026-10-20 απειλεί διακοπή για ανεξόφλητο τιμολόγιο.
@@ -50,6 +50,7 @@ updated: 2026-12-22
 - —
 
 ## Χρονολόγιο
+- **2026-12-30** — Νέο κακόβουλο λογισμικό: **fix24.gr, 2 αρχεία «εργαλείο επίθεσης»** (httpdocs), μετά το exodikastikos.info (28/12) ([[2026-12-31-mikra-triti-pempti]]).
 - **2026-12-22** — Το ticket 676680 «Διακοπή υπηρεσιών λόγω οφειλών» έκλεισε αυτόματα (240 ώρες αδράνειας)· πληρωμή #61293 δεν φαίνεται ([[2026-12-22-mikra-deftera-triti]]).
 - **2026-12-17** — 18/12: νέο προτιμολόγιο #64094 507,78 €. Απόδειξη για #61293 δεν φαίνεται ([[2026-12-18-admin-eidopoiiseis]]).
 - 2026-12-11 — Ticket 676680 «Διακοπή υπηρεσιών λόγω οφειλών»: #61293 (Νοέμβριος) 507,78 € εκκρεμεί, cloud.growagency.online προς απενεργοποίηση, 7 ημ. διατήρηση δεδομένων ([[2026-12-14-admin-eidopoiiseis]]).

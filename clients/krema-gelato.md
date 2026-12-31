@@ -5,7 +5,7 @@ aliases: [ΚΡΕΜΑ GELATO Ε.Ε., Krema, KREMA, gelatokrema@gmail.com]
 status: ενεργός
 health: 🔵
 health_updated: 2026-12-01
-updated: 2026-12-12
+updated: 2026-12-31
 ---
 # Krema Gelato
 > Παγωτατζίδικο/εστίαση στην Ηλιούπολη· η GROW του έφτιαξε menuboards (μέσω [[epilogin]]) που χρειάστηκε να αντικατασταθούν, με πρόβλημα στη σχέση με τον πελάτη.
@@ -37,6 +37,7 @@ updated: 2026-12-12
 - [[2026-09-11-krema-menuboards-antikatastasi]] — ο πελάτης δεν πληρώνει την αντικατάσταση· πρόταση επιμερισμού GROW–Epilogin.
 
 ## Χρονολόγιο
+- **2026-12-30** — Βάσια Κ. ζήτησε από PLAY Design προσφορά για ταμπέλα τοίχου 40 cm ([[2026-12-31-mikra-triti-pempti]]).
 - 2026-12-11 — Asana: «Krema», «Krema story» (Βάσια Κ., due 7/12) εκπρόθεσμα ([[asana-board]]).
 - **2026-12-10** — 12:49 Δέσποινα → Κρέμα: «επισυναπτόμενα τιμολόγια» (thread «Invoice») ([[2026-12-11-mikra-paraskevi]]).
 - **2026-12-02** — 10:13 gelatokrema@ → accounting: «Το τιμολόγιο 1309 έχει εξοφληθεί 30/11/2026» + αίτημα για ενδοκοινοτικά τιμολόγια 11/2026 ([[2026-12-02-omada-routines]]).

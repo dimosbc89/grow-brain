@@ -5,7 +5,7 @@ aliases: [The Circle of Dining, The Dining Society, Circle of Dinning, cycle of 
 status: ενεργός
 health: 🟡
 health_updated: 2026-12-01
-updated: 2026-12-26
+updated: 2026-12-31
 ---
 # The Circle of Dining (Δημήτρης Γεωργιάδης)
 > Ο Executive Chef [[dimitris-georgiadis]] (Hilton) — η GROW δουλεύει το προσωπικό του brand (social, media kit, podcast/γυρίσματα) και το redesign + SEO του site The Circle of Dining.
@@ -76,6 +76,7 @@ updated: 2026-12-26
 - 2026-09/10: αν δεν υπάρχουν videos → AI videos· testimonials και γραπτά ([[2026-10-01-circle-of-dining-redesign]]).
 
 ## Χρονολόγιο
+- **2026-12-30** — Παρουσίαση «The Circle of Dining — HORECA 2027» (Ιωάννα) + κείμενο newsletter ως «Χριστίνα» (κουζίνα περιπτέρων εκθετών, 3 σεφ με επικεφαλής Γεωργιάδη). Δήμος: «φτιάξε task· δοκιμαστική αποστολή σε εμένα» ([[2026-12-31-mikra-triti-pempti]]).
 - **2026-12-24** — 14:56 Ιωάννα → Γεωργιάδης: κλειστά 31/12–6/1, κλείδωμα posting, infos για 8/1 και 9/1, αιτήματα γραφιστικών νωρίτερα και μαζεμένα («στα τελευταία events δεν έγινε σωστά»)· 15:18 Γεωργιάδης «Συμφωνώ απόλυτα», cc όλους τους συνεργάτες, κανόνας «ένα post μπροστά». Ιωάννα: εκτυπωτικά παιδικά και γιορτινά menu (ορθές επαναλήψεις, Αθήνα & Χανιά). Meta receipts Rodop and Beyond + Dimitris Georgiadis ([[2026-12-25-mikra-pempti-paraskevi]], [[2026-12-24-mikra-tetarti-pempti]]).
 - **2026-12-21** — Meta receipt Rodopou Irakleio Ads 92,00 € ([[2026-12-21-mikra-savvatokyriako]]).
 - **2026-12-22** — Mediterranean College / Hospitality Jam: η Ιωάννα απάντησε στην Τζίνα Χρόνη (ζητούσε πλάνο 18/12)· ενέργειες σε 3 διαστήματα, 1 υποτροφία μέσω podcast YouTube ([[2026-12-23-mikra-triti-tetarti]]).

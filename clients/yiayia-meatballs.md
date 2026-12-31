@@ -5,7 +5,7 @@ aliases: [Υιάγια, Yiayia, Yiayia Meatballs, Υιάγια Home of Meatballs
 status: ενεργός
 health: 🟢
 health_updated: 2026-12-01
-updated: 2026-12-19
+updated: 2026-12-31
 ---
 # Υιάγια (Yiayia Meatballs)
 > Εστιατόριο με κεφτεδάκια («Home of Meatballs») της [[maria-drouza]]· πελάτης full-service της GROW: site, web game, εταιρικά email, social/TikTok & influencers, μενού, packaging και γυρίσματα.
@@ -104,6 +104,7 @@ updated: 2026-12-19
 - 2026-10-20: κατηγορία μενού «Meatballs on Pasta»· το μενού διανομής δεν τυπώνεται· μουσική game «videogames music 8bit sick robot» (2η επιλογή «8-bit arcade»)· τα βίντεο των creators μένουν ως repost/UGC στο TikTok ([[2026-10-20-yiayia-website-new-version]]).
 
 ## Χρονολόγιο
+- **2026-12-29/30** — theWay: hosting yiayiafoodhugs.gr έληξε 23/10, 150 € + ΦΠΑ έως 31/12 για συνέχιση· + ανανέωση yiayia.eu. Δήμος: reminder για κωδικό μεταφοράς· ο Μήτος τηλεφώνησε 29/12 — «περιμένω κωδικούς». Στη Δρούζα: τα 150 € είναι για συνέχιση, όχι οφειλή ([[2026-12-31-mikra-triti-pempti]]).
 - **2026-12-16** — Short AI movie: 3 screenshots, πρόταση «yiayia1» ([[2026-12-16-mikra-tetarti]]).
 - 2026-12-11 — Τιμολόγιο #1373 (table stickers & review stand) στη Μαρία ([[2026-12-14-mikra-savvatokyriako]]). · Asana: «xmas πιάτο» (Βασιλική) λήγει 11/12· «ενημέρωση online menu» (Δήμος) εκπρόθεσμο από 27/11· οι τιμές οθονών loyalty προς Μαρία δεν φαίνονται 10 ημέρες μετά την υπόσχεση ([[asana-board]], [[2026-12-01-yiayia-loyalty-app-drouza-erotiseis]]).
 - **2026-12-08** — Βασιλική στον πελάτη: οι διαφημίσεις **έχουν διακοπεί** λόγω ανεπαρκούς υπολοίπου στην κάρτα (+ ενδοκοινοτικά Νοεμβρίου) ([[2026-12-08-mikra-triti]]).

@@ -5,7 +5,7 @@ aliases: [Panagiotis Nikas, Νίκας, P. Nikas, Coffee Expert, CoffeeXpert, Κ
 status: ενεργός
 health: 🔴
 health_updated: 2026-12-14
-updated: 2026-12-26
+updated: 2026-12-31
 ---
 # Panagiotis Nikas / CoffeeXpert / Barista Academy
 > Ο [[panagiotis-nikas]] και οι επιχειρήσεις του (CoffeeXpert, Barista Academy, προσωπικό brand): η GROW τρέχει Meta Ads, κρατά τα sites/domains και λειτουργεί στην πράξη ως το IT/security help desk του — πολλά «copyright» phishing.
@@ -73,6 +73,7 @@ updated: 2026-12-26
 - Όλα τα «copyright/DMCA» και «Microsoft 365» emails χαρακτηρίστηκαν spam/phishing — καμία ενέργεια ([[2026-08-21-ninja-tune-copyright-spam-nikas]], [[2026-08-31-nikas-copyright-phishing-scam]], [[2026-09-01-coffeexpert-m365-phishing-check]], [[2026-09-15-barista-academy-copyright-spam]], [[2026-10-19-panagiotisnikas-copyright-spam]]).
 
 ## Χρονολόγιο
+- **2026-12-30** — 2 posts Πρωτοχρονιάς (Βασιλική) εγκρίθηκαν· ενημερώθηκε για κλείσιμο GROW 31/12–6/1 ([[2026-12-31-mikra-triti-pempti]]).
 - 2026-12-24/25 — Βασιλική → Νίκας «Καλές γιορτές»· baristacademy.gr: αποτυχία αυτόματης ενημέρωσης πρόσθετων, Wordfence admin login (24/12 23:01), «Problems found» ([[2026-12-25-mikra-pempti-paraskevi]]).
 - 2026-12-23 — Ο Νίκας: «Είναι ΟΚ» για τα 2 Christmas posts (Βασιλική) ([[2026-12-24-mikra-tetarti-pempti]]).
 - 2026-12-21 — Το λογιστήριο προώθησε στον Δήμο την απάντηση του Νίκα (2026-11-02): τα 2 τιμολόγια πληρώθηκαν 2026-10-15, να διορθωθεί η καρτέλα ([[2026-12-22-mikra-deftera-triti]]).
