@@ -3,9 +3,9 @@ type: client
 title: "One City Hotels"
 aliases: [One City, One City Hotel]
 status: σε αναμονή
-health: 🔵
-health_updated: 2026-12-01
 updated: 2026-10-20
+health: 🔵
+health_updated: 2027-01-01
 ---
 # One City Hotels
 > Ξενοδοχειακός πελάτης για τον οποίο η GROW έφτιαξε React prototype site με dark urban αισθητική.

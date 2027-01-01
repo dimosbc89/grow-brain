@@ -3,9 +3,9 @@ type: client
 title: "Chef Tsaparas"
 aliases: [Chef Tsaparas, Τσαπάρας, τσαπάρας site, KYKNOS 2026]
 status: σε αναμονή
-health: 🔵
-health_updated: 2026-12-01
 updated: 2026-10-28
+health: 🔵
+health_updated: 2027-01-01
 ---
 # Chef Tsaparas
 > Σεφ (💭 Υπόθεση: από το όνομα του project) για τον οποίο η GROW έχει ανοιχτό site και το project «KYKNOS 2026»· όλα τα tasks στο Asana είναι εκπρόθεσμα.

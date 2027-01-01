@@ -1,19 +1,22 @@
 ---
 type: knowledge
 title: "Μνήμη τιμών"
-updated: 2026-12-26
+updated: 2027-01-01
 ---
 # Μνήμη τιμών
 > Τι προσφέραμε, τι έγινε δεκτό, τι χρεώνουν οι vendors. Μόνο αριθμοί από πηγές. Γράφεται από την εβδομαδιαία σύνθεση.
 
 ## Εύρη (ανά υπηρεσία)
-_Min–max από τις γραμμές του [[prices]] ως 2026-11-30 (μηνιαία ανασκόπηση [[2026-11]]). Μόνο τιμές με αριθμό· όσα είναι μόνο σε PDF λείπουν._
-- **Website / νέο site:** 240 € (corporate hotelbraingroup.com) – 1.150 € + ΦΠΑ ([[hotelbrain]] Academy, μετά από αναθεώρηση). Hosting 120 €/έτος· daily offsite backup +250 €/έτος.
+_Min–max από τις γραμμές του [[prices]] ως 2026-12-31 (μηνιαίες ανασκοπήσεις [[2026-11]], [[2026-12]]). Μόνο τιμές με αριθμό· όσα είναι μόνο σε PDF λείπουν._
+- **Website / νέο site:** 240 € (corporate hotelbraingroup.com) – 1.150 € + ΦΠΑ ([[hotelbrain]] Academy, μετά από αναθεώρηση). Hosting 120 €/έτος (και 120 € + ΦΠΑ/έτος ανά site, [[nikas-coffee-expert]] 12/2026)· daily offsite backup +250 €/έτος.
+- **Ετήσια τεχνική υποστήριξη sites:** 500 € + ΦΠΑ/έτος (4 sites, [[nikas-coffee-expert]], ✓ 20/12).
+- **Εταιρικά mail (μεταπώληση):** domain 20–30 €/έτος + 90 €/έτος (5 θυρίδες, [[dimitris-georgiadis]] HIDDEN, 31/12).
+- **Media budget πελάτη (διαφημιστική δαπάνη, όχι fee):** 500 €/μήνα ([[tandem-concept]] Δεκ., ✓) – 21.600 €/έτος (Rodopou & Beyond, 500–700 €/μήνα ανά εστιατόριο, αναμονή).
 - **Εκθεσιακό περίπτερο (σχεδιασμός + κατασκευή):** 8.950 € + ΦΠΑ ([[argyroplastics]] Plastica, κατασκευή) – 19.000 € ([[greenmart-antemisaris]] XENIA 2026 με Video Wall· 2025: 10.400 €). Rejection fee σχεδιαστικής πρότασης: 1.000 € + ΦΠΑ ([[divino]]).
 - **Εταιρικό video / video content:** 250 € ([[interoptics]]) – 300–350 €/βίντεο ([[avek]], draft).
 - **Χορηγία σειράς περιεχομένου (Hospitality Jam 8+1):** 8.000 € ([[global-foods]]).
 - **Χορηγία event πελάτη (Heritage Escape 2027, Bronze):** 2.500 € ([[hellenic-heritage-evolution]], ✓ Prosperty 22/12).
-- **Booking App (SaaS):** από 49 €/μήνα + ΦΠΑ, setup από 180 € ([[booking-app]]).
+- **Booking App (SaaS):** 49 / 75 / από 125 €/μήνα + ΦΠΑ (έτος 490–1.250 €), setup 180–300 € + ΦΠΑ, extra προγράμματα 70–90 € + ΦΠΑ ([[booking-app]], [[physiohub]] — 12/2026· 0 υπογραφές).
 - **Συνδρομητική υποστήριξη (property care):** 249 €/μήνα + ΦΠΑ + onboarding 100 € ([[estia-crm]]).
 - **Εκτυπωτικά (μεταπώληση):** περιθώριο GROW +16–20% πάνω στο κόστος ([[enoteca]] — ⚠️ οι τελικές τιμές στάλθηκαν στο κόστος)· εταιρική παρουσίαση 2.900–7.900 € (1.000–5.000 τμχ), τρίπτυχο 400–490 € + ΦΠΑ ([[greenmart-antemisaris]]).
 - **Event / opening (catering, photo, μεταπώληση):** catering 280–500 € + ΦΠΑ · photo+video 3ω 260 € ([[tandem-concept]]).

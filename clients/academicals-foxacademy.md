@@ -3,9 +3,9 @@ type: client
 title: "Academicals / Fox Academy"
 aliases: [Academicals, Fox Academy, FoxAcademy, academicals.gr, ΠΑΠΑΠΕΤΡΟΥ EDUCATIONAL SOLUTIONS Ο.Ε., ΠΑΠΑΠΕΤΡΟΥ ΟΜΗΡΟΣ ΚΑΙ ΣΙΑ Ο.Ε.]
 status: ενεργός
-health: 🟢
-health_updated: 2026-12-01
 updated: 2026-12-29
+health: 🟡
+health_updated: 2027-01-01
 ---
 # Academicals / Fox Academy
 > Δύο brands, Academicals και Fox Academy, με κοινή πλευρά πελάτη (Όμηρος, Αλεξ). Η GROW τρέχει Google Ads και για τα δύο και φιλοξενεί τα websites και τα email τους, που έχουν ξεπεράσει κατά πολύ το πακέτο.

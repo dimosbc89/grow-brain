@@ -3,9 +3,9 @@ type: client
 title: "iRun magazine (irunmag.gr)"
 aliases: [iRunMag, iRun, irunmag, irunmag.gr, iRun magazine]
 status: ενεργός
-health: 🟡
-health_updated: 2026-12-01
 updated: 2026-12-05
+health: 🟡
+health_updated: 2027-01-01
 ---
 # iRun magazine
 > Online περιοδικό (irunmag.gr) του Αργύρη Κριθαρούλα. Η GROW κάνει τα τεχνικά του site, το AdSense monetization, την ένταξη στο Google News και το Box Now. Υπάρχουν πολλές εκκρεμότητες από τη δική μας πλευρά και ο πελάτης πιέζει.

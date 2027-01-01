@@ -3,9 +3,9 @@ type: client
 title: "Chaonic"
 aliases: [CHAONIC, Gatita Maldita, gatitamaldita2026@gmail.com]
 status: ενεργός
-health: 🟡
-health_updated: 2026-12-01
 updated: 2027-01-01
+health: 🟡
+health_updated: 2027-01-01
 ---
 # Chaonic
 > Νέο fashion/street brand· η GROW σχεδίασε το λογότυπο και το visual identity με concept «CHAOS, BUT ICONIC.».

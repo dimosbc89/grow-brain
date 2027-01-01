@@ -3,9 +3,9 @@ type: client
 title: "Karampatsos Law"
 aliases: [Karampatsos Law, Karabatsos Law, karampatsos.com, Nantia report, Nantia Karampatsos]
 status: ενεργός
-health: 🔵
-health_updated: 2026-12-01
 updated: 2026-12-19
+health: 🟡
+health_updated: 2027-01-01
 ---
 # Karampatsos Law
 > Δικηγορικό γραφείο. Η GROW τρέχει Google Ads με στόχο την ομογένεια στις ΗΠΑ, για κληρονομικά, πληρεξούσια και probate από την Αθήνα.

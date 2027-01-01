@@ -3,9 +3,9 @@ type: client
 title: "Interoptics S.A."
 aliases: [Interoptics, interoptics.com.gr]
 status: ενεργός
-health: 🟢
-health_updated: 2026-12-01
 updated: 2026-11-28
+health: 🔵
+health_updated: 2027-01-01
 ---
 # Interoptics S.A.
 > Πελάτης της GROW για εταιρικό υλικό: η GROW είχε φτιάξει τα δύο εταιρικά φυλλάδιά της και τώρα παράγει σύντομο εταιρικό βίντεο για προβολή σε συνέδρια (250 €).

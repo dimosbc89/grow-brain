@@ -3,9 +3,9 @@ type: client
 title: "PadelTech"
 aliases: [PadelTech, Padel Tech]
 status: σε αναμονή
-health: 🔵
-health_updated: 2026-12-01
 updated: 2026-10-30
+health: 🔵
+health_updated: 2027-01-01
 ---
 # PadelTech
 > Πελάτης (κατασκευές γηπέδων padel, 💭 από τα «έργα» και τις «φωτό γηπέδων») με Asana project από 2024-09-24· οι αλλαγές στο υλικό του εκκρεμούν από το 2025, περιμένοντας τις τελικές φωτογραφίες του πελάτη.

@@ -3,9 +3,9 @@ type: client
 title: "Alpha Labels"
 aliases: [alpha-labels.gr, Alpha Labels TikTok]
 status: σε αναμονή
-health: 🔵
-health_updated: 2026-12-01
 updated: 2026-10-20
+health: 🔵
+health_updated: 2027-01-01
 ---
 # Alpha Labels
 > Εταιρεία της οποίας ο λογαριασμός TikTok είναι δεμένος σε email @growdigital.gr (domain που χρησιμοποιεί η GROW, π.χ. ads@growdigital.gr στο [[knack-and-snack]] — [[2026-10-20-prohgoumenes-synomilies-claude]])· ζητά από 2026-07-02 να αλλάξει το email στο δικό της — χωρίς απάντηση ακόμη. Σημερινή σχέση συνεργασίας: ασαφές.

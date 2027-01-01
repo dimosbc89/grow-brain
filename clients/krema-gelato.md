@@ -3,9 +3,9 @@ type: client
 title: "Krema Gelato"
 aliases: [ΚΡΕΜΑ GELATO Ε.Ε., Krema, KREMA, gelatokrema@gmail.com]
 status: ενεργός
-health: 🔵
-health_updated: 2026-12-01
 updated: 2026-12-31
+health: 🟢
+health_updated: 2027-01-01
 ---
 # Krema Gelato
 > Παγωτατζίδικο/εστίαση στην Ηλιούπολη· η GROW του έφτιαξε menuboards (μέσω [[epilogin]]) που χρειάστηκε να αντικατασταθούν, με πρόβλημα στη σχέση με τον πελάτη.

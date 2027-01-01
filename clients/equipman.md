@@ -3,9 +3,9 @@ type: client
 title: "Equipman"
 aliases: [Equipman]
 status: σε αναμονή
-health: 🟡
-health_updated: 2026-12-19
 updated: 2026-12-19
+health: 🟡
+health_updated: 2027-01-01
 ---
 # Equipman
 > Πελάτης με Asana project χωρίς ουσιαστική κίνηση: ένα ανοιχτό task χωρίς ανάθεση από 2026-07-28.

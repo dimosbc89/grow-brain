@@ -3,9 +3,9 @@ type: client
 title: "Nomud"
 aliases: [NOMUD, Nomud O.E., nomud.de]
 status: ενεργός
-health: 🟢
-health_updated: 2026-12-01
 updated: 2026-12-19
+health: 🔵
+health_updated: 2027-01-01
 ---
 # Nomud
 > Πελάτης με video shootings και Google Ads· η GROW χρειάζεται τον λογαριασμό Viva και τους κωδικούς του για κάποια ρύθμιση πληρωμών (σκοπός ασαφής).

@@ -3,9 +3,9 @@ type: client
 title: "Christos Poullaides Foundation (CPF)"
 aliases: [Poullaides Foundation, CPF, Christos Poullaides Foundation, poullaidesfoundation.com, Poullaides]
 status: ενεργός
-health: 🔵
-health_updated: 2026-12-01
 updated: 2026-10-20
+health: 🔵
+health_updated: 2027-01-01
 ---
 # Christos Poullaides Foundation (CPF)
 > Ίδρυμα που συνδέεται με την Poullaides Construction Company (IT στο Μπαχρέιν). Ήρθε μέσω [[marketing-coach-cy]]. Η GROW δίνει μόνο hosting για το poullaidesfoundation.com, χωρίς σύμβαση support, και ο πελάτης έχει απειλήσει να πάρει το hosting αλλού.

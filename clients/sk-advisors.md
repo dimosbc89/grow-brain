@@ -3,9 +3,9 @@ type: client
 title: "SK Advisors"
 aliases: [SK Advisors, sk-advisors.gr, SK ADVISORS]
 status: ενεργός
-health: 🟢
-health_updated: 2026-12-01
 updated: 2026-11-28
+health: 🟢
+health_updated: 2027-01-01
 ---
 # SK Advisors
 > Λογιστικό γραφείο της Σοφίας Κωνσταντοπούλου. Για τη GROW είναι δύο πράγματα: πελάτης (SEO content, Meta Ads, video για TikTok/Reels) και λογιστής της ίδιας της GROW.

@@ -3,9 +3,9 @@ type: client
 title: "Barbaggio"
 aliases: [Barbagio, Barbaggio site 2026]
 status: ενεργός
-health: 🟢
-health_updated: 2026-12-01
 updated: 2026-12-29
+health: 🟢
+health_updated: 2027-01-01
 ---
 # Barbaggio
 > Πελάτης για τον οποίο η GROW ετοιμάζει νέο site το 2026 (κείμενα έτοιμα από 2026-10-08).

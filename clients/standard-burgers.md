@@ -3,9 +3,9 @@ type: client
 title: "Standard Burgers"
 aliases: [Standard Burgers]
 status: σε αναμονή
-health: 🔵
-health_updated: 2026-12-01
 updated: 2026-10-21
+health: 🔵
+health_updated: 2027-01-01
 ---
 # Standard Burgers
 > Πελάτης εστίασης (burgers, από το όνομα) με Asana project από 2026-02-06 (social: posting plan, carousel, ads teaser)· καμία κίνηση από 2026-08-12.

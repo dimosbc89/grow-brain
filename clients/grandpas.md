@@ -3,9 +3,9 @@ type: client
 title: "Grandpa's"
 aliases: [Grandpa's, Grandpas]
 status: ενεργός
-health: 🟡
-health_updated: 2026-12-01
 updated: 2026-12-19
+health: 🟡
+health_updated: 2027-01-01
 ---
 # Grandpa's
 > Νέος πελάτης στο Asana (project από 2026-10-09): reels και redesign λογοτύπου.

@@ -3,9 +3,9 @@ type: client
 title: "RGM Constructions"
 aliases: [rgmconstructions.gr, RGM]
 status: ενεργός
-health: 🔵
-health_updated: 2026-12-01
 updated: 2026-10-20
+health: 🔵
+health_updated: 2027-01-01
 ---
 # RGM Constructions
 > Κατασκευαστική εταιρεία του [[marios-rattou]]· η GROW της παρέχει εταιρικά email στο rgmconstructions.gr.

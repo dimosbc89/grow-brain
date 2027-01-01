@@ -3,9 +3,9 @@ type: client
 title: "Divino"
 aliases: [Divino]
 status: ενεργός
-health: 🟢
-health_updated: 2026-12-01
 updated: 2026-12-12
+health: 🟢
+health_updated: 2027-01-01
 ---
 # Divino
 > Πελάτης web της GROW· ο freelancer [[george-andritsos]] κάνει τις διορθώσεις στο site.

@@ -3,9 +3,9 @@ type: client
 title: "Brewhub"
 aliases: [Brewhub, Brewhub Athens, Brewhub.athens@gmail.com]
 status: ενεργός
-health: 🟢
-health_updated: 2026-12-01
 updated: 2026-11-21
+health: 🟢
+health_updated: 2027-01-01
 ---
 # Brewhub
 > Πελάτης της GROW (💭 καφέ/coffee shop στην Αθήνα) — εταιρική ταυτότητα το καλοκαίρι 2026 και χριστουγεννιάτικα creatives (ποτηράκι, stickers) τον Νοέμβριο 2026.

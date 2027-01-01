@@ -3,9 +3,9 @@ type: client
 title: "E-shop ρούχων Σωτηρίας Κολοκυθά"
 aliases: [Κολοκυθά, Sotiria Kolokytha, sotiria7kl@gmail.com, Susurrous, susurrousclothing.com]
 status: ενεργός
-health: 🔵
-health_updated: 2026-12-01
 updated: 2026-12-31
+health: 🟡
+health_updated: 2027-01-01
 ---
 # E-shop ρούχων Σωτηρίας Κολοκυθά
 > E-shop ρούχων (Susurrous) της [[sotiria-kolokytha]]· η GROW (ο Δήμος) υποστηρίζει τεχνικά το site — τώρα ζητείται διαγωνισμός με κλήρωση στο e-shop.

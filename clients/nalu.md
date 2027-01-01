@@ -4,6 +4,8 @@ title: "Nalu"
 aliases: [NALU]
 status: ενεργός
 updated: 2026-12-19
+health: 🟡
+health_updated: 2027-01-01
 ---
 # Nalu
 > Πελάτης της GROW με επαφή την Ιωάννα Λαμπριανίδου (ίδια επαφή με το [[serres-racing-circuit]])· ζητά newsletter προς concierge και hospitality. Τι ακριβώς είναι η επιχείρηση: ασαφές.

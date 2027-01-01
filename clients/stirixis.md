@@ -3,9 +3,9 @@ type: client
 title: "Stirixis Group (ΣΤΗΡΙΞΙΣ)"
 aliases: [Stirixis, ΣΤΗΡΙΞΙΣ, stirixis.com, Stirixis Group]
 status: prospect
-health: 🔵
-health_updated: 2026-12-01
 updated: 2026-10-20
+health: 🔵
+health_updated: 2027-01-01
 ---
 # Stirixis Group (ΣΤΗΡΙΞΙΣ)
 > Εταιρεία με την οποία η GROW είχε συνάντηση 2026-08-07 και ετοίμασε πρόταση PR/positioning· ασαφές αν είναι ήδη πελάτης ή ακόμη prospect.

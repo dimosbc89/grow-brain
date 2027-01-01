@@ -3,9 +3,9 @@ type: client
 title: "Tesla Γλυφάδα (activation)"
 aliases: [Tesla, Tesla Glyfada, Tesla Activation, Tesla Weekend, #teslagreece]
 status: ενεργός
-health: 🔵
-health_updated: 2026-12-01
 updated: 2026-10-20
+health: 🔵
+health_updated: 2027-01-01
 ---
 # Tesla Γλυφάδα (activation)
 > Διήμερο awareness activation της Tesla με δωρεάν test drives στη Γλυφάδα (2026-09-26/27)· η GROW έκλεισε και διαχειρίστηκε την influencer [[myrto-kazi]] και ήταν παρούσα με training και γύρισμα.

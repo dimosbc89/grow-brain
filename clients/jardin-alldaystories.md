@@ -3,9 +3,9 @@ type: client
 title: "Jardin All Day Stories"
 aliases: [Jardin, Jardin_Alldaystories, Alldaystories, Jardin All Day Stories]
 status: ενεργός
-health: 🟢
-health_updated: 2026-12-01
 updated: 2026-12-05
+health: 🟢
+health_updated: 2027-01-01
 ---
 # Jardin All Day Stories
 > Πελάτης της GROW (💭 Υπόθεση: all-day εστίαση, με βάση τα tasks για menu, καφέ, σουπλά) για τον οποίο η GROW κάνει social content, μενού, έντυπα αναλώσιμα και χορηγικό υλικό· το Asana project έχει πολλή κίνηση τον Οκτώβριο 2026.

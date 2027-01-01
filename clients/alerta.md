@@ -3,9 +3,9 @@ type: client
 title: "Alerta (alerta-app.net)"
 aliases: [Alerta, alerta-app.net, Alerta app]
 status: σε αναμονή
-health: 🔵
-health_updated: 2026-12-01
 updated: 2026-10-20
+health: 🔵
+health_updated: 2027-01-01
 ---
 # Alerta (alerta-app.net)
 > Mobile app για την οποία η GROW σχεδίασε onboarding 5 οθονών και paywall redesign.

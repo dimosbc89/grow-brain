@@ -3,9 +3,9 @@ type: client
 title: "Yourclima"
 aliases: [yourclima.com, Your Clima]
 status: ενεργός
-health: 🔵
-health_updated: 2026-12-01
 updated: 2026-10-20
+health: 🔵
+health_updated: 2027-01-01
 ---
 # Yourclima
 > Πελάτης της GROW για εταιρικά email/hosting στο yourclima.com· επαφές ο [[christos-tsamis]] και ο [[manolis-kalomoiris]].

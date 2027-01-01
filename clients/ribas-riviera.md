@@ -3,9 +3,9 @@ type: client
 title: "Ribas Riviera / Gazoo Events"
 aliases: [Ribas Riviera, Ribas Events, Gazoo Events, gazooevents.gr]
 status: ενεργός
-health: 🔵
-health_updated: 2026-12-01
 updated: 2026-10-21
+health: 🔵
+health_updated: 2027-01-01
 ---
 # Ribas Riviera / Gazoo Events
 > Prospect στο οποίο ο Δήμος έστειλε στις 2026-09-29 πρόταση marketing (v16) για τη Ribas Riviera μέσω της Gazoo Events.

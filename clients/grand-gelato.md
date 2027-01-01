@@ -3,9 +3,9 @@ type: client
 title: "Grand Gelato"
 aliases: [Grand Gelato, GRAND GELATO, grandgelato.gr, info@grandgelato.gr]
 status: ενεργός
-health: 🟡
-health_updated: 2026-12-01
 updated: 2026-12-19
+health: 🟡
+health_updated: 2027-01-01
 ---
 # Grand Gelato
 > Brand παγωτού (grandgelato.gr) για το οποίο η GROW κάνει social content: Q&A videos με την ομάδα, reels και carousels. Υπάρχει project στο Asana από 2025-05-28.

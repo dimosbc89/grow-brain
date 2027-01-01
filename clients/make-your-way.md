@@ -3,9 +3,9 @@ type: client
 title: "Make Your Way (makeyourway.gr)"
 aliases: [makeyourway.gr, Make Your Way, MakeYourWay]
 status: σε αναμονή
-health: 🔵
-health_updated: 2026-12-01
 updated: 2026-10-20
+health: 🔵
+health_updated: 2027-01-01
 ---
 # Make Your Way (makeyourway.gr)
 > Ελληνικό editorial μέσο (από το 2018: ρεπορτάζ, events για ελληνική παραγωγή) της [[eleftheria-katsafarou]], που έστειλε το Media Kit 2026 σε agencies· για τη GROW είναι πιθανό κανάλι προβολής πελατών — σχέση συνεργασίας ασαφής.

@@ -3,9 +3,9 @@ type: client
 title: "Koala"
 aliases: [koala, Koala, koala ads, koalacoffee.gr]
 status: ενεργός
-health: 🟢
-health_updated: 2026-12-01
 updated: 2026-12-31
+health: 🟢
+health_updated: 2027-01-01
 ---
 # Koala
 > Πελάτης (💭 Υπόθεση: καφέ, από τα tasks «coffee day», «coffee AI») για τον οποίο η GROW κάνει social, giveaways, Google Ads και promoters· όλα τα τρέχει η Ιωάννα.

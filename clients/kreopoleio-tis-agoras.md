@@ -3,9 +3,9 @@ type: client
 title: "Κρεοπωλείο της Αγοράς"
 aliases: [Κρεοπωλείο της αγοράς, Κρεοπωλείο, Kreopoleio]
 status: ενεργός
-health: 🟢
-health_updated: 2026-12-01
 updated: 2026-11-04
+health: 🔵
+health_updated: 2027-01-01
 ---
 # Κρεοπωλείο της Αγοράς
 > Πελάτης (κρεοπωλείο) με παλιό Asana project· η [[vasia-s]] (Vasia Striga) έκανε report, check mail και posts τον Σεπτέμβριο–Οκτώβριο 2026.

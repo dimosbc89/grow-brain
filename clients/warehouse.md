@@ -3,9 +3,9 @@ type: client
 title: "Warehouse (eshop.warehouse.gr)"
 aliases: [Warehouse, eshop.warehouse.gr, warehouse.gr]
 status: prospect
-health: 🔵
-health_updated: 2026-12-01
 updated: 2026-10-20
+health: 🔵
+health_updated: 2027-01-01
 ---
 # Warehouse (eshop.warehouse.gr)
 > E-shop για το οποίο η GROW έκανε SEO audit και πρόταση performance marketing (Meta, Google Ads, Klaviyo)· ασαφές αν έκλεισε συνεργασία.

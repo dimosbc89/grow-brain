@@ -3,9 +3,9 @@ type: client
 title: "Χάρης Φιλάνδρας (site)"
 aliases: [Φιλάνδρας, Φιλανδράς, Filandras, Χάρης Φιλάνδρας]
 status: ενεργός
-health: 🟢
-health_updated: 2026-12-01
 updated: 2026-11-21
+health: 🔵
+health_updated: 2027-01-01
 ---
 # Χάρης Φιλάνδρας (site)
 > Πελάτης website της GROW· ο [[haris-filandras]] ζητά αλλαγές στο site του (σημεία λιανικής πώλησης, υπηρεσίες). Ποια επιχείρηση/ποιο domain: ασαφές.

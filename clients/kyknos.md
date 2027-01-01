@@ -3,9 +3,9 @@ type: client
 title: "Kyknos (Κύκνος Κονσερβοποιία)"
 aliases: [Κύκνος, KYKNOS, Kyknos Canning, kyknoscanning.com, KYKNOS 2026]
 status: ενεργός
-health: 🟢
-health_updated: 2026-12-01
 updated: 2026-12-05
+health: 🟢
+health_updated: 2027-01-01
 ---
 # Kyknos (Κύκνος)
 > Εταιρεία τροφίμων (τομάτα/κονσέρβες, kyknoscanning.com) για την οποία η GROW παράγει βίντεο συνταγών και carousel posts, σε συνεργασία με τη διαφημιστική τους ATTP.

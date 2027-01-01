@@ -3,9 +3,9 @@ type: client
 title: "Exodikastikos.info"
 aliases: [Exodikastikos, exodikastikos.info, Εξωδικαστικός]
 status: σε αναμονή
-health: 🟢
-health_updated: 2026-12-01
 updated: 2026-12-31
+health: 🟢
+health_updated: 2027-01-01
 ---
 # Exodikastikos.info
 > Πελάτης της GROW για SEO: η GROW έκανε SEO audit, 90ήμερο πλάνο και μετάβαση του site από WordPress σε Astro.

@@ -3,9 +3,9 @@ type: client
 title: "Enoteca"
 aliases: [Enoteca, ENOTECA, Website Enoteca]
 status: ενεργός
-health: 🟢
-health_updated: 2026-12-01
 updated: 2026-12-05
+health: 🟢
+health_updated: 2027-01-01
 ---
 # Enoteca
 > Πελάτης εστίασης/κρασιού (💭 Υπόθεση από το όνομα και τα tasks μενού) με Asana project από 2025-09-26: social content, reels, νέο μενού και site map για website.

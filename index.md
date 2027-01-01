@@ -289,4 +289,5 @@ updated: 2026-12-18
 - [[ekthesi-periptero|Playbook: εκθεσιακό περίπτερο]] · [[website-launch|Playbook: launch website]] · [[booking-app-demo|Playbook: demo Booking App]] · [[xorigies-event|Playbook: χορηγοί για event]]
 - [[weekly-synthesis|Εβδομαδιαία σύνθεση]] (Σάββατο) · [[monthly-review|Μηνιαία ανασκόπηση]] (1η του μήνα)
 - `playbooks/` — Πώς τρέχει κάθε είδος project. · `reviews/` — Μηνιαίες ανασκοπήσεις.
+  - Μηνιαίες ανασκοπήσεις: [[2026-11|Νοέμβριος 2026]] · [[2026-12|Δεκέμβριος 2026]] (5 συμφωνίες από υπάρχοντες, Meta 13 leads, 24 🟡, εισπρακτέα 28.908 €)
 - [[2026-11|Ανασκόπηση Νοεμβρίου 2026]] — 119 Meta leads, ≥23 προτάσεις, 4 συμφωνίες (όλες από υπάρχοντες πελάτες)· υγεία πελατών 26 🟢 / 15 🟡 / 19 🔵.

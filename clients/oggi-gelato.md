@@ -3,9 +3,9 @@ type: client
 title: "Oggi Gelato"
 aliases: [Oggi]
 status: ενεργός
-health: 🟢
-health_updated: 2026-12-01
 updated: 2026-12-29
+health: 🟢
+health_updated: 2027-01-01
 ---
 # Oggi Gelato
 > Πελάτης Google Ads της GROW (παγωτό)· τον Σεπτέμβριο 2026 ετοιμάστηκε lifetime report της καμπάνιας.

@@ -3,9 +3,9 @@ type: client
 title: "Agape"
 aliases: [Agape, AGAPE]
 status: ενεργός
-health: 🟢
-health_updated: 2026-12-01
 updated: 2026-10-21
+health: 🔵
+health_updated: 2027-01-01
 ---
 # Agape
 > Πελάτης της GROW με project στο Asana από 2026-03-13: branding (εφαρμογές, ταμπέλα, business card), airbnb brochure, wine video, ad campaigns και ιδέες για influencers. Τι επιχείρηση είναι: ασαφές.

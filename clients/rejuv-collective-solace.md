@@ -3,9 +3,9 @@ type: client
 title: "Rejuv Collective — SOLACE Winter 2026"
 aliases: [Rejuv Collective, Solace, SOLACE, SOLACE Winter 2026, SOLACE Prelude, rejuvcollective.com]
 status: ενεργός
-health: 🔵
-health_updated: 2026-12-01
 updated: 2026-10-21
+health: 🔵
+health_updated: 2027-01-01
 ---
 # Rejuv Collective — SOLACE Winter 2026
 > Η Rejuv Collective της [[chrysanthi-podara]] διοργανώνει το event SOLACE Winter 2026 στο Ωδείο Αθηνών· η GROW βρίσκει και διαχειρίζεται χορηγούς με 10% commission + tasks ανά project.

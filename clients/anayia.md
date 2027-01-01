@@ -3,9 +3,9 @@ type: client
 title: "ANAYIA All Inclusive Resorts"
 aliases: [ANAYIA, Anayia, ANAYIA resorts, anayiaresorts.com]
 status: ενεργός
-health: 🟢
-health_updated: 2026-12-01
 updated: 2026-11-03
+health: 🟢
+health_updated: 2027-01-01
 ---
 # ANAYIA All Inclusive Resorts
 > Brand all-inclusive resorts στο χαρτοφυλάκιο της [[hotelbrain]]. Η GROW έχει το website (anayiaresorts.com) και έχει γράψει brand story και copywriting.

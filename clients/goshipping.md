@@ -3,9 +3,9 @@ type: client
 title: "GoShipping"
 aliases: [Go Shipping, GO Shipping]
 status: ενεργός
-health: 🔵
-health_updated: 2026-12-01
 updated: 2026-10-23
+health: 🔵
+health_updated: 2027-01-01
 ---
 # GoShipping
 > Νέος πελάτης της GROW· η GROW σχεδίασε web app για την GoShipping και ετοιμάζει πρόταση (v3).

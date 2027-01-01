@@ -4,6 +4,8 @@ title: "Αυτοκινητόδρομος Σερρών (Serres Racing Circuit, SR
 aliases: [SRC, Serres Racing Circuit, Αυτοκινητοδρόμιο Σερρών, serrescircuit.gr, serresracingcircuit]
 status: ενεργός
 updated: 2026-12-19
+health: 🟡
+health_updated: 2027-01-01
 ---
 # Αυτοκινητόδρομος Σερρών (SRC)
 > Πίστα αγώνων στις Σέρρες· η GROW δουλεύει το website/ημερολόγιο και έχει μηνιαία χρέωση LinkedIn, με επαφή την Ιωάννα Λαμπριανίδου — τώρα ζητούν AI χριστουγεννιάτικο video και γνωριμία με τον Γενικό Διευθυντή.

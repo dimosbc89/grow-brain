@@ -3,9 +3,9 @@ type: client
 title: "Αδελφότητα των Απανταχού Κραψιτών Αθηνών (krapsites.com)"
 aliases: [Κραψίτες, Σύλλογος Κραψιτών, krapsites.com, Krapsites]
 status: ενεργός
-health: 🟡
-health_updated: 2026-12-28
 updated: 2026-12-29
+health: 🟡
+health_updated: 2027-01-01
 ---
 # Αδελφότητα των Απανταχού Κραψιτών Αθηνών (krapsites.com)
 > Πολιτιστικός σύλλογος με site krapsites.com που δέχεται πληρωμές με κάρτα μέσω Viva· η GROW τον υποστηρίζει στο site/πληρωμές.

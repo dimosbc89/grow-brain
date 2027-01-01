@@ -3,9 +3,9 @@ type: client
 title: "Mr & Mrs White Hotels"
 aliases: [Mr & Mrs White, Mr and Mrs White, mrandmrswhitehotels.com]
 status: ενεργός
-health: 🟢
-health_updated: 2026-12-01
 updated: 2026-11-21
+health: 🟢
+health_updated: 2027-01-01
 ---
 # Mr & Mrs White Hotels
 > Ξενοδοχειακό brand με B2C site (mrandmrswhitehotels.com) στο χαρτοφυλάκιο της [[hotelbrain]]. Η GROW έχει το website.

@@ -3,9 +3,9 @@ type: client
 title: "Argyroplastics"
 aliases: [ArgyrΩplastics, Υιοί Ιωάννη Γαβαλά Ο.Ε., Yioi Ioanni Gavala O.E., argyroplastics.gr, Plastica 2026]
 status: ενεργός
-health: 🟢
-health_updated: 2026-12-01
 updated: 2026-12-31
+health: 🟢
+health_updated: 2027-01-01
 ---
 # Argyroplastics
 > Εταιρεία πλαστικών (Υιοί Ιωάννη Γαβαλά Ο.Ε.)· η GROW συντηρεί το website argyroplastics.gr και κάνει το εκθεσιακό περίπτερο για την Plastica 2026, με υπογεγραμμένη συμφωνία.

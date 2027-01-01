@@ -3,9 +3,9 @@ type: client
 title: "Twenty Seven 27"
 aliases: [Twenty Seven 27, Twenty Seven]
 status: ενεργός
-health: 🟡
-health_updated: 2026-12-01
 updated: 2026-11-21
+health: 🟡
+health_updated: 2027-01-01
 ---
 # Twenty Seven 27
 > Νέος πελάτης στο Asana (project από 2026-10-02): κάρτες για ιατρικά κέντρα, παρουσίαση και ένα email που περιμένει τον Δήμο.
