@@ -62,6 +62,7 @@ _Min–max από τις γραμμές του [[prices]] ως 2026-11-30 (μη�
 | 2026-11-18 | [[abi-browne]] ([[booking-app]]) | Setup fee = τιμή «από», ανεβαίνει με features/locations/imports | ποσά σε £ μόνο στο PDF | αναμονή στοιχείων | [[2026-11-18-booking-app-abi-browne-call]] |
 | 2026-11-17 | [[knack-and-snack]] | Ενημέρωση website στη δομή του site αναφοράς | 0 € («χωρίς επιπλέον κόστος») | demo 2026-11-24 | [[2026-11-17-knack-follow-up-next-steps]] |
 | 2026-11-26 | [[tandem-concept]] opening (μέσω [[barbaggio]] + συνεργάτη) | Catering 70–80 ατ.: 280 / 360 / 420 / 500 € · photo+video 3ω 260 € · balloon stand 50–60 €/τεμ. (όλα + ΦΠΑ) | αναμονή Tandem | [[2026-11-26-tandem-opening-quotations]] |
+| 2026-12-31 | [[dimitris-georgiadis]] (HIDDEN, μέσω Ask Office) | Εταιρικά email + domain | domain .gr 20–30 €/έτος + 5 θυρίδες (1 GB) 90 €/έτος | αναμονή ονομάτων χρηστών | [[2027-01-01-mikra-pempti-paraskevi]] |
 
 
 ## Κόστη vendors

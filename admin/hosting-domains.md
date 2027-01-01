@@ -3,7 +3,7 @@ type: admin
 title: "Hosting, servers & domains"
 aliases: [hosting, servers, domains, cloud.growagency.online, Plesk, Fastpath, Cretaforce, Papaki, Enartia]
 status: ενεργός
-updated: 2026-12-24
+updated: 2027-01-01
 ---
 # Hosting, servers & domains
 > Οι servers της GROW (Plesk στη [[fastpath]]) και οι registrars ([[papaki]]/[[enartia]], [[cretaforce]]) όπου η GROW κρατά τα domains των πελατών. Κάθε ανανέωση domain ξανατιμολογείται στον πελάτη.
@@ -56,6 +56,8 @@ updated: 2026-12-24
 - Το ticket 004632 για SSH στα mailboxes του academicals.gr περιμένει ακόμη απάντηση ([[2026-09-28-fastpath-ticket-ssh-academicals]]).
 
 ## Ανοιχτά & επόμενα βήματα
+- [ ] CAVA RAGOUSIS: διόρθωση link διαγραφής λογαριασμού (404) στο Data safety + νέα υποβολή στο Play Console — Δήμος — ασαφές ([[2027-01-01-mikra-pempti-paraskevi]])
+- [ ] finders.com.cy Semi Dedicated Platinum: λήξη 2027-01-16 (ανανεώθηκε 16/12 για 38,32 € — διάρκεια ασαφής) — Βασιλική/Δήμος — έως 2027-01-09 ([[2027-01-01-mikra-pempti-paraskevi]])
 - [ ] **eventsgreece.online έληξε 2026-12-13 — ανανέωση ή όχι;** — Δήμος — άμεσα ([[2026-12-17-admin-eidopoiiseis]])
 - [ ] logaraslaw.com: ενημέρωση MC4WP 4.12.2 → 4.15.1 (security) — Δήμος ([[2026-12-17-admin-eidopoiiseis]])
 - [ ] Google Workspace 94%: ελευθέρωση ή αγορά χώρου πριν το 100% (14 ημ. περιθώριο, μετά read-only) — Δήμος — από 2026-12-14 ([[2026-12-15-admin-eidopoiiseis]])
@@ -99,6 +101,7 @@ updated: 2026-12-24
 - Κάθε ανανέωση domain πελάτη ξανατιμολογείται στον πελάτη (π.χ. «Τιμολόγιο Πανόπουλος», «25 + fpa to kathena») ([[2026-09-07-cretaforce-pharmacypan-domain-renewal]], [[2026-09-10-invoice-nikas-barista-domains]]).
 
 ## Χρονολόγιο
+- **2027-01-01** — Google Play: app **CAVA RAGOUSIS** (com.growagency.ragousis) «Issue Found» — link διαγραφής λογαριασμού στο Data safety δίνει 404 (dev.premiumspace.gr/ragousis/…). pointer.gr: Semi Dedicated Platinum finders.com.cy λήγει **2027-01-16**. Wordfence «Problems found» σε 8 sites 31/12–1/1 ([[2027-01-01-mikra-pempti-paraskevi]]).
 - **2026-12-24** — Papaki: **eventsgreece.online έληξε πριν 10 ημέρες** (13/12), ακόμα ανανεώνεται · Formidable Forms: security incident (reset password, license, ενημέρωση plugins) — ποια sites: ασαφές · Wordfence σε 9 sites · Tagora Danaos/LeatherBrands ✗ · Cloudflare $5.11 ([[2026-12-24-mikra-tetarti-pempti]]).
 - **2026-12-17** — FASTPATH #64094 507,78 €, λήξη 2027-01-01· logaraslaw.com: Smash Balloon θέλει ενημέρωση· baristacademy.gr: απέτυχαν plugins· baristacademy.network λήγει 2026-12-19 ([[2026-12-18-admin-eidopoiiseis]]).
 - **2026-12-16** — Papaki: eventsgreece.online έληξε· Wordfence σε 7 sites ([[2026-12-17-admin-eidopoiiseis]]).

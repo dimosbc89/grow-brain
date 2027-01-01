@@ -3,7 +3,7 @@ type: person
 title: "Δημήτρης Γεωργιάδης"
 aliases: [Dimitris Georgiadis, Georgiadis chef, Hilton σεφ, Dimitris.Georgiadis@hilton.com]
 status: ενεργός
-updated: 2026-12-31
+updated: 2027-01-01
 ---
 # Δημήτρης Γεωργιάδης
 > Executive Chef στα Hilton Garden Inn Athens Syggrou / Chania City και ÉRA Hotel Heraklion· πελάτης της GROW για το προσωπικό του brand και το [[circle-of-dining]].
@@ -23,6 +23,7 @@ updated: 2026-12-31
 - Έχει στείλει υλικό για το redesign· επόμενο γύρισμα 2026-10-22 13:00 ([[2026-10-01-circle-of-dining-redesign]], [[2026-07-20_2026-11-03]]).
 
 ## Ανοιχτά & επόμενα βήματα
+- [ ] Εταιρικά mail @hidden.gr: αναμονή ονομάτων 5 χρηστών από Ask Office → στήσιμο — Δήμος/Μαρίνα ([[2027-01-01-mikra-pempti-paraskevi]])
 - [ ] Απόφαση για την προσφορά No Creatives (podcast, 450 €/γύρισμα × 10) — Δήμος/Γεωργιάδης/Ιωάννα — από 2026-12-15 ([[2026-12-15-no-creatives-prosfora-podcast]])
 - [ ] Πληροφορίες για posting μετά τις γιορτές: guest sommelier Ηράκλειο 8/1 · dj/guest bartender event hops Χανιά 9/1 — Γεωργιάδης → Ιωάννα — πριν 31/12 ([[2026-12-25-mikra-pempti-paraskevi]])
 - [ ] Υπογεγραμμένο συμφωνητικό χορηγίας Global Foods + τιμολόγιο — Γεωργιάδης — στάλθηκε 2/12 ([[2026-12-02-georgiadis-symfonitiko-xorigias-globalfoods]])
@@ -37,6 +38,7 @@ updated: 2026-12-31
 - Βλ. [[circle-of-dining]], [[2026-08-11-circle-of-dining-apodoxi-450]].
 
 ## Χρονολόγιο
+- **2026-12-31** — Εταιρικά mail «HIDDEN»: η Σωτηρία Κολοκυθά (Ask Office, λογιστές) ζήτησε 5 θυρίδες @hidden.gr· ο Δήμος έδωσε κόστος **domain 20–30 €/έτος + 5 θυρίδες (1 GB) 90 €/έτος** και ζήτησε τα 5 ονόματα. Ίδια μέρα accounting@: τιμολόγιο μοντάζ 5ου επεισοδίου, **υπόλοιπο καρτέλας 1.922 €** ([[2027-01-01-mikra-pempti-paraskevi]]).
 - **2026-12-29** — Πρόταση **media budget 2027** Rodopou & Beyond (Αθήνα, Χανιά, Ηράκλειο): 21.600 €/έτος (Meta 11.880 €, Google 9.720 €), 500–700 €/μήνα ανά εστιατόριο· ετοίμασε ο Δήμος, έστειλε η Ιωάννα ([[2026-12-31-mikra-triti-pempti]]).
 - 2026-12-28 — Ιωάννα: εκτυπωτικά Sunday tapas brunch menu III & IV + πρωτοχρονιάτικα menu Χανίων & Ηρακλείου ([[2026-12-29-mikra-deftera-triti]])
 - **2026-12-24** — Ιωάννα: κλειστά 31/12–6/1, εκκρεμότητες posting (Ηράκλειο 8/1 guest sommelier, Χανιά 9/1 event με hops) και αίτημα τα γραφιστικά να έρχονται νωρίτερα/μαζεμένα. **Γεωργιάδης: «Συμφωνώ απόλυτα»**, cc όλους τους συνεργάτες, κανόνας «τουλάχιστον ένα post μπροστά» · ορθές επαναλήψεις γιορτινών & kid's menu ([[2026-12-25-mikra-pempti-paraskevi]]).
