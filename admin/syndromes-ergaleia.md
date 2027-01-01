@@ -3,7 +3,7 @@ type: admin
 title: "Συνδρομές & εργαλεία λογισμικού"
 aliases: [subscriptions, SaaS, εργαλεία, Anthropic, Claude, Apify, Asana, HubSpot, DataForSEO, Scrape Creators, Google Workspace, ActiveCampaign]
 status: ενεργός
-updated: 2026-12-25
+updated: 2027-01-01
 ---
 # Συνδρομές & εργαλεία λογισμικού
 > Τα SaaS που πληρώνει η GROW (AI, scraping, SEO data, project management, CRM, email). Οι αποδείξεις και τα τιμολόγια πάνε στη Βασιλική ή στη Δέσποινα για το λογιστήριο.
@@ -62,6 +62,7 @@ updated: 2026-12-25
 - —
 
 ## Χρονολόγιο
+- 2027-01-01 — Google Workspace Business Starter για **wishbone.gr**: η τελευταία πληρωμή απέτυχε (κίνδυνος απώλειας πρόσβασης)· ποιος πληρώνει/αν χρειάζεται ακόμα: ασαφές ([[2027-01-01-mikra-paraskevi-apogevma]]).
 - 2026-12-25 — Meta: πληρωμή απορρίφθηκε → **vrachimis main** (ID 549232771174451) disabled, οι διαφημίσεις σταμάτησαν· split payment 3,94 €. Σελίδα πελάτη δεν υπάρχει — ποιος τον έχει: ασαφές ([[2026-12-25-meta-vrachimis-main-disabled]]).
 - 2026-12-06 — Meta: πληρωμή απορρίφθηκε → **Yiayia Food Hugs** και **The Dining Society** disabled (μετά το PIU VERDE 4/12)· Apify 232,48 USD ([[2026-12-07-admin-eidopoiiseis]]).
 - 2026-11-25 — ChatGPT Business: εγκρίθηκε η ένταξη του Δήμου στο workspace «GROW Agency GPT» ([[2026-11-25-chatgpt-business-grow-workspace]]) · Πλαίσιο: πληρώθηκε παραγγελία 461449528 ([[2026-11-25-plaisio-paraggelia-461449528]])
