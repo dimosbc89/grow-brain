@@ -3,7 +3,7 @@ type: client
 title: "E-shop ρούχων Σωτηρίας Κολοκυθά"
 aliases: [Κολοκυθά, Sotiria Kolokytha, sotiria7kl@gmail.com, Susurrous, susurrousclothing.com]
 status: ενεργός
-updated: 2026-12-31
+updated: 2027-01-02
 health: 🟡
 health_updated: 2027-01-01
 ---
@@ -16,15 +16,17 @@ health_updated: 2027-01-01
 - **Ομάδα GROW:** ο Δήμος ([[2026-10-20-pre-order-tag-eshop]]).
 
 ## Τρέχουσα κατάσταση
-Στις 2026-12-25:
-- **epay, προθεσμία 2027-01-08:** οι IP του paycenter Πειραιώς/winbank αλλάζουν 2027-01-11. Πρέπει να ελέγξουμε αν το e-shop κάνει IP whitelisting και να επιβεβαιώσουμε στην epay από το email της Μ. Ασιδέρη. Ενέργεια δεν φαίνεται ως 2026-12-25 ([[2026-12-19-kolokytha-epay-allagi-ip]], [[2026-12-25]]).
-- **Διαγωνισμός e-shop** (αίτημα 2026-12-09): ακόμα αναπάντητος στις 2026-12-25 (16 ημ.) ([[2026-12-09-mikra-tetarti]], [[2026-12-25]]).
-- **susurrousclothing.com:** Wordfence alerts 2026-12-22/23 και ειδοποιήσεις admin login 2026-12-23/24 ([[2026-12-23-mikra-triti-tetarti]], [[2026-12-24-mikra-tetarti-pempti]], [[2026-12-25-mikra-pempti-paraskevi]]).
-- Το tag «pre order» (drop 2026-10-21): αν ολοκληρώθηκε, ασαφές ([[2026-10-20-pre-order-tag-eshop]]).
+**Στις 2027-01-01:**
+- **epay, προθεσμία 2027-01-08:** έλεγχος IP whitelisting προς paycenter Πειραιώς/winbank (αλλαγή IP 2027-01-11) και επιβεβαίωση από το email της Μ. Ασιδέρη — δεν φαίνεται ενέργεια· η GROW είναι κλειστή ως 2027-01-06 ([[2026-12-19-kolokytha-epay-allagi-ip]], [[2027-01-01]]).
+- **Διαγωνισμός e-shop** (αίτημα 2026-12-09): ακόμα αναπάντητος στις 2027-01-01 (23 ημ.) ([[2026-12-09-mikra-tetarti]], [[2027-01-01]]).
+- 2026-12-29 η Σωτηρία ρώτησε για ειδοποίηση «Μεταβολή Password για το ΔΙΑΣ PORTAL» («Πρέπει να κάνουμε κάτι;»)· Δήμος: «δεν έχω ιδέα τι είναι το dias portal» — ανοιχτό/ασαφές ([[2026-12-31-mikra-triti-pempti]]).
+- susurrousclothing.com: συνεχίζουν τα Wordfence «Problems found» (2026-12-25, 2026-12-31/2027-01-01) ([[2026-12-28-mikra-paraskevi-deftera]], [[2027-01-01-mikra-pempti-paraskevi]]).
+- 💭 Υπόθεση / ασαφές: στις 2026-12-31 μια «Σωτηρία Κολοκυθά» γράφει από την Ask Office Λογιστικές Υπηρεσίες για τα mail HIDDEN ([[dimitris-georgiadis]]) — αν είναι το ίδιο πρόσωπο με την πελάτισσα, ασαφές (άλλο email) ([[2027-01-01-mikra-pempti-paraskevi]]).
 
 ## Ανοιχτά & επόμενα βήματα
 - [ ] **epay: έλεγχος αν το e-shop έχει IP whitelisting προς paycenter (Πειραιώς/winbank) και επιβεβαίωση προς epay έως 2027-01-08** (αλλαγή IP 2027-01-11· η απάντηση γίνεται από το email της Μ. Ασιδέρη) — Δήμος ([[2026-12-19-kolokytha-epay-allagi-ip]])
 - [ ] Απάντηση για διαγωνισμό e-shop (εφικτότητα + πώς μαζεύονται τα email + banner αρχικής) — Δήμος — από 2026-12-09 ([[2026-12-09-mikra-tetarti]])
+- [ ] Ειδοποίηση «Μεταβολή Password ΔΙΑΣ PORTAL»: να ξεκαθαριστεί αν αφορά το e-shop/τη GROW (ο Δήμος δεν το γνωρίζει) — Δήμος/Σωτηρία — χωρίς προθεσμία ([[2026-12-31-mikra-triti-pempti]])
 - [ ] Απάντηση στη Σωτηρία για το tag «pre order» στην αρχική και ενεργοποίηση στα προϊόντα που θα υποδείξει — Δήμος — (παλιό, από 2026-10-20· προθεσμία ήταν το drop της 2026-10-21) ([[2026-10-20-pre-order-tag-eshop]])
 - [ ] Λίστα προϊόντων για pre order (όχι όλα) — [[sotiria-kolokytha]] — (παλιό, από 2026-10-20) ([[2026-10-20-pre-order-tag-eshop]])
 
@@ -32,6 +34,7 @@ health_updated: 2027-01-01
 - 2026-10-20: το pre order μπαίνει μόνο σε επιλεγμένα προϊόντα, όχι σε όλα ([[2026-10-20-pre-order-tag-eshop]]).
 
 ## Χρονολόγιο
+- 2026-12-25 έως 2027-01-01 — epay και διαγωνισμός χωρίς ενέργεια· Wordfence «Problems found» στο susurrousclothing.com 2026-12-25 και 2026-12-31/2027-01-01 ([[2026-12-25]], [[2026-12-28-mikra-paraskevi-deftera]], [[2027-01-01-mikra-pempti-paraskevi]]).
 - **2026-12-29** — Η Σωτηρία ρώτησε για ειδοποίηση αλλαγής password ΔΙΑΣ portal· Δήμος: «δεν έχω ιδέα τι είναι» ([[2026-12-31-mikra-triti-pempti]]).
 - 2026-12-22/24 — susurrousclothing.com: Wordfence alerts (22–23/12) και ειδοποιήσεις Wordfence για admin login (23/12 και 24/12) ([[2026-12-23-mikra-triti-tetarti]], [[2026-12-24-mikra-tetarti-pempti]], [[2026-12-25-mikra-pempti-paraskevi]]).
 - 2026-12-19 — Η Σωτηρία προώθησε χωρίς σχόλιο το email της epay για υποχρεωτική αλλαγή IP (προθεσμία επιβεβαίωσης 8/1/2027) ([[2026-12-19-kolokytha-epay-allagi-ip]]).

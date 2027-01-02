@@ -3,7 +3,7 @@ type: client
 title: "Exodikastikos.info"
 aliases: [Exodikastikos, exodikastikos.info, Εξωδικαστικός]
 status: σε αναμονή
-updated: 2026-12-31
+updated: 2027-01-02
 health: 🟢
 health_updated: 2027-01-01
 ---
@@ -16,15 +16,15 @@ health_updated: 2027-01-01
 - **Ομάδα GROW:** ασαφές.
 
 ## Τρέχουσα κατάσταση
-Στις 2026-12-29: ⚠️ FASTPATH εντόπισε (28/12) **2 μολυσμένα αρχεία** στο exodikastikos.info (httpdocs/) — καθάρισμα, update WP/plugins, αλλαγή κωδικών admin/FTP/DB. Είχε ήδη Wordfence «Problems found» ([[2026-12-29-mikra-deftera-triti]])
-
-**Στις 2026-12-18:**
-- Η φόρμα φέρνει σταθερά leads ρύθμισης οφειλών σε Δήμο και [[sofia-konstantopoulou]], τελευταίο στις 13/12. Είναι leads του πελάτη, όχι της GROW ([[2026-12-14-mikra-savvatokyriako]], [[2026-12-04-mikra-apogevma]], [[2026-12-02-omada-routines]]).
-- Search Console: σελίδες δεν ευρετηριάζονται (canonical) από 16/11, ενέργεια δεν φαίνεται ([[2026-11-16-admin-eidopoiiseis]]).
-- Wordfence: ευρήματα στο site 9/12 και 15/12 ([[2026-12-10-admin-eidopoiiseis]], [[2026-12-16-admin-eidopoiiseis]]).
-- Άλλη επικοινωνία με τον πελάτη στις πηγές: καμία ([[2026-10-20-prohgoumenes-synomilies-claude]]).
+**Στις 2027-01-01:**
+- ⚠️ **Malware:** η FASTPATH/Imunify εντόπισε 28/12 **2 μολυσμένα αρχεία** στο httpdocs/ του exodikastikos.info (cloud.growagency.online)· συστάσεις: καθάρισμα/αντικατάσταση, update WP/plugins, αλλαγή κωδικών admin/FTP/DB. Ενέργεια δεν φαίνεται ως 1/1 ([[2026-12-29-mikra-deftera-triti]])
+- Wordfence «Problems found» συνεχίζονται (28/12, 31/12, 1/1)· 30/12 malware και στο fix24.gr του ίδιου server ([[2026-12-28-mikra-paraskevi-deftera]], [[2026-12-31-mikra-triti-pempti]], [[2027-01-01-mikra-pempti-paraskevi]])
+- ⚠️ Η σύσταση «update WP/plugins» ενισχύει την υπάρχουσα αντίφαση Astro vs WordPress (βλ. Σημειώσεις) ([[2026-12-29-mikra-deftera-triti]])
+- Search Console: σελίδες δεν ευρετηριάζονται (canonical) από 16/11, ενέργεια δεν φαίνεται ([[2026-11-16-admin-eidopoiiseis]])
+- Η φόρμα φέρνει leads ρύθμισης οφειλών (τελευταίο 13/12) — leads του πελάτη ([[2026-12-14-mikra-savvatokyriako]])
 
 ## Ανοιχτά & επόμενα βήματα
+- [ ] **Καθάρισμα malware** (2 αρχεία httpdocs/, λίστα Plesk → Imunify) + update WP/plugins + αλλαγή κωδικών admin/FTP/DB — Δήμος / [[fastpath]] — από 2026-12-28, άμεσα μετά το All off ([[2026-12-29-mikra-deftera-triti]])
 - [ ] Έλεγχος Wordfence — Δήμος — από 2026-12-09 ([[2026-12-10-admin-eidopoiiseis]], [[2026-12-16-admin-eidopoiiseis]])
 - [ ] Έλεγχος canonical / μη ευρετηριασμένων σελίδων στο Search Console — ποιος: ασαφές — από 2026-11-16 ([[2026-11-16-admin-eidopoiiseis]])
 - [ ] Κατάσταση 90ήμερου πλάνου και migration σε Astro — ασαφές ποιος — χωρίς ημερομηνία ([[2026-10-20-prohgoumenes-synomilies-claude]])
@@ -34,7 +34,9 @@ health_updated: 2027-01-01
 
 ## Χρονολόγιο
 - **2026-12-31** — Wordfence «Problems found» ξανά· (30/12 FASTPATH βρήκε νέο malware και στο fix24.gr) ([[2026-12-31-mikra-triti-pempti]]).
-- 2026-12-28 — FASTPATH/Imunify: κακόβουλος κώδικας, 2 αρχεία ([[2026-12-29-mikra-deftera-triti]])
+- 2026-12-28/2027-01-01 — Wordfence «Problems found» ([[2026-12-28-mikra-paraskevi-deftera]], [[2027-01-01-mikra-pempti-paraskevi]])
+- 2026-12-28 — 09:04 FASTPATH/Imunify: κακόβουλος κώδικας, 2 αρχεία στο httpdocs/ ([[2026-12-29-mikra-deftera-triti]])
+- 2026-12-15 — Wordfence ευρήματα (και 9/12) ([[2026-12-10-admin-eidopoiiseis]], [[2026-12-16-admin-eidopoiiseis]])
 - 2026-12-13 — νέο lead φόρμας (ρύθμιση οφειλών, φυσικό πρόσωπο) προς τον πελάτη ([[2026-12-14-mikra-savvatokyriako]]).
 - 2026-12-04 — 15:43 νέο «Exodikastikos Lead» από τη φόρμα ([[2026-12-04-mikra-apogevma]]).
 - 2026-12-02 — 12:18 νέο lead από τη φόρμα (ιδιώτης/ελεύθερος επαγγελματίας, ρύθμιση οφειλών ΑΑΔΕ/ΕΦΚΑ-ΚΕΑΟ) προς Δήμο + Σοφία Κωνσταντοπούλου ([[2026-12-02-omada-routines]]).

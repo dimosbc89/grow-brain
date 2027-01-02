@@ -3,7 +3,7 @@ type: client
 title: "Πολυκατάστημα ΔΑΝΑΟΣ"
 aliases: [DANAOS, Danaos, ΔΑΝΑΟΣ, Danaos Stores, danaos-stores.gr, ΔΑΝΑΟΣ ΑΦΟΙ ΓΕΩΡΓΙΟΠΟΥΛΟΙ ΑΕΒΕ]
 status: ενεργός
-updated: 2027-01-01
+updated: 2027-01-02
 health: 🟡
 health_updated: 2027-01-01
 ---
@@ -28,16 +28,16 @@ health_updated: 2027-01-01
   ([[2026-08-25-danaos-google-ads-pmax-budget]], [[2026-09-09-danaos-meta-invoices-june-july]])
 
 ## Τρέχουσα κατάσταση
-**Στις 2026-12-18:**
-- **Ο πελάτης ξαναέγραψε:** 15/12 η Φιόλα έστειλε χριστουγεννιάτικα εικαστικά (2 zip, Christmas Collection), 27 ημέρες μετά το προηγούμενο email. Απάντηση δεν φαίνεται ([[2026-12-15-mikra-triti]]).
-- **Tagora:** το sync Danaos Stores αποτυγχάνει κάθε βράδυ από 2026-11-04, τελευταία καταγραφή 16/12 23:40 (7η εβδομάδα) ([[2026-12-17-admin-eidopoiiseis]]).
-- **Google Ads:** 1.825,31 € τον Νοέμβριο, report στον Δήμο από 9/12, αποστολή στον πελάτη δεν φαίνεται ([[2026-12-09-admin-eidopoiiseis]]).
-- **Από παλιά:** τιμολόγια Meta Ιουν–Ιουλ (6/8), brief για [[nikos-moulinos]] (21/10), σχόλια report Οκτωβρίου (13/11) ([[2026-09-09-danaos-meta-invoices-june-july]], [[2026-10-30-nikos-moulinos-timologio-a1014-update-2026-11-16]], [[2026-11-13-danaos-october-report]]).
+**Στις 2027-01-01:**
+- **Tagora:** το sync Danaos Stores & LeatherBrands συνεχίζει να αποτυγχάνει (25/12, 28/12, 29/12, 29–31/12, 1/1 01:10) — 9η εβδομάδα από 2026-11-04· διόρθωση δεν φαίνεται ([[2026-12-28-mikra-paraskevi-deftera]], [[2026-12-29-mikra-deftera-triti]], [[2026-12-31-mikra-triti-pempti]], [[2027-01-01-mikra-pempti-paraskevi]]).
+- **Πελάτης:** κανένα νέο email από τη ΔΑΝΑΟΣ 2026-12-25 → 2027-01-01· τα χριστουγεννιάτικα εικαστικά της Φιόλας (2026-12-15) χωρίς απάντηση GROW σε email ([[2026-12-15-mikra-triti]], [[2027-01-01]]).
+- **Google Ads:** 1.825,31 € τον Νοέμβριο· αποστολή report Νοεμβρίου στον πελάτη δεν φαίνεται ([[2026-12-09-admin-eidopoiiseis]]).
+- **Από παλιά:** τιμολόγια Meta Ιουν–Ιουλ (από 2026-08-06), brief για [[nikos-moulinos]] (από 2026-10-21), σχόλια report Οκτωβρίου (από 2026-11-13) ([[2026-09-09-danaos-meta-invoices-june-july]], [[2026-10-30-nikos-moulinos-timologio-a1014-update-2026-11-16]], [[2026-11-13-danaos-october-report]]).
 
 ## Ανοιχτά & επόμενα βήματα
 - [ ] Χρήση χριστουγεννιάτικων εικαστικών που έστειλε η Φιόλα (2 zip, Christmas Collection) στις καμπάνιες — Δήμος / [[nikos-moulinos]] — από 2026-12-15 ([[2026-12-15-mikra-triti]])
 **Ανοιχτά**
-- [ ] Διόρθωση sync Danaos Stores στο [[tagora]]: αποτυγχάνει κάθε μέρα από 2026-11-04, τελευταία φορά 2026-12-16 23:40 — Δήμος ([[2026-12-17-admin-eidopoiiseis]], [[2026-11-14-tagora-danaos-sync-apetyxe]], [[2026-11-26-admin-eidopoiiseis]], [[2026-12-10-admin-eidopoiiseis]])
+- [ ] Διόρθωση sync Danaos Stores στο [[tagora]]: αποτυγχάνει κάθε μέρα από 2026-11-04, τελευταία φορά 2027-01-01 01:10 — Δήμος ([[2027-01-01-mikra-pempti-paraskevi]], [[2026-12-17-admin-eidopoiiseis]], [[2026-11-14-tagora-danaos-sync-apetyxe]], [[2026-11-26-admin-eidopoiiseis]], [[2026-12-10-admin-eidopoiiseis]])
 - [ ] Report Νοεμβρίου προς τη ΔΑΝΑΟΣ (ο Μουλίνος έστειλε τα νούμερα 2026-12-09: 1.825,31 €). 💭 Υπόθεση: ο πελάτης το περιμένει, όπως ζήτησε το report Οκτωβρίου 2026-11-04 — Δήμος ([[2026-12-09-admin-eidopoiiseis]], [[2026-11-04-danaos-report-oktovriou]])
 - [ ] **Εικαστικά + ads Pre Black Friday** (προσφορές από 2026-11-19) — Δήμος/GROW — ⚠️ προθεσμία ήταν 2026-11-19 και αποστολή δεν φαίνεται ως 2026-12-11. 💭 Υπόθεση: πλέον ξεπερασμένο, αφού η περίοδος Black Friday πέρασε ([[2026-11-16-danaos-pre-black-friday]], [[2026-11-16-danaos-pre-black-friday-update-2026-11-19]], [[2026-11-25]])
 - [ ] Σχόλια στο report Οκτωβρίου — Danaos — από 2026-11-13 ([[2026-11-13-danaos-october-report]])
@@ -62,7 +62,8 @@ health_updated: 2027-01-01
 - 2026-09-09: η πελάτισσα αλλάζει τους κωδικούς μπαίνοντας η ίδια στο προφίλ της, όχι από το κουμπί του email ([[2026-09-09-danaos-google-password-alert]]).
 
 ## Χρονολόγιο
-- **2027-01-01** — Tagora: ο συγχρονισμός Danaos Stores & LeatherBrands απέτυχε ξανά ([[2027-01-01-mikra-pempti-paraskevi]]).
+- **2027-01-01** — Tagora: ο συγχρονισμός Danaos Stores & LeatherBrands απέτυχε ξανά (01:10)· και 25/12 00:30, 28/12 00:40, 29/12 00:40, 29–31/12 ([[2027-01-01-mikra-pempti-paraskevi]], [[2026-12-28-mikra-paraskevi-deftera]], [[2026-12-29-mikra-deftera-triti]], [[2026-12-31-mikra-triti-pempti]]).
+- 2026-12-18 — Κατάσταση: η Φιόλα έστειλε Xmas εικαστικά 15/12 (27 ημ. μετά το προηγούμενο email), απάντηση δεν φαίνεται· report Νοεμβρίου δεν φαίνεται σταλμένο ([[2026-12-15-mikra-triti]], [[2026-12-09-admin-eidopoiiseis]]).
 - 2026-12-16 — Tagora: το sync συνεχίζει να αποτυγχάνει (12/12, 13/12, 14/12 23:30, 15/12 23:30, 16/12 23:40) ([[2026-12-14-admin-eidopoiiseis]], [[2026-12-15-admin-eidopoiiseis]], [[2026-12-16-admin-eidopoiiseis]], [[2026-12-17-admin-eidopoiiseis]]).
 - **2026-12-15** — Η Φιόλα Σκράκι έστειλε Xmas εικαστικά ([[2026-12-15-mikra-triti]]).
 - 2026-12-11 — Σιωπή πελάτη από το excel Pre Black Friday (2026-11-18)· αποστολή εικαστικών/ads από τη GROW δεν φαίνεται ([[2026-11-16-danaos-pre-black-friday-update-2026-11-19]], [[2026-12-11]]).

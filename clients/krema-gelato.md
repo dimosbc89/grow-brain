@@ -3,7 +3,7 @@ type: client
 title: "Krema Gelato"
 aliases: [ΚΡΕΜΑ GELATO Ε.Ε., Krema, KREMA, gelatokrema@gmail.com]
 status: ενεργός
-updated: 2026-12-31
+updated: 2027-01-02
 health: 🟢
 health_updated: 2027-01-01
 ---
@@ -17,12 +17,14 @@ health_updated: 2027-01-01
 - **Ομάδα GROW:** ο Δήμος· [[despina-velissariou]]· [[vassia-kataki]] (forward menuboards) ([[2026-09-11-krema-menuboards-epilogin]]).
 
 ## Τρέχουσα κατάσταση
-Στις 2026-12-10:
-- 12:49 η [[despina-velissariou]] έστειλε στην Κρέμα «επισυναπτόμενα τιμολόγια» (ποσά/ποια: ασαφές· 💭 Υπόθεση: μαζί τα ενδοκοινοτικά 11/2026 που ζήτησε ο πελάτης 2026-12-02) ([[2026-12-11-mikra-paraskevi]], [[2026-12-02-omada-routines]]).
-- Το τιμολόγιο 1309 εξοφλήθηκε 2026-11-30 ([[2026-12-02-omada-routines]]).
-- Asana: εκπρόθεσμα της [[vassia-kataki]] «Krema» και «Krema story» (due 2026-12-07) ([[asana-board]]). Παλιά tasks (banner, Spaliaras video, flavor stickers) και αντικατάσταση menuboards [[epilogin]]: χωρίς νέα πηγή από 2026-10-23 ([[2026-10-21-asana-snapshot]], [[2026-09-11-krema-menuboards-epilogin]]).
+**Στις 2026-12-30:**
+- Η [[vassia-kataki]] ζήτησε από PLAY Design προσφορά για **ταμπέλα τοίχου 40 cm** (mockup)· τιμή δεν έχει έρθει ([[2026-12-31-mikra-triti-pempti]]).
+- Τιμολόγια: 1309 εξοφλήθηκε 2026-11-30· 2026-12-10 η Δέσποινα έστειλε «επισυναπτόμενα τιμολόγια» (ποιά/ποσά ασαφή) ([[2026-12-02-omada-routines]], [[2026-12-11-mikra-paraskevi]]).
+- Asana: εκπρόθεσμα «Krema» και «Krema story» της Βάσιας Κ. (due 2026-12-07) ([[asana-board]]).
+- Παλιά tasks (banner, Spaliaras video, flavor stickers) και αντικατάσταση menuboards [[epilogin]]: χωρίς νέα πηγή από 2026-10-23 ([[2026-10-21-asana-snapshot]], [[2026-09-11-krema-menuboards-epilogin]]).
 
 ## Ανοιχτά & επόμενα βήματα
+- [ ] Προσφορά για ταμπέλα τοίχου 40 cm — PLAY Design (ζήτησε η [[vassia-kataki]]) — από 2026-12-30 ([[2026-12-31-mikra-triti-pempti]])
 - [ ] «Krema» και «Krema story» — [[vassia-kataki]] — due 2026-12-07 ⚠️ εκπρόθεσμο ([[asana-board]])
 - [ ] Αποστολή ενδοκοινοτικών τιμολογίων 11/2026 — λογιστήριο — ζητήθηκε 2026-12-02· 2026-12-04 14:40 η Βασιλική έστειλε «ενδοκοινοτικά τιμολόγια Νοεμβρίου» (παραλήπτης δεν αναφέρεται) και 2026-12-10 η Δέσποινα «τιμολόγια» στην Κρέμα — 💭 μάλλον έκλεισε, χρειάζεται επιβεβαίωση ([[2026-12-02-omada-routines]], [[2026-12-04-mikra-apogevma]], [[2026-12-11-mikra-paraskevi]])
 - [ ] Επιβεβαίωση/αποδοχή αντικατάστασης menuboards και ποια αρχεία να ξανασταλούν — [[iasonas-kolytos]] (Epilogin) — (παλιό, από 2026-09-11, «άμεσα») ([[2026-09-11-krema-menuboards-epilogin]])
@@ -38,6 +40,7 @@ health_updated: 2027-01-01
 
 ## Χρονολόγιο
 - **2026-12-30** — Βάσια Κ. ζήτησε από PLAY Design προσφορά για ταμπέλα τοίχου 40 cm ([[2026-12-31-mikra-triti-pempti]]).
+- 2026-12-10 — Κατάσταση: τιμολόγια στάλθηκαν από Δέσποινα· 1309 εξοφλημένο ([[2026-12-11-mikra-paraskevi]], [[2026-12-02-omada-routines]]).
 - 2026-12-11 — Asana: «Krema», «Krema story» (Βάσια Κ., due 7/12) εκπρόθεσμα ([[asana-board]]).
 - **2026-12-10** — 12:49 Δέσποινα → Κρέμα: «επισυναπτόμενα τιμολόγια» (thread «Invoice») ([[2026-12-11-mikra-paraskevi]]).
 - **2026-12-02** — 10:13 gelatokrema@ → accounting: «Το τιμολόγιο 1309 έχει εξοφληθεί 30/11/2026» + αίτημα για ενδοκοινοτικά τιμολόγια 11/2026 ([[2026-12-02-omada-routines]]).

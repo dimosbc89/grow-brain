@@ -1,10 +1,10 @@
 ---
 type: playbook
 title: "Playbook — launch website πελάτη"
-updated: 2026-12-19
+updated: 2027-01-02
 ---
 # Playbook — launch website πελάτη
-> Από τέλος σχεδίασης ως live, από την πρώτη πραγματική περίπτωση: hotelbraingroup.com της [[hotelbrain]] (live 2026-11-18). Θα συμπληρωθεί με [[divino]], [[tandem-concept]], HotelBrain Academy.
+> Από τέλος σχεδίασης ως live, από την πρώτη πραγματική περίπτωση: hotelbraingroup.com της [[hotelbrain]] (live 2026-11-18). Συμπληρώθηκε με HotelBrain Academy, urbancity, [[divino]] και το e-shop της [[chaonic]] (παράδοση 2026-12-31).
 
 ## Χρονοδιάγραμμα hotelbraingroup.com
 | Βήμα | Ημ/νία | Πηγή |
@@ -38,6 +38,13 @@ updated: 2026-12-19
 ## Χρονοδιάγραμμα Divino (σε εξέλιξη)
 Ελληνικά 2026-11-17 → αγγλικά 11-20 → μεταφράσεις 12-07 → «έτοιμο» 12-09 → **κόλλησε στο domain**: divino.gr / divinocoffee.gr μη διαθέσιμα, πρόταση divinocoffee.com 15 € + ΦΠΑ/έτος (12-09), αναμονή ΟΚ ([[2026-12-09-mikra-tetarti]], [[divino]]).
 
+## Χρονοδιάγραμμα e-shop Chaonic (WooCommerce + courier, παραδόθηκε 2026-12-31)
+- 2026-11-02 στοιχεία προϊόντων (μερικά, η παραγωγή δεν είχε τελειώσει) → 11-12 η πελάτισσα γράφτηκε στη BOX NOW → 11-24 νέα κοστολόγια + συμβόλαιο ACS ([[2026-11-02-chaonic-eshop-data]], [[2026-11-12-chaonic-boxnow-eggrafi]], [[2026-11-24-gatita-maldita-kostologia-acs]]).
+- **BOX NOW:** Stage voucher ζητήθηκε 11-13, στάλθηκε **12-22 (39 ημ.)** → Production credentials 12-23 → Production voucher + αντικαταβολή off 12-28/29 ([[2026-12-23-mikra-triti-tetarti]], [[2026-12-31-mikra-triti-pempti]]).
+- **ACS:** συμβόλαιο 11-24 → test ✓ 12-28 → live ζητήθηκε 12-28, επιβεβαίωση ασαφής ([[2026-12-29-mikra-deftera-triti]]).
+- **Παράδοση:** 12-31 δικός της λογαριασμός διαχείρισης + PDF οδηγός (παραγγελίες, τιμές, απόθεμα, φωτογραφίες, email στο κινητό) ([[2027-01-01-mikra-pempti-paraskevi]]). Συνολικά ~2 μήνες, με το μεγαλύτερο κενό στο κομμάτι courier.
+- Τι στράβωσε: κοστολόγια 24/11 αναπάντητα (38 ημ. στις 1/1)· κωδικοί ACS/BOX NOW ήρθαν 3 φορές σε απλό email (11-25, 12-23, 12-29)· η επιλογή 1 από 2 προτάσεις site ανοιχτή από 12-19.
+
 ## Τι στράβωσε
 - Ασάφεια ποιο site μπαίνει σε ποιο domain (hotelbrain.com / hotelbraingroup.com / hotelbrainhotels.com) — ⚠️ ακόμη ανοιχτό.
 - Divino: το domain δεν είχε κλειδώσει πριν τελειώσει το site → έτοιμο site χωρίς διεύθυνση (12/2026).
@@ -56,4 +63,6 @@ updated: 2026-12-19
 - [ ] SSL, redirects, φόρμες, analytics την ημέρα του live.
 - [ ] Συμφωνητικό υπογεγραμμένο πριν ή μαζί με το τιμολόγιο προκαταβολής.
 - [ ] Στοιχεία πρόσβασης (mailbox, CMS) ποτέ σε απλό email.
+- [ ] **E-shop:** courier (BOX NOW / ACS) ξεκινά μαζί με το design — εγγραφή, συμβόλαιο, Stage → Production — όχι στο τέλος· αντικαταβολή ναι/όχι αποφασίζεται πριν το Production.
+- [ ] **E-shop:** παράδοση με δικό του λογαριασμό διαχείρισης + σύντομο PDF οδηγό (παραγγελίες, τιμές, απόθεμα, φωτογραφίες, ειδοποιήσεις στο κινητό).
 - [ ] Εικόνες μόνο με άδεια / από τον πελάτη (βλ. COPYTRACK [[mr-mrs-white]]).

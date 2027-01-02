@@ -1,7 +1,7 @@
 ---
 type: knowledge
 title: "Μνήμη τιμών"
-updated: 2027-01-01
+updated: 2027-01-02
 ---
 # Μνήμη τιμών
 > Τι προσφέραμε, τι έγινε δεκτό, τι χρεώνουν οι vendors. Μόνο αριθμοί από πηγές. Γράφεται από την εβδομαδιαία σύνθεση.
@@ -28,6 +28,9 @@ _Min–max από τις γραμμές του [[prices]] ως 2026-12-31 (μη�
 ## Προσφορές GROW
 | Ημ/νία | Πελάτης | Υπηρεσία | Τιμή | Αποτέλεσμα | Πηγή |
 |---|---|---|---|---|---|
+| 2026-12-31 | [[dimitris-georgiadis]] | Μοντάζ 5ου επεισοδίου podcast — τιμολόγιο + καρτέλα | υπόλοιπο **1.922 €** (ποσό τιμολογίου ασαφές) | ανεξόφλητο (#1292, #1333, #1372 ανοιχτά κατά τη σελίδα) | [[2027-01-01-mikra-pempti-paraskevi]] |
+| 2026-10-12 | [[argyroplastics]] | Κατάθεση που βλέπει το accounting@ | 225 € + ΦΠΑ (279 €) | ⚠️ διαφωνία καρτέλας 29/12: GROW 279 € vs πελάτης 0 € | [[2026-12-31-mikra-triti-pempti]] |
+| 2026-12-29 | [[koala]] | Τιμολόγιο photobooth (2 ημερομηνίες) για τα events | πληρωτέο 504,40 € (ΦΠΑ ασαφής) | αναμονή εξόφλησης | [[2026-12-31-mikra-triti-pempti]] |
 | 2026-12-29 | [[dimitris-georgiadis]] (Rodopou & Beyond, Αθήνα/Χανιά/Ηράκλειο) | **Media budget 2027** (διαφημιστική δαπάνη, όχι fee) Meta + Google | **21.600 €/έτος** (Meta 11.880 € · Google 9.720 €) · 500–700 €/μήνα ανά εστιατόριο | στάλθηκε στον Γεωργιάδη 29/12 · αναμονή | [[2026-12-31-mikra-triti-pempti]] |
 | 2026-12-22 | [[hellenic-heritage-evolution]] ← The Prosperty | Χορηγία Heritage Escape 2027, πακέτο **Bronze** (πώληση GROW για τον πελάτη) | **2.500 €** | ✓ αποδοχή 22/12· συμφωνητικό/όροι εκκρεμούν | [[2026-12-22-heritage-escape-prosperty-bronze]] |
 | 2026-12-18 | [[nikas-coffee-expert]] | Hosting 4 sites · ετήσια τεχνική υποστήριξη (χωρίς ανανεώσεις domain) | **120 € + ΦΠΑ/έτος ανά site** · **500 € + ΦΠΑ/έτος** | στάλθηκε 18/12 · ✓ αποδοχή 20/12 (hosting ως 31/5/27 + support 2027· ποσά τελικής προσφοράς στο PDF) ([[2026-12-20-nikas-apodoxi-prosforas-yt-videos]]) | [[2026-12-18-mikra-paraskevi-apogevma]] |
@@ -71,6 +74,10 @@ _Min–max από τις γραμμές του [[prices]] ως 2026-12-31 (μη�
 ## Κόστη vendors
 | Ημ/νία | Vendor | Τι | Τιμή | Για | Πηγή |
 |---|---|---|---|---|---|
+| 2026-12-29 | theWay / Business Way | Hosting yiayiafoodhugs.gr (έληξε 23/10), για να μην ανασταλεί | 150 € + ΦΠΑ έως 31/12 | [[yiayia-meatballs]] — κόστος πελάτη, πληρωμή ασαφής | [[2026-12-31-mikra-triti-pempti]] |
+| 2026-12-28 | Verticom | Καταχώριση GROW στο «Digital Agencies Directory» (προσφορά έως 31/12) | 99 € + ΦΠΑ / 12 μήνες | GROW — δεν φαίνεται αποδοχή | [[2026-12-28-mikra-paraskevi-deftera]] |
+| 2027-01-01 | [[metalease]] | Τιμολόγια παροχής υπηρεσιών #10347 · #15292 | 71,85 € · 51,11 € | GROW | [[2027-01-01-mikra-pempti-paraskevi]] |
+| 2026-12-26/29 | Anthropic · Midjourney | Συνδρομές — αποτυχημένες χρεώσεις κάρτας | 105,20 € (απέτυχε 26/12 & 29/12) · 10 $ (απέτυχε 27/12, πέρασε 30/12) | GROW | [[2026-12-28-mikra-paraskevi-deftera]], [[2026-12-31-mikra-triti-pempti]] |
 | 2026-12-14 | [[neon-arrow]] | 3D γράμματα/σχέδια plexiglass 10 mm, κατασκευή + τοποθέτηση | 475 € + ΦΠΑ | κατάστημα πελάτη (ασαφές) | [[2026-12-14-mikra-deftera]] |
 | 2026-12-09 | (registrar) | Domain divinocoffee.com — τιμή προς πελάτη | 15 € + ΦΠΑ/έτος | [[divino]] | [[2026-12-09-mikra-tetarti]] |
 | 2026-12-07 | Your Company Formations | Scan ή αποστολή πρωτοτύπου Statutory Letter (χωρίς ενεργό service) | £10 + VAT ανά γράμμα | [[grow-360-ltd]] | [[2026-12-04-grow360-statutory-letter-update-2026-12-08]] |
@@ -138,6 +145,7 @@ _Min–max από τις γραμμές του [[prices]] ως 2026-12-31 (μη�
 ## Ad spend GROW (Meta)
 | Εβδομάδα | Καμπάνια | Δαπάνη | Leads | €/lead | Πηγή |
 |---|---|---|---|---|---|
+| 28/12–1/1 | Σύνολο — λογαριασμός ACTIVE ξανά· 91 επισκέψεις προφίλ IG | 50,29 € | 0 | — | [[jobs/reports/2027-01-01\|αναφορά 1/1]] |
 | 7–11/12 | Σύνολο (Expo Stands 1,69 €) — λογαριασμός GROW AGENCY «account_needs_credit» από 7/12, καμπάνιες off | 2,61 € | 0 | — | [[2026-12-11-weekly-report-data]] |
 | 30/11–4/12 | Expo Stands GR | 86,21 € | 7 | 12,32 | [[2026-12-04-weekly-report-data]] |
 | 30/11–4/12 | Booking Reels GR (PAUSED 4/12) | 115,69 € | 5 | 23,14 | [[2026-12-04-weekly-report-data]] |
@@ -166,3 +174,4 @@ _Min–max από τις γραμμές του [[prices]] ως 2026-12-31 (μη�
 | 2026-12-21 | [[circle-of-dining]] (Rodopou Irakleio) | Meta | 92,00 € | απόδειξη | [[2026-12-21-mikra-savvatokyriako]] |
 | ~22/12 | [[tandem-concept]] · [[nomud]] · [[barbaggio]] · Voodoo Group Main · [[dimitris-georgiadis]] | Meta | 63 € · 62 € · 39 € · 505,17 € · 8,52 € | αποδείξεις, περίοδος ασαφής | [[2026-12-23-mikra-triti-tetarti]] |
 | 23/12 | PIU VERDE | Meta | 28,13 € (split) | πληρωμή απορρίφθηκε, account disabled· χωρίς σελίδα πελάτη | [[2026-12-23-mikra-triti-tetarti]] |
+| 25–28/12 | The Dining Society · Rodopoy Chania ([[circle-of-dining]]) · [[dimitris-georgiadis]] | Meta | 40 € · 16,19 € · 7,36 € | αποδείξεις, περίοδος ασαφής | [[2026-12-28-mikra-paraskevi-deftera]] |

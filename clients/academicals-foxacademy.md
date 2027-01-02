@@ -3,7 +3,7 @@ type: client
 title: "Academicals / Fox Academy"
 aliases: [Academicals, Fox Academy, FoxAcademy, academicals.gr, ΠΑΠΑΠΕΤΡΟΥ EDUCATIONAL SOLUTIONS Ο.Ε., ΠΑΠΑΠΕΤΡΟΥ ΟΜΗΡΟΣ ΚΑΙ ΣΙΑ Ο.Ε.]
 status: ενεργός
-updated: 2026-12-29
+updated: 2027-01-02
 health: 🟡
 health_updated: 2027-01-01
 ---
@@ -29,15 +29,15 @@ health_updated: 2027-01-01
 - **Hosting:** academicals.gr στη [[fastpath]] ([[2026-09-28-fastpath-ticket-ssh-academicals]]).
 
 ## Τρέχουσα κατάσταση
-**Στις 2026-12-18:**
-- **Οφειλή 1.488 €** (από 1.116 € στις 11/11). Η Μαρίνα ρώτησε τον Όμηρο στις 15/12 για κατάθεση πριν το τέλος του έτους, απάντηση δεν φαίνεται ([[2026-12-15-mikra-triti]], [[2026-11-11-academicals-kartela]]).
-- **Meta:** ο λογαριασμός Academicals φαίνεται ανεξόφλητος (UNSETTLED) από 16/12 τουλάχιστον ([[2026-12-18-admin-eidopoiiseis]], [[2026-12-16-admin-eidopoiiseis]]).
-- **Email storage:** από 2026-09-01 περιμένουμε επιλογή πελάτη (~166 GB σε πακέτο 50 GB) ([[2026-09-01-academicals-foxacademy-email-storage]]).
-- **Google Ads:** reports Νοεμβρίου ήρθαν από τον [[nikos-moulinos]] 9/12· αποστολή στον πελάτη δεν φαίνεται ([[2026-12-10-admin-eidopoiiseis]]).
-- **foxacademy.gr:** επαναλαμβανόμενα ευρήματα Wordfence ως 17/12 ([[2026-12-18-admin-eidopoiiseis]]).
+**Στις 2027-01-01:**
+- **Πληρωμή:** ο πελάτης έκανε κατάθεση πριν το τέλος του έτους — το accounting@ έστειλε ανανεωμένη καρτέλα στις 28/12· ποσό κατάθεσης και νέο υπόλοιπο: ασαφή (ήταν 1.488 € στις 15/12) ([[2026-12-29-mikra-deftera-triti]])
+- **Meta:** ο λογαριασμός Academicals φαινόταν ανεξόφλητος (UNSETTLED) από 16/12· νεότερο: ασαφές ([[2026-12-18-admin-eidopoiiseis]])
+- **Email storage:** από 2026-09-01 περιμένουμε επιλογή πελάτη (~166 GB σε πακέτο 50 GB) ([[2026-09-01-academicals-foxacademy-email-storage]])
+- **foxacademy.gr:** Wordfence «Problems found» συνεχίζονται σε όλη την εβδομάδα (28/12 → 1/1), ενώ υπάρχουν malware σε άλλα sites του ίδιου server ([[2026-12-28-mikra-paraskevi-deftera]], [[2026-12-29-mikra-deftera-triti]], [[2027-01-01-mikra-pempti-paraskevi]])
+- **Google Ads:** reports Νοεμβρίου στον Δήμο από 9/12· αποστολή στον πελάτη δεν φαίνεται ([[2026-12-10-admin-eidopoiiseis]])
 
 ## Ανοιχτά & επόμενα βήματα
-- [ ] Εξόφληση υπολοίπου **1.488 €** (ήταν 1.116,00 €) — πελάτης (Όμηρος) — από 2026-11-11, υπενθύμιση 2026-12-15 ([[2026-12-15-mikra-triti]], [[2026-11-11-academicals-kartela]])
+- [ ] Εξόφληση υπολοίπου **1.488 €** (ήταν 1.116,00 €) — πελάτης (Όμηρος) — από 2026-11-11, υπενθύμιση 2026-12-15 ([[2026-12-15-mikra-triti]], [[2026-11-11-academicals-kartela]]) — 2026-12-28 έγινε κατάθεση (ποσό ασαφές)· αν εξοφλήθηκε πλήρως: ασαφές ([[2026-12-29-mikra-deftera-triti]])
 - [ ] Ανεξόφλητος λογαριασμός Meta Academicals: ποια κάρτα, ποιος πληρώνει — Δήμος/πελάτης — από 2026-12-16 ([[2026-12-16-admin-eidopoiiseis]])
 - [ ] Επιλογή λύσης για τα email (διαγραφή, τοπική αρχειοθέτηση, Exchange Online Plan 2 ή Google Workspace) — πελάτης — από 2026-09-01 ([[2026-09-01-academicals-foxacademy-email-storage]])
 - [ ] Υλοποίηση της λύσης που θα επιλεγεί, πιθανόν και τοπική αρχειοθέτηση από τη GROW — Δήμος — μετά την επιλογή του πελάτη ([[2026-09-01-academicals-foxacademy-email-storage]])
@@ -45,13 +45,16 @@ health_updated: 2027-01-01
 - [ ] Παρακολούθηση της νέας καμπάνιας — [[nikos-moulinos]] — από 2026-09-02 ([[2026-09-01-global-ads-payment-issue]])
 - [ ] Reports Ιουνίου 2026 και μετά — GROW — ασαφές αν στάλθηκαν· του Νοεμβρίου είναι στον Δήμο από 2026-12-09 ([[2026-12-10-admin-eidopoiiseis]])
 - [ ] foxacademy.gr: update plugin «Really Simple Security» 9.6.0 → 9.8.4 (ευπάθεια High 8.8/10) + 18 παλιά Wordfence issues — Δήμος — από 2026-10-27 ([[2026-10-26-admin-eidopoiiseis]]). 💭 Υπόθεση: μάλλον έκλεισε, αφού στο alert της 2026-10-28 τα υπάρχοντα issues έμειναν 18. Θέλει επιβεβαίωση στο Wordfence Scan ([[2026-10-28-admin-eidopoiiseis]])
+- [ ] foxacademy.gr: έλεγχος Wordfence «Problems found» (επαναλαμβάνονται 21/12 → 1/1) — Δήμος — μετά το All off, από 2027-01-07 ([[2027-01-01-mikra-pempti-paraskevi]])
 - [ ] foxacademy.gr: update «The Plus Addons for Elementor» 6.4.16 → 6.6.0 (security, 6.4/10 Medium) — Δήμος — από 2026-10-28 ([[2026-10-28-admin-eidopoiiseis]])
 
 ## Αποφάσεις
 - 2026-09-01: η GROW δεν επεκτείνει storage στους servers της (περίπου 100 €/μήνα επιπλέον) και συστήνει Microsoft ως οικονομικότερη λύση για 2 accounts. Βλ. [[2026-09-01-academicals-email-storage]] ([[2026-09-01-academicals-foxacademy-email-storage]]).
 
 ## Χρονολόγιο
-- 2026-12-28 — accounting@: ανανεωμένη καρτέλα πελάτη μετά από κατάθεση ([[2026-12-29-mikra-deftera-triti]])
+- 2026-12-28/2027-01-01 — foxacademy.gr: Wordfence «Problems found» σχεδόν καθημερινά ([[2026-12-28-mikra-paraskevi-deftera]], [[2027-01-01-mikra-pempti-paraskevi]])
+- 2026-12-28 — accounting@ (Σοφία) → Όμηρος, Αλεξ: ανανεωμένη καρτέλα πελάτη μετά από κατάθεση ([[2026-12-29-mikra-deftera-triti]])
+- 2026-12-18 — Meta Academicals UNSETTLED (από 16/12) · foxacademy.gr Wordfence ως 17/12 ([[2026-12-18-admin-eidopoiiseis]])
 - **2026-12-15** — Μαρίνα → Όμηρος: υπόλοιπο **1.488 €**, ερώτηση για κατάθεση πριν το τέλος του έτους ([[2026-12-15-mikra-triti]]).
 - 2026-12-09 — Google Ads reports Νοεμβρίου από τον Μουλίνο, μαζί Fox και Academicals ([[2026-12-10-admin-eidopoiiseis]]).
 - 2026-11-11 — Λογιστήριο GROW → Όμηρος (cc Αλεξ): καρτέλα πελάτη «ΠΑΠΑΠΕΤΡΟΥ ΟΜΗΡΟΣ ΚΑΙ ΣΙΑ Ο.Ε. / ΠΑΠΑΠΕΤΡΟΥ EDUCATIONAL SOLUTIONS Ο.Ε.», υπόλοιπο 1.116,00 € ([[2026-11-11-academicals-kartela]]).
@@ -99,9 +102,11 @@ health_updated: 2027-01-01
 
 Η αμοιβή management της GROW είναι ασαφής: δεν υπάρχει στις πηγές.
 
+- 2026-12-28: κατάθεση πελάτη + νέα καρτέλα (ποσά ασαφή) ([[2026-12-29-mikra-deftera-triti]]).
 - Υπόλοιπο καρτέλας 2026-12-15: **1.488 €** ([[2026-12-15-mikra-triti]]) · 2026-11-11: **1.116,00 €** ([[2026-11-11-academicals-kartela]]).
 
 ## Σημειώσεις
 - 💭 Υπόθεση: στο Academicals, Απρίλιο και Μάιο 2026, τα κλικ σχεδόν τετραπλασιάζονται, το CPC πέφτει στα 0,04–0,05 € και το CR στο 1,65–2,38%. Αυτό μοιάζει με αλλαγή στο μείγμα καμπανιών ή στον ορισμό των conversions. Καλό είναι να το δει ο Nikos πριν μπει σε σύγκριση με τους προηγούμενους μήνες.
 - Τα reports φτάνουν στον πελάτη μέσω του Δήμου, και πολλά στάλθηκαν με μήνες καθυστέρηση, όλα μαζί στις 2026-07-21 ([[2026-07-21-fox-academy-report-aug-2025]]).
 - Ύφος στο θέμα των email: δομημένο, με επιλογές και καθαρή σύσταση («Δεν είναι όμως η λύση που προτείνουμε») ([[2026-09-01-academicals-foxacademy-email-storage]]).
+- Πληρωμές: πληρώνει με καθυστέρηση και μετά από υπενθύμιση — υπόλοιπο από 11/11, υπενθύμιση Μαρίνας 15/12, κατάθεση 28/12 ([[2026-11-11-academicals-kartela]], [[2026-12-15-mikra-triti]], [[2026-12-29-mikra-deftera-triti]]).

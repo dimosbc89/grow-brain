@@ -3,7 +3,7 @@ type: admin
 title: "Hosting, servers & domains"
 aliases: [hosting, servers, domains, cloud.growagency.online, Plesk, Fastpath, Cretaforce, Papaki, Enartia]
 status: ενεργός
-updated: 2027-01-01
+updated: 2027-01-02
 ---
 # Hosting, servers & domains
 > Οι servers της GROW (Plesk στη [[fastpath]]) και οι registrars ([[papaki]]/[[enartia]], [[cretaforce]]) όπου η GROW κρατά τα domains των πελατών. Κάθε ανανέωση domain ξανατιμολογείται στον πελάτη.
@@ -57,7 +57,7 @@ updated: 2027-01-01
 
 ## Ανοιχτά & επόμενα βήματα
 - [ ] CAVA RAGOUSIS: διόρθωση link διαγραφής λογαριασμού (404) στο Data safety + νέα υποβολή στο Play Console — Δήμος — ασαφές ([[2027-01-01-mikra-pempti-paraskevi]])
-- [ ] finders.com.cy Semi Dedicated Platinum: λήξη 2027-01-16 (ανανεώθηκε 16/12 για 38,32 € — διάρκεια ασαφής) — Βασιλική/Δήμος — έως 2027-01-09 ([[2027-01-01-mikra-pempti-paraskevi]])
+- [ ] finders.com.cy Semi Dedicated Platinum: λήξη 2027-01-16 (ανανεώθηκε 16/12 για 38,32 € — διάρκεια ασαφής· ⚠️ Αντίφαση: «ανανεώθηκε» 15/12 vs νέα λήξη 16/1 — μηνιαία χρέωση; ρώτα Δήμο) — Βασιλική/Δήμος — έως 2027-01-09 ([[2027-01-01-mikra-pempti-paraskevi]])
 - [ ] **eventsgreece.online έληξε 2026-12-13 — ανανέωση ή όχι;** — Δήμος — άμεσα ([[2026-12-17-admin-eidopoiiseis]])
 - [ ] logaraslaw.com: ενημέρωση MC4WP 4.12.2 → 4.15.1 (security) — Δήμος ([[2026-12-17-admin-eidopoiiseis]])
 - [ ] Google Workspace 94%: ελευθέρωση ή αγορά χώρου πριν το 100% (14 ημ. περιθώριο, μετά read-only) — Δήμος — από 2026-12-14 ([[2026-12-15-admin-eidopoiiseis]])
@@ -68,14 +68,14 @@ updated: 2027-01-01
 - [ ] Backup sk-office αποτυγχάνει (3/12, 4/12) — έλεγχος GitHub workflow — Δήμος ([[2026-12-04-admin-eidopoiiseis]])
 - [ ] **FASTPATH #62689 — 507,78 € (λήξη 1/12), διακοπή σε 5 ημέρες** — Δήμος/Βασιλική — έως ~8/12 ([[2026-12-03-admin-eidopoiiseis]])
 - [ ] **chefmanousakis.gr: web shell** — έλεγχος Imunify στο Plesk, καθάρισμα, update WP/plugins, αλλαγή κωδικών admin/FTP/DB — Δήμος — άμεσα ([[2026-11-30-fastpath-malware-chefmanousakis]])
-- [ ] Ανανέωση Semi Dedicated finders.com.cy — λήξη 2026-12-16 (ανανέωση ≥7 ημ. πριν) ([[2026-12-01-admin-eidopoiiseis]])
+- [x] Ανανέωση Semi Dedicated finders.com.cy — λήξη 2026-12-16 (ανανέωση ≥7 ημ. πριν) ✓ 2026-12-15 ([[2026-12-16-admin-eidopoiiseis]]) ([[2026-12-01-admin-eidopoiiseis]])
 - [ ] finders.com.cy: disk 82,87% (33,15/40 GB) — έλεγχος/καθάρισμα ή αύξηση — GROW — ειδοποίηση cPanel 2026-11-28 ([[2026-11-30-admin-eidopoiiseis]])
 - [ ] Papaki: domain(s) λήγουν σε 90 ημέρες — ποια: ασαφές — ειδοποίηση 2026-11-30 ([[2026-11-30-admin-eidopoiiseis]])
 **Νέα στις 2026-11-27**
 - [ ] **jerryvasiliki.online λήγει 2026-12-01 (Papaki)** — ανανέωση ή όχι — Δήμος ([[2026-11-26-admin-eidopoiiseis]])
 
 - [ ] posidonioathens.gr (νέο, CretaForce, λήξη 2028-11-18) — για ποιον πελάτη/project; + ανατιμολόγηση — Δήμος/Μαρίνα ([[2026-11-19-posidonioathens-gr-kataxorisi]])
-- [ ] Ανανέωση Semi Dedicated Platinum finders.com.cy (pointer.gr) — λήξη **2026-12-16**, απενεργοποίηση ≈ 2026-12-26 — Δήμος· ποιος πελάτης; ([[2026-11-16-admin-eidopoiiseis]])
+- [x] Ανανέωση Semi Dedicated Platinum finders.com.cy (pointer.gr) — λήξη **2026-12-16** (✓ 2026-12-15), απενεργοποίηση ≈ 2026-12-26 — Δήμος· ποιος πελάτης; ([[2026-11-16-admin-eidopoiiseis]])
 - [ ] Ανανέωση eventsgreece.online (Papaki) — λήξη **2026-12-13** — Δήμος ([[2026-11-16-admin-eidopoiiseis]])
 - [ ] vanessapilates.gr (νέο, cretaforce) — για ποιον πελάτη/project; — Δήμος ([[2026-11-16-admin-eidopoiiseis]])
 - [ ] Ανανέωση agapeathens.online ([[papaki]]) — λήξη **2027-01-11** — Δήμος ([[2026-11-12-admin-eidopoiiseis]])

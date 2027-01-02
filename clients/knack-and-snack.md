@@ -3,7 +3,7 @@ type: client
 title: "Knack & Snack"
 aliases: [Knack, Knack and Snack, Knack & Snack, @knackandsnack, knackandsnack@gmail.com]
 status: ενεργός
-updated: 2026-12-31
+updated: 2027-01-02
 health: 🟡
 health_updated: 2027-01-01
 ---
@@ -17,13 +17,18 @@ health_updated: 2027-01-01
 - **IG:** @knackandsnack ([[2026-10-20-prohgoumenes-synomilies-claude]]).
 
 ## Τρέχουσα κατάσταση
-**Στις 2026-12-24:** ✓ οι αλλαγές μενού ανέβηκαν στο knack.gr (2026-12-24) και έκλεισε το Asana «menu updates» (2026-12-21). Περιμένουμε έλεγχο/ΟΚ πελάτη. ✓ Στάλθηκε το report του newsletter της 2026-12-14 ([[2026-12-25-mikra-pempti-paraskevi]], [[2026-12-22-mikra-deftera-triti]]).
-- **OPEN MATTER:** το News247 επέστρεψε το banner για **3η φορά** (2026-12-22, πάλι διαστάσεις). Η Βασιλική ζήτησε συγγνώμη και έστειλε νέο αρχείο· επιβεβαίωση δεν φαίνεται ([[2026-12-23-mikra-triti-tetarti]]).
-- **Χρωστάμε:** mail Δήμου για social + deadlines (από 2026-11-30, 26 ημέρες), posting calendar Δεκεμβρίου, αναθεωρημένη παρουσίαση, σπασμένο link shop (2026-12-03). Το Asana «site changes» έληξε 2026-12-24 και μένει ανοιχτό ([[2026-12-18]], [[2026-11-17-knack-follow-up-next-steps-update-2026-12-04]], [[2026-12-25]]).
-- **Χρήματα:** υπόλοιπο **1.188,00 €** (καρτέλα 2026-12-21, από 1.436,00 € στις 2026-11-11)· το MyVenue (210 € + ΦΠΑ/έτος) είναι σε αναμονή ([[2026-12-22-mikra-deftera-triti]], [[2026-11-11-knack-snack-kartela]]).
+**Στις 2026-12-29:**
+- ✓ **Νέο website:** η Βίκυ έστειλε τα σχόλια της ομάδας για τα κείμενα + φωτογραφίες έργων OPEN MATTER (17:18)· ο Δήμος απάντησε 20:45 «Έχουν περαστεί όλες οι αλλαγές». Το Asana «site changes» (due 2026-12-24) μένει ανοιχτό ενώ η δουλειά έγινε ([[2026-12-31-mikra-triti-pempti]], [[2027-01-01]]).
+- ✓ Μενού στο knack.gr (2026-12-24)· ΟΚ πελάτη δεν φαίνεται. OPEN MATTER banner: 3η απόρριψη News247 (2026-12-22), νέο αρχείο — επιβεβαίωση δεν φαίνεται ([[2026-12-25-mikra-pempti-paraskevi]], [[2026-12-23-mikra-triti-tetarti]]).
+- **Χρωστάμε:** mail Δήμου για social + deadlines (από 2026-11-30, 30+ ημ.), posting calendar Δεκεμβρίου, αναθεωρημένη παρουσίαση, σπασμένο link shop (2026-12-03) ([[2026-12-18]], [[2026-11-17-knack-follow-up-next-steps-update-2026-12-04]]).
+- **Χρήματα:** υπόλοιπο **1.188,00 €** (καρτέλα 2026-12-21)· MyVenue (210 € + ΦΠΑ/έτος) σε αναμονή ([[2026-12-22-mikra-deftera-triti]]).
+- GROW κλειστή 2026-12-31 → 2027-01-06 ([[2026-12-31]]).
 
 ## Ανοιχτά & επόμενα βήματα
 - [ ] ΟΚ στο ανανεωμένο μενού (✓ ανέβηκε στο knack.gr 24/12, [[2026-12-25-mikra-pempti-paraskevi]]) — Knack — από 2026-12-16 → κλείσιμο Asana «menu updates» — [[vassiliki-giannopoulou]] — ⚠️ εκπρόθεσμο από 2026-12-08 ([[2026-12-16-mikra-tetarti]], [[asana-board]])
+- [x] Αλλαγές κειμένων νέου website από το αρχείο σχολίων της ομάδας + φωτογραφίες έργων OPEN MATTER — Δήμος — ✓ 2026-12-29 ([[2026-12-31-mikra-triti-pempti]])
+- [ ] Κλείσιμο Asana «site changes» (η δουλειά έγινε 2026-12-29) — Δήμος/[[vassiliki-giannopoulou]] — ⚠️ εκπρόθεσμο από 2026-12-24 ([[2026-12-31]], [[2027-01-01]])
+- [ ] Έλεγχος/ΟΚ πελάτη στα ενημερωμένα κείμενα website — Βίκυ/Knack — από 2026-12-29 ([[2026-12-31-mikra-triti-pempti]])
 - [ ] Google Business: ένσταση για «KNACK Athens» με επίσημο έγγραφο ή μένει «KNACK»; — Knack — από 2026-12-15 ([[2026-12-15-mikra-triti]])
 - [ ] Επιβεβαίωση Μέσου για το banner OPEN MATTER — Βίκυ — από 2026-12-17 ([[2026-12-17-mikra-pempti]]) · ⚠️ 3η απόρριψη 2026-12-22 (διαστάσεις), νέο αρχείο αυθημερόν ([[2026-12-23-mikra-triti-tetarti]])
 - [ ] **Mail Δήμου στη Knack: social media + deadlines** (υπόσχεση Βασιλικής 2026-11-30) — Δήμος — ⚠️ δεν φαίνεται ως 2026-12-18, 18 ημέρες ([[2026-12-18]], [[2026-11-17-knack-follow-up-next-steps-update-2026-12-01]], [[2026-11-17-knack-follow-up-next-steps-update-2026-12-04]], [[2026-12-11]])
@@ -83,6 +88,7 @@ health_updated: 2027-01-01
 
 ## Χρονολόγιο
 - **2026-12-29** — Η Βίκυ έστειλε σχόλια ομάδας για τα κείμενα του νέου website + φωτογραφίες έργων OPEN MATTER· ο Δήμος απάντησε το ίδιο βράδυ ότι **όλες οι αλλαγές περάστηκαν** ([[2026-12-31-mikra-triti-pempti]]).
+- **2026-12-24** — Κατάσταση: χρωστάμε mail Δήμου (social + deadlines, από 30/11), posting calendar Δεκ., παρουσίαση, link shop· Asana «site changes» έληξε 24/12 ([[2026-12-18]], [[2026-12-25]]).
 - **2026-12-24** — Βασιλική: report newsletter 14/12 · ✓ αλλαγές μενού στο knack.gr ολοκληρώθηκαν, αναμένεται έλεγχος πελάτη ([[2026-12-25-mikra-pempti-paraskevi]]).
 - **2026-12-22** — OPEN MATTER banner (News247): το Μέσο λέει για 3η φορά ότι οι διαστάσεις είναι λάθος (μετά τις 14/12 και 16/12 CMYK). Η Βασιλική ζήτησε συγγνώμη και έστειλε διορθωμένο αρχείο ([[2026-12-23-mikra-triti-tetarti]]).
 - **2026-12-21** — Καρτέλα πελάτη από το λογιστήριο: υπόλοιπο **1.188,00 €** · ✓ Asana «menu updates» (Βασιλική) ([[2026-12-22-mikra-deftera-triti]]).
@@ -114,10 +120,7 @@ health_updated: 2027-01-01
 - 2026-11-10 — «Knack εδώ» μετακινήθηκε 15:00–16:00 ([[2026-11-10-asana-omada-mikra]]). ⚠️ Αντίφαση: η Βίκυ (2026-11-26) γράφει «συνάντηση που κάναμε στις 9/11», ενώ ημερολόγιο/πρακτικά δείχνουν τη συνάντηση στις 2026-11-10 ([[2026-11-17-knack-follow-up-next-steps-update-2026-11-27]], [[2026-11-16-knack-snack-praktika-synantisis]]).
 - 2026-11-06 — «Knack εγκαίνια έκθεσης» 20:00 (GROW Calendar)· 2026-11-10 13:00 «Knack εδώ» ([[2026-11-09-omada-mikra]], [[2026-11-09_2026-11-16]]).
 - 2026-11-02 — Η Βασιλική στέλνει λίστα ανταποδοτικών creators Νοεμβρίου ([[2026-11-02-knack-snack-creators-noemvriou]]).
-- 2026-10-29 — Η Βασιλική έστειλε ανανεωμένη αφίσα 11/11 (12:08) και ξαναρώτησε 16:31· η Σαββούλα δεν απάντησε ακόμα ([[2026-10-22-knack-and-snack-standups-noemvriou-update-2026-10-30]]).
-- 2026-10-28 — Η Σαββούλα δίνει διορθώσεις στην αφίσα 11/11 και ζητά τελική + link έως 29/10 ([[2026-10-22-knack-and-snack-standups-noemvriou-update-2026-10-29]]).
-- 2026-10-27 — Λογιστήριο GROW: καρτέλα με υπόλοιπο 1.215,20 € (μετά την πίστωση 248 € της Σήλιας)· ζητείται ΤΠΥ ([[2026-10-27-accounting-timologia-kartelles]]). · Η Σαββούλα ξαναρωτά για την αφίσα 11/11 (15:23)· η Μαρίνα τη στέλνει 17:21 ([[2026-10-22-knack-and-snack-standups-noemvriou-update-2026-10-28]]).
-- **2026-10 (01–26, σύνοψη)** — 10-26: η Σαββούλα ζητά ξανά αφίσα + link για 11/11· 6 συμμετέχοντες για 18/11 «Improv night με Κασκαρίκες» (7 €) ([[2026-10-22-knack-and-snack-standups-noemvriou-update-2026-10-27]]) · 10-22: πρόγραμμα stand-ups Νοεμβρίου (11/11 «Unpopular opinion») ([[2026-10-22-knack-and-snack-standups-noemvriou]]) · 10-21: Asana «KNACK & SNACK» 9 ανοιχτά / 18 ολοκληρωμένα από 2026-07-01 ([[2026-10-21-asana-snapshot]]) · 10-20: στρατηγική split PMax walk-ins / delivery-pickup, υλοποίηση ασαφής ([[2026-10-20-prohgoumenes-synomilies-claude]]) · 10-04: «Solace party (Knack)» στο ημερολόγιο (💭 σύνδεση με [[rejuv-collective-solace]]) ([[2026-07-20_2026-11-03]], [[2026-09-15-rejuv-solace-sponsorships]]).
+- **2026-10 (σύνοψη)** — 10-27→29: αφίσα stand-up 11/11 (Σαββούλα: διορθώσεις 28/10, η Βασιλική έστειλε τελική 29/10 χωρίς απάντηση) · καρτέλα 1.215,20 € μετά την πίστωση 248 € της Σήλιας, ζητείται ΤΠΥ ([[2026-10-22-knack-and-snack-standups-noemvriou-update-2026-10-28]], [[2026-10-22-knack-and-snack-standups-noemvriou-update-2026-10-29]], [[2026-10-22-knack-and-snack-standups-noemvriou-update-2026-10-30]], [[2026-10-27-accounting-timologia-kartelles]]) · 10-26: η Σαββούλα ζητά ξανά αφίσα + link για 11/11· 6 συμμετέχοντες για 18/11 «Improv night με Κασκαρίκες» (7 €) ([[2026-10-22-knack-and-snack-standups-noemvriou-update-2026-10-27]]) · 10-22: πρόγραμμα stand-ups Νοεμβρίου (11/11 «Unpopular opinion») ([[2026-10-22-knack-and-snack-standups-noemvriou]]) · 10-21: Asana «KNACK & SNACK» 9 ανοιχτά / 18 ολοκληρωμένα από 2026-07-01 ([[2026-10-21-asana-snapshot]]) · 10-20: στρατηγική split PMax walk-ins / delivery-pickup, υλοποίηση ασαφής ([[2026-10-20-prohgoumenes-synomilies-claude]]) · 10-04: «Solace party (Knack)» στο ημερολόγιο (💭 σύνδεση με [[rejuv-collective-solace]]) ([[2026-07-20_2026-11-03]], [[2026-09-15-rejuv-solace-sponsorships]]).
 - **2026-09 (σύνοψη)** — 09-03 «Knack shooting» 16:00 · 09-10 «Knack εδώ» 14:00 ([[2026-07-20_2026-11-03]]).
 - **2026-08 (σύνοψη)** — 08-06 ο Δήμος στέλνει «Οργάνωση συνεργασίας & εβδομαδιαία παραδοτέα» · 08-12 → 18 ο Δήμος εκτός ([[2026-08-06-knack-snack-organosi-synergasias]]).
 
